@@ -108,9 +108,10 @@
   },
   "source_map_entries": 1802,
   "current_plugin_release": {
-    "version": "0.1.0+release.20261128",
-    "archive": "plugin/PIE_plugin_20261128.zip",
-    "sha256": "6b05bc3ddbaeb1a2071b2f51d50edb0b8cdeb444bb99fdad97732b720522b27d",
+    "version": "0.1.0+release.20261128.1",
+    "license": "MIT",
+    "archive": "plugin/PIE_plugin_20261128_01.zip",
+    "sha256": "140c035cab26e185f9ede7082e068f83a50a212a81ff6804387235da259fba1a",
     "relocation_witness": "plugin/RELOCATION_WITNESS.json",
     "scope": "WINDOWS_RELOCATION_AND_LIVE_MCP; dependencies reused, no clean-PC or full-workflow certification",
     "frozen_certification_changed": false

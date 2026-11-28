@@ -46,5 +46,14 @@
   "other_environment_requirements": [
     "Git for Windows supplies git/env preflight utilities for the original Comparator.",
     "A TeX distribution with the article, amsmath, listings and hyperref packages rebuilds the manuscript."
-  ]
+  ],
+  "current_plugin_distribution": {
+    "release": "plugin/RELEASE.json",
+    "archive": "plugin/PIE_plugin_20261128_01.zip",
+    "sha256": "140c035cab26e185f9ede7082e068f83a50a212a81ff6804387235da259fba1a",
+    "author_license": "MIT",
+    "dependency_inventory": "plugin/DEPENDENCIES.json",
+    "third_party_notices": "plugin/third_party_notices/",
+    "frozen_reference_archive_preserved": true
+  }
 }

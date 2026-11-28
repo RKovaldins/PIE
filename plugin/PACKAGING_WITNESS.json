@@ -1,0 +1,27 @@
+{
+  "schema": "pie-license-packaging-witness-v0.1",
+  "verdict": "PASS",
+  "archive_sha256": "140c035cab26e185f9ede7082e068f83a50a212a81ff6804387235da259fba1a",
+  "parent_archive_sha256": "6b05bc3ddbaeb1a2071b2f51d50edb0b8cdeb444bb99fdad97732b720522b27d",
+  "runtime_members_unchanged": 1419,
+  "retained_parent_members": 1537,
+  "modified_parent_members": [
+    "hosts/opencode/package.json",
+    "PIE_INSTALL_INSTRUCTIONS_v0_2.md",
+    "plugin/.codex-plugin/plugin.json",
+    "plugin/BUNDLE_MANIFEST.json",
+    "plugin/tools/build_transfer_package_v0_1.py",
+    "RELEASE.json"
+  ],
+  "unexpected_changes": [],
+  "third_party_notices_preserved": true,
+  "startup_python_closure_packages": 63,
+  "all_parent_members_retained": true,
+  "new_backend_test_claimed": false,
+  "scope": "Metadata successor of the live-tested parent. Every bundled runtime/model member retains its parent SHA-256.",
+  "transfer_verification": {
+    "verdict": "PASS",
+    "checked": 1742,
+    "failures": []
+  }
+}

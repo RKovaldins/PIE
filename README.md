@@ -141,4 +141,4 @@ Earlier initial top-level records include a superseded interpretation-binding ga
 
 The replay entry points resolve bundled inputs from repository-relative paths. Original certification records are retained under `certification/`.
 
-Third-party licenses accompany their copied sources and distributions. See `dependencies/SOFTWARE_DEPENDENCIES.json` for implementation and environment pins. This local publication assembly does not publish or license third-party material anew.
+Original PIE software and associated documentation are available under the [MIT License](LICENSE), copyright 2026 Ričards Kovaldins. [LICENSING.md](LICENSING.md) describes its scope. Third-party materials retain their licences and notices. The [plugin dependency inventory](plugin/DEPENDENCIES.md) makes its bundled, installed and optional dependencies explicit; `dependencies/SOFTWARE_DEPENDENCIES.json` retains the publication's implementation and environment pins.

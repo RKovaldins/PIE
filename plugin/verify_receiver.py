@@ -111,7 +111,7 @@ def main():
         result = {
             'schema': 'pie-release-relocation-witness-v0.1', 'verdict': 'PASS',
             'archive_sha256': hashlib.file_digest(args.archive.open('rb'), 'sha256').hexdigest(),
-            'release_version': '0.1.0+release.20261128',
+            'release_version': json.loads((root / 'RELEASE.json').read_text())['version'],
             'extraction_directory_changed': True, 'paths_with_spaces': True,
             'separate_receiver_selected_workspace_and_data': True,
             'backend_state': status['state'], 'mcp': mcp,
