@@ -35,11 +35,16 @@ I also froze the manuscript and its dependencies and retained the broader target
 
 Follow the [certification file chain](choose_your_narrative/Certification_entry-point/README.md) for the propositions, trial requirements, returns and replay commands. The certification target remains the preserved v0.13 snapshot; manuscript v0.14 presents that experiment.
 
+## Install PIE
+
+The [current plugin release and setup](plugin/README.md) include the runtime, tools, models, hooks and skills. Installation binds your own workspace and data paths. The publication's frozen certification sources remain available in their existing directories.
+
 ## Directory guide
 
 | Directory | Contents |
 |---|---|
 | `choose_your_narrative/` | Domain entry points and ordered routes into the existing mathematics, models, software and experiments. |
+| `plugin/` | Current installable PIE release, receiver setup instructions and relocation witness. |
 | `literature/` | Referenced papers and books; `MISSING_PUBLICATIONS.md` lists cited publications absent from this folder. |
 | `author_works/` | Indexed authored works, earlier manuscript PDFs and sources, plus the named neural calculation inputs. |
 | `theorems/` | Fifteen theorem entries, with original source documents and amendments kept separate. Each theorem carries its references; `theorems/REFERENCES.md` collects the research bibliography. |

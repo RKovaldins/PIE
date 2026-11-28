@@ -4949,7 +4949,13 @@
     },
     "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\original_scientific_discipline.txt": {
       "path": "author_works/scientific_discipline/LLMs_and_the_erosion_of_scientific_discipline.md",
-      "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e"
+      "sha256": "5fcbbe4ada0a898dc0a01c9a230f2ac5aaba165969b4d7f6a3c79ffed2cbe3f8",
+      "publication_revision": {
+        "commit": "be208dc7a319c63751d10c7627ca75d2b4f2dda6",
+        "previous_published_sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e",
+        "frozen_source_retained": true
+      },
+      "source_sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e"
     },
     "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\dependencies\\research_sources\\985949001d62_11D_FreOS_buried_development_data_dump.txt": {
       "path": "author_works/fivefold_construction/Chiral_fivefold_source_record.txt",

@@ -20,6 +20,8 @@ The [typeset software description starts on page 29](../../dichotomy_of_a_multif
 
 ## The wider software setting
 
+To use the current runtime, follow [Install PIE](../../plugin/README.md). The release includes receiver setup and a live relocation witness with independent installation, workspace and data roots.
+
 [§15](../../manuscript_source/dichotomy_of_a_multifaceted_holonomy.tex#L1199-L1368) describes the runtime boundaries, coding host and restart handling. [SOFTWARE_DEPENDENCIES.json](../../dependencies/SOFTWARE_DEPENDENCIES.json) identifies the OpenCode source, PIE plugin reference archive, Serena and MCP-solver roles. The fixed replay uses the readable frozen implementation copies; the reference archives supply the wider implementation context.
 
 After this chain, a useful independent experiment is to supply a different finite action/observation contract and inspect which frame, probe and successor it produces. The declared rational-linear carrier and available measurements determine the present constructor's operating domain.

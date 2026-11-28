@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "51c7c7acb918ef0fd1df6a363eacb7ef77209f2b995e6c0cba03b78b0077e816",
-      "bytes": 13377
+      "sha256": "f187bdfd54e426f6b3c85b54c6c621ff844df311308126b9d2b129d4a9ccbd26",
+      "bytes": 13760
     },
     {
       "path": "author_works/INDEX.json",
@@ -843,8 +843,8 @@
     },
     {
       "path": "author_works/scientific_discipline/LLMs_and_the_erosion_of_scientific_discipline.md",
-      "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e",
-      "bytes": 6684
+      "sha256": "5fcbbe4ada0a898dc0a01c9a230f2ac5aaba165969b4d7f6a3c79ffed2cbe3f8",
+      "bytes": 7425
     },
     {
       "path": "author_works/undertaking/Entity_role_reason_meaning_intent_and_purpose_source.json",
@@ -5033,8 +5033,8 @@
     },
     {
       "path": "choose_your_narrative/Software_entry-point/README.md",
-      "sha256": "bb6ef93c64f2343ebe48f30af8fde9b5ecceae9b6d899888216a0ab10ca69d07",
-      "bytes": 3425
+      "sha256": "ab0858146370a276e5d177f9d391566338eb6602fdcbb9235dccb2e80e821374",
+      "bytes": 3623
     },
     {
       "path": "dependencies/SOFTWARE_DEPENDENCIES.json",
@@ -5403,8 +5403,8 @@
     },
     {
       "path": "manifests/SOURCE_MAP.json",
-      "sha256": "a1fd5c92eb6ec81d882fd6f6a549e9b9c76275b5049633855f67af8963c36ac8",
-      "bytes": 672232
+      "sha256": "16f4cd988fd773edbdfd87c3c927c8d5fa875bc7b695dcf5999dc215686dc9c5",
+      "bytes": 672576
     },
     {
       "path": "manifests/THEOREMS.json",
@@ -5418,8 +5418,8 @@
     },
     {
       "path": "manifests/VALIDATION.json",
-      "sha256": "567a983b09a1b4a9ffedaf97c68915946e26963192fd46327aab43e8d3b16ae1",
-      "bytes": 4516
+      "sha256": "8ad0d30bbd318a45fdc0867f92f5da25b0aa09edd72ac26fef10fbc93560fc8d",
+      "bytes": 4946
     },
     {
       "path": "manuscript_source/build_records/BUILD.json",
@@ -5610,6 +5610,36 @@
       "path": "manuscript_source/task_frame_source.py",
       "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c",
       "bytes": 4285
+    },
+    {
+      "path": "plugin/PIE_plugin_20261128.zip",
+      "sha256": "6b05bc3ddbaeb1a2071b2f51d50edb0b8cdeb444bb99fdad97732b720522b27d",
+      "bytes": 1408173320
+    },
+    {
+      "path": "plugin/PIE_plugin_20261128.zip.sha256",
+      "sha256": "f1e295b117c5dd8dcd66d9ef8dfaa0608cec5bea6c746312d1ce4cf52e6243b8",
+      "bytes": 91
+    },
+    {
+      "path": "plugin/README.md",
+      "sha256": "0416ad5990383a5c77b0f2d0f35e366789f2295fab8f1c23da3aa081622d39c1",
+      "bytes": 3129
+    },
+    {
+      "path": "plugin/RELEASE.json",
+      "sha256": "5beec43ec8d72f17af264754496fe92f5b940efb998b496a25bcd144766d8b47",
+      "bytes": 663
+    },
+    {
+      "path": "plugin/RELOCATION_WITNESS.json",
+      "sha256": "3557dcb39d1b9c00e03287bb0a0a8ba56a21d38346a20518cfb7ea2190f9cefa",
+      "bytes": 970
+    },
+    {
+      "path": "plugin/verify_receiver.py",
+      "sha256": "7b4a8bc9ce60c5d75f329ee0a245deddae4af92efb1b7512f19c971477afc5a8",
+      "bytes": 6557
     },
     {
       "path": "reproduce/rebuild_formal.py",
@@ -7142,8 +7172,8 @@
       "bytes": 8843
     }
   ],
-  "file_count": 1428,
-  "bytes": 1680603999,
+  "file_count": 1434,
+  "bytes": 3088790825,
   "excluded_generated_directories": [
     ".git",
     "reproduction_runs",

@@ -1,0 +1,31 @@
+{
+  "schema": "pie-release-relocation-witness-v0.1",
+  "verdict": "PASS",
+  "archive_sha256": "6b05bc3ddbaeb1a2071b2f51d50edb0b8cdeb444bb99fdad97732b720522b27d",
+  "release_version": "0.1.0+release.20261128",
+  "extraction_directory_changed": true,
+  "paths_with_spaces": true,
+  "separate_receiver_selected_workspace_and_data": true,
+  "backend_state": "READY",
+  "mcp": {
+    "state": "READY",
+    "calls": [
+      "pie_status",
+      "pie_tools describe SemanticPacketProposal"
+    ],
+    "explicit_request_warning_loaded": true
+  },
+  "post_start_bundle_hash_verification": {
+    "verdict": "PASS",
+    "checked": 1481,
+    "failures": []
+  },
+  "services_started": [
+    "isolated PIE backend"
+  ],
+  "serena_started": false,
+  "existing_services_changed": false,
+  "model_worker_invocations": 0,
+  "agent_dispatches": 0,
+  "scope": "WINDOWS_RELOCATION_AND_LIVE_MCP; dependencies reused, no clean-PC or full-workflow certification"
+}

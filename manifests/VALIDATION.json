@@ -106,5 +106,13 @@
     "dependencies\\mathlib\\packages\\proofwidgets.zip": "e19b623f858522ed45faf9d743c3d7a8252d653199744c32321b112db1b871ae",
     "dependencies\\mathlib\\packages\\Qq.zip": "53b6d13fb14156c9925a5c23427840c16ef766b796e0c5de9dbbeeec00e5f573"
   },
-  "source_map_entries": 1802
+  "source_map_entries": 1802,
+  "current_plugin_release": {
+    "version": "0.1.0+release.20261128",
+    "archive": "plugin/PIE_plugin_20261128.zip",
+    "sha256": "6b05bc3ddbaeb1a2071b2f51d50edb0b8cdeb444bb99fdad97732b720522b27d",
+    "relocation_witness": "plugin/RELOCATION_WITNESS.json",
+    "scope": "WINDOWS_RELOCATION_AND_LIVE_MCP; dependencies reused, no clean-PC or full-workflow certification",
+    "frozen_certification_changed": false
+  }
 }

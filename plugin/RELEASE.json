@@ -1,0 +1,13 @@
+{
+  "schema": "pie-current-distribution-v0.1",
+  "date": "2026-11-28",
+  "version": "0.1.0+release.20261128",
+  "installed_parent_content_set_sha256": "cc678954412c723bd1062b711017189a7881b3bc3a9419806f8431559d07026d",
+  "release_bundle_content_set_sha256": "c66d9fdd9f4646ebda1434bc5e817e4c4ddd3f12844173c3157c3953bc43577a",
+  "payload_members": 1481,
+  "bindings": "RECEIVER_SETUP_REQUIRED; extraction, workspace, data and Python are receiver-selected",
+  "agent_policy": "EXPLICIT_USER_REQUEST_REQUIRED",
+  "sender_credentials_and_sessions_copied": false,
+  "frozen_publication_experiment_replaced": false,
+  "whole_workflow_recertified": false
+}
