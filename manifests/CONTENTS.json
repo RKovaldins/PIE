@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "e7e116b1680069fc4121ba54282501753c98cb351c94c626476af8ce935cc69c",
-      "bytes": 13018
+      "sha256": "51c7c7acb918ef0fd1df6a363eacb7ef77209f2b995e6c0cba03b78b0077e816",
+      "bytes": 13377
     },
     {
       "path": "author_works/INDEX.json",
@@ -4998,8 +4998,8 @@
     },
     {
       "path": "choose_your_narrative/Certification_entry-point/README.md",
-      "sha256": "dac8f4343b55e08f7f2ed50136a0b30b658a010e237aeaf1bc4d87490a3b43f6",
-      "bytes": 5731
+      "sha256": "611fefa9ad81af466df436fc3e7fa672eae7fa32a205eeaa600ed55beb628bf6",
+      "bytes": 11117
     },
     {
       "path": "choose_your_narrative/First_encounter/README.md",
@@ -5013,8 +5013,8 @@
     },
     {
       "path": "choose_your_narrative/Philosophy_of_science_entry-point/README.md",
-      "sha256": "ab1630d15c7af5e6c0806ac9a7585d3c0dfd205f8e6f0365980d38f462c387b2",
-      "bytes": 3574
+      "sha256": "b7fdf0552d3ea194ca5248b65502e6aa1251578dda775e927cbe1d1978ee094c",
+      "bytes": 4338
     },
     {
       "path": "choose_your_narrative/Physics_entry-point/README.md",
@@ -7143,7 +7143,7 @@
     }
   ],
   "file_count": 1428,
-  "bytes": 1680597490,
+  "bytes": 1680603999,
   "excluded_generated_directories": [
     ".git",
     "reproduction_runs",

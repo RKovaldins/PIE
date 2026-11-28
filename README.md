@@ -25,6 +25,8 @@ Each entry point contains an ordered file chain: a motivating question, the cons
 
 ## Why the certification is here
 
+The originating position is stated in [*LLMs and the erosion of scientific discipline*](author_works/scientific_discipline/LLMs_and_the_erosion_of_scientific_discipline.md). Follow the [philosophy route](choose_your_narrative/Philosophy_of_science_entry-point/README.md) from that statement into the manuscript's argument and its experimental realization.
+
 **Certification is itself an object of the experiment.** I applied the formal checking procedure distributed with the public Riemann-hypothesis verification materials to explicit mathematical propositions, then subjected executable constructions to a fixed field of operational demands. The comparison examines the relation between proving the submitted proposition and supporting the undertaking for which a construction is used.
 
 Two contestants pass formal checking of their respective continuation propositions and subsequently pass three and zero of eight operational trials. The already-existing constructor passes all eight. These results make the distinction between a valid proposition, an adequate artifact and reconstructive capability inspectable through actual executions.
