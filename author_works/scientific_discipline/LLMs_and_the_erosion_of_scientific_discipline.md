@@ -13,7 +13,6 @@ We have acquired a substantially more powerful instrument of exploration. Instea
 
 A construction that is excessively large, explains nothing about its generating mechanisms, and forces no further meaningful consequences should not receive scientific credit merely because it satisfies a predetermined objective.
 
-The introduction of LLMs does not justify changing this standard.
 
 ## 2. Verification is not sufficient
 
