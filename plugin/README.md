@@ -36,4 +36,4 @@ python ./verify_receiver.py --archive ./PIE_plugin_20261128.zip --work "C:/Relea
 
 Use a new `--work` directory. The witness starts and stops its own isolated PIE backend, reads status and operation metadata through MCP, and checks the configured bundle's hashes. It invokes no agent or model worker and leaves the shared Serena service alone.
 
-The publication's certification experiment retains its frozen source snapshots and original verdicts. This directory supplies the current installable plugin independently of that historical experiment.
+The publication's certification experiment retains its frozen source snapshots and original verdicts. This directory supplies the current installable plugin independently of that experiment.
