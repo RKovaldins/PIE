@@ -1,0 +1,79 @@
+{
+  "schema": "full-lag-loop-cancellation-control-v0.1",
+  "passed": true,
+  "checks": {
+    "constant_presynaptic_input_cancels_period_averaged_odd_lag": true,
+    "individual_positive_lobe_is_not_zero": true,
+    "instantaneous_trace_read_can_be_nonzero_when_full_average_is_zero": true,
+    "correlated_varying_input_restores_nonzero_learning": true,
+    "reversing_relative_phase_reverses_learning": true
+  },
+  "cases": {
+    "constant_A_plus": {
+      "positive_lobe_mean": "4",
+      "negative_lobe_mean": "4",
+      "full_lag_mean": "0",
+      "point_readout": [
+        "4/5",
+        "12/5",
+        "-4/5",
+        "-12/5"
+      ]
+    },
+    "constant_A_minus": {
+      "positive_lobe_mean": "4",
+      "negative_lobe_mean": "4",
+      "full_lag_mean": "0",
+      "point_readout": [
+        "-4/5",
+        "-12/5",
+        "4/5",
+        "12/5"
+      ]
+    },
+    "varying_A_plus": {
+      "positive_lobe_mean": "21/5",
+      "negative_lobe_mean": "19/5",
+      "full_lag_mean": "2/5",
+      "point_readout": [
+        "-6/5",
+        "18/5",
+        "2",
+        "-14/5"
+      ]
+    },
+    "varying_A_minus": {
+      "positive_lobe_mean": "19/5",
+      "negative_lobe_mean": "21/5",
+      "full_lag_mean": "-2/5",
+      "point_readout": [
+        "-18/5",
+        "-2",
+        "14/5",
+        "6/5"
+      ]
+    }
+  },
+  "general_law": "For stationary/periodic averaging with A(t)=A0, C_UA(s)=A0*mean(U) is lag independent. An integrable odd H has integral zero, so its full averaged contribution is zero.",
+  "scope": "The already bound antisymmetric STDP aperture with stationary trace initialization. Not all plasticity rules; not a full spatial-field trajectory.",
+  "coupled_loop_consequence": "The three-stage cubic remains valid for its declared modal block. It is not yet the exact full Gale lag-plasticity Jacobian: selected-mode coefficients must respect paired-trace cancellation and the presynaptic ensemble.",
+  "next_required_relation": "Differentiate the complete paired-trace/averaged-correlation functional at an explicit driven ensemble, then bind the resulting activity-to-plasticity blocks and common clock.",
+  "source_bindings": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\lag_loop_control.py",
+      "sha256": "f39a9f041bea19df0326a2860905c9a00671d7e0fe8b2092bca7a94532523a8a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\trace_probe.py",
+      "sha256": "cb2e105dd13f72d909b0eedbdfeb5c617817b04a45fb9bea6db48138239be462"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\RESULT.json",
+      "sha256": "13e1a74b1448cd787958a0d332cfd5ff98459476385568bfd046d659db5c226d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\RESULTS.json",
+      "sha256": "7a606dc291779a74f58456a1b36f04508fb7df65e08baf70f020532068b6f459"
+    }
+  ]
+}

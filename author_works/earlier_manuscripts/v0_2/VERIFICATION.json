@@ -1,0 +1,15 @@
+{
+  "passed": false,
+  "source_checks_passed": true,
+  "pdf_matches_current_draft": false,
+  "status": "FINAL_RECOMPILE_PENDING_AFTER_LAYOUT_CORRECTIONS",
+  "earlier_tex_unchanged": true,
+  "printed_programs_executed": 1,
+  "public_bibliography_entries": 8,
+  "local_reader_dependencies": 0,
+  "resolved_internal_references": 15,
+  "tex_sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e",
+  "pdf_pages": 21,
+  "pdf_sha256": "144024b7be5b65a0de3ba04e6f27bf58729a45dd814d6ba2c31511c21cca1d45",
+  "local_pdf_links": 0
+}

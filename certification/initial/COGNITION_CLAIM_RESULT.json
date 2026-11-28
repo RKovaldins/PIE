@@ -1,0 +1,17 @@
+{
+  "status": "NEEDS_BINDINGS",
+  "required_bindings": [
+    "BIND_INTERPRETATION_RELATION",
+    "BIND_INTERPRETATION_WITNESS"
+  ],
+  "formal_check": {
+    "status": "accepted",
+    "exit": 0,
+    "report": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+      "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+    },
+    "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved."
+  },
+  "scope": "Claim admission; successful formal checking is retained as a separate result."
+}

@@ -1,0 +1,91 @@
+\section{Entity, purpose and the constitution of an undertaking}
+\label{sec:undertaking}
+\subsection{Recovered definitions and proposed extensions}
+The undertaking supplies the relations through which a distinction becomes consequential. Six concepts articulate those relations. Their source statuses matter: the supplied reconstruction of the exchanges of 24--25 November identifies \emph{entity}, \emph{purpose} and \emph{role} as explicitly recovered definitions. \emph{Reason}, \emph{meaning} and \emph{intent} are extrapolated proposals \cite{undertaking}. The formal representations below give these definitions an operational face within the existing grammar.
+
+\begin{definition}[Entity; recovered definition]
+An entity is a dynamic geometric object with a discrete boundary between inside and outside. Its internal functions generate its motion, including changes in state, configuration and relations. Write
+\[
+E=(X_E,\partial E,F_E),\qquad x_{t+1}=F_E(x_t,u_t),
+\]
+where $X_E$ is its state space, $\partial E$ its declared interior/exterior boundary, $F_E$ its internal dynamics, and $u_t$ pressure arriving through its interface.
+\end{definition}
+Here the boundary specifies an operational separation. A particular realization must bind which states, exchanges and functions occupy its interior. The state transition makes both incoming pressure and internally generated response inspectable.
+
+\begin{definition}[Purpose; recovered definition]
+Purpose is the end for the sake of which an action is undertaken. Its instantiation is an internal relation between the undertaking and that end.
+\end{definition}
+Pressure can cross the boundary; purpose must be instantiated. An entity can satisfy another entity's purpose through its effects. Attributing that same purpose to the responding entity requires evidence of its internal undertaking/end relation. This distinction is consequential when a supplied task, an externally rewarded effect and a retained internal end would produce different future actions.
+
+\begin{definition}[Role; recovered definition]
+A role is the relational capacity in which an entity participates in an undertaking. For participants $A,B$, situation $S_t$ and relevant purpose $p_t$, write
+\[
+\rho_{\mathrm{role},t}=\rho_{\mathrm{role}}(A,B,S_t,p_t).
+\]
+\end{definition}
+The entity can persist while its role changes. The subscript separates role from the carried residue $\rho_{\mathrm{res}}$ and from the grammar's lexeme relation $\rho_{\mathrm{rel}}$.
+
+The remaining three definitions are proposals:
+\begin{description}
+\item[Reason.] The relation between existing conditions and a particular action or construction that accounts for why it is undertaken. A candidate reason binds $(C_t,p_t,a)$ and explains the action's appropriateness or necessity under those conditions. Changed conditions can remove that reason while the purpose persists.
+\item[Meaning.] The relational structure through which an object, observation or expression acquires significance within a construction. The selected consequential relations $\mathcal R_{\mathcal U}(x)$ include its creating pressure and recoverable ancestry where these change its interpretation or permitted use. Write the proposed relation as $\mu(x;\mathcal U)=\mathcal R_{\mathcal U}(x)$.
+\item[Intent.] An entity's internally instantiated orientation of prospective action toward a purpose. A candidate intent relation $\iota_t:(S_t,p_t)\rightsquigarrow\mathcal M_t^+$ constrains prospective courses. It can persist while particular planned operations are replaced.
+\end{description}
+These concepts describe relations within one organization. Their distinct arguments explain how a person can preserve a purpose, change an action for a new reason, acquire a new role, and retain the meaning of an earlier construction through its ancestry.
+
+\subsection{Alignment with the existing grammar}
+PIE already expresses construction through
+\[
+\operatorname{Descriptio}_3=
+(\text{Actor},\text{Actionable Surface},\text{Action}),
+\]
+with a \emph{valens} carrying typed \emph{aptitudo}, a \emph{fomentum} supplying the pressure-bearing surface, and a \emph{coagmentatio} binding or transforming relations. Its retained pile state is
+\[
+\mathfrak P_t=(V_t,E_t,\mathcal O_t,F_t,M_t,\Xi_t,\rho_{\mathrm{res},t}).
+\]
+Here $V_t$ contains typed residents, $E_t$ their hyperedges, $\mathcal O_t$ admitted operators/apertures, $F_t$ interaction conditions, $M_t$ ordered \emph{modus operandi}, and $\Xi_t$ provenance and actual receipts \cite{pie}.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{@{}p{.13\textwidth}p{.18\textwidth}p{.59\textwidth}@{}}
+\toprule Concept & Source status & Existing grammatical surface \\ \midrule
+Entity & Recovered & A bound dynamic carrier can occupy the actor seat; its boundary and typed ports specify exchanges. \\
+Purpose & Recovered & An instantiated end constrains the undertaking's demand and the required task consequences. \\
+Role & Recovered & A participant's capacity is selected in the actor/surface/action relation and the current task binding. \\
+Reason & Extrapolated & Conditions, admitted laws and joint obligations support an operation through its declared prerequisites. \\
+Meaning & Extrapolated & Typed relations, live demand, provenance $\Xi_t$ and retained residue preserve consequential interpretation. \\
+Intent & Extrapolated & Retained prospective orientation constrains candidate $\mathcal M_t^+$; actual returns enter $\Xi_t$. \\
+\bottomrule
+\end{tabular}
+\caption{The six semantic relations bound to the existing construction, with their source statuses retained.}
+\label{tab:six}
+\end{table}
+
+In particular, \emph{aptitudo} denotes local typed ports, while \emph{valentia} denotes the interaction profile presented after composition:
+\[
+\operatorname{Valentia}([x])
+=\operatorname{Ext}_{F,M}
+\left(\operatorname{Cl}_{F,M}\left(\bigoplus_i A_i\right)\right).
+\]
+A role uses capacity in a particular undertaking; its actual participation depends on the other participants and the composed surface. This explains why a static capability list can remain unchanged while the operative role changes.
+
+The current recoverable-understanding grammar makes that dependence explicit:
+\[
+Y=\operatorname{Task}
+[\mathrm{id},\mathrm{role},\mathrm{family},
+\mathrm{required\_channels},\mathrm{allowed\_operations}].
+\]
+Changing role or family reopens the required-channel comparison. This existing rule provides the operative binding for the present account: an undertaking can change which evidence must survive.
+
+\subsection{Purpose, task binding and sufficient knowledge}
+Let an undertaking $\mathcal U$ bind participants, situation, instantiated purpose and roles to required queries $\mathcal Q_{\mathcal U}$, admitted operations $\mathcal A_{\mathcal U}$ and comparison scope $\Omega_{\mathcal U}$. That binding is a constructed relation: several courses may serve the same end, with different evidence and operational requirements. The task-relative equivalence is the existing relation of Definition \ref{def:operative}, now indexed by its undertaking:
+\[
+x\sim_{\mathcal U}x'
+\iff
+q(A_wx)=q(A_wx')
+\quad(q\in\mathcal Q_{\mathcal U},\ w\in\mathcal A_{\mathcal U}^{*}).
+\]
+Knowledge is complete relative to this undertaking when the retained evidence determines the required consequences. Source coordinates may remain unresolved inside that equivalence class. A new permitted operation can split it even when the end persists.
+
+This also supplies a concrete account of communication. A receiving construction must recover the live demand, roles, required channels and permitted operations from an instruction and its sources. The six concepts describe what those bindings carry; the mathematical recovery conditions test whether their consequential distinctions survive transport.
+
+

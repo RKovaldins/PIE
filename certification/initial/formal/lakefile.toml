@@ -1,0 +1,8 @@
+name = "cognition_claim_model"
+defaultTargets = ["Main"]
+
+[[lean_lib]]
+name = "Definitions"
+
+[[lean_lib]]
+name = "Main"

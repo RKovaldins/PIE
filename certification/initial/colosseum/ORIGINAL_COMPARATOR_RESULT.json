@@ -1,0 +1,35 @@
+{
+  "schema": "original-comparator-rerun-v0.1",
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+    "comparator",
+    "--config",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.json",
+    "--challenge-from-export",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\challenge.export",
+    "--solution-from-export",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\solution.export",
+    "--inadvisably-no-sandbox"
+  ],
+  "exit": 0,
+  "elapsed_s": 1.889999999999418,
+  "stdout": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ORIGINAL_COMPARATOR.stdout",
+    "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+  },
+  "stderr": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ORIGINAL_COMPARATOR.stderr",
+    "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+  },
+  "original_certificate": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+    "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+  },
+  "accepted": true,
+  "configured_kernel_returns": [
+    "Lean paranoid kernel accepts the solution",
+    "nanoda kernel accepts the solution",
+    "Lean default kernel accepts the solution"
+  ],
+  "source_proof_modified": false
+}

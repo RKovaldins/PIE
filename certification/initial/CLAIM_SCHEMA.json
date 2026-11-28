@@ -1,0 +1,7 @@
+{
+  "schema": "interpreted-certificate-claim-v0.1",
+  "formal_requirements": ["model_source", "formal_theorems", "target_definition"],
+  "interpreted_requirements": ["target_domain", "identity_criterion", "interpretation_relation", "interpretation_witness", "scope_of_equivalence"],
+  "rule": "Preserve the actual formal checker verdict, then assess the additional bindings of the claim being made. A label does not select an interpreted domain. No target word is blacklisted.",
+  "meaning": "The interpretation relation may be local, operational and undertaking-relative. It need not assert one unique human cognition or a final theory."
+}

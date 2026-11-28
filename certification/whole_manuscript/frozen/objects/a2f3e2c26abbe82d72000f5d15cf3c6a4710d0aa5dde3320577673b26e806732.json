@@ -1,0 +1,146 @@
+{
+  "schema": "holonomy-printed-finite-controls-v0.1",
+  "passed": true,
+  "count": 18,
+  "checks": [
+    {
+      "id": "finite_holonomy",
+      "passed": true,
+      "evidence": "Matrix([[0, 0, -1], [1, 0, 0], [0, -1, 0]])"
+    },
+    {
+      "id": "invariant_not_configuration",
+      "passed": true,
+      "evidence": {
+        "norms": [
+          14,
+          14
+        ],
+        "third_squared": [
+          9,
+          4
+        ]
+      }
+    },
+    {
+      "id": "projector_blocks",
+      "passed": true,
+      "evidence": "symbolic 3x3"
+    },
+    {
+      "id": "metric_and_sign",
+      "passed": true,
+      "evidence": {
+        "metric": "Matrix([[121/32, 0, 0], [0, 121/32, 0], [0, 0, 121/16]])",
+        "determinants": [
+          "1331/128",
+          "-1331/128"
+        ]
+      }
+    },
+    {
+      "id": "rank_face_conjugacy",
+      "passed": true,
+      "evidence": "{61: 1, 0: 1}"
+    },
+    {
+      "id": "numerical_cascade",
+      "passed": true,
+      "evidence": "conditional finite construction"
+    },
+    {
+      "id": "constant_residue",
+      "passed": true,
+      "evidence": {
+        "deficit_ppm": "2.25984455459219233"
+      }
+    },
+    {
+      "id": "jet_source_nonuniqueness",
+      "passed": true,
+      "evidence": {
+        "source_dimension": 5,
+        "jet_rank": 3,
+        "raw_values": [
+          27,
+          31
+        ]
+      }
+    },
+    {
+      "id": "jet_task_weights",
+      "passed": true,
+      "evidence": "weights (-3,-2,4)"
+    },
+    {
+      "id": "derivative_breaks_quotient",
+      "passed": true,
+      "evidence": "Matrix([[0], [-2], [1]])"
+    },
+    {
+      "id": "task_frame_expands",
+      "passed": true,
+      "evidence": {
+        "ranks": [
+          2,
+          3
+        ],
+        "remaining": 1
+      }
+    },
+    {
+      "id": "same_frame_different_law",
+      "passed": true,
+      "evidence": "carrier equal, induced maps different"
+    },
+    {
+      "id": "conditional_recovery",
+      "passed": true,
+      "evidence": "lossy globally, exact on declared ratio family"
+    },
+    {
+      "id": "nonlinear_hessian",
+      "passed": true,
+      "evidence": "gradient/chart second derivative is necessary"
+    },
+    {
+      "id": "interface_n1",
+      "passed": true,
+      "evidence": {
+        "n": 1,
+        "L": 4,
+        "parity": 4,
+        "slab": 2
+      }
+    },
+    {
+      "id": "interface_n2",
+      "passed": true,
+      "evidence": {
+        "n": 2,
+        "L": 4,
+        "parity": 32,
+        "slab": 8
+      }
+    },
+    {
+      "id": "interface_n3",
+      "passed": true,
+      "evidence": {
+        "n": 3,
+        "L": 4,
+        "parity": 192,
+        "slab": 32
+      }
+    },
+    {
+      "id": "asymptotic_not_finite",
+      "passed": true,
+      "evidence": "counterexample e_n=2^(-n); not a proof by finite testing"
+    }
+  ],
+  "python": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+  "sympy": "1.13.1",
+  "source_sha256": "84bd406a7069e15e8114b32b6b086267ceee57e778b0adab4730345ab4323cca",
+  "boundary": "Exact finite examples only. No new runtime/core update or universal theorem certification."
+}

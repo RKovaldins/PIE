@@ -1,0 +1,52 @@
+{"source": {"path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\11D_FreOS_buried_development_data_dump.txt", "sha256": "985949001d62f48b41ec3b807d691bfb6f011634a43cb14b4433417694589ae4"}, "line_range_1_based": [1329, 1378]}
+
+1329: 31. 11/4, 11/5, Q RESERVOIR
+1330: ================================================================================
+1331: 
+1332: Candidate insight:
+1333:     11/4 and 11/5 are two aperture faces, not mutually exclusive.
+1334: 
+1335: Rendered active-pulse:
+1336:     Lambda=11/4 when QXQ excluded from active pulse count.
+1337: 
+1338: Reservoir-inclusive:
+1339:     11/5 when QXQ participates.
+1340: 
+1341: Interpolation:
+1342:     N_eff = 4 + q_Q
+1343:     Lambda_eff(q_Q)=11/(4+q_Q)
+1344:     q_Q in [0,1]
+1345: 
+1346: Interpretation:
+1347:     existence/observation lives in interface band between rendered face and reservoir-inclusive face.
+1348: 
+1349: ================================================================================
+1350: 32. CHIRAL FIVEFOLD / FIBONACCI CANDIDATE
+1351: ================================================================================
+1352: 
+1353: Missing symmetry for Fibonacci/golden ratio:
+1354:     chiral fivefold / pentagonal symmetry C5^chi
+1355: 
+1356: Rule of All:
+1357:     10 forms = 5 forms * 2 chiral orientations
+1358: 
+1359: Chain:
+1360:     Rule of One
+1361:       -> Rule of All (10=5*2)
+1362:       -> C5^chi
+1363:       -> 5D consolidation
+1364:       -> Rule of Two
+1365:       -> 4D readout
+1366: 
+1367: Operator:
+1368:     U5^chi = exp(chi * 2pi i/5), chi=+/-1
+1369: 
+1370: Golden ratio:
+1371:     phi = 2 cos(pi/5) = (1+sqrt5)/2
+1372:     phi^{-1}=2 cos(2pi/5)
+1373: 
+1374: Test:
+1375:     Does C5^chi reduce 10-form ledger into 5D consolidation layer and force Fibonacci eigenvalue?
+1376: 
+1377: Status:
+1378:     support/bridge candidate, not direct Lambda proof.

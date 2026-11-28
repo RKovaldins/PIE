@@ -1,0 +1,3832 @@
+{
+  "contract_identity": "ConstructPile::bac9bbc6b295ee51e9fc",
+  "request_digest": "a7b3bf9ed345b01ed900765ba56bdf67866690d71a24e32d6d16b89a0f4f1804",
+  "input_paths": [],
+  "actual_results": [
+    {
+      "port": "ConstructedPile",
+      "pile_constructed": true,
+      "pile": {
+        "pile_id": "masullo_chapters_4_5_browser_model_v0_1",
+        "unknown": "Coherent operational mathematical model of every chapter 4 and 5 construction and source dependency; no GRH proof claim.",
+        "historical_parent_epoch": null,
+        "construction_triad": {
+          "action": "translate each definition, relation and source reference into typed mathematical interfaces; preserve hypotheses and unresolved references",
+          "actionable_surface": "Masullo, The Music of the Primes, chapters 4 and 5 pp.155–285",
+          "actor": "browser agent under the user's declared research demand"
+        },
+        "residents": [
+          {
+            "id": "basis",
+            "relation": "Expansion x=sum_m f_m(x)x_m; absolute basis controlled by seminorms; dual basis properties require their own hypotheses",
+            "scope": "Masullo §4.1, pp.155–161",
+            "independence_family": "basis",
+            "aptitudo": "E with a Hausdorff locally convex topology and a biorthogonal system (x_m,f_m)",
+            "valentia": "Expansion x=sum_m f_m(x)x_m; absolute basis controlled by seminorms; dual basis properties require their own hypotheses",
+            "obligations": [
+              "Define analysis/synthesis with convergence and dual-pairing contracts; do not infer nuclearity from an arbitrary basis."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "scalar_periodization",
+            "relation": "Phi_gamma f(t)=sum_k f(gamma^k t); quotient with kernel; Fourier coefficient equals Mellin evaluation divided by log(gamma)",
+            "scope": "Masullo §4.2, pp.161–174",
+            "independence_family": "scalar_periodization",
+            "aptitudo": "SE(R>0), gamma>1; compact-support domain DK only under declared lifting hypotheses",
+            "valentia": "Phi_gamma f(t)=sum_k f(gamma^k t); quotient with kernel; Fourier coefficient equals Mellin evaluation divided by log(gamma)",
+            "obligations": [
+              "Separate periodized values, kernel, section, and support-constrained lifts; retain bounded-lifting conditions."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "isotype",
+            "relation": "Character-weighted averaging produces isotypic projectors; Hilbert decomposition into isotypes",
+            "scope": "Masullo §4.3, pp.174–188",
+            "independence_family": "isotype",
+            "aptitudo": "Second-countable modulated G, compact G^1, Haar measure and continuous representation; quasi-complete LCS for Pettis averaging",
+            "valentia": "Character-weighted averaging produces isotypic projectors; Hilbert decomposition into isotypes",
+            "obligations": [
+              "Keep representation convention, Haar normalization and topology as parameters; distinguish subgroup projectors from averaging over general sets."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "mellin_mono",
+            "relation": "Mellin component indexed by omega; monogenic annihilator and exponential system on G/gamma^Z",
+            "scope": "Masullo §4.4, pp.188–197",
+            "independence_family": "mellin_mono",
+            "aptitudo": "Modulated G, section tau, character chi, gamma with |gamma|>1",
+            "valentia": "Mellin component indexed by omega; monogenic annihilator and exponential system on G/gamma^Z",
+            "obligations": [
+              "Derive spectral lattice from character equation xi(gamma)=1, rather than hard-code suspect logarithm notation."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "mono_lift",
+            "relation": "Periodization factors through quotient and supplies bases and controlled support sections; compare SE, SI, S on stated intervals",
+            "scope": "Masullo §4.5, pp.197–209",
+            "independence_family": "mono_lift",
+            "aptitudo": "SE(G), selected isotype, quotient by monogenic difference operator; stated support and decay conditions",
+            "valentia": "Periodization factors through quotient and supplies bases and controlled support sections; compare SE, SI, S on stated intervals",
+            "obligations": [
+              "Use explicit kernel, topological isomorphism and lift contracts, not raw equality of function spaces."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "poly_jets",
+            "relation": "Product Mellin multiplier; union of zero loci with multiplicity; dual evaluation/derivative coordinates, exact filtration, support lifts",
+            "scope": "Masullo §4.6, pp.209–220",
+            "independence_family": "poly_jets",
+            "aptitudo": "Finite tuple gamma_j, multiplicities, product of translation differences; theorem 4.6.1.5 has additional arithmetic hypothesis",
+            "valentia": "Product Mellin multiplier; union of zero loci with multiplicity; dual evaluation/derivative coordinates, exact filtration, support lifts",
+            "obligations": [
+              "Retain each repeated factor and jet; finite polynomial witnesses are distinct from infinite Schauder/topological theorem."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "theta_zeta",
+            "relation": "Theta image with quotient topology; Mellin transform gives injective Z representation, via equal kernels",
+            "scope": "Masullo §5.1, pp.221–230",
+            "independence_family": "theta_zeta",
+            "aptitudo": "Global Schwartz-Bruhat space or S-local space for number field F and finite S containing infinity",
+            "valentia": "Theta image with quotient topology; Mellin transform gives injective Z representation, via equal kernels",
+            "obligations": [
+              "Bind coinvariant relation, orbit sum, kernel and analytic transform separately."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "structure_I",
+            "relation": "Completeness/nuclear/Montel and topology conclusions under source hypotheses; isotypic quotient and equivariant Fourier transform",
+            "scope": "Masullo §5.2, pp.230–240",
+            "independence_family": "structure_I",
+            "aptitudo": "Global and S-local coinvariant spaces and compact norm-one isotypes",
+            "valentia": "Completeness/nuclear/Montel and topology conclusions under source hypotheses; isotypic quotient and equivariant Fourier transform",
+            "obligations": [
+              "Keep topology tags, inductive limit and isotype/fourier commuting diagrams as independent obligations."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "PV",
+            "relation": "Non-Archimedean PV is difference on trivial unit isotype and identity on nontrivial ones; archimedean derivatives/jets; tensor products and pole-removal conditions",
+            "scope": "Masullo §5.3, pp.240–265",
+            "independence_family": "PV",
+            "aptitudo": "Local Schwartz-Bruhat factors, place v, unit isotype; Archimedean distributions and extension by zero",
+            "valentia": "Non-Archimedean PV is difference on trivial unit isotype and identity on nontrivial ones; archimedean derivatives/jets; tensor products and pole-removal conditions",
+            "obligations": [
+              "Model pole cancellation and origin-supported residue using local operators and retain branch conditions."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "structure_II",
+            "relation": "Topology via vertical-line norms; polar-free case and Cech overlap via functional equation",
+            "scope": "Masullo §5.4, pp.265–277",
+            "independence_family": "structure_II",
+            "aptitudo": "Fixed S-local isotype, Mellin half-plane coordinates, functional-equation factor, Fourier transport",
+            "valentia": "Topology via vertical-line norms; polar-free case and Cech overlap via functional equation",
+            "obligations": [
+              "Keep two half-plane charts and overlap restriction, gluing defect and topological/exactness hypotheses."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          },
+          {
+            "id": "structure_III",
+            "relation": "Eigen-distributions, adjoint theta embeddings and strong generation/closure; global vs S-local claims differ",
+            "scope": "Masullo §5.5, pp.277–285",
+            "independence_family": "structure_III",
+            "aptitudo": "Continuous duals of theta quotients, quasi-character weights, strong topology",
+            "valentia": "Eigen-distributions, adjoint theta embeddings and strong generation/closure; global vs S-local claims differ",
+            "obligations": [
+              "Use transpose of quotient, annihilator and separating spectral probes; distinguish dense span, closed image and algebraic basis."
+            ],
+            "source_ids": [
+              "masullo_2026_draft"
+            ]
+          }
+        ],
+        "hyperedges": [
+          {
+            "id": "E_basis_period",
+            "members": [
+              "basis",
+              "scalar_periodization"
+            ],
+            "joint_obligations": [
+              "Biorthogonality, convergence and absolute/dual basis properties for the periodized quotient."
+            ]
+          },
+          {
+            "id": "E_period_iso",
+            "members": [
+              "scalar_periodization",
+              "isotype",
+              "mellin_mono"
+            ],
+            "joint_obligations": [
+              "Scalar Mellin periodization and compact isotypic reduction determine the character-indexed monogenic coordinates."
+            ]
+          },
+          {
+            "id": "E_mono_lift",
+            "members": [
+              "mellin_mono",
+              "mono_lift"
+            ],
+            "joint_obligations": [
+              "Kernel of periodization and quotient section, with bounded lifting/support constraints."
+            ]
+          },
+          {
+            "id": "E_poly",
+            "members": [
+              "mono_lift",
+              "poly_jets"
+            ],
+            "joint_obligations": [
+              "Product difference exact filtration; repeated roots require derivative evaluations."
+            ]
+          },
+          {
+            "id": "E_theta_mellin",
+            "members": [
+              "mellin_mono",
+              "theta_zeta"
+            ],
+            "joint_obligations": [
+              "Mellin transformation transported to theta image; equality of kernels is required before induced injection."
+            ]
+          },
+          {
+            "id": "E_iso_theta",
+            "members": [
+              "isotype",
+              "theta_zeta",
+              "structure_I"
+            ],
+            "joint_obligations": [
+              "Isotype projectors must intertwine quotient and continuous representation; Fourier action descends."
+            ]
+          },
+          {
+            "id": "E_PV_theta",
+            "members": [
+              "theta_zeta",
+              "structure_I",
+              "PV"
+            ],
+            "joint_obligations": [
+              "Principal-value action compatible with quotient and isotypes; local closed range and pole cancellation kept distinct."
+            ]
+          },
+          {
+            "id": "E_charts",
+            "members": [
+              "PV",
+              "theta_zeta",
+              "structure_I",
+              "structure_II"
+            ],
+            "joint_obligations": [
+              "Polar-free operators and topology feed functional-equation chart matching and Cech sequence."
+            ]
+          },
+          {
+            "id": "E_dual",
+            "members": [
+              "basis",
+              "structure_I",
+              "structure_II",
+              "structure_III"
+            ],
+            "joint_obligations": [
+              "Dual topological embeddings and spectral separation depend on the stated topology and analytic coordinate model."
+            ]
+          },
+          {
+            "id": "E_local_difference",
+            "members": [
+              "poly_jets",
+              "PV"
+            ],
+            "joint_obligations": [
+              "PIE comparison face only: difference operators become multipliers in spectral transport; local trivial-isotype conditions and zero multiplicities remain distinct."
+            ]
+          }
+        ],
+        "constituents": [
+          {
+            "id": "C_basis",
+            "label": "§4.1",
+            "reference": "The Music of the Primes, §4.1, pp.155–161",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Expansion x=sum_m f_m(x)x_m; absolute basis controlled by seminorms; dual basis properties require their own hypotheses",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Define analysis/synthesis with convergence and dual-pairing contracts; do not infer nuclearity from an arbitrary basis.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "basis"
+            ],
+            "maps_to_hyperedges": [
+              "E_basis_period",
+              "E_dual"
+            ]
+          },
+          {
+            "id": "C_scalar_periodization",
+            "label": "§4.2",
+            "reference": "The Music of the Primes, §4.2, pp.161–174",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Phi_gamma f(t)=sum_k f(gamma^k t); quotient with kernel; Fourier coefficient equals Mellin evaluation divided by log(gamma)",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Separate periodized values, kernel, section, and support-constrained lifts; retain bounded-lifting conditions.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "scalar_periodization"
+            ],
+            "maps_to_hyperedges": [
+              "E_basis_period",
+              "E_period_iso"
+            ]
+          },
+          {
+            "id": "C_isotype",
+            "label": "§4.3",
+            "reference": "The Music of the Primes, §4.3, pp.174–188",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Character-weighted averaging produces isotypic projectors; Hilbert decomposition into isotypes",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Keep representation convention, Haar normalization and topology as parameters; distinguish subgroup projectors from averaging over general sets.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "isotype"
+            ],
+            "maps_to_hyperedges": [
+              "E_period_iso",
+              "E_iso_theta"
+            ]
+          },
+          {
+            "id": "C_mellin_mono",
+            "label": "§4.4",
+            "reference": "The Music of the Primes, §4.4, pp.188–197",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Mellin component indexed by omega; monogenic annihilator and exponential system on G/gamma^Z",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Derive spectral lattice from character equation xi(gamma)=1, rather than hard-code suspect logarithm notation.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "mellin_mono"
+            ],
+            "maps_to_hyperedges": [
+              "E_period_iso",
+              "E_mono_lift",
+              "E_theta_mellin"
+            ]
+          },
+          {
+            "id": "C_mono_lift",
+            "label": "§4.5",
+            "reference": "The Music of the Primes, §4.5, pp.197–209",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Periodization factors through quotient and supplies bases and controlled support sections; compare SE, SI, S on stated intervals",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Use explicit kernel, topological isomorphism and lift contracts, not raw equality of function spaces.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "mono_lift"
+            ],
+            "maps_to_hyperedges": [
+              "E_mono_lift",
+              "E_poly"
+            ]
+          },
+          {
+            "id": "C_poly_jets",
+            "label": "§4.6",
+            "reference": "The Music of the Primes, §4.6, pp.209–220",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Product Mellin multiplier; union of zero loci with multiplicity; dual evaluation/derivative coordinates, exact filtration, support lifts",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Retain each repeated factor and jet; finite polynomial witnesses are distinct from infinite Schauder/topological theorem.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "poly_jets"
+            ],
+            "maps_to_hyperedges": [
+              "E_poly",
+              "E_local_difference"
+            ]
+          },
+          {
+            "id": "C_theta_zeta",
+            "label": "§5.1",
+            "reference": "The Music of the Primes, §5.1, pp.221–230",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Theta image with quotient topology; Mellin transform gives injective Z representation, via equal kernels",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Bind coinvariant relation, orbit sum, kernel and analytic transform separately.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "theta_zeta"
+            ],
+            "maps_to_hyperedges": [
+              "E_theta_mellin",
+              "E_iso_theta",
+              "E_PV_theta",
+              "E_charts"
+            ]
+          },
+          {
+            "id": "C_structure_I",
+            "label": "§5.2",
+            "reference": "The Music of the Primes, §5.2, pp.230–240",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Completeness/nuclear/Montel and topology conclusions under source hypotheses; isotypic quotient and equivariant Fourier transform",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Keep topology tags, inductive limit and isotype/fourier commuting diagrams as independent obligations.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "structure_I"
+            ],
+            "maps_to_hyperedges": [
+              "E_iso_theta",
+              "E_PV_theta",
+              "E_charts",
+              "E_dual"
+            ]
+          },
+          {
+            "id": "C_PV",
+            "label": "§5.3",
+            "reference": "The Music of the Primes, §5.3, pp.240–265",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Non-Archimedean PV is difference on trivial unit isotype and identity on nontrivial ones; archimedean derivatives/jets; tensor products and pole-removal conditions",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Model pole cancellation and origin-supported residue using local operators and retain branch conditions.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "PV"
+            ],
+            "maps_to_hyperedges": [
+              "E_PV_theta",
+              "E_charts",
+              "E_local_difference"
+            ]
+          },
+          {
+            "id": "C_structure_II",
+            "label": "§5.4",
+            "reference": "The Music of the Primes, §5.4, pp.265–277",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Topology via vertical-line norms; polar-free case and Cech overlap via functional equation",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Keep two half-plane charts and overlap restriction, gluing defect and topological/exactness hypotheses.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "structure_II"
+            ],
+            "maps_to_hyperedges": [
+              "E_charts",
+              "E_dual"
+            ]
+          },
+          {
+            "id": "C_structure_III",
+            "label": "§5.5",
+            "reference": "The Music of the Primes, §5.5, pp.277–285",
+            "provenance_class": "SOURCE_MANUSCRIPT",
+            "source_contribution": "Eigen-distributions, adjoint theta embeddings and strong generation/closure; global vs S-local claims differ",
+            "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+            "pie_inference": "Use transpose of quotient, annihilator and separating spectral probes; distinguish dense span, closed image and algebraic basis.",
+            "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+            "maps_to_residents": [
+              "structure_III"
+            ],
+            "maps_to_hyperedges": [
+              "E_dual"
+            ]
+          }
+        ],
+        "candidate_contract": {
+          "required_parts": [
+            "construction_procedure",
+            "dynamics",
+            "readout_maps",
+            "residue"
+          ]
+        },
+        "schema": "pie_v2_constraint_pile_spec_v0_1",
+        "execution_order": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry"
+        ],
+        "structural_family_source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\piles\\masullo_chapters_4_5_browser_model_v0_1\\structural_family\\2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d.json",
+          "sha256": "e7b7e1af02b936c726222caba34a374c97fdce83a777e29f766844df7dbf052b",
+          "scope": "masullo_chapters_4_5_model"
+        },
+        "primitive_family_request_record": {
+          "scope": "masullo_chapters_4_5_model",
+          "output_directory": "PIE_v2.0/piles/masullo_chapters_4_5_browser_model_v0_1/structural_family"
+        }
+      },
+      "source_snapshot": {
+        "sources": [
+          {
+            "source_id": "masullo_2026_draft",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\the-music-of-the-primes.pdf",
+            "sha256": "e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5"
+          },
+          {
+            "source_id": "__structural_family_0",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\piles\\masullo_chapters_4_5_browser_model_v0_1\\structural_family\\2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d.json",
+            "sha256": "e7b7e1af02b936c726222caba34a374c97fdce83a777e29f766844df7dbf052b"
+          },
+          {
+            "source_id": "__structural_family_1",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          {
+            "source_id": "__structural_family_2",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+            "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+          },
+          {
+            "source_id": "__structural_family_3",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          {
+            "source_id": "__structural_family_4",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+            "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
+          },
+          {
+            "source_id": "__structural_family_5",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
+            "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
+          },
+          {
+            "source_id": "__structural_family_6",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+            "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+          },
+          {
+            "source_id": "__structural_family_7",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+            "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
+          },
+          {
+            "source_id": "__structural_family_8",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+            "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
+          },
+          {
+            "source_id": "__structural_family_9",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+            "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
+          },
+          {
+            "source_id": "__structural_family_10",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+            "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
+          },
+          {
+            "source_id": "__structural_family_11",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
+            "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
+          },
+          {
+            "source_id": "__structural_family_12",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
+            "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
+          },
+          {
+            "source_id": "__structural_family_13",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+            "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+          },
+          {
+            "source_id": "__structural_family_14",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+            "sha256": "febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460"
+          },
+          {
+            "source_id": "__structural_family_15",
+            "absolute_path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\primitive_family_construction.py",
+            "sha256": "0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668"
+          }
+        ]
+      },
+      "factory_receipt": {
+        "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+        "generated_at": "2026-11-26T13:44:17.469923+00:00",
+        "pile_id": "masullo_chapters_4_5_browser_model_v0_1",
+        "historical_parent_epoch": null,
+        "structural_family_source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\piles\\masullo_chapters_4_5_browser_model_v0_1\\structural_family\\2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d.json",
+          "sha256": "e7b7e1af02b936c726222caba34a374c97fdce83a777e29f766844df7dbf052b",
+          "scope": "masullo_chapters_4_5_model"
+        },
+        "unknown": "Coherent operational mathematical model of every chapter 4 and 5 construction and source dependency; no GRH proof claim.",
+        "source_integrity": {
+          "status": "VALID",
+          "failures": []
+        },
+        "specification": {
+          "status": "VALID",
+          "failures": []
+        },
+        "execution_order": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry"
+        ],
+        "candidate_fiber": {
+          "state": "UNINSTANTIATED_CANDIDATE_FIBER",
+          "evaluated_count": 0,
+          "survivors": [],
+          "open_by_candidate": {},
+          "rejected": [],
+          "minimal_sufficient_pile": null
+        },
+        "constituent_intake": {
+          "state": "CONSTITUENT_EXACT_COVER_ADMITTED",
+          "count": 11,
+          "ids": [
+            "C_basis",
+            "C_scalar_periodization",
+            "C_isotype",
+            "C_mellin_mono",
+            "C_mono_lift",
+            "C_poly_jets",
+            "C_theta_zeta",
+            "C_structure_I",
+            "C_PV",
+            "C_structure_II",
+            "C_structure_III"
+          ],
+          "direct_compile_forbidden": true,
+          "resident_support_complete": true
+        },
+        "valere": [
+          {
+            "resident_id": "basis",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Define analysis/synthesis with convergence and dual-pairing contracts; do not infer nuclearity from an arbitrary basis."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_basis_period",
+              "E_dual"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "scalar_periodization",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Separate periodized values, kernel, section, and support-constrained lifts; retain bounded-lifting conditions."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_basis_period",
+              "E_period_iso"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "isotype",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Keep representation convention, Haar normalization and topology as parameters; distinguish subgroup projectors from averaging over general sets."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_iso_theta",
+              "E_period_iso"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "mellin_mono",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Derive spectral lattice from character equation xi(gamma)=1, rather than hard-code suspect logarithm notation."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_mono_lift",
+              "E_period_iso",
+              "E_theta_mellin"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "mono_lift",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Use explicit kernel, topological isomorphism and lift contracts, not raw equality of function spaces."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_mono_lift",
+              "E_poly"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "poly_jets",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Retain each repeated factor and jet; finite polynomial witnesses are distinct from infinite Schauder/topological theorem."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_local_difference",
+              "E_poly"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "theta_zeta",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Bind coinvariant relation, orbit sum, kernel and analytic transform separately."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_PV_theta",
+              "E_charts",
+              "E_iso_theta",
+              "E_theta_mellin"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "structure_I",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Keep topology tags, inductive limit and isotype/fourier commuting diagrams as independent obligations."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_PV_theta",
+              "E_charts",
+              "E_dual",
+              "E_iso_theta"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "PV",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Model pole cancellation and origin-supported residue using local operators and retain branch conditions."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_PV_theta",
+              "E_charts",
+              "E_local_difference"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "structure_II",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Keep two half-plane charts and overlap restriction, gluing defect and topological/exactness hypotheses."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_charts",
+              "E_dual"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "structure_III",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Use transpose of quotient, annihilator and separating spectral probes; distinguish dense span, closed image and algebraic basis."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_dual"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          }
+        ],
+        "joint_edges": [
+          {
+            "id": "E_basis_period",
+            "members": [
+              "basis",
+              "scalar_periodization"
+            ],
+            "joint_obligations": [
+              "Biorthogonality, convergence and absolute/dual basis properties for the periodized quotient."
+            ]
+          },
+          {
+            "id": "E_period_iso",
+            "members": [
+              "scalar_periodization",
+              "isotype",
+              "mellin_mono"
+            ],
+            "joint_obligations": [
+              "Scalar Mellin periodization and compact isotypic reduction determine the character-indexed monogenic coordinates."
+            ]
+          },
+          {
+            "id": "E_mono_lift",
+            "members": [
+              "mellin_mono",
+              "mono_lift"
+            ],
+            "joint_obligations": [
+              "Kernel of periodization and quotient section, with bounded lifting/support constraints."
+            ]
+          },
+          {
+            "id": "E_poly",
+            "members": [
+              "mono_lift",
+              "poly_jets"
+            ],
+            "joint_obligations": [
+              "Product difference exact filtration; repeated roots require derivative evaluations."
+            ]
+          },
+          {
+            "id": "E_theta_mellin",
+            "members": [
+              "mellin_mono",
+              "theta_zeta"
+            ],
+            "joint_obligations": [
+              "Mellin transformation transported to theta image; equality of kernels is required before induced injection."
+            ]
+          },
+          {
+            "id": "E_iso_theta",
+            "members": [
+              "isotype",
+              "theta_zeta",
+              "structure_I"
+            ],
+            "joint_obligations": [
+              "Isotype projectors must intertwine quotient and continuous representation; Fourier action descends."
+            ]
+          },
+          {
+            "id": "E_PV_theta",
+            "members": [
+              "theta_zeta",
+              "structure_I",
+              "PV"
+            ],
+            "joint_obligations": [
+              "Principal-value action compatible with quotient and isotypes; local closed range and pole cancellation kept distinct."
+            ]
+          },
+          {
+            "id": "E_charts",
+            "members": [
+              "PV",
+              "theta_zeta",
+              "structure_I",
+              "structure_II"
+            ],
+            "joint_obligations": [
+              "Polar-free operators and topology feed functional-equation chart matching and Cech sequence."
+            ]
+          },
+          {
+            "id": "E_dual",
+            "members": [
+              "basis",
+              "structure_I",
+              "structure_II",
+              "structure_III"
+            ],
+            "joint_obligations": [
+              "Dual topological embeddings and spectral separation depend on the stated topology and analytic coordinate model."
+            ]
+          },
+          {
+            "id": "E_local_difference",
+            "members": [
+              "poly_jets",
+              "PV"
+            ],
+            "joint_obligations": [
+              "PIE comparison face only: difference operators become multipliers in spectral transport; local trivial-isotype conditions and zero multiplicities remain distinct."
+            ]
+          }
+        ],
+        "residue": [
+          "candidate realizations not yet supplied"
+        ],
+        "next_pressure": "generate candidate with dynamics, readout maps, construction procedure, and residue; then execute and perturb it",
+        "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN"
+      },
+      "structural_family_construction": {
+        "candidates": [
+          {
+            "family": "P_control_shell",
+            "id": "P_control_shell__canonical",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "canonical"
+          },
+          {
+            "family": "P_control_shell",
+            "id": "P_control_shell__overscaffolded",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "9/14",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "overscaffolded"
+          },
+          {
+            "family": "P_control_shell",
+            "id": "P_control_shell__underdomained",
+            "responses": {
+              "coverage": "1",
+              "domain": false,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "underdomained"
+          },
+          {
+            "family": "P_control_shell",
+            "id": "P_control_shell__recovery_gap",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": false,
+              "role": true,
+              "stability": true
+            },
+            "variation": "recovery_gap"
+          },
+          {
+            "family": "P_control_shell",
+            "id": "P_control_shell__throne_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": false,
+              "stability": true
+            },
+            "variation": "throne_collapse"
+          },
+          {
+            "family": "P_compare",
+            "id": "P_compare__canonical",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "canonical"
+          },
+          {
+            "family": "P_compare",
+            "id": "P_compare__overscaffolded",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "8/13",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "overscaffolded"
+          },
+          {
+            "family": "P_compare",
+            "id": "P_compare__underdomained",
+            "responses": {
+              "coverage": "1",
+              "domain": false,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "underdomained"
+          },
+          {
+            "family": "P_compare",
+            "id": "P_compare__recovery_gap",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": false,
+              "role": true,
+              "stability": true
+            },
+            "variation": "recovery_gap"
+          },
+          {
+            "family": "P_compare",
+            "id": "P_compare__throne_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": false,
+              "stability": true
+            },
+            "variation": "throne_collapse"
+          },
+          {
+            "family": "P_higher_order",
+            "id": "P_higher_order__canonical",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "canonical"
+          },
+          {
+            "family": "P_higher_order",
+            "id": "P_higher_order__overscaffolded",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "8/13",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "overscaffolded"
+          },
+          {
+            "family": "P_higher_order",
+            "id": "P_higher_order__underdomained",
+            "responses": {
+              "coverage": "1",
+              "domain": false,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "underdomained"
+          },
+          {
+            "family": "P_higher_order",
+            "id": "P_higher_order__recovery_gap",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": false,
+              "role": true,
+              "stability": true
+            },
+            "variation": "recovery_gap"
+          },
+          {
+            "family": "P_higher_order",
+            "id": "P_higher_order__throne_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": false,
+              "stability": true
+            },
+            "variation": "throne_collapse"
+          },
+          {
+            "family": "P_external_witness",
+            "id": "P_external_witness__canonical",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "canonical"
+          },
+          {
+            "family": "P_external_witness",
+            "id": "P_external_witness__overscaffolded",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "8/13",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "overscaffolded"
+          },
+          {
+            "family": "P_external_witness",
+            "id": "P_external_witness__underdomained",
+            "responses": {
+              "coverage": "1",
+              "domain": false,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "underdomained"
+          },
+          {
+            "family": "P_external_witness",
+            "id": "P_external_witness__recovery_gap",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": false,
+              "role": true,
+              "stability": true
+            },
+            "variation": "recovery_gap"
+          },
+          {
+            "family": "P_external_witness",
+            "id": "P_external_witness__throne_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": false,
+              "stability": true
+            },
+            "variation": "throne_collapse"
+          },
+          {
+            "family": "P_owner_vocabulary",
+            "id": "P_owner_vocabulary__canonical",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "canonical"
+          },
+          {
+            "family": "P_owner_vocabulary",
+            "id": "P_owner_vocabulary__overscaffolded",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "6/11",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "overscaffolded"
+          },
+          {
+            "family": "P_owner_vocabulary",
+            "id": "P_owner_vocabulary__underdomained",
+            "responses": {
+              "coverage": "1",
+              "domain": false,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "underdomained"
+          },
+          {
+            "family": "P_owner_vocabulary",
+            "id": "P_owner_vocabulary__recovery_gap",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": false,
+              "role": true,
+              "stability": true
+            },
+            "variation": "recovery_gap"
+          },
+          {
+            "family": "P_owner_vocabulary",
+            "id": "P_owner_vocabulary__throne_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": false,
+              "stability": true
+            },
+            "variation": "throne_collapse"
+          },
+          {
+            "family": "P_local_cut",
+            "id": "P_local_cut__canonical",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "canonical"
+          },
+          {
+            "family": "P_local_cut",
+            "id": "P_local_cut__overscaffolded",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "7/12",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "overscaffolded"
+          },
+          {
+            "family": "P_local_cut",
+            "id": "P_local_cut__underdomained",
+            "responses": {
+              "coverage": "1",
+              "domain": false,
+              "minimality": "1",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "underdomained"
+          },
+          {
+            "family": "P_local_cut",
+            "id": "P_local_cut__recovery_gap",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": false,
+              "role": true,
+              "stability": true
+            },
+            "variation": "recovery_gap"
+          },
+          {
+            "family": "P_local_cut",
+            "id": "P_local_cut__throne_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1",
+              "recovery": true,
+              "role": false,
+              "stability": true
+            },
+            "variation": "throne_collapse"
+          },
+          {
+            "family": "P_compare",
+            "id": "P_compare__parent_child_collapse",
+            "responses": {
+              "coverage": "1",
+              "domain": true,
+              "minimality": "1/2",
+              "recovery": true,
+              "role": true,
+              "stability": true
+            },
+            "variation": "parent_child_collapse"
+          }
+        ],
+        "categories": [
+          {
+            "id": "response-class::1615ef26c9beb8efee849056fcedb73a830bc653c021ea15663817ea4c8d597c",
+            "members": [
+              "P_control_shell__canonical",
+              "P_compare__canonical",
+              "P_higher_order__canonical",
+              "P_external_witness__canonical",
+              "P_owner_vocabulary__canonical",
+              "P_local_cut__canonical"
+            ]
+          },
+          {
+            "id": "response-class::5de56564a324c8b787a70f8cdb24fbdaa2635ed7ddc5e10e59929f561af9284a",
+            "members": [
+              "P_control_shell__recovery_gap",
+              "P_compare__recovery_gap",
+              "P_higher_order__recovery_gap",
+              "P_external_witness__recovery_gap",
+              "P_owner_vocabulary__recovery_gap",
+              "P_local_cut__recovery_gap"
+            ]
+          },
+          {
+            "id": "response-class::32d72ea0b56d27a62ab05c5f32b743522ca2a127ae24cc1e712e725caae5de8c",
+            "members": [
+              "P_control_shell__underdomained",
+              "P_compare__underdomained",
+              "P_higher_order__underdomained",
+              "P_external_witness__underdomained",
+              "P_owner_vocabulary__underdomained",
+              "P_local_cut__underdomained"
+            ]
+          },
+          {
+            "id": "response-class::ec6212aadf53025153278909cc632f2255b340b5d5c56a99954e22202b10d791",
+            "members": [
+              "P_control_shell__throne_collapse",
+              "P_compare__throne_collapse",
+              "P_higher_order__throne_collapse",
+              "P_external_witness__throne_collapse",
+              "P_owner_vocabulary__throne_collapse",
+              "P_local_cut__throne_collapse"
+            ]
+          },
+          {
+            "id": "response-class::5d7227f5fc442c780f8bd54c045d26bc3f727edb6894b9ac84fea1c7337f657c",
+            "members": [
+              "P_control_shell__overscaffolded"
+            ]
+          },
+          {
+            "id": "response-class::7ba195ff64a6657bf80e70077071341749852ac8facf9615cf973c9fed44e3c5",
+            "members": [
+              "P_compare__overscaffolded",
+              "P_higher_order__overscaffolded",
+              "P_external_witness__overscaffolded"
+            ]
+          },
+          {
+            "id": "response-class::e85f83ee3558e4fa51f66f2dbff9f86b55cdd2e2c41182859cb8d2b0950c283b",
+            "members": [
+              "P_owner_vocabulary__overscaffolded"
+            ]
+          },
+          {
+            "id": "response-class::d2911f0adfb9e13bb9e2895766c5ffdc1a3c1dd1c252e13bc241423f8614909b",
+            "members": [
+              "P_local_cut__overscaffolded"
+            ]
+          },
+          {
+            "id": "response-class::c415f03ecb6701b23d1a22a2855195a809f5ab7925c68294f4e0dfff2e238c6f",
+            "members": [
+              "P_compare__parent_child_collapse"
+            ]
+          }
+        ],
+        "certificate_scope": "RECORDED_RESPONSE_REFINEMENT_NOT_DOMAIN_TRUTH_OR_UNIVERSAL_TAXONOMY",
+        "comparisons": [
+          {
+            "count_coordinates": {
+              "left": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "left_only": [
+                3,
+                5,
+                7
+              ],
+              "right": [
+                1,
+                2,
+                4,
+                6,
+                8,
+                9
+              ],
+              "right_only": []
+            },
+            "endpoint_count_difference": 0,
+            "left": "serial",
+            "left_only_splits": [],
+            "left_only_states": [
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 3,
+                "round": 2,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__underdomained",
+                      "P_control_shell__recovery_gap",
+                      "P_control_shell__throne_collapse",
+                      "P_compare__canonical",
+                      "P_compare__underdomained",
+                      "P_compare__recovery_gap",
+                      "P_compare__throne_collapse",
+                      "P_higher_order__canonical",
+                      "P_higher_order__underdomained",
+                      "P_higher_order__recovery_gap",
+                      "P_higher_order__throne_collapse",
+                      "P_external_witness__canonical",
+                      "P_external_witness__underdomained",
+                      "P_external_witness__recovery_gap",
+                      "P_external_witness__throne_collapse",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__underdomained",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_owner_vocabulary__throne_collapse",
+                      "P_local_cut__canonical",
+                      "P_local_cut__underdomained",
+                      "P_local_cut__recovery_gap",
+                      "P_local_cut__throne_collapse"
+                    ],
+                    "probe": "role",
+                    "selected": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__underdomained",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__underdomained",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__underdomained",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__underdomained",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__underdomained",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__underdomained",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "selected_type": "bool",
+                    "selected_value": true,
+                    "unselected": [
+                      "P_control_shell__throne_collapse",
+                      "P_compare__throne_collapse",
+                      "P_higher_order__throne_collapse",
+                      "P_external_witness__throne_collapse",
+                      "P_owner_vocabulary__throne_collapse",
+                      "P_local_cut__throne_collapse"
+                    ]
+                  }
+                ]
+              },
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 4,
+                "round": 3,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__underdomained",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__underdomained",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__underdomained",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__underdomained",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__underdomained",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__underdomained",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "probe": "domain",
+                    "selected": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "selected_type": "bool",
+                    "selected_value": true,
+                    "unselected": [
+                      "P_control_shell__underdomained",
+                      "P_compare__underdomained",
+                      "P_higher_order__underdomained",
+                      "P_external_witness__underdomained",
+                      "P_owner_vocabulary__underdomained",
+                      "P_local_cut__underdomained"
+                    ]
+                  }
+                ]
+              },
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_compare__canonical",
+                    "P_higher_order__canonical",
+                    "P_external_witness__canonical",
+                    "P_owner_vocabulary__canonical",
+                    "P_local_cut__canonical"
+                  ],
+                  [
+                    "P_control_shell__recovery_gap",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 5,
+                "round": 4,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "probe": "recovery",
+                    "selected": [
+                      "P_control_shell__canonical",
+                      "P_compare__canonical",
+                      "P_higher_order__canonical",
+                      "P_external_witness__canonical",
+                      "P_owner_vocabulary__canonical",
+                      "P_local_cut__canonical"
+                    ],
+                    "selected_type": "bool",
+                    "selected_value": true,
+                    "unselected": [
+                      "P_control_shell__recovery_gap",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__recovery_gap"
+                    ]
+                  }
+                ]
+              },
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_compare__canonical",
+                    "P_higher_order__canonical",
+                    "P_external_witness__canonical",
+                    "P_owner_vocabulary__canonical",
+                    "P_local_cut__canonical"
+                  ],
+                  [
+                    "P_control_shell__recovery_gap",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 6,
+                "round": 5,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_control_shell__overscaffolded",
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded",
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ],
+                    "probe": "minimality",
+                    "selected": [
+                      "P_control_shell__overscaffolded"
+                    ],
+                    "selected_type": "str",
+                    "selected_value": "9/14",
+                    "unselected": [
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded",
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ]
+                  }
+                ]
+              },
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_compare__canonical",
+                    "P_higher_order__canonical",
+                    "P_external_witness__canonical",
+                    "P_owner_vocabulary__canonical",
+                    "P_local_cut__canonical"
+                  ],
+                  [
+                    "P_control_shell__recovery_gap",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded"
+                  ],
+                  [
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 7,
+                "round": 6,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded",
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ],
+                    "probe": "minimality",
+                    "selected": [
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded"
+                    ],
+                    "selected_type": "str",
+                    "selected_value": "8/13",
+                    "unselected": [
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "right": "parallel",
+            "right_only_splits": [],
+            "right_only_states": [
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 4,
+                "round": 2,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__underdomained",
+                      "P_control_shell__recovery_gap",
+                      "P_control_shell__throne_collapse",
+                      "P_compare__canonical",
+                      "P_compare__underdomained",
+                      "P_compare__recovery_gap",
+                      "P_compare__throne_collapse",
+                      "P_higher_order__canonical",
+                      "P_higher_order__underdomained",
+                      "P_higher_order__recovery_gap",
+                      "P_higher_order__throne_collapse",
+                      "P_external_witness__canonical",
+                      "P_external_witness__underdomained",
+                      "P_external_witness__recovery_gap",
+                      "P_external_witness__throne_collapse",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__underdomained",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_owner_vocabulary__throne_collapse",
+                      "P_local_cut__canonical",
+                      "P_local_cut__underdomained",
+                      "P_local_cut__recovery_gap",
+                      "P_local_cut__throne_collapse"
+                    ],
+                    "probe": "role",
+                    "selected": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__underdomained",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__underdomained",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__underdomained",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__underdomained",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__underdomained",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__underdomained",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "selected_type": "bool",
+                    "selected_value": true,
+                    "unselected": [
+                      "P_control_shell__throne_collapse",
+                      "P_compare__throne_collapse",
+                      "P_higher_order__throne_collapse",
+                      "P_external_witness__throne_collapse",
+                      "P_owner_vocabulary__throne_collapse",
+                      "P_local_cut__throne_collapse"
+                    ]
+                  },
+                  {
+                    "parent": [
+                      "P_control_shell__overscaffolded",
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded",
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ],
+                    "probe": "minimality",
+                    "selected": [
+                      "P_control_shell__overscaffolded"
+                    ],
+                    "selected_type": "str",
+                    "selected_value": "9/14",
+                    "unselected": [
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded",
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ]
+                  }
+                ]
+              },
+              {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded"
+                  ],
+                  [
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 6,
+                "round": 3,
+                "splits": [
+                  {
+                    "parent": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__underdomained",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__underdomained",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__underdomained",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__underdomained",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__underdomained",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__underdomained",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "probe": "domain",
+                    "selected": [
+                      "P_control_shell__canonical",
+                      "P_control_shell__recovery_gap",
+                      "P_compare__canonical",
+                      "P_compare__recovery_gap",
+                      "P_higher_order__canonical",
+                      "P_higher_order__recovery_gap",
+                      "P_external_witness__canonical",
+                      "P_external_witness__recovery_gap",
+                      "P_owner_vocabulary__canonical",
+                      "P_owner_vocabulary__recovery_gap",
+                      "P_local_cut__canonical",
+                      "P_local_cut__recovery_gap"
+                    ],
+                    "selected_type": "bool",
+                    "selected_value": true,
+                    "unselected": [
+                      "P_control_shell__underdomained",
+                      "P_compare__underdomained",
+                      "P_higher_order__underdomained",
+                      "P_external_witness__underdomained",
+                      "P_owner_vocabulary__underdomained",
+                      "P_local_cut__underdomained"
+                    ]
+                  },
+                  {
+                    "parent": [
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded",
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ],
+                    "probe": "minimality",
+                    "selected": [
+                      "P_compare__overscaffolded",
+                      "P_higher_order__overscaffolded",
+                      "P_external_witness__overscaffolded"
+                    ],
+                    "selected_type": "str",
+                    "selected_value": "8/13",
+                    "unselected": [
+                      "P_owner_vocabulary__overscaffolded",
+                      "P_local_cut__overscaffolded",
+                      "P_compare__parent_child_collapse"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "same_terminal_partition": true,
+            "shared_boundaries": {
+              "start": {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_control_shell__overscaffolded",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__overscaffolded",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__overscaffolded",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__overscaffolded",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__overscaffolded",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse",
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 1
+              },
+              "stop": {
+                "classes": [
+                  [
+                    "P_control_shell__canonical",
+                    "P_compare__canonical",
+                    "P_higher_order__canonical",
+                    "P_external_witness__canonical",
+                    "P_owner_vocabulary__canonical",
+                    "P_local_cut__canonical"
+                  ],
+                  [
+                    "P_control_shell__recovery_gap",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ],
+                  [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded"
+                  ],
+                  [
+                    "P_owner_vocabulary__overscaffolded"
+                  ],
+                  [
+                    "P_local_cut__overscaffolded"
+                  ],
+                  [
+                    "P_compare__parent_child_collapse"
+                  ]
+                ],
+                "count": 9
+              }
+            }
+          }
+        ],
+        "constituents": [
+          {
+            "absolute_primitive_denied": true,
+            "allowed_variation": [
+              "operator inventory",
+              "child turtle count",
+              "scientific content",
+              "lane identities"
+            ],
+            "descendants": [
+              "trigger shell",
+              "positive dispatch",
+              "A_in",
+              "A_out",
+              "A_up"
+            ],
+            "exclusion_boundary": "trigger sprawl, chronology mistake, or negative guard accumulation",
+            "minimality_read": "no smaller control description preserves broad pressure type plus resolution direction together",
+            "name": "P_control_shell",
+            "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+            "recovery_contract": "recover the v0.28 shell read on the parent admissible domain",
+            "target_role": "route system pressure lawfully",
+            "turtle_stable": true
+          },
+          {
+            "absolute_primitive_denied": true,
+            "allowed_variation": [
+              "coordinates",
+              "quotient choices",
+              "host state",
+              "payload type"
+            ],
+            "descendants": [
+              "comparator apparatus",
+              "same-same chart",
+              "typed debt D_ab",
+              "transport audit"
+            ],
+            "exclusion_boundary": "subtraction before transport or failure to admit a common readable chart",
+            "minimality_read": "no smaller compare cut preserves lawful subtraction plus carried non-comparability",
+            "name": "P_compare",
+            "preserved_criterion": "embed, transport, readable face, then subtract",
+            "recovery_contract": "recover comparator apparatus and same-same readable compare receipts",
+            "target_role": "read unlike states together lawfully",
+            "turtle_stable": true
+          },
+          {
+            "absolute_primitive_denied": true,
+            "allowed_variation": [
+              "local action",
+              "branch structure",
+              "sector weights",
+              "eigenmode basis"
+            ],
+            "descendants": [
+              "Delta H",
+              "mode susceptibility",
+              "branch tracking",
+              "same-same Hessian compare"
+            ],
+            "exclusion_boundary": "Hessian before admission or without typed witness conditions",
+            "minimality_read": "no smaller higher-order cut preserves admitted chart plus lawful curvature read",
+            "name": "P_higher_order",
+            "preserved_criterion": "second variation only on an admitted readable chart",
+            "recovery_contract": "recover transported Hessian compare as descendant of lawful compare state",
+            "target_role": "read local susceptibility after lawful admission",
+            "turtle_stable": true
+          },
+          {
+            "absolute_primitive_denied": true,
+            "allowed_variation": [
+              "witness domain",
+              "observable stream",
+              "fit family",
+              "pressure severity"
+            ],
+            "descendants": [
+              "A_out",
+              "Fermi gate",
+              "sky pressure",
+              "externalization gate"
+            ],
+            "exclusion_boundary": "witness redesigns owner or semantic label steers dispatch",
+            "minimality_read": "no smaller witness rule preserves both informative damage and constructive restraint",
+            "name": "P_external_witness",
+            "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+            "recovery_contract": "recover derive-vs-carry behavior on sky, Fermi, and other witness lanes",
+            "target_role": "use outside pressure without granting constructive authority",
+            "turtle_stable": true
+          },
+          {
+            "absolute_primitive_denied": true,
+            "allowed_variation": [
+              "which descendants are co-owned",
+              "lane identity",
+              "research domain"
+            ],
+            "descendants": [
+              "owner vocabulary lift",
+              "owner description test",
+              "common ancestor request"
+            ],
+            "exclusion_boundary": "no shared owner pressure or vocabulary changes outcome-bearing distinctions",
+            "minimality_read": "no smaller owner description spans the earned descendants without dropping one",
+            "name": "P_owner_vocabulary",
+            "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+            "recovery_contract": "recover the epoch 9 owner-vocabulary lift and its Fermi extension",
+            "target_role": "type one owner over several jointly earned descendants",
+            "turtle_stable": true
+          },
+          {
+            "absolute_primitive_denied": true,
+            "allowed_variation": [
+              "target role Y",
+              "descendant family D_Y",
+              "criterion I_Y"
+            ],
+            "descendants": [
+              "PrimitiveRoleNotObject",
+              "PrimitiveFamily",
+              "PrimitiveRecoverability",
+              "PrimitiveDemotion"
+            ],
+            "exclusion_boundary": "absolute primitive promotion",
+            "minimality_read": "no smaller meta-cut can distinguish lawful primitive roles from absolute-bottom language",
+            "name": "P_local_cut",
+            "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+            "recovery_contract": "recover the current primitive-family inventory from seated system history",
+            "target_role": "construct primitive families themselves",
+            "turtle_stable": true
+          }
+        ],
+        "historical_parent_epoch": null,
+        "histories": {
+          "parallel": [
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__overscaffolded",
+                  "P_control_shell__underdomained",
+                  "P_control_shell__recovery_gap",
+                  "P_control_shell__throne_collapse",
+                  "P_compare__canonical",
+                  "P_compare__overscaffolded",
+                  "P_compare__underdomained",
+                  "P_compare__recovery_gap",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__canonical",
+                  "P_higher_order__overscaffolded",
+                  "P_higher_order__underdomained",
+                  "P_higher_order__recovery_gap",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__canonical",
+                  "P_external_witness__overscaffolded",
+                  "P_external_witness__underdomained",
+                  "P_external_witness__recovery_gap",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_owner_vocabulary__underdomained",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__canonical",
+                  "P_local_cut__overscaffolded",
+                  "P_local_cut__underdomained",
+                  "P_local_cut__recovery_gap",
+                  "P_local_cut__throne_collapse",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 1,
+              "round": 0,
+              "splits": []
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__underdomained",
+                  "P_control_shell__recovery_gap",
+                  "P_control_shell__throne_collapse",
+                  "P_compare__canonical",
+                  "P_compare__underdomained",
+                  "P_compare__recovery_gap",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__canonical",
+                  "P_higher_order__underdomained",
+                  "P_higher_order__recovery_gap",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__canonical",
+                  "P_external_witness__underdomained",
+                  "P_external_witness__recovery_gap",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__underdomained",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__canonical",
+                  "P_local_cut__underdomained",
+                  "P_local_cut__recovery_gap",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded",
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 2,
+              "round": 1,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__overscaffolded",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__overscaffolded",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__overscaffolded",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__overscaffolded",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__overscaffolded",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "1",
+                  "unselected": [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__underdomained",
+                  "P_control_shell__recovery_gap",
+                  "P_compare__canonical",
+                  "P_compare__underdomained",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__canonical",
+                  "P_higher_order__underdomained",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__canonical",
+                  "P_external_witness__underdomained",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__underdomained",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__canonical",
+                  "P_local_cut__underdomained",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 4,
+              "round": 2,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  "probe": "role",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "selected_type": "bool",
+                  "selected_value": true,
+                  "unselected": [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ]
+                },
+                {
+                  "parent": [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "9/14",
+                  "unselected": [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__recovery_gap",
+                  "P_compare__canonical",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__canonical",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__canonical",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__canonical",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded"
+                ],
+                [
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 6,
+              "round": 3,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "probe": "domain",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "selected_type": "bool",
+                  "selected_value": true,
+                  "unselected": [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ]
+                },
+                {
+                  "parent": [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "8/13",
+                  "unselected": [
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded"
+                ],
+                [
+                  "P_owner_vocabulary__overscaffolded"
+                ],
+                [
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 8,
+              "round": 4,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "probe": "recovery",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_compare__canonical",
+                    "P_higher_order__canonical",
+                    "P_external_witness__canonical",
+                    "P_owner_vocabulary__canonical",
+                    "P_local_cut__canonical"
+                  ],
+                  "selected_type": "bool",
+                  "selected_value": true,
+                  "unselected": [
+                    "P_control_shell__recovery_gap",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__recovery_gap"
+                  ]
+                },
+                {
+                  "parent": [
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_owner_vocabulary__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "6/11",
+                  "unselected": [
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded"
+                ],
+                [
+                  "P_owner_vocabulary__overscaffolded"
+                ],
+                [
+                  "P_local_cut__overscaffolded"
+                ],
+                [
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 9,
+              "round": 5,
+              "splits": [
+                {
+                  "parent": [
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_local_cut__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "7/12",
+                  "unselected": [
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            }
+          ],
+          "serial": [
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__overscaffolded",
+                  "P_control_shell__underdomained",
+                  "P_control_shell__recovery_gap",
+                  "P_control_shell__throne_collapse",
+                  "P_compare__canonical",
+                  "P_compare__overscaffolded",
+                  "P_compare__underdomained",
+                  "P_compare__recovery_gap",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__canonical",
+                  "P_higher_order__overscaffolded",
+                  "P_higher_order__underdomained",
+                  "P_higher_order__recovery_gap",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__canonical",
+                  "P_external_witness__overscaffolded",
+                  "P_external_witness__underdomained",
+                  "P_external_witness__recovery_gap",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_owner_vocabulary__underdomained",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__canonical",
+                  "P_local_cut__overscaffolded",
+                  "P_local_cut__underdomained",
+                  "P_local_cut__recovery_gap",
+                  "P_local_cut__throne_collapse",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 1,
+              "round": 0,
+              "splits": []
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__underdomained",
+                  "P_control_shell__recovery_gap",
+                  "P_control_shell__throne_collapse",
+                  "P_compare__canonical",
+                  "P_compare__underdomained",
+                  "P_compare__recovery_gap",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__canonical",
+                  "P_higher_order__underdomained",
+                  "P_higher_order__recovery_gap",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__canonical",
+                  "P_external_witness__underdomained",
+                  "P_external_witness__recovery_gap",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__underdomained",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__canonical",
+                  "P_local_cut__underdomained",
+                  "P_local_cut__recovery_gap",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded",
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 2,
+              "round": 1,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__overscaffolded",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__overscaffolded",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__overscaffolded",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__overscaffolded",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__overscaffolded",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "1",
+                  "unselected": [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__underdomained",
+                  "P_control_shell__recovery_gap",
+                  "P_compare__canonical",
+                  "P_compare__underdomained",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__canonical",
+                  "P_higher_order__underdomained",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__canonical",
+                  "P_external_witness__underdomained",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__underdomained",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__canonical",
+                  "P_local_cut__underdomained",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded",
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 3,
+              "round": 2,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_control_shell__throne_collapse",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap",
+                    "P_local_cut__throne_collapse"
+                  ],
+                  "probe": "role",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "selected_type": "bool",
+                  "selected_value": true,
+                  "unselected": [
+                    "P_control_shell__throne_collapse",
+                    "P_compare__throne_collapse",
+                    "P_higher_order__throne_collapse",
+                    "P_external_witness__throne_collapse",
+                    "P_owner_vocabulary__throne_collapse",
+                    "P_local_cut__throne_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_control_shell__recovery_gap",
+                  "P_compare__canonical",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__canonical",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__canonical",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__canonical",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__canonical",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded",
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 4,
+              "round": 3,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__underdomained",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__underdomained",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__underdomained",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__underdomained",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__underdomained",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__underdomained",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "probe": "domain",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "selected_type": "bool",
+                  "selected_value": true,
+                  "unselected": [
+                    "P_control_shell__underdomained",
+                    "P_compare__underdomained",
+                    "P_higher_order__underdomained",
+                    "P_external_witness__underdomained",
+                    "P_owner_vocabulary__underdomained",
+                    "P_local_cut__underdomained"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded",
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 5,
+              "round": 4,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__canonical",
+                    "P_control_shell__recovery_gap",
+                    "P_compare__canonical",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__canonical",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__canonical",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__canonical",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__canonical",
+                    "P_local_cut__recovery_gap"
+                  ],
+                  "probe": "recovery",
+                  "selected": [
+                    "P_control_shell__canonical",
+                    "P_compare__canonical",
+                    "P_higher_order__canonical",
+                    "P_external_witness__canonical",
+                    "P_owner_vocabulary__canonical",
+                    "P_local_cut__canonical"
+                  ],
+                  "selected_type": "bool",
+                  "selected_value": true,
+                  "unselected": [
+                    "P_control_shell__recovery_gap",
+                    "P_compare__recovery_gap",
+                    "P_higher_order__recovery_gap",
+                    "P_external_witness__recovery_gap",
+                    "P_owner_vocabulary__recovery_gap",
+                    "P_local_cut__recovery_gap"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded",
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 6,
+              "round": 5,
+              "splits": [
+                {
+                  "parent": [
+                    "P_control_shell__overscaffolded",
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_control_shell__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "9/14",
+                  "unselected": [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded"
+                ],
+                [
+                  "P_owner_vocabulary__overscaffolded",
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 7,
+              "round": 6,
+              "splits": [
+                {
+                  "parent": [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded",
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_compare__overscaffolded",
+                    "P_higher_order__overscaffolded",
+                    "P_external_witness__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "8/13",
+                  "unselected": [
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded"
+                ],
+                [
+                  "P_owner_vocabulary__overscaffolded"
+                ],
+                [
+                  "P_local_cut__overscaffolded",
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 8,
+              "round": 7,
+              "splits": [
+                {
+                  "parent": [
+                    "P_owner_vocabulary__overscaffolded",
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_owner_vocabulary__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "6/11",
+                  "unselected": [
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            },
+            {
+              "classes": [
+                [
+                  "P_control_shell__canonical",
+                  "P_compare__canonical",
+                  "P_higher_order__canonical",
+                  "P_external_witness__canonical",
+                  "P_owner_vocabulary__canonical",
+                  "P_local_cut__canonical"
+                ],
+                [
+                  "P_control_shell__recovery_gap",
+                  "P_compare__recovery_gap",
+                  "P_higher_order__recovery_gap",
+                  "P_external_witness__recovery_gap",
+                  "P_owner_vocabulary__recovery_gap",
+                  "P_local_cut__recovery_gap"
+                ],
+                [
+                  "P_control_shell__underdomained",
+                  "P_compare__underdomained",
+                  "P_higher_order__underdomained",
+                  "P_external_witness__underdomained",
+                  "P_owner_vocabulary__underdomained",
+                  "P_local_cut__underdomained"
+                ],
+                [
+                  "P_control_shell__throne_collapse",
+                  "P_compare__throne_collapse",
+                  "P_higher_order__throne_collapse",
+                  "P_external_witness__throne_collapse",
+                  "P_owner_vocabulary__throne_collapse",
+                  "P_local_cut__throne_collapse"
+                ],
+                [
+                  "P_control_shell__overscaffolded"
+                ],
+                [
+                  "P_compare__overscaffolded",
+                  "P_higher_order__overscaffolded",
+                  "P_external_witness__overscaffolded"
+                ],
+                [
+                  "P_owner_vocabulary__overscaffolded"
+                ],
+                [
+                  "P_local_cut__overscaffolded"
+                ],
+                [
+                  "P_compare__parent_child_collapse"
+                ]
+              ],
+              "count": 9,
+              "round": 8,
+              "splits": [
+                {
+                  "parent": [
+                    "P_local_cut__overscaffolded",
+                    "P_compare__parent_child_collapse"
+                  ],
+                  "probe": "minimality",
+                  "selected": [
+                    "P_local_cut__overscaffolded"
+                  ],
+                  "selected_type": "str",
+                  "selected_value": "7/12",
+                  "unselected": [
+                    "P_compare__parent_child_collapse"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "identity": "family-construction::2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d",
+        "interpretation": {
+          "attribution": "USER_SUPPLIED",
+          "constituent_role": "joint scaffolding of a description, not alternative ontological classes",
+          "mechanism": "11^dagger at a sub-slot"
+        },
+        "probes": [
+          "stability",
+          "coverage",
+          "minimality",
+          "role",
+          "domain",
+          "recovery"
+        ],
+        "relation": "STRUCTURAL_CONTEXT_NOT_HISTORICAL_ANCESTRY",
+        "residue": [
+          "DOMAIN_RESPONSE_DISTINCTIONS_REQUIRE_THEIR_OWN_BINDINGS",
+          "RECORDED_EVALUATOR_RESPONSES_ARE_NOT_A_COMPLETE_DOMAIN_DESCRIPTION"
+        ],
+        "schedules": [
+          {
+            "id": "serial",
+            "mode": "serial",
+            "probes": [
+              "stability",
+              "coverage",
+              "minimality",
+              "role",
+              "domain",
+              "recovery"
+            ]
+          },
+          {
+            "id": "parallel",
+            "mode": "parallel",
+            "probes": [
+              "stability",
+              "coverage",
+              "minimality",
+              "role",
+              "domain",
+              "recovery"
+            ]
+          }
+        ],
+        "schema": "pie-primitive-family-construction-v0.1",
+        "scope": "masullo_chapters_4_5_model",
+        "source_bindings": [
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+            "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+            "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
+            "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+            "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+            "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+            "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+            "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+            "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
+            "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
+            "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+            "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+            "sha256": "febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\primitive_family_construction.py",
+            "sha256": "0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668"
+          }
+        ]
+      },
+      "produced_artifacts": [
+        {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\piles\\masullo_chapters_4_5_browser_model_v0_1\\structural_family\\2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d.json",
+          "sha256": "e7b7e1af02b936c726222caba34a374c97fdce83a777e29f766844df7dbf052b"
+        }
+      ],
+      "certificate_scope": "CONSTRUCTED_SOURCE_BOUND_PILE_NOT_REALIZATION_OR_PROMOTION"
+    }
+  ],
+  "executed_step_count": 1,
+  "unaffected_history_preserved": true,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\piles\\masullo_chapters_4_5_browser_model_v0_1\\structural_family\\2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d.json",
+      "sha256": "e7b7e1af02b936c726222caba34a374c97fdce83a777e29f766844df7dbf052b"
+    }
+  ],
+  "observed_values": {
+    "pile_constructed": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER"
+}

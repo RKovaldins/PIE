@@ -1,0 +1,75 @@
+{
+  "schema": "gremlin-field-local-observation-probe-v0.1",
+  "passed": true,
+  "source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+    "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+    "symbol": "Field.rates"
+  },
+  "state_order": [
+    "u",
+    "z_a",
+    "z_u",
+    "c",
+    "p"
+  ],
+  "output": "u",
+  "parameters": "Exact default clocks/leak/learning; omega=2, phase=pi/2. u0=Q0, gamma=QP, alpha=ALPHA retained symbolically.",
+  "point": "t=0,u=u0,z_a=1/2,z_u=u0,c=0,p=0",
+  "frozen_rank": 4,
+  "driven_rank": 5,
+  "frozen_null": [
+    "0",
+    "1/2",
+    "u0",
+    "0",
+    "0"
+  ],
+  "driven_null_response": [
+    "0",
+    "0",
+    "0",
+    "-alpha*gamma*u0/4 - 300001*gamma*u0/4000000 + u0*(alpha*gamma/4 + 400001*gamma/4000000)",
+    "5*alpha**2*gamma*u0/2 + 300001*alpha*gamma*u0/400000 + gamma**2*u0/1600 + 40000400001*gamma*u0/400000000000 + u0*(-5*alpha**2*gamma/2 - 400001*alpha*gamma/400000 - gamma**2/1600 - 90000500001*gamma/400000000000)"
+  ],
+  "driven_observation_matrix": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-10*alpha",
+      "0",
+      "0",
+      "5*gamma",
+      "0"
+    ],
+    [
+      "100*alpha**2 + gamma/40",
+      "gamma*u0/20",
+      "-gamma/40",
+      "-50*alpha*gamma - 100001*gamma/20000",
+      "-gamma*u0/20"
+    ],
+    [
+      "-1000*alpha**3 - alpha*gamma/2 - 300001*gamma/4000000",
+      "-alpha*gamma*u0/2 - 300001*gamma*u0/2000000",
+      "alpha*gamma/4 + 400001*gamma/4000000",
+      "500*alpha**2*gamma + 100001*alpha*gamma/2000 + gamma**2/8 + 200001*gamma/2000000000",
+      "alpha*gamma*u0/2 + 1300003*gamma*u0/6000000"
+    ],
+    [
+      "10000*alpha**4 + 15*alpha**2*gamma/2 + 350001*alpha*gamma/200000 + gamma**2/1600 + 50000400001*gamma/400000000000",
+      "5*alpha**2*gamma*u0 + 300001*alpha*gamma*u0/200000 + gamma**2*u0/800 + 40000400001*gamma*u0/200000000000",
+      "-5*alpha**2*gamma/2 - 400001*alpha*gamma/400000 - gamma**2/1600 - 90000500001*gamma/400000000000",
+      "-5000*alpha**3*gamma - 100001*alpha**2*gamma/200 - 5*alpha*gamma**2/2 - 200001*alpha*gamma/200000000 - 250001*gamma**2/400000 + 3999999999699999*gamma/200000000000000",
+      "-5*alpha**2*gamma*u0 - 1300003*alpha*gamma*u0/600000 - gamma**2*u0/800 - 670004800009*gamma*u0/1800000000000"
+    ]
+  ],
+  "driven_determinant": "29*gamma**4*u0**2/28800",
+  "operator": "L=partial_t+F dot grad_x; rows d_x(L^k u), k=0..4",
+  "scope": "Local state distinguishability of one specified field channel and phase; no runtime mutation or live learning claim."
+}

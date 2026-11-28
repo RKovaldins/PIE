@@ -1,0 +1,690 @@
+{
+  "attached": [
+    {
+      "theorem": "T1",
+      "path": "theorems/01_Recovery_and_distinction/ON_THE_NECESSITY_OF_SUFFICIENT_RECOVERY_WITHIN_PARTITIONED_DESCENDANTS_OF_DESCENDANTS_v0_1.md",
+      "source_sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f",
+      "publication_sha256": "4e311beae33275efe14b5174f24f7675f07b8f870546ec2e20991b44283d2eda",
+      "references": [
+        "harlow2025",
+        "carrozza2025",
+        "ashby",
+        "infonotes"
+      ],
+      "lineage": []
+    },
+    {
+      "theorem": "T2",
+      "path": "theorems/02_Dynamics_and_stability/ON_THE_CONDITIONAL_FIXED_POINT_UNIQUENESS_OF_A_FULLY_DESCRIBABLE_UNIVERSE_v0_1.md",
+      "source_sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767",
+      "publication_sha256": "fd596ab1f14fb384c26236e2a62cfac5dc03fabfec01437cea29a34834af01d6",
+      "references": [
+        "hilbertnotes",
+        "carrozza2025",
+        "ashby"
+      ],
+      "lineage": [
+        "T1"
+      ]
+    },
+    {
+      "theorem": "T3",
+      "path": "theorems/02_Dynamics_and_stability/ON_THE_TAIL_END_SPECTRAL_SIGNATURE_OF_INTERNAL_RECOVERY_v0_1.md",
+      "source_sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b",
+      "publication_sha256": "9043796143d9b3707d0dc11831c3367c7802d715af9000f109c0254dd333e503",
+      "references": [
+        "hilbertnotes",
+        "ashby"
+      ],
+      "lineage": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "theorem": "T4",
+      "path": "theorems/01_Recovery_and_distinction/THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+      "source_sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219",
+      "publication_sha256": "a44e67c1c987a75cf2dc7b308ceb199aadb6a9ac431d57e8b1759def13b73cb2",
+      "references": [
+        "carneiro2024",
+        "kitt2013",
+        "carrozza2025"
+      ],
+      "lineage": [
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "theorem": "T4",
+      "path": "theorems/01_Recovery_and_distinction/THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+      "source_sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9",
+      "publication_sha256": "1305afb81e9eadbc37e383683b805da646f1160c52390f273dc527b157c5140e",
+      "references": [
+        "carneiro2024",
+        "kitt2013",
+        "carrozza2025"
+      ],
+      "lineage": [
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "theorem": "T5",
+      "path": "theorems/01_Recovery_and_distinction/THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+      "source_sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a",
+      "publication_sha256": "fea0ce566bfc51fd3ee38f0b0cea35e2b1a32b202d6534e3252abc5b297a5a10",
+      "references": [
+        "harlow2025",
+        "carrozza2025",
+        "carneiro2024"
+      ],
+      "lineage": [
+        "T1",
+        "T4"
+      ]
+    },
+    {
+      "theorem": "T6",
+      "path": "theorems/03_Realization_and_lineage/THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+      "source_sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af",
+      "publication_sha256": "b8792bb99139a8fca0bbf96d992281dc1dd2d68285427e02f365f0cde12a30be",
+      "references": [
+        "ashby",
+        "carrozza2025",
+        "transformnotes"
+      ],
+      "lineage": [
+        "T5"
+      ]
+    },
+    {
+      "theorem": "T7",
+      "path": "theorems/03_Realization_and_lineage/THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+      "source_sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954",
+      "publication_sha256": "0d8545654fdfbfbe8354ae3e1e1722ba349f19bab3d62fd257e4bb2272e9bbb5",
+      "references": [
+        "ashby",
+        "flesch2022",
+        "carrozza2025"
+      ],
+      "lineage": [
+        "T6"
+      ]
+    },
+    {
+      "theorem": "T8",
+      "path": "theorems/03_Realization_and_lineage/THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+      "source_sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7",
+      "publication_sha256": "32d2d37cf8392c95769dfc1dc5215413d237c804e080f064425c195c42dd73dd",
+      "references": [],
+      "lineage": [
+        "T6",
+        "T7"
+      ]
+    },
+    {
+      "theorem": "T9",
+      "path": "theorems/03_Realization_and_lineage/THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+      "source_sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92",
+      "publication_sha256": "a5188c572befccc8ecf3d8d5f85ab8717cc4ab5c8510f70b34f87b691ffbe93a",
+      "references": [
+        "ashby"
+      ],
+      "lineage": [
+        "T7",
+        "T8"
+      ]
+    },
+    {
+      "theorem": "T10",
+      "path": "theorems/04_Theorem_and_law_construction/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+      "source_sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+      "publication_sha256": "ec4ab964df8897891dab9adae3699d804e58b6580db2cd803e167622f8aa6fea",
+      "references": [
+        "infonotes",
+        "ashby",
+        "longcot"
+      ],
+      "lineage": [
+        "T1",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ]
+    },
+    {
+      "theorem": "T11",
+      "path": "theorems/04_Theorem_and_law_construction/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+      "source_sha256": "ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e",
+      "publication_sha256": "3839c1a0a7dff468eee30676044e7a05b8a6e4c0604a1158cbe30af785a9dc6c",
+      "references": [
+        "hilbertnotes",
+        "harlow2025",
+        "carrozza2025",
+        "ashby"
+      ],
+      "lineage": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10"
+      ]
+    },
+    {
+      "theorem": "T11",
+      "path": "theorems/04_Theorem_and_law_construction/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+      "source_sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1",
+      "publication_sha256": "05a511200c156a7cdb16c2afae12c1c76a3b675a714bbc2cfc47c56b13fe435c",
+      "references": [
+        "hilbertnotes",
+        "harlow2025",
+        "carrozza2025",
+        "ashby"
+      ],
+      "lineage": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10"
+      ]
+    },
+    {
+      "theorem": "T12",
+      "path": "theorems/01_Recovery_and_distinction/THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+      "source_sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09",
+      "publication_sha256": "ed37a18e60268ffe4b86d89a343468c5dd67e32e95d383b5f9efda4e01e3445f",
+      "references": [
+        "carneiro2024",
+        "kitt2013",
+        "onishi2025",
+        "carrozza2025"
+      ],
+      "lineage": [
+        "T9",
+        "T10",
+        "T11"
+      ]
+    },
+    {
+      "theorem": "T13",
+      "path": "theorems/05_Interfaces_and_interrogation/THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+      "source_sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d",
+      "publication_sha256": "37ebfba129222f6a1a817ab1a2f7ba4d243ae19b63f1257315dfbd59826357e2",
+      "references": [
+        "syrlybayev2023",
+        "kitt2013",
+        "onishi2025"
+      ],
+      "lineage": [
+        "T12"
+      ]
+    },
+    {
+      "theorem": "T14",
+      "path": "theorems/05_Interfaces_and_interrogation/THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+      "source_sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237",
+      "publication_sha256": "ab950c313e8f51974153aaf4fcfffd6b59bc274ed941cd7761fc89a915c30130",
+      "references": [
+        "carrozza2025",
+        "ashby",
+        "flesch2022",
+        "longcot"
+      ],
+      "lineage": [
+        "T1",
+        "T5",
+        "T9"
+      ]
+    },
+    {
+      "theorem": "Theorem_construction",
+      "path": "theorems/04_Theorem_and_law_construction/proof.md",
+      "source_sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e",
+      "publication_sha256": "48f02f23c4132c390b0846cd6fcc44c4c2a1f3d8a2a334500cce1ec91f12124e",
+      "references": [
+        "longcot",
+        "geometry1999",
+        "conrey2019"
+      ],
+      "lineage": [
+        "T1",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10"
+      ]
+    }
+  ],
+  "literature": [
+    {
+      "key": "carneiro2024",
+      "title": "On Reference Frames and Coordinate Transformations",
+      "authors": "F. L. Carneiro, S. C. Ulhoa and M. P. Lobo",
+      "year": "2024",
+      "identifier": "arXiv:2405.03623v2",
+      "group": "Frames and material geometry",
+      "path": "literature/carneiro2024_On_Reference_Frames_and_Coordinate_Transformations.pdf",
+      "sha256": "e9fe922c53bcdfd99392717a7cdea7e8f4463f2f837f9d276665c82d36f94030"
+    },
+    {
+      "key": "kitt2013",
+      "title": "Errata: Lattice-corrected strain-induced vector potentials in graphene",
+      "authors": "A. L. Kitt, V. M. Pereira, A. K. Swan and B. B. Goldberg",
+      "year": "",
+      "identifier": "arXiv:1111.4871v4; correction to Physical Review B 85, 115432 (2012)",
+      "group": "Frames and material geometry",
+      "path": "literature/kitt2013_Errata_Lattice-corrected_strain-induced_vector_potentials_in_graphene.pdf",
+      "sha256": "a0e8148b880929d75df4db7a54f3a6472f99d156bf115d683470cad6220f7c19"
+    },
+    {
+      "key": "syrlybayev2023",
+      "title": "Experimental investigation of mechanical properties and energy absorption capabilities of hybrid lattice structures manufactured using fused filament fabrication",
+      "authors": "D. Syrlybayev, A. Perveen and D. Talamona",
+      "year": "2023",
+      "identifier": "doi:10.1007/s00170-023-10922-3",
+      "group": "Frames and material geometry",
+      "path": "literature/syrlybayev2023_Experimental_investigation_of_mechanical_properties_and_energy_absorption_capabilities_of_hybrid_lattice_structures_manu.pdf",
+      "sha256": "e968a277445546047c4c526dd77712bc1d5d6194704e5675e2a2f8efc5f3de2c"
+    },
+    {
+      "key": "onishi2025",
+      "title": "Emergent curved space and gravitational lensing in quantum materials",
+      "authors": "Y. Onishi, N. Paul and L. Fu",
+      "year": "2025",
+      "identifier": "arXiv:2506.04335v2",
+      "group": "Frames and material geometry",
+      "path": "literature/onishi2025_Emergent_curved_space_and_gravitational_lensing_in_quantum_materials.pdf",
+      "sha256": "92745a4f245d39d5e745eec336f444a43737b885259d1d673c6eb666452b958f"
+    },
+    {
+      "key": "harlow2025",
+      "title": "Quantum mechanics and observers for gravity in a closed universe",
+      "authors": "D. Harlow, M. Usatyuk and Y. Zhao",
+      "year": "2025",
+      "identifier": "arXiv:2501.02359v2",
+      "group": "Observation, Hilbert spaces and recovery",
+      "path": "literature/harlow2025_Quantum_mechanics_and_observers_for_gravity_in_a_closed_universe.pdf",
+      "sha256": "3627126670d3ddf97f8facc8bed261386ec9adc51281b964cc7815912e0f6cfc"
+    },
+    {
+      "key": "carrozza2025",
+      "title": "A Correspondence Between Quantum Error Correcting Codes and Quantum Reference Frames",
+      "authors": "S. Carrozza, A. Chatwin-Davies, P. A. Höhn and F. M. Mele",
+      "year": "2025",
+      "identifier": "arXiv:2412.15317v2",
+      "group": "Observation, Hilbert spaces and recovery",
+      "path": "literature/carrozza2025_A_Correspondence_Between_Quantum_Error_Correcting_Codes_and_Quantum_Reference_Frames.pdf",
+      "sha256": "9b2afb6c7df6e5d7e581496dda727a2b1998dd637c3d76d48227ad1ef73b6c88"
+    },
+    {
+      "key": "hilbertnotes",
+      "title": "Hilbert Spaces",
+      "authors": "",
+      "year": "",
+      "identifier": "Lecture notes",
+      "group": "Observation, Hilbert spaces and recovery",
+      "path": "literature/hilbertnotes_Hilbert_Spaces.pdf",
+      "sha256": "32edce41b8fb8289cf61741b989d025f9e1a417ac857379a21600c8baae78417"
+    },
+    {
+      "key": "ashby",
+      "title": "Design for a Brain: The Origin of Adaptive Behaviour",
+      "authors": "W. Ross Ashby",
+      "year": "",
+      "identifier": "Chapman & Hall",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/ashby_Design_for_a_Brain_The_Origin_of_Adaptive_Behaviour.pdf",
+      "sha256": "16510770017f7fa6f6f994dedb7badd2ec5af23183658f0fcdf51911b15e4ccc"
+    },
+    {
+      "key": "longcot",
+      "title": "Towards Reasoning Era: A Survey of Long Chain-of-Thought for Reasoning Large Language Models",
+      "authors": "Q. Chen, L. Qin, J. Liu, D. Peng, J. Guan, P. Wang, M. Hu, Y. Zhou, T. Gao and W. Che",
+      "year": "2025",
+      "identifier": "arXiv:2503.09567v4",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/longcot_Towards_Reasoning_Era_A_Survey_of_Long_Chain-of-Thought_for_Reasoning_Large_Language_Models.pdf",
+      "sha256": "d292868903bf27f5911dcf7534cf62ec37b29cc0810e2e74d3b8ebb9d53fb99d"
+    },
+    {
+      "key": "flesch2022",
+      "title": "Modelling continual learning in humans with Hebbian context gating and exponentially decaying task signals",
+      "authors": "T. Flesch, D. G. Nagy, A. Saxe and C. Summerfield",
+      "year": "2022",
+      "identifier": "arXiv:2203.11560v2",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/flesch2022_Modelling_continual_learning_in_humans_with_Hebbian_context_gating_and_exponentially_decaying_task_signals.pdf",
+      "sha256": "50d5bac391b868de69a93ef4a42a02a82a415475a1a09a1c5d9a82a40d4e5086"
+    },
+    {
+      "key": "geometry1999",
+      "title": "Foundations of Dynamic Geometry",
+      "authors": "U. Kortenkamp",
+      "year": "1999",
+      "identifier": "Doctoral dissertation, ETH Zürich, no. 13403",
+      "group": "Frames and material geometry",
+      "path": "literature/geometry1999_Foundations_of_Dynamic_Geometry.pdf",
+      "sha256": "e88641ca8b6c70935d09c131ba1c60c91e71d63127f841eeec7ccbac28bfa343"
+    },
+    {
+      "key": "transformnotes",
+      "title": "3D Transforms, Rodrigues Formula and Change of Basis",
+      "authors": "",
+      "year": "",
+      "identifier": "EECS 487, lecture 11",
+      "group": "Frames and material geometry",
+      "path": "literature/transformnotes_3D_Transforms_Rodrigues_Formula_and_Change_of_Basis.pdf",
+      "sha256": "12be2c11619b27e3c5c539ff2c447a252d89068d3d809bbc7c1bc2016ad2a1a5"
+    },
+    {
+      "key": "infonotes",
+      "title": "Introduction to Information Theory",
+      "authors": "",
+      "year": "",
+      "identifier": "Supplied introductory chapter",
+      "group": "Observation, Hilbert spaces and recovery",
+      "path": "literature/infonotes_Introduction_to_Information_Theory.pdf",
+      "sha256": "e16af1808046115f8ce18e4f2644e60255f09b85f918140f139a3c2df77458e8"
+    },
+    {
+      "key": "binney2013",
+      "title": "The Physics of Quantum Mechanics",
+      "authors": "J. Binney and D. Skinner",
+      "year": "",
+      "identifier": "Cappella Archive; supplied revised edition",
+      "group": "Observation, Hilbert spaces and recovery",
+      "path": "literature/binney2013_The_Physics_of_Quantum_Mechanics.pdf",
+      "sha256": "f19649bce67898ee639aa091142223df80b718a3a6285e17db39296290e5ca3e"
+    },
+    {
+      "key": "conrey2019",
+      "title": "Riemann’s Hypothesis",
+      "authors": "B. Conrey",
+      "year": "2019",
+      "identifier": "Survey manuscript",
+      "group": "Riemann and mathematical construction",
+      "path": "literature/conrey2019_Riemanns_Hypothesis.pdf",
+      "sha256": "6a704095b7359d17e27bd54eae3116c2ba621d2499e0b3c61c9c3a66c30619dc"
+    },
+    {
+      "key": "zwiebach",
+      "title": "A First Course in String Theory, second edition",
+      "authors": "B. Zwiebach",
+      "year": "",
+      "identifier": "Cambridge University Press",
+      "group": "Riemann and mathematical construction",
+      "path": "literature/zwiebach_A_First_Course_in_String_Theory_second_edition.pdf",
+      "sha256": "a8fcfd956b39e236770513f86ad562a295a7cfb9472c205d4118c2b468358939"
+    },
+    {
+      "key": "landauer",
+      "title": "Irreversibility and Heat Generation in the Computing Process",
+      "authors": "R. Landauer",
+      "year": "1961",
+      "identifier": "IBM Journal of Research and Development 5; supplied reprint",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/landauer_Irreversibility_and_Heat_Generation_in_the_Computing_Process.pdf",
+      "sha256": "aca8682acbc592a2069ee525fec9c64499833c9b19902ba07720444e07b240cc"
+    },
+    {
+      "key": "attwell",
+      "title": "An Energy Budget for Signaling in the Grey Matter of the Brain",
+      "authors": "D. Attwell and S. B. Laughlin",
+      "year": "2001",
+      "identifier": "",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/attwell_An_Energy_Budget_for_Signaling_in_the_Grey_Matter_of_the_Brain.pdf",
+      "sha256": "f79e29df06937e496a14e1cec2e58d4d9f54bbe137005701047666a041ca94b9"
+    },
+    {
+      "key": "lieder",
+      "title": "Resource-rational analysis: Understanding human cognition as the optimal use of limited computational resources",
+      "authors": "F. Lieder and T. L. Griffiths",
+      "year": "2020",
+      "identifier": "doi:10.1017/S0140525X1900061X",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/lieder_Resource-rational_analysis_Understanding_human_cognition_as_the_optimal_use_of_limited_computational_resources.pdf",
+      "sha256": "9ca5002d52aa7a7fb2264d259b3e51319f1dcb7064674ba5d7bde74321f855f9"
+    },
+    {
+      "key": "kurzban",
+      "title": "An opportunity cost model of subjective effort and task performance",
+      "authors": "R. Kurzban, A. Duckworth, J. W. Kable and J. Myers",
+      "year": "2013",
+      "identifier": "",
+      "group": "Cybernetics, cognition and construction",
+      "path": "literature/kurzban_An_opportunity_cost_model_of_subjective_effort_and_task_performance.pdf",
+      "sha256": "12d43052a2458cbf8262ced218ffeb08b302e523cad119283a7707e4b9b12429"
+    },
+    {
+      "key": "library_0e9938056f",
+      "title": "Axion Dark Matter Search from Terrestrial Magnetic Fields at Extremely Low Frequencies",
+      "authors": "A. Nishizawa, A. Taruya and Y. Himemoto",
+      "year": "2026",
+      "identifier": "doi:10.1093/ptep/ptag108",
+      "group": "Further research sources",
+      "path": "literature/Axion Dark Matter Search from Terrestrial.pdf",
+      "sha256": "0e9938056f2f94623fa77e2275ae043210dce7dafaa18d3c490c24664d7419aa"
+    },
+    {
+      "key": "library_e8711b6907",
+      "title": "Einstein’s steady-state theory: an abandoned model of the cosmos",
+      "authors": "C. O’Raifeartaigh, B. McCann, W. Nahm and S. Mitton",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/Einsteins reservour.pdf",
+      "sha256": "e8711b6907ff6366baf67757038355a0adae9516429d5e3dced95e889711a85b"
+    },
+    {
+      "key": "library_be4ce06aec",
+      "title": "Lightest 0−+ Glueball as Dominant Constituent of X(2370)",
+      "authors": "BESIII Collaboration",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/glueball.pdf",
+      "sha256": "be4ce06aec9d00ad92e25a249979c3e71bfabaa2a55f41d2d89cd6c10c1fcdd0"
+    },
+    {
+      "key": "library_805aa924c9",
+      "title": "Hunting Axion Dark Matter Signatures in Low-Frequency Terrestrial Magnetic Fields",
+      "authors": "A. Taruya, A. Nishizawa and Y. Himemoto",
+      "year": "2025",
+      "identifier": "doi:10.1093/ptep/ptaf136",
+      "group": "Further research sources",
+      "path": "literature/Hunting Axion Dark Matter Signatures in.pdf",
+      "sha256": "805aa924c96838f88bcf4816d4326bfc1a27ffcd1123bb295326e56cc2a0a7c7"
+    },
+    {
+      "key": "library_5336dbff64",
+      "title": "The halo by halo missing baryon problem",
+      "authors": "S. S. McGaugh",
+      "year": "2007",
+      "identifier": "arXiv:0707.3795v1",
+      "group": "Further research sources",
+      "path": "literature/0707.3795v1.pdf",
+      "sha256": "5336dbff649cc82b1c59756614624033af83a5f1dcb440f32430be62263770f0"
+    },
+    {
+      "key": "library_bd949625a5",
+      "title": "A measurement of large-scale peculiar velocities of clusters of galaxies: results and cosmological implications",
+      "authors": "A. Kashlinsky, F. Atrio-Barandela, D. Kocevski and H. Ebeling",
+      "year": "2008",
+      "identifier": "arXiv:0809.3734v1",
+      "group": "Further research sources",
+      "path": "literature/0809.3734v1.pdf",
+      "sha256": "bd949625a5faaafa15b0159ce1bd90d041a8fc1b259f9b6a89b7ac8a5e15f9d4"
+    },
+    {
+      "key": "library_b2f404d9b6",
+      "title": "Planck 2013 results. XXIII. Isotropy and statistics of the CMB",
+      "authors": "Planck Collaboration",
+      "year": "2014",
+      "identifier": "arXiv:1303.5083v3",
+      "group": "Further research sources",
+      "path": "literature/1303.5083v3.pdf",
+      "sha256": "b2f404d9b649820584bf9a987f5ea31b6c96e9de0a582935f21765b807e1e415"
+    },
+    {
+      "key": "library_a04fb88289",
+      "title": "Reducible Quantum Electrodynamics. II. The charged states of the vacuum",
+      "authors": "J. Naudts",
+      "year": "",
+      "identifier": "arXiv:1510.02640v2",
+      "group": "Further research sources",
+      "path": "literature/1510.02640v2.pdf",
+      "sha256": "a04fb88289c410eca51efaa346beb09941afb4e32eeb6bac24efae7e8fa70b7a"
+    },
+    {
+      "key": "library_23c0ee50b4",
+      "title": "Finding the missing baryons in the intergalactic medium with localized fast radio bursts",
+      "authors": "K. B. Yang, Q. Wu and F. Y. Wang",
+      "year": "2022",
+      "identifier": "arXiv:2211.04058v1",
+      "group": "Further research sources",
+      "path": "literature/2211.04058v1.pdf",
+      "sha256": "23c0ee50b41bc6fb0364d86abbbd76f4d42828b346e837a73923b488834d497c"
+    },
+    {
+      "key": "library_7e2afa6160",
+      "title": "Measuring the Curvature of the Universe with Cosmic Clocks",
+      "authors": "AAS Nova",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/Cosmic Clocks.pdf",
+      "sha256": "7e2afa6160d2e00a35476e41b0c5f88f45c9b265a3be2ad7475fb36a1c9ad808"
+    },
+    {
+      "key": "library_e841a1b344",
+      "title": "A population of red candidate massive galaxies approximately 600 Myr after the Big Bang",
+      "authors": "",
+      "year": "",
+      "identifier": "Nature",
+      "group": "Further research sources",
+      "path": "literature/Fine FINEpdf.pdf",
+      "sha256": "e841a1b34459b69dfc97b881e4d84183e0718dbedd1ee705bbee83841d106468"
+    },
+    {
+      "key": "library_d06cb3f5b5",
+      "title": "RMB Cosmology  Official Euclid Predictions  2026  2027 ",
+      "authors": "",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/RMB_Cosmology__Official_Euclid_Predictions__2026__2027_.pdf",
+      "sha256": "d06cb3f5b51a4c837c072eed8bdf53e297344bfd1ce7bc6db64f2dbb04b28cc2"
+    },
+    {
+      "key": "library_84bc6e573e",
+      "title": "The KBC void and Hubble tension contradict LambdaCDM on a Gpc scale: Milgromian dynamics as a possible solution",
+      "authors": "M. Haslbauer, I. Banik and P. Kroupa",
+      "year": "2020",
+      "identifier": "doi:10.1093/mnras/staa2348",
+      "group": "Further research sources",
+      "path": "literature/The KBC void and Hubble tension contradict .pdf",
+      "sha256": "84bc6e573e40e55872c32509f4f99a8aae10380dd8170076f0dff45477bab836"
+    },
+    {
+      "key": "library_f4eac787c3",
+      "title": "A Survey of AI Methods for Geometry Preparation and Mesh Generation in Engineering Simulation",
+      "authors": "S. Owen et al.",
+      "year": "2025",
+      "identifier": "arXiv:2512.23719v1",
+      "group": "Further research sources",
+      "path": "literature/A Survey of AI Methods for Geometry Preparation.pdf",
+      "sha256": "f4eac787c3d17efb21c7b11129aec88d3839f15520707508219f26f18a67b555"
+    },
+    {
+      "key": "library_327482a426",
+      "title": "Multidimensional Dynamics Physics",
+      "authors": "M. A. Ruiz Estrada",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/BOOKPHYSICS.pdf",
+      "sha256": "327482a42642ac5ad63f20c9af04189c591c28e8fc02d8c760215782b0522b50"
+    },
+    {
+      "key": "library_88d572ebd0",
+      "title": "Signature of Axion Dark Matter in Low-Frequency Terrestrial Electromagnetic Fields: Formulation and Predictions",
+      "authors": "A. Taruya, A. Nishizawa and Y. Himemoto",
+      "year": "2026",
+      "identifier": "doi:10.1093/ptep/ptag097",
+      "group": "Further research sources",
+      "path": "literature/Signature of Axion Dark Matter in.pdf",
+      "sha256": "88d572ebd0d612326813a390806aae30a06eb811dd6aa2ee397e73f1e5405a4d"
+    },
+    {
+      "key": "masullo",
+      "title": "The Music of the Primes",
+      "authors": "A. M. Masullo",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/Masullo_2026_The_Music_of_the_Primes.pdf",
+      "sha256": "e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5"
+    },
+    {
+      "key": "planck",
+      "title": "Planck 2018 results. VI. Cosmological parameters",
+      "authors": "Planck Collaboration",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/Planck_Collaboration_Cosmological_Parameters_1807.06209v4.pdf",
+      "sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77"
+    },
+    {
+      "key": "gale2022",
+      "title": "Analysis of Activity Dependent Development of Topographic Maps in Neural Field Theory with Short Time Scale Dependent Plasticity",
+      "authors": "N. Gale, J. Rodger, M. Small and S. Eglen",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/Gale_et_al_2022_Topographic_Maps_and_Plasticity.pdf",
+      "sha256": "bff645eb76087a21cc0212d7f351cb81173365bb2d4d592edf1ba6c89ea6cde6"
+    },
+    {
+      "key": "rh_announcement",
+      "title": "Remark: Riemann hypothesis announcement",
+      "authors": "",
+      "year": "",
+      "identifier": "",
+      "group": "Further research sources",
+      "path": "literature/Remark_Riemann_Hypothesis_Announcement.pdf",
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d"
+    }
+  ],
+  "portable_support_artifacts": [
+    "source\\workspace\\other\\runs\\point_universe_meta_analysis_v0_1.json",
+    "source\\workspace\\other\\runs\\tail_end_filter_demo_v0_1.json",
+    "source\\workspace\\other\\tail_end_filter_demo_v0_1.py",
+    "source\\workspace\\other\\runs\\tail_end_filter_demo_v0_1.json",
+    "certification\\whole_manuscript\\frozen\\objects\\05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767.md"
+  ]
+}

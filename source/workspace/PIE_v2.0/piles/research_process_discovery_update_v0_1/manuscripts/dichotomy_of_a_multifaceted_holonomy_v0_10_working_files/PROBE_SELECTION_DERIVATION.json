@@ -1,0 +1,23 @@
+{
+  "target": "Section 9.3: selection among admitted probes using the existing evidence-fibre criterion.",
+  "assumptions": [
+    "A declared undertaking supplies the target r on the current nonempty compatible family.",
+    "Each deterministic probe has an admitted domain, predicted response map and a bound actual-return channel.",
+    "The door parity model uses binary objectives, known self-objectives and opposite deterministic truth/lie rules.",
+    "The policy experiment holds the actor fixed and compares the two known safe-exit assignments.",
+    "The finite-isolation statement requires joint probe execution, with the mechanism held fixed, reset copies, or faithful state transport."
+  ],
+  "arguments": {
+    "selection": "Seek a pair theta,theta_prime with different target values and an admitted probe with different predicted responses. Compare probes by separating consequences, enabled operations and burden.",
+    "update": "Intersect the current family with the actual-response fibre. Recover r when it is constant there.",
+    "finite_target_isolation": "For a finite compatible family and jointly executable probes, select one separating probe for each target-distinct pair. Their finite joint response separates target values; an adaptive execution can stop sooner.",
+    "door_parity": "a_L xor a_R = g_L xor g_R xor ell_L xor ell_R; substitute ell_L xor ell_R=1.",
+    "remaining_ambiguity": "Simultaneously flipping both objective bits and both lying bits preserves each answer and the objective parity.",
+    "premise_conflict": "Truth of the self-description is ell. A valid assertion under strict role ell requires truth 1-ell; neither Boolean value satisfies ell=1-ell."
+  },
+  "boundaries": [
+    "The example is a finite mathematical construction, not an observation of actual motives.",
+    "No new PIE primitive, runtime operator, automated probe selector or core change is implemented.",
+    "The inherited finite-exactness qualifications remain in force."
+  ]
+}

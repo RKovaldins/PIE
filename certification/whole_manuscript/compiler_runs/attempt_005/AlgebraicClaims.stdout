@@ -1,0 +1,9 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\AlgebraicClaims.lean:71:43: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\AlgebraicClaims.lean:71:47: warning: Unused tactic linter: `abel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\AlgebraicClaims.lean:71:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

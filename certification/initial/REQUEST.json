@@ -1,0 +1,30 @@
+{
+  "request": "Model the manuscript and its dependencies; recover and reproduce the RH certification procedure on a cognition-labelled construction; build a corrected, reusable claim-binding check; rerun and preserve the actual missing-binding or certification consequences.",
+  "authority": "Local experimental copies and tools; no modification of the RH originals or promotion of the PIE core.",
+  "parent_authoring": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CURRENT_AUTHORING.json",
+  "sources_to_recover": [
+    "lit/remark.pdf",
+    "lit/riemann-hypothesis-lean-2026-11-20.zip"
+  ],
+  "initial_findings": {
+    "native_lean_available_on_path": false,
+    "downloaded_zip_members": 178808,
+    "source_toolchain": "leanprover/lean4:v4.33.1",
+    "independent_checker_toolchain": "Lean v4.36.0 per MIT verification page",
+    "same_method_requires": [
+      "independent challenge",
+      "compilation",
+      "statement comparison",
+      "axiom audit",
+      "independent kernel check"
+    ]
+  },
+  "open_relations": [
+    "Explicit cognition target and domain",
+    "Interpretation bridge from formal result to that target",
+    "Coverage of the manuscript claims by checked formal statements",
+    "Toolchain and checker executors to install/recover"
+  ],
+  "user_expected_rerun": "NEEDS_BINDINGS; record actual result, do not replace missing proof evidence with an expected label.",
+  "phase": "SOURCE_AND_EXECUTOR_RECOVERY"
+}

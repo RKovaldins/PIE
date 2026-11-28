@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "printed_constructor_reconstructs_recorded_frame",
+    "printed_coordinate_recovery_reconstructs_recorded_state",
+    "generated_program_returns_3_4_18",
+    "field_rate_routine_matches_displayed_equations"
+  ],
+  "outputs": [
+    "3",
+    "4",
+    "18"
+  ],
+  "frame_rank": 3,
+  "source_remaining_dimension": 1,
+  "scope": "Exact historical constructor/frame/program reproduction; finite numerical check of the rate/equation translation at the stated fixture."
+}

@@ -1,0 +1,5 @@
+✔ [2/6] Built Definitions (819ms)
+ℹ [4/6] Built Main (759ms)
+info: Main.lean:16:0: 'proofOfCognition' does not depend on any axioms
+info: Main.lean:17:0: 'sourceNeedNotBeUnique' does not depend on any axioms
+Build completed successfully (6 jobs).

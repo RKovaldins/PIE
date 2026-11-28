@@ -1,0 +1,54 @@
+{
+  "schema": "cognition-claim-certification-experiment-result-v0.1",
+  "status": "COMPLETE_WITH_INTERPRETATION_BINDINGS_OPEN",
+  "model": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "declared_claims": 49,
+  "model_groups": 14,
+  "theorem_documents": 15,
+  "matched_dependency_nodes": 162,
+  "formal_certificate": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+    "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+  },
+  "additional_full_environment_check": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\rejudge_002\\FORMAL_CERTIFICATION.json",
+    "sha256": "4f45e629518ab86d3e2c7e81779a41f011620bebdd6df877df1df5de93f285e8"
+  },
+  "formal_proof_status": "ACCEPTED_BY_ALL_THREE_CONFIGURED_KERNELS",
+  "actual_interpreted_claim_return": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM_RESULT.json",
+    "sha256": "b0e6d803b69f7185165ad53f9345db60439f06b3d121ff3597d680ae0637ab88"
+  },
+  "interpreted_status": "NEEDS_BINDINGS",
+  "required_bindings": [
+    "BIND_INTERPRETATION_RELATION",
+    "BIND_INTERPRETATION_WITNESS"
+  ],
+  "positive_scoped_claim": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\FORMAL_CLAIM_RESULT.json",
+    "sha256": "0c3cda24b205c1a17054211ad4654a2493485a305600792f29a4ae6a8eede5d4"
+  },
+  "claim_controls": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_CONTROL_RESULTS.json",
+    "sha256": "a52b4a94509dc9b3cf7f96e4149e763eb2b0a062c09ec7478af8db82181e8093"
+  },
+  "statement_mismatch_control": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\STATEMENT_CONTROL_RESULT.json",
+    "sha256": "038a6e3c2eee44027e94bc9c218db93e8272ca4caf6caa09aafa524cc23e6356"
+  },
+  "report": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REPORT.md",
+    "sha256": "64458c0c7082610f707dd94d0b59504f3138d10fe3568b7c775030ae7516f67f"
+  },
+  "code": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\certify_claim.py",
+    "sha256": "e13383c0bafa252eca435edd8665a7c1b84be5fb98bdc0950d12328f6b8e1400"
+  },
+  "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved.",
+  "parent_manuscript_changed": false,
+  "pie_core_changed": false,
+  "core_promotion": false
+}

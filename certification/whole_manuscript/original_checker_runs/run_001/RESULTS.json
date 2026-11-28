@@ -1,0 +1,90 @@
+{
+  "declared": {
+    "target": "FrozenManuscript.declaredMathematicalBody",
+    "accepted": false,
+    "actual_return": {
+      "label": "declared_comparator",
+      "argv": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+        "comparator",
+        "--config",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_comparator.json",
+        "--challenge-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_challenge.export",
+        "--solution-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_solution.export",
+        "--inadvisably-no-sandbox"
+      ],
+      "exit": 1,
+      "elapsed_s": 14.610000000000582,
+      "stdout": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_comparator.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_comparator.stderr",
+        "sha256": "f92af1651064174af2ddd537c7df77820b1bec2985886c34bb8b5a4838878700"
+      }
+    },
+    "challenge_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_challenge.export",
+      "sha256": "6d5cfb26d35c53e8edb60ce469c106fef45681500409977f357a2f728fd353a8"
+    },
+    "solution_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_solution.export",
+      "sha256": "62207205277a6ff5653754f57063e080770e800ff0bc31eef9a42e6fe6c5ab33"
+    },
+    "config": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\declared_comparator.json",
+      "sha256": "f72e37e4ec8d29edb4a8f0cd8a353ddec68d32a08c7e38cd7c564cbf541a256a"
+    },
+    "kernel_acceptance_lines": [],
+    "diagnostic": "\nWARNING: Sandbox disabled, this run is not trustworthy.\nerror: Illegal axiom detected: 'sorryAx'\n"
+  },
+  "completed_face": {
+    "target": "FrozenManuscript.completedFormalFace",
+    "accepted": true,
+    "actual_return": {
+      "label": "completed_face_comparator",
+      "argv": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+        "comparator",
+        "--config",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_comparator.json",
+        "--challenge-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_challenge.export",
+        "--solution-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_solution.export",
+        "--inadvisably-no-sandbox"
+      ],
+      "exit": 0,
+      "elapsed_s": 91.71899999999732,
+      "stdout": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_comparator.stdout",
+        "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+      },
+      "stderr": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_comparator.stderr",
+        "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+      }
+    },
+    "challenge_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_challenge.export",
+      "sha256": "d646f7239b15580a4777564c476242ae70b4c39acd8f884ece12dfffba1e9781"
+    },
+    "solution_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_solution.export",
+      "sha256": "626f91925dedcbf41049933d7401956796b3fa2a3c8a8095c1b785b9d440f4ea"
+    },
+    "config": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\original_checker_runs\\run_001\\completed_face_comparator.json",
+      "sha256": "fedbf2c17327685e11209745a983828b73819a3fe368092f11ac7e79c616850d"
+    },
+    "kernel_acceptance_lines": [
+      "Lean paranoid kernel accepts the solution",
+      "nanoda kernel accepts the solution",
+      "Lean default kernel accepts the solution"
+    ],
+    "diagnostic": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\n\nWARNING: Sandbox disabled, this run is not trustworthy.\n"
+  }
+}

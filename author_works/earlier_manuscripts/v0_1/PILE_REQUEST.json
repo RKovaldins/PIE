@@ -1,0 +1,185 @@
+{
+  "specification": {
+    "pile_id": "multifaceted_holonomy_manuscript_v0_1",
+    "unknown": "How can local acts of description, conjugate constructions and path-dependent research returns be formulated together, while preserving the actual PIE constructions and distinctions?",
+    "historical_parent_epoch": {
+      "pile_parent_source": "discovery_parent_v3",
+      "relation": "Additive manuscript child of the existing research-process discovery pile, preserving actual ancestry."
+    },
+    "construction_triad": {
+      "actor": "User-directed Codex authoring through installed PIE",
+      "action": "Recover, synthesize, author and compile the requested manuscript",
+      "actionable_surface": "Existing discovery research plus holonomy and conjugacy literature"
+    },
+    "residents": [
+      {
+        "id": "R_description",
+        "relation": "OBJECT_REFERENCE_APERTURE",
+        "scope": "Local descriptive distinction",
+        "independence_family": "description",
+        "aptitudo": [
+          "object",
+          "reference",
+          "aperture"
+        ],
+        "valentia": [
+          "readout",
+          "unread_distinctions"
+        ],
+        "obligations": [
+          "Do not impose binary ontology or fixed grammar."
+        ],
+        "source_ids": [
+          "discovery_parent_v3"
+        ]
+      },
+      {
+        "id": "R_transport",
+        "relation": "PATH_ORDER_AND_RETAINED_RETURN",
+        "scope": "Transport and null recovery",
+        "independence_family": "transport",
+        "aptitudo": [
+          "source",
+          "lawful_maps",
+          "retained_carrier"
+        ],
+        "valentia": [
+          "return",
+          "residue"
+        ],
+        "obligations": [
+          "Distinguish invertible holonomy from lossy return."
+        ],
+        "source_ids": [
+          "discovery_parent_v3"
+        ]
+      },
+      {
+        "id": "R_conjugate",
+        "relation": "SHARED_INTERFACE_DISTINCT_MECHANISMS",
+        "scope": "Internal conjugate rank and lane construction",
+        "independence_family": "conjugate",
+        "aptitudo": [
+          "rank_5",
+          "rank_6",
+          "interface"
+        ],
+        "valentia": [
+          "conjugate_matrix",
+          "different_lane_mechanisms"
+        ],
+        "obligations": [
+          "Matrix similarity does not prove cyclic and acyclic lanes dynamically conjugate."
+        ],
+        "source_ids": [
+          "conjugate_package"
+        ]
+      },
+      {
+        "id": "R_manuscript",
+        "relation": "SOURCE_CLAIM_PROOF_AND_BUILD",
+        "scope": "Actual manuscript realization",
+        "independence_family": "authoring",
+        "aptitudo": [
+          "sources",
+          "claim_ledger",
+          "TeX"
+        ],
+        "valentia": [
+          "PDF",
+          "open_research"
+        ],
+        "obligations": [
+          "Separate observation, formal result, hypothesis and design commitment."
+        ],
+        "source_ids": [
+          "discovery_parent_v3"
+        ]
+      }
+    ],
+    "hyperedges": [
+      {
+        "id": "E_description_transport",
+        "members": [
+          "R_description",
+          "R_transport"
+        ],
+        "joint_obligations": [
+          "Preserve what each aperture can distinguish across the path."
+        ]
+      },
+      {
+        "id": "E_conjugate_transport",
+        "members": [
+          "R_conjugate",
+          "R_transport"
+        ],
+        "joint_obligations": [
+          "Bind the actual intertwining map before asserting conjugacy."
+        ]
+      },
+      {
+        "id": "E_research_manuscript",
+        "members": [
+          "R_manuscript",
+          "R_description",
+          "R_transport",
+          "R_conjugate"
+        ],
+        "joint_obligations": [
+          "Write a substantive source-bound manuscript with compiled PDF, prior work and carried open relations."
+        ]
+      }
+    ],
+    "constituents": [
+      {
+        "id": "C_discovery",
+        "label": "Existing research process discovery construction",
+        "provenance_class": "project_research",
+        "reference": "discovery_parent_v3",
+        "source_contribution": "Inherited formal-boundary, physical-cascade and research-operation demands.",
+        "user_cross_connection": "Use this same pile as manuscript parent.",
+        "pie_inference": "Manuscript is an additive research product.",
+        "attribution_boundary": "Inherited project constraints are not external scientific validation.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "R_description",
+          "R_transport",
+          "R_manuscript"
+        ],
+        "maps_to_hyperedges": [
+          "E_research_manuscript"
+        ]
+      },
+      {
+        "id": "C_conjugate",
+        "label": "Conjugate operational lanes package",
+        "provenance_class": "project_source",
+        "reference": "conjugate_package",
+        "source_contribution": "5/6 rank exchange, shared interface, distinct cyclic and DAG mechanisms.",
+        "user_cross_connection": "Recover prior work on conjugate systems.",
+        "pie_inference": "Distinguish algebraic similarity from dynamical conjugacy.",
+        "attribution_boundary": "Source is a candidate package with its own audit boundary.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "R_conjugate"
+        ],
+        "maps_to_hyperedges": [
+          "E_conjugate_transport"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "discovery_parent_v3",
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json",
+      "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    },
+    {
+      "source_id": "conjugate_package",
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+      "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+    }
+  ]
+}

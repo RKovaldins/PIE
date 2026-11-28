@@ -1,0 +1,38 @@
+[
+  {
+    "module": "WholeDefs",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\WholeDefs.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\WholeDefs.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 24.593999999997322,
+    "source_sha256": "c02c9ab4dab6d9e630d042fa8ccbcd6d8953ee64afff556526ca1e4b01b9725d"
+  },
+  {
+    "module": "WholeChallenge",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\WholeChallenge.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\WholeChallenge.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 7.014999999999418,
+    "source_sha256": "4f4399a140b00c70aedf8a4bde32d065157349262c07c35cd89c8fe8efa25312"
+  },
+  {
+    "module": "WholeMain",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\WholeMain.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\WholeMain.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 6.938000000001921,
+    "source_sha256": "ad4d55870bab3d2d253a49e8387407ab7a094c54732a8ac3c424853edf629ff0"
+  }
+]

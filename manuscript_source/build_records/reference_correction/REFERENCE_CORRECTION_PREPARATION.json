@@ -1,0 +1,101 @@
+{
+  "contract_identity": "PrepareManuscript::2f372747737e19fe95f5",
+  "executed_step_count": 1,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\a170c97af7798d5d3a9eadbd4a262bd31611e7bb271e2a3bac48b18ae341dedd.json",
+      "sha256": "415043281117e56d8a42212c908ca54fc879102b86b9d47786a45b313e666b09"
+    }
+  ],
+  "observed_values": {
+    "manuscript_prepared": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+  "execution_witness": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\2032f286545499085da004a5e692590d3a1187c65256bb6bcb63f3145c4f93a9.json",
+    "sha256": "ae7d40bfe6ef272ea30d77f992998e4d6d5a17e22959cbb84d764e53a7fd5803"
+  },
+  "output": {
+    "port": "ManuscriptInputs",
+    "manuscript_prepared": true,
+    "status": "MANUSCRIPT_INPUTS_PREPARED",
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\a170c97af7798d5d3a9eadbd4a262bd31611e7bb271e2a3bac48b18ae341dedd.json",
+      "sha256": "415043281117e56d8a42212c908ca54fc879102b86b9d47786a45b313e666b09"
+    },
+    "claim_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+    "residue": [
+      "Nonlinear and infinite-dimensional recovery require their functional-space, regularity and stability hypotheses.",
+      "The 3D reality / 4D observation / 5D cognition proposal requires explicit cross-domain maps preserving operations, queries and consequential distinctions.",
+      "The archived fivefold phase proposal and the separately calibrated ten-coordinate R11 package retain distinct source identities and bridge obligations.",
+      "Finite exact closure uses a finite-isolation or decrement premise; contraction supplies asymptotic convergence.",
+      "Unknown external-execution acknowledgments retain an unresolved effect boundary.",
+      "The wider native certification retains its original open dependency scope.",
+      "The strategically designed repository remains later work.",
+      "The joint analytical tool for contribution, burden and useful expansion requires domain-specific measures and remains unconstructed."
+    ],
+    "produced_artifacts": [
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\a170c97af7798d5d3a9eadbd4a262bd31611e7bb271e2a3bac48b18ae341dedd.json",
+        "sha256": "415043281117e56d8a42212c908ca54fc879102b86b9d47786a45b313e666b09"
+      }
+    ],
+    "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+  }
+}

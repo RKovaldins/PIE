@@ -1,0 +1,100 @@
+{
+  "claims": [
+    {
+      "id": "local_distinction",
+      "kind": "hypothesis",
+      "statement": "Description is locally organized by a distinction between a subject and a reference under an aperture. This need not restrict the world to two states."
+    },
+    {
+      "id": "project_holonomy",
+      "kind": "observation",
+      "statement": "Earlier PIE sources define a world-fixed action/information return and extend it to selectable invariant seats."
+    },
+    {
+      "id": "conjugate_rank",
+      "kind": "formal_result",
+      "statement": "P B5 P=B6, with spectra {61,0}, while the documented cyclic and DAG lanes retain different mechanisms."
+    },
+    {
+      "id": "path_invariant",
+      "kind": "formal_result",
+      "statement": "An invariant preserved by each edge is preserved by the closed path, even when the path operator is not identity."
+    },
+    {
+      "id": "loop_conjugacy",
+      "kind": "formal_result",
+      "statement": "Edgewise invertible intertwining induces conjugate closed-path operators."
+    },
+    {
+      "id": "pure_gauge",
+      "kind": "formal_result",
+      "statement": "A loop consisting only of globally consistent coordinate changes telescopes to identity."
+    },
+    {
+      "id": "loss_obstruction",
+      "kind": "formal_result",
+      "statement": "If a visible map identifies states with different target readouts, the target cannot be recovered by a function of that visible map alone."
+    },
+    {
+      "id": "doodle_pullback",
+      "kind": "observation",
+      "statement": "The archive records 11/(4 alpha)=Omega 2pi/beta, with the intended Omega closure distinct from dimensional exports."
+    },
+    {
+      "id": "discovery_execution",
+      "kind": "observation",
+      "statement": "An actual four-component ResearchDiscovery return seats coupled_K_phys in the supplied finite formal face and retains deletion witnesses."
+    },
+    {
+      "id": "producer_selection",
+      "kind": "observation",
+      "statement": "The documented constructed producer families shrink 4 -> 2 -> 1 -> 0 under explicit branch, orientation and domain restrictions."
+    },
+    {
+      "id": "producer_geometry",
+      "kind": "observation",
+      "statement": "The exercised clean producer yields metric diag(121/32,121/32,121/16) and longitudinal/transverse ratio 2."
+    },
+    {
+      "id": "null_recovery",
+      "kind": "observation",
+      "statement": "Actual erased and retained native signature transports have ranks 3 and 4; determinant signs distinguish the two clean variants."
+    },
+    {
+      "id": "shell_recovery",
+      "kind": "observation",
+      "statement": "The native shell transport retains a difference between (10,10) and (13,7) in its odd channel while the even outputs agree."
+    },
+    {
+      "id": "research_return",
+      "kind": "design_commitment",
+      "statement": "Treat typed unresolved distinctions as construction inputs; preserve an actual transport and witness before comparison."
+    },
+    {
+      "id": "cross_realization",
+      "kind": "hypothesis",
+      "statement": "Cognitive construction, physical constructions and automation may share a generative structure."
+    },
+    {
+      "id": "native_commutator",
+      "kind": "observation",
+      "statement": "Installed ReadoutTransport executed the synthetic commutator four-edge case."
+    },
+    {
+      "id": "native_conjugate",
+      "kind": "observation",
+      "statement": "Installed ReadoutTransport executed the synthetic conjugate four-edge case."
+    },
+    {
+      "id": "native_pure_gauge",
+      "kind": "observation",
+      "statement": "Installed ReadoutTransport executed the synthetic pure_gauge four-edge case."
+    },
+    {
+      "id": "prior_work",
+      "kind": "observation",
+      "statement": "Primary literature supplies holonomy, geometric phase, lattice loop and dynamical conjugacy antecedents."
+    }
+  ],
+  "count": 19
+}

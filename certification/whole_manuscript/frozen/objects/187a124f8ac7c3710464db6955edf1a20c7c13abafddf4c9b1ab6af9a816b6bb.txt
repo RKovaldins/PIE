@@ -1,0 +1,109 @@
+## **1. Internal research synthesis versus a professional scientific paper**
+
+An internal research synthesis reconstructs **how knowledge was acquired**. A professional scientific paper reconstructs **the knowledge itself** in a form that another researcher can understand, interrogate and extend.
+
+They organize substantially the same material according to different dependencies.
+
+| Internal research synthesis          | Professional scientific paper                           |
+| ------------------------------------ | ------------------------------------------------------- |
+| Chronology of discovery              | Logical development of the subject                      |
+| Recovery of historical intentions    | Establishment of mathematical meaning                   |
+| Evolution of terminology             | Consistent definitions and notation                     |
+| Accumulated experimental history     | Selected evidence supporting particular conclusions     |
+| Internal operational distinctions    | General mathematical and methodological distinctions    |
+| Preservation of development context  | Independent intelligibility                             |
+| Tracking unresolved development work | Identification of consequential open research questions |
+
+The existing holonomy manuscript frequently explains a mathematical object through its historical role within PIE. A professional paper should establish the mathematical object through its definition, properties, relationships and consequences. PIE can subsequently be introduced as its executable realization.
+
+The reader should be able to reconstruct the theory without having participated in its development.
+
+## **2. The purpose and placement of examples and experiments**
+
+An example belongs at the point in the mathematical development where it performs a necessary explanatory or evidential function.
+
+| Function                                                                                  | Appropriate placement                                           |
+| ----------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| **Motivating example** — exposes the problem requiring a mathematical construction        | Before the relevant definition or theorem                       |
+| **Illustrative example** — makes an abstract mechanism intelligible                       | Immediately after its formal introduction                       |
+| **Counterexample** — separates previously indistinguishable propositions or constructions | Where that distinction becomes necessary                        |
+| **Computational experiment** — exercises a mathematical mechanism                         | After establishing the mechanism and its expected consequences  |
+| **Comparative experiment** — recovers shared structure or exposes incompatibility         | During the development of the corresponding generalization      |
+| **Integrated experiment** — demonstrates several mechanisms operating together            | After their individual mathematical roles have been established |
+| **Reproducibility material** — enables independent repetition                             | Appendices and accompanying software                            |
+
+For instance, the determinant recovery experiment in §10 of the existing manuscript is valuable precisely because it demonstrates a distinction that the metric alone cannot recover.
+
+Today's Gremlin experiment performs a different function. It demonstrates how retained distinctions, changing operation maps, failed constructions and reconstruction can participate in one persistent executable process.
+
+The first makes a particular mathematical mechanism intelligible. The second exercises their composition.
+
+Both deserve inclusion, but at different points in the paper.
+
+## **3. Positive construction guidance for PIE_paper**
+
+# Manuscript construction direction
+
+Construct a unified scientific manuscript from the multifaceted holonomy theory, Theorems 1–11, the accumulated mathematical and experimental evidence, the recent cognition and theory-zoo collisions, the executable PIE system, and the philosophical treatment of scientific inquiry.
+
+**Organizing principle**
+
+Recover the mathematical and conceptual dependencies connecting the supplied material. Let these dependencies determine the manuscript's organization, the order of its definitions and the placement of its evidence.
+
+Develop the subject from its fundamental distinctions toward increasingly general constructions and their operational realization.
+
+**Mathematical exposition**
+
+Introduce mathematical objects through their defining properties, generative mechanisms, admissible transformations and relationships to other objects.
+
+Establish a consistent mathematical vocabulary. Where several historical descriptions instantiate the same mechanism, recover their common mathematical representation while preserving consequential differences.
+
+Integrate Theorems 1–11 according to their actual logical dependencies. Develop the reader's understanding progressively so that each theorem contributes to the construction of the encompassing theory.
+
+Express the precision of each result through its assumptions, domain, proof, consequences and boundary conditions.
+
+**Examples and experimental evidence**
+
+Select examples according to the mathematical or explanatory function they perform.
+
+Use minimal illustrative constructions to expose individual mechanisms. Use counterexamples and perturbations to establish necessary distinctions. Use comparative experiments to recover common structure and identify the conditions under which correspondence breaks.
+
+Place each experiment where its result becomes relevant to the development of the argument.
+
+Present experimental evidence through the construction under investigation, the applied intervention, the resulting consequence and the knowledge recovered from it. Where an experiment induces a mathematical or operational modification, establish that relationship explicitly.
+
+Preserve sufficient inputs, procedures and evidence for independent reproduction, using supplementary material for extended execution records.
+
+**Philosophical foundation**
+
+Establish the distinction between generation, verification and scientific interrogation.
+
+Develop the recovery of necessary relations, minimal faithful realizations, explanatory knowledge and consequential distinctions as the methodological foundation of the research.
+
+Connect this philosophy to the mathematical constructions and demonstrate its operational meaning through the experiments.
+
+**Executable realization**
+
+Introduce PIE through the mathematical and methodological requirements that give rise to its architecture.
+
+Establish the correspondence between mathematical operations and executable mechanisms. Present the Gremlin and the recent collision experiments as integrated realizations of recovered relations.
+
+Make the software accessible as an instrument through which readers can reproduce, interrogate and extend the research.
+
+**Composition and presentation**
+
+Develop a continuous scientific argument in which each section supplies knowledge required by subsequent sections.
+
+Give each mathematical construction sufficient space to become intelligible. Allocate experimental detail according to its scientific contribution.
+
+Preserve historical provenance, extended comparisons, execution receipts and implementation details through appropriate references and supplementary material.
+
+Conclude by establishing the resulting theory, methodology, executable capabilities and remaining research directions.
+
+The finished manuscript should constitute an independently intelligible scientific object whose mathematical substance, philosophical foundations and executable realization support one another.
+
+Essentially, apply PIE's own construction principle to the paper:
+
+**Recover the minimal faithful realization of the accumulated research, preserving every distinction necessary to understand, reproduce and extend it.**
+
+Minimality here concerns the necessary structure of the exposition, not the number of pages.

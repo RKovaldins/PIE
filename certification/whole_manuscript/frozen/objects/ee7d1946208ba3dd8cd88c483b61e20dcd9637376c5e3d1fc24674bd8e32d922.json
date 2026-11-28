@@ -1,0 +1,48 @@
+{
+  "scope": "FINITE_EXACT_WITNESS_FOR_THE_DERIVED_INCLUSION_RELATION",
+  "old_frame": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "new_frame": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "old_rank": 2,
+  "new_rank": 3,
+  "old_hidden_new_visible_direction": [
+    0,
+    0,
+    1
+  ],
+  "old_response": [
+    0,
+    0
+  ],
+  "new_word_query_response": [
+    1
+  ],
+  "equal_frame_control_rank": 2,
+  "general_derivation": "Word-set inclusion implies row-span inclusion; a row outside the old space separates a member of the old annihilator."
+}

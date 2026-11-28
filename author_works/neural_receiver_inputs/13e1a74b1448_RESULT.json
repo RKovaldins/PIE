@@ -1,0 +1,105 @@
+{
+  "schema": "published-field-history-closure-witness-v0.1",
+  "passed": true,
+  "source_bindings": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\sources\\gale_2022_primary.pdf",
+      "sha256": "bff645eb76087a21cc0212d7f351cb81173365bb2d4d592edf1ba6c89ea6cde6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\downloads\\incoming\\Flesch_Nagy_etal_HebbCL-main\\utils\\data.py",
+      "sha256": "c54e6fcb33da5787a0f01216169d3679e84cd1a556ae2a436b20ae3941c4b61d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\trace_probe.py",
+      "sha256": "cb2e105dd13f72d909b0eedbdfeb5c617817b04a45fb9bea6db48138239be462"
+    }
+  ],
+  "source_equations": {
+    "activity": "Gale et al.2022 Eq2.3 p5",
+    "plasticity": "Eq2.6 p6",
+    "frequency_readout": "Eq2.7 p6",
+    "window": "Eq2.10 p7"
+  },
+  "convention": "C_UA(s)=period_average U(t+s)A(t); H(s)=sign(s)*exp(-abs(s)) for continuous control. This declared conventional lag reading is not a silent correction of printed clock arguments.",
+  "discrete_controls": {
+    "plus": {
+      "activity": [
+        "2",
+        "3",
+        "2",
+        "1"
+      ],
+      "past_activity_trace": [
+        "8/5",
+        "9/5",
+        "12/5",
+        "11/5"
+      ],
+      "point_learning": [
+        "-6/5",
+        "18/5",
+        "2",
+        "-14/5"
+      ],
+      "period_mean_learning": "2/5",
+      "same_time_cross_moment": "4"
+    },
+    "minus": {
+      "activity": [
+        "2",
+        "1",
+        "2",
+        "3"
+      ],
+      "past_activity_trace": [
+        "12/5",
+        "11/5",
+        "8/5",
+        "9/5"
+      ],
+      "point_learning": [
+        "-18/5",
+        "-2",
+        "14/5",
+        "6/5"
+      ],
+      "period_mean_learning": "-2/5",
+      "same_time_cross_moment": "4"
+    }
+  },
+  "continuous_controls": {
+    "plus": {
+      "lag_correlation": "sin(s)/2 + 4",
+      "window_integral": "1/2",
+      "trace_readout": "1/2"
+    },
+    "minus": {
+      "lag_correlation": "4 - sin(s)/2",
+      "window_integral": "-1/2",
+      "trace_readout": "-1/2"
+    }
+  },
+  "continuous_trace_identity": "integral H(s)C_UA(s) ds = A_H*t_p*average(U*z_A-A*z_U), t_p*dz_A/dt=A-z_A and analogously for U, at stationary history.",
+  "discrete_trace_identity": "E(t+1)=r*(E(t)+a(t)); E(t)=r/(1-r)*z(t-1), z(t)=(1-r)*a(t)+r*z(t-1).",
+  "checks": {
+    "same_all_instantaneous_discrete_joint_statistics": true,
+    "same_current_activity_at_selected_phase": true,
+    "different_hidden_traces_at_selected_phase": true,
+    "opposite_nonzero_discrete_plasticity": true,
+    "discrete_lag_sum_equals_trace_realization": true,
+    "continuous_window_integral_equals_trace_realization": true,
+    "continuous_opposite_signs": true,
+    "ema_history_operator_relation_verified": true
+  },
+  "scope": "Algebraic probes of the published temporal plasticity functional and an exact trace realization. Periodic probes are not full spatial-field solutions or fitted biological data; the source Oja/SGD model is unchanged.",
+  "not_equated": [
+    "Flesch task EMA and biological plasticity time scales",
+    "Oja normalization and field linear decay",
+    "Instantaneous Oja learning and antisymmetric lag-dependent learning"
+  ],
+  "convention_residue": [
+    "Figure1 T=epsilon*t conflicts with the sentence following Eq2.3 t=epsilon*T.",
+    "Fourier-window normalization is derived here from Eq2.10, not silently identified with the amplitude convention of Eq2.11\u20132.12."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "schema": "holonomy-v04-exact-collision-controls-v0.1",
+  "passed": true,
+  "checks": [
+    {
+      "id": "parameter_family_retains_jets",
+      "passed": true,
+      "evidence": "Matrix([[3], [2], [10]])"
+    },
+    {
+      "id": "quotient_and_raw_queries",
+      "passed": true,
+      "evidence": {
+        "quotient": 27,
+        "raw": "27+4a+8b"
+      }
+    },
+    {
+      "id": "new_operation_exposes_source",
+      "passed": true,
+      "evidence": {
+        "qDf": "22+8a+4b"
+      }
+    },
+    {
+      "id": "derivative_query_orbit",
+      "passed": true,
+      "evidence": {
+        "rows": [
+          [
+            "1",
+            "2",
+            "4",
+            "4",
+            "4"
+          ],
+          [
+            "0",
+            "1",
+            "4",
+            "12",
+            "16"
+          ],
+          [
+            "0",
+            "0",
+            "2",
+            "12",
+            "48"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6",
+            "48"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "24"
+          ]
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "determinant": 288
+      }
+    },
+    {
+      "id": "three_four_five_protocol",
+      "passed": true,
+      "evidence": {
+        "ranks": [
+          3,
+          4,
+          5
+        ],
+        "final_determinant": 248
+      }
+    },
+    {
+      "id": "observation_protocol_control",
+      "passed": true,
+      "evidence": {
+        "full_next_jet_ranks": [
+          3,
+          5
+        ],
+        "single_task_query_ranks": [
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "derivative_minimal_polynomial",
+      "passed": true,
+      "evidence": "t^5"
+    },
+    {
+      "id": "directed_shift_minimal_polynomial",
+      "passed": true,
+      "evidence": {
+        "minimal_polynomial": "t^5-1",
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "adjacency_spectrum",
+      "passed": true,
+      "evidence": {
+        "characteristic_polynomial": "(t - 2)*(t**2 + t - 1)**2",
+        "spectrum": "{2,phi^-1,phi^-1,-phi,-phi}"
+      }
+    },
+    {
+      "id": "symmetric_single_channel_cap",
+      "passed": true,
+      "evidence": {
+        "minimal_polynomial": "t**3 - t**2 - 3*t + 2",
+        "ranks": [
+          1,
+          2,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "id": "second_channel_restores_five",
+      "passed": true,
+      "evidence": {
+        "channels": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "observable_rank": 5
+      }
+    },
+    {
+      "id": "orientation_operator_restores_shift",
+      "passed": true,
+      "evidence": {
+        "directed_reconstruction": "S=(A+B)/2",
+        "joint_rank": 5
+      }
+    },
+    {
+      "id": "symmetric_channel_kernel",
+      "passed": true,
+      "evidence": {
+        "kernel_basis": [
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "-1",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dynamics_separator",
+      "passed": true,
+      "evidence": {
+        "D": "0",
+        "S": "1",
+        "A": "2",
+        "minimal_polynomials": [
+          "t^5",
+          "t^5-1",
+          "t^3-t^2-3t+2"
+        ]
+      }
+    },
+    {
+      "id": "neural_linear_observability",
+      "passed": true,
+      "evidence": {
+        "state_dimension": 5,
+        "single_channel": 3,
+        "paired_channels": 5,
+        "law": "x_next=A*x, y=C*x"
+      }
+    }
+  ],
+  "count": 15,
+  "python": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+  "sympy": "1.13.1",
+  "source_sha256": "20433bec5a87e93fd5b28b5f772755a9bd070b452fe0ffb945f531c65c16d293",
+  "scope": "Declared finite operators and observation protocols. The physical 3D/4D/5D correspondence remains a separately typed hypothesis."
+}

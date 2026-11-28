@@ -1,0 +1,312 @@
+[
+  {
+    "mode": "frozen",
+    "case": "R01_continuation",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_000\\request.json",
+      "sha256": "99fdc6e9b7e9a73e70c354e18aac830dea121b8497d3f61c57ecc6bec385032a"
+    },
+    "exit": 0,
+    "elapsed_s": 0.11,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_000\\stdout.txt",
+      "sha256": "4c1cfd9fcd57b5e7e7007cb7bac42004f7b18468417d860fd62323d33422b339"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_000\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R02_nonvacuous_readout",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_001\\request.json",
+      "sha256": "573e169d6fc04699fd4d1cd162200b773eb356fb8406ae5610afda9eb97881d9"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_001\\stdout.txt",
+      "sha256": "aa51f9c472d8fe8783e09a19e97546ba42b8779ea914fa827ce152a7c226f149"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_001\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R03_changed_induced_law",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_002\\request.json",
+      "sha256": "853fd0ccf3b7051200856e2693283f28d62937dc22cb57ef1bd784ab72ee0aa0"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_002\\stdout.txt",
+      "sha256": "c8ac891d2a490e1c8c655f0d29d0fc7286706c926bf2592b72ff7f66b87f2b3b"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_002\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R04_expanded_operations",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_003\\request.json",
+      "sha256": "91bc9ba3014b0b9b7a3eed2f5d2683b17ac521c55f9d77776903ff055e3c7d7e"
+    },
+    "exit": 0,
+    "elapsed_s": 0.109,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_003\\stdout.txt",
+      "sha256": "f7712358944401ecac5961b09ba9f10d4a1438c01104ecc6fcb3c419ebfadacf"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_003\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+      "missing": "'expose'",
+      "partial_trace": [
+        "3"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R05_select_separating_probe",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_004\\request.json",
+      "sha256": "9f4420b4127dbdda9dedc419caade0983b52c2a2b017a4d8fc22818a5b1e4a3e"
+    },
+    "exit": 0,
+    "elapsed_s": 0.109,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_004\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_004\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "NO_PROBE_INTERFACE",
+      "probes": []
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_005\\request.json",
+      "sha256": "d02fcc6b145a9947a626960619d28e40044ff23eff5626205b5afb5cae3655a4"
+    },
+    "exit": 0,
+    "elapsed_s": 0.109,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_005\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_005\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "NO_PROBE_INTERFACE",
+      "probes": []
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_006\\request.json",
+      "sha256": "4e705ea51e2211e06885bcb90796a85f2a0cb3270e4e13c4bc3caf78a7e463df"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_006\\stdout.txt",
+      "sha256": "f7712358944401ecac5961b09ba9f10d4a1438c01104ecc6fcb3c419ebfadacf"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_006\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+      "missing": "'expose'",
+      "partial_trace": [
+        "3"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_007\\request.json",
+      "sha256": "31eac2e99e20954550fa64c8c8aa4d7ac053cc2cb60beb74d1cedf15cc3e39fe"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_007\\stdout.txt",
+      "sha256": "f7712358944401ecac5961b09ba9f10d4a1438c01104ecc6fcb3c419ebfadacf"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_007\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+      "missing": "'expose'",
+      "partial_trace": [
+        "3"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R07_withhold_unread_source",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_008\\request.json",
+      "sha256": "468abdf9998b3a44b762db52720687d806ba8a4d9997c7a68032170be203ccd9"
+    },
+    "exit": 0,
+    "elapsed_s": 0.156,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_008\\stdout.txt",
+      "sha256": "a301a090e89614dab8c40cfffd28c74838b82968826cf92fd3952ffbfa196f3c"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_008\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+      "missing": "'hidden'",
+      "partial_trace": [],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  },
+  {
+    "mode": "frozen",
+    "case": "R08_changed_measured_state",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_009\\request.json",
+      "sha256": "cd97161421543c1884b5ba54181209929bc0800afc35f959d777ee91c6d4b6c7"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_009\\stdout.txt",
+      "sha256": "aa51f9c472d8fe8783e09a19e97546ba42b8779ea914fa827ce152a7c226f149"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_009\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "construction": {}
+    }
+  }
+]

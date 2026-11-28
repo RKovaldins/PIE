@@ -1,0 +1,10 @@
+/reproduction_runs/
+/local_tooling/
+/reproduce/vendor/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

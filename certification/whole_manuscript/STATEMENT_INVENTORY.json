@@ -1,0 +1,236 @@
+{
+  "source": {
+    "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\dichotomy_of_a_multifaceted_holonomy.tex",
+    "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd",
+    "bytes": 162712,
+    "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+    "roles": [
+      "declared_dependency:model_root/dichotomy_of_a_multifaceted_holonomy.tex",
+      "entire_authoring_package"
+    ],
+    "matches_prior_binding": true
+  },
+  "statements": [
+    {
+      "id": "S01",
+      "kind": "definition",
+      "title": "Admitted construction problem",
+      "line": 97,
+      "heading": "Constructions, apertures and consequential equivalence}",
+      "verbatim": "\\begin{definition}[Admitted construction problem]\nAn admitted problem consists of a carrier $X$, a family $\\mathcal A$ of operations with specified domains, a family $\\mathcal Q$ of queries, and a comparison scope $\\Omega$. A construction includes its state, laws, interface types and relevant provenance. A word $w=a_k\\cdots a_1$ denotes an admissible sequence, with $A_w=A_{a_k}\\circ\\cdots\\circ A_{a_1}$ and $A_\\varnothing=\\Id$.\n\\end{definition}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S02",
+      "kind": "definition",
+      "title": "Aperture and evidence fibre",
+      "line": 102,
+      "heading": "Constructions, apertures and consequential equivalence}",
+      "verbatim": "\\begin{definition}[Aperture and evidence fibre]\nAn aperture is a specified map $E:X\\to Y$. Its fibre at $y$ is\n\\[\n\\mathcal F_E(y)=\\{x:E(x)=y\\}.\n\\]\nWrite $x\\sim_E x'$ if $E(x)=E(x')$. A query $q:X\\to Z$ is recoverable from $E$ if there is $\\bar q:E(X)\\to Z$ with $q=\\bar q\\circ E$.\n\\end{definition}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S03",
+      "kind": "proposition",
+      "title": "Fibre criterion",
+      "line": 111,
+      "heading": "Constructions, apertures and consequential equivalence}",
+      "verbatim": "\\begin{proposition}[Fibre criterion]\\label{prop:fibre}\nA query is recoverable from $E$ if and only if it is constant on every nonempty evidence fibre.\n\\end{proposition}",
+      "proof": "\nIf $q=\\bar qE$, equal evidence gives equal query values. Conversely define $\\bar q(y)=q(x)$ for any $x$ with $E(x)=y$. Fibre constancy makes the definition independent of the representative.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S04",
+      "kind": "definition",
+      "title": "Operative equivalence",
+      "line": 119,
+      "heading": "Constructions, apertures and consequential equivalence}",
+      "verbatim": "\\begin{definition}[Operative equivalence]\\label{def:operative}\nFor deterministic total operations, define\n\\[\nx\\sim_{\\mathcal Q,\\mathcal A}x'\n\\quad\\Longleftrightarrow\\quad\nq(A_wx)=q(A_wx')\n\\quad\\text{for all admitted }w,\\ q\\in\\mathcal Q.\n\\]\nRecovery means recovery of a declared equivalence class unless a unique representative is separately established.\n\\end{definition}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S05",
+      "kind": "definition",
+      "title": "Residue",
+      "line": 131,
+      "heading": "Constructions, apertures and consequential equivalence}",
+      "verbatim": "\\begin{definition}[Residue]\nResidue is an explicitly retained unresolved relation, ambiguity or unbound dependency. \\emph{Quotient-internal residue} varies within an operative class. \\emph{Outcome-changing residue} can change an admitted query, operation or proof conclusion. Only the former is compatible with closure of that particular operative claim.\n\\end{definition}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S06",
+      "kind": "example",
+      "title": "An explicit noncommuting loop",
+      "line": 454,
+      "heading": "Invariant preservation and nontrivial return}",
+      "verbatim": "\\begin{example}[An explicit noncommuting loop]\\label{ex:loop}\nSet\n\\[\nA=\\begin{pmatrix}0&-1&0\\\\1&0&0\\\\0&0&1\\end{pmatrix},\n\\qquad\nB=\\begin{pmatrix}1&0&0\\\\0&0&-1\\\\0&1&0\\end{pmatrix}.\n\\]\nSuccessive edges $A,B,A^{-1},B^{-1}$ give\n\\[\nH=B^{-1}A^{-1}BA=\n\\begin{pmatrix}0&0&-1\\\\1&0&0\\\\0&-1&0\\end{pmatrix}\\ne I.\n\\]\nFor $v=(1,2,3)^T$, $Hv=(-3,1,-2)^T$. Both squared norms are $14$, while the squared third coordinate changes from $9$ to $4$. Norm is a preserved aperture insufficient for the third-coordinate query.\n\\end{example}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S07",
+      "kind": "proposition",
+      "title": "Presentation change and pure-coordinate control",
+      "line": 470,
+      "heading": "Invariant preservation and nontrivial return}",
+      "verbatim": "\\begin{proposition}[Presentation change and pure-coordinate control]\nUnder invertible $C_i:V_i\\to V'_i$, edges $T'_{ij}=C_jT_{ij}C_i^{-1}$ yield $H'_\\gamma=C_1H_\\gamma C_1^{-1}$. If every original edge is $T_{ij}=h_jh_i^{-1}$ for a compatible family $h_i$, every closed product is identity.\n\\end{proposition}",
+      "proof": "\nAdjacent factors $C_i^{-1}C_i$ cancel in the first product; adjacent factors $h_i^{-1}h_i$ cancel in the second.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S08",
+      "kind": "proposition",
+      "title": "Necessary trace sufficiency",
+      "line": 512,
+      "heading": "Necessary evidence and conditional uniqueness}",
+      "verbatim": "\\begin{proposition}[Necessary trace sufficiency]\\label{prop:t1}\nSuppose reconstruction uses only descendant evidence $D(G)$ and aims to recover $[G]_\\Omega$. Then\n$D(G)=D(G')\\Longrightarrow G\\sim_\\Omega G'$\nis necessary. If reconstruction requires composing evidence, the relevant composition and decoder must also be internally available.\n\\end{proposition}",
+      "proof": "\nA deterministic recovery map has one value on common evidence. It cannot correctly return two different target classes. Unavailable composition machinery cannot be used internally without supplying it as another input.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S09",
+      "kind": "proposition",
+      "title": "Conditional reconstruction fixed point",
+      "line": 522,
+      "heading": "Necessary evidence and conditional uniqueness}",
+      "verbatim": "\\begin{proposition}[Conditional reconstruction fixed point]\n\\label{prop:banach}\nLet $(\\mathcal B,d)$ be a nonempty complete metric space of admitted reconstruction classes, and $\\Phi:\\mathcal B\\to\\mathcal B$ a contraction with constant $0\\le c<1$. Then $\\Phi$ has a unique fixed point $G^*$ and\n$d(\\Phi^nG,G^*)\\le c^n d(G,G^*)$.\nIdentification with an intended source class additionally requires adequate traces, a faithful decoder and presentation-covariant reconstruction.\n\\end{proposition}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S10",
+      "kind": "definition",
+      "title": "Cross-aperture witness",
+      "line": 553,
+      "heading": "Zero readout, joint recovery and participation}\\label{sec:null}",
+      "verbatim": "\\begin{definition}[Cross-aperture witness]\nFor a contribution $e$, let\n\\[\n\\mathbb W(e)=\\big((N_i e)_i,J(e),C(e),(D_I(e))_I\\big),\n\\]\nwhere $J$ is joint evidence, $C$ compositional evidence and $D_I$ evidence under admitted interventions. Participation relative to this witness means $\\mathbb W(e)\\ne\\mathbb W(0)$. Class recovery means\n$\\mathbb W^{-1}(\\mathbb W(e))=[e]_\\Omega$.\n\\end{definition}",
+      "proof": null,
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S11",
+      "kind": "proposition",
+      "title": "Continuation on an evidence quotient",
+      "line": 578,
+      "heading": "When an operation descends}",
+      "verbatim": "\\begin{proposition}[Continuation on an evidence quotient]\\label{prop:descend}\nFor linear $E,A$, a map $\\bar A:E(V)\\to E(V)$ satisfying $EA=\\bar AE$ exists exactly when\n\\begin{equation}\\label{eq:kernelinvariance}\nA(\\ker E)\\subseteq\\ker E.\n\\end{equation}\n\\end{proposition}",
+      "proof": "\nIf $En=0$, then $EAn=\\bar AEn=0$. Conversely define $\\bar A(Ex)=EAx$; the kernel condition makes this independent of the representative.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S12",
+      "kind": "theorem",
+      "title": "Least action-closed task frame",
+      "line": 589,
+      "heading": "When an operation descends}",
+      "verbatim": "\\begin{theorem}[Least action-closed task frame]\\label{thm:frame}\nLet $V$ be finite dimensional, $Q$ collect the required query rows, and $\\{A_a\\}$ be a finite family of linear endomorphisms. Define\n\\[\n\\mathcal R_0=\\row Q,\\qquad\n\\mathcal R_{k+1}=\\mathcal R_k+\\sum_a\\mathcal R_kA_a.\n\\]\nAfter at most $\\dim V$ strict increases the sequence stabilizes at\n\\[\n\\mathcal R_*=\\Span\\{\\row(QA_w):w\\text{ an admitted word}\\}.\n\\]\nA full-row-rank matrix $R$ spanning $\\mathcal R_*$ has unique induced maps\n\\begin{equation}\\label{eq:intertwine}\nRA_a=\\bar A_aR,\\qquad Q=\\bar QR.\n\\end{equation}\nIts kernel is exactly the linear task-equivalence subspace. Every linear sufficient representation for the same query/action family has row space containing $\\mathcal R_*$. Thus $\\rank R$ is minimal among these representations.\n\\end{theorem}",
+      "proof": "\nInduction identifies $\\mathcal R_k$ with the span of query rows for words of length at most $k$. Nested subspaces can strictly increase dimension only finitely often. Equality at consecutive stages implies invariance under every $A_a$, so no later row is added. This invariance and inclusion of $\\row Q$ give \\eqref{eq:intertwine}; full row rank gives uniqueness of the coefficient matrices.\n\nMoreover $Rx=Ry$ exactly when every row in the word span annihilates $x-y$, which is operative equivalence. If another linear representation $E$ supports all queries after all words, every $QA_w$ factors through $E$, so its rows lie in $\\row E$. Their span proves minimality.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S13",
+      "kind": "proposition",
+      "title": "Hereditary realization",
+      "line": 657,
+      "heading": "Realizing a recovered class}",
+      "verbatim": "\\begin{proposition}[Hereditary realization]\nSuppose each generation exports a sufficient packet containing the operative class, recovery/composition machinery, provenance and residue required by $\\Omega$. Suppose faithful recovery and compilation hold at every generation. Then $G_n\\sim_\\Omega G_0$ for every finite $n$.\n\\end{proposition}",
+      "proof": "\nThe base is immediate. The realization condition gives $G_{n+1}\\sim_\\Omega G_n$; transitivity completes induction.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S14",
+      "kind": "proposition",
+      "title": "Recoverable proof closure",
+      "line": 694,
+      "heading": "The theorem packet}",
+      "verbatim": "\\begin{proposition}[Recoverable proof closure]\\label{prop:proofclosure}\nAssume a sound well-founded inference graph; sorting that preserves all claim-relevant distinctions and ancestry; recovery of the owning theorem class; and no outcome-changing unresolved premise. Compilation can then preserve the derivation and its scope. Residue is compatible with closure only when its alternatives stay within the theorem's declared equivalence class.\n\\end{proposition}",
+      "proof": "\nInduct along the inference graph. Sound premises support each inference. Non-erasing sorting preserves its premises and separators. Recovery retains the owning claim rather than substituting a theorem with a similar readout. Boundary and ancestry are transported to the conclusion. An unresolved premise changing the conclusion breaks this induction; quotient-internal alternatives do not.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S15",
+      "kind": "proposition",
+      "title": "Compact progressive recovery",
+      "line": 703,
+      "heading": "Progressive separation and finite exact isolation}",
+      "verbatim": "\\begin{proposition}[Compact progressive recovery]\\label{prop:compact}\nLet $\\mathcal K$ be a nonempty compact space of candidate classes. Let continuous maps $e_i:\\mathcal K\\to Y_i$ into Hausdorff spaces jointly separate points. For $\\theta_*\\in\\mathcal K$ set\n$K_n=\\{\\theta:e_i(\\theta)=e_i(\\theta_*)\\text{ for }i\\le n\\}$.\nThen $\\bigcap_nK_n=\\{\\theta_*\\}$, and for every neighbourhood $U$ of $\\theta_*$ all sufficiently large $K_n$ lie in $U$.\n\\end{proposition}",
+      "proof": "\nThe sets are closed, nested, compact and contain $\\theta_*$. Separation makes the intersection a singleton. If no $K_n$ lay in $U$, the nested compact nonempty sets $K_n\\cap(\\mathcal K\\setminus U)$ would have a point outside $U$ in their intersection, a contradiction.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S16",
+      "kind": "proposition",
+      "title": "Discrete interfaces; source Theorem 13",
+      "line": 743,
+      "heading": "Equal rank does not determine interface geometry}",
+      "verbatim": "\\begin{proposition}[Discrete interfaces; source Theorem 13]\\label{prop:torus}\nOn the unweighted nearest-neighbour torus $(\\Z/L\\Z)^n$, $n\\ge1$ and even $L\\ge4$, let $A$ be adjacency and $\\Pi$ the diagonal projector onto vertices $S$. Set\n\\[\nI_A=[\\Pi,[\\Pi,A]],\\qquad \\iota(S)=\\tfrac12\\|I_A\\|_F^2.\n\\]\nThen $\\iota(S)$ counts undirected crossing edges. A parity cut has $\\iota=nL^n$ and rank $L^n/2$. A coordinate half-slab has the same rank and $\\iota=2L^{n-1}$. Their interface ratio is $nL/2$.\n\\end{proposition}",
+      "proof": "\nThe double commutator retains crossing adjacency entries, with each undirected edge counted twice in the squared Frobenius norm. Every edge crosses the parity cut and the graph has $nL^n$ edges. The slab has two boundary hyperplanes, each contributing $L^{n-1}$.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    },
+    {
+      "id": "S17",
+      "kind": "proposition",
+      "title": "Two exact information-rank progressions",
+      "line": 849,
+      "heading": "Finite jets: complete consequences from an indeterminate source}",
+      "verbatim": "\\begin{proposition}[Two exact information-rank progressions]\n\\label{prop:345}\nIn coefficient coordinates $(1,z,z^2,z^3,z^4)$, the remainder query has row $q=(1,2,4,4,4)$. Its differentiation orbit is\n\\[\n\\mathcal O_D=\n\\begin{pmatrix}\n1&2&4&4&4\\\\\n0&1&4&12&16\\\\\n0&0&2&12&48\\\\\n0&0&0&6&48\\\\\n0&0&0&0&24\n\\end{pmatrix},\n\\]\nwith successive ranks $1,2,3,4,5$. Starting from the available jet matrix\n\\[\nJ=\\begin{pmatrix}\n1&0&0&0&0\\\\0&1&0&0&0\\\\1&1&1&1&1\n\\end{pmatrix},\n\\]\nthe protocol adding $qD$ and then $qD^2$ has ranks\n\\[\n\\rank J=3,\\quad\n\\rank\\begin{pmatrix}J\\\\qD\\end{pmatrix}=4,\\quad\n\\rank\\begin{pmatrix}J\\\\qD\\\\qD^2\\end{pmatrix}=5.\n\\]\n\\end{proposition}",
+      "proof": "\nThe $j$th column of $D$ contains $j$ in row $j-1$ for $j=1,\\ldots,4$. Right multiplication gives the displayed rows. The triangular determinant of $\\mathcal O_D$ is $288$. Row reduction of the second progression gives determinant $248$ for the final five-row matrix. The first three and first four rows have ranks three and four respectively.\n",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      }
+    }
+  ]
+}

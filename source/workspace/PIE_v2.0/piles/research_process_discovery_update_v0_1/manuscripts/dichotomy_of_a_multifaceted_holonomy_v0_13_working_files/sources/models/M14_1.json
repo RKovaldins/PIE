@@ -1,0 +1,647 @@
+{
+  "schema": "wider-executed-operational-faces-v0.1",
+  "passed": true,
+  "coverage": {
+    "theory_heads": 42,
+    "pairwise_construction_contacts": 861,
+    "stored_packet_versions": 308,
+    "distinct_packet_byte_versions": 67,
+    "foreign_controls": 5,
+    "substantive_mathematical_faces": 16
+  },
+  "mechanism_faces": [
+    {
+      "id": "W01",
+      "claim": "Invertible state transport preserves the bound transfer behaviour when all maps are transported.",
+      "passed": true,
+      "evidence": {
+        "transfer_function": "1/((z + 1)*(z + 2))",
+        "state_transport": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "different_internal_matrices": true
+      },
+      "packet_ids": [
+        "P_minreal_A",
+        "P_minreal_B",
+        "P_systems_theory"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_4/P_minreal_A_v0_1.json",
+          "sha256": "dc5c387e5cf68049bf414cdb8d3925c5adc54aa1e8831f47aac5ffa57c913b6b"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_4/P_minreal_B_v0_1.json",
+          "sha256": "f569ea4715176dce2d59ec364b04dc079c5ce65d4bb84496ae81211e93f53cda"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_systems_theory_v0_3.json",
+          "sha256": "dd1b696ea5c703d9f82b44f97edc0c71714b991647d0cdcb548564a4c3953aa6"
+        }
+      ],
+      "boundary": "Exact finite controlled linear realization; minimality/reachability/observability and the selected external behaviour are part of the scope.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W02",
+      "claim": "Radius/momentum/winding transport preserves the declared zero-mode spectrum while changing presentation.",
+      "passed": true,
+      "evidence": {
+        "pL": "R*w/a + n/R",
+        "pR": "-R*w/a + n/R",
+        "transport": "R -> a/R; n <-> w",
+        "right_component_changes_sign": true
+      },
+      "packet_ids": [
+        "P_tduality_radius",
+        "P_tduality_dual",
+        "P_string_theory"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_4/P_tduality_radius_v0_1.json",
+          "sha256": "2d973f1f224ec2277b10702827874529dbae9b9419ce3662eeeab7d9dc54a05c"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_4/P_tduality_dual_v0_1.json",
+          "sha256": "f96d01b19e990dd7597461e36cef761b39634c90786a1ff9d56f78ecafec3f66"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_12/P_string_theory_v0_3.json",
+          "sha256": "45fe38a8bae3ca045f456fc8c59520110eb28ecabef473c186c9603898c17df2"
+        }
+      ],
+      "boundary": "The stated compact zero-mode face with positive radius/scale; not a full string-background equivalence proof.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W03",
+      "claim": "Recovery through a lossy channel is conditional on the source family; the same reverse map fails outside it.",
+      "passed": true,
+      "evidence": {
+        "channel": [
+          [
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "recovery": [
+          [
+            "1/3",
+            "0"
+          ],
+          [
+            "2/3",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "equality_gap": "0",
+        "outside_family_information_loss": "0.029445758914095863635",
+        "source_direction_lost": [
+          [
+            "-1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ]
+      },
+      "packet_ids": [
+        "P_petz_recoverability",
+        "P_rg_relative_entropy"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_petz_recoverability_v0_1.json",
+          "sha256": "4d07be44c18c121bb5a0716a03a41d27fe3fc34d0951f06862ff0a09975e64fc"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_rg_relative_entropy_v0_1.json",
+          "sha256": "020bb73dd2d7f6a6730e6dd9d227a6a53e1ece686230f8d3ee53efb11321bebd"
+        }
+      ],
+      "boundary": "Exact commuting/classical finite-probability face. Noncommutative and approximate-recovery bounds remain separately bound.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W04",
+      "claim": "Information curvature can contract or erase directions under projection; recovery conditions determine equality.",
+      "passed": true,
+      "evidence": {
+        "recoverable_tangent_curvature": "4",
+        "erased_tangent_curvature": "9",
+        "projected_erased_curvature": 0
+      },
+      "packet_ids": [
+        "P_quantum_fisher_canonical_energy",
+        "P_petz_recoverability",
+        "P_rg_relative_entropy"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_7/P_quantum_fisher_canonical_energy_v0_1.json",
+          "sha256": "b99c5f1a40e79f59e7dd7ddfa5be1555f19f83e2e6f3be9d963f0d3039be5235"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_petz_recoverability_v0_1.json",
+          "sha256": "4d07be44c18c121bb5a0716a03a41d27fe3fc34d0951f06862ff0a09975e64fc"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_rg_relative_entropy_v0_1.json",
+          "sha256": "020bb73dd2d7f6a6730e6dd9d227a6a53e1ece686230f8d3ee53efb11321bebd"
+        }
+      ],
+      "boundary": "Finite classical relative-entropy Hessian on the probability-simplex tangent. No gravitational canonical-energy identification is inferred.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W05",
+      "claim": "Positive exponential normalization has a gauge-null score direction and a covariance response.",
+      "passed": true,
+      "evidence": {
+        "score_hessian": [
+          [
+            "5/36",
+            "-1/18",
+            "-1/12"
+          ],
+          [
+            "-1/18",
+            "2/9",
+            "-1/6"
+          ],
+          [
+            "-1/12",
+            "-1/6",
+            "1/4"
+          ]
+        ],
+        "constant_score_shift_in_kernel": true,
+        "rank": 2
+      },
+      "packet_ids": [
+        "P_cdt",
+        "P_eft_inflation",
+        "P_quantum_fisher_canonical_energy"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_8/P_cdt_v0_1.json",
+          "sha256": "55e17b09224f6e53db37046b100ddb36af794a1ceff70882b30a01d4ee6c4cea"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_eft_inflation_v0_1.json",
+          "sha256": "081dd81b4ea3d56149c011658ffe9b507a589cfc63265808e6555dec6317ff2d"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_7/P_quantum_fisher_canonical_energy_v0_1.json",
+          "sha256": "b99c5f1a40e79f59e7dd7ddfa5be1555f19f83e2e6f3be9d963f0d3039be5235"
+        }
+      ],
+      "boundary": "The positive finite exponential-family face also occurs in the supplied LLM model. Scores, ensemble carriers and physical actions remain distinct.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W06",
+      "claim": "Matching a value and first local response does not identify a curvature-action family.",
+      "passed": true,
+      "evidence": {
+        "same_value": 0,
+        "same_first_derivative": 1,
+        "separating_second_derivative": "2*alpha"
+      },
+      "packet_ids": [
+        "P_fR_gravity",
+        "P_general_relativity",
+        "P_reconciler_stress_family"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_8/P_fR_gravity_v0_1.json",
+          "sha256": "3b3de27c95506fdba6cf2fb9a513a7835b3e94e240861ae12c43ae1ea71cf77b"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_6/P_general_relativity_v0_1.json",
+          "sha256": "0e1390a00955910dc511a1f6746759444401c25fb9157414231298513190ff4a"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_9/P_reconciler_stress_family_v0_1.json",
+          "sha256": "534e156e7b1a63c67e0724f4a4d07a46baa30205c40cca026fbebf16c3ec52c9"
+        }
+      ],
+      "boundary": "A declared local f(R) face; full field equations, screening and boundary data are not replaced by this scalar test.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W07",
+      "claim": "A preserved invariant can coexist with a nontrivial return transformation.",
+      "passed": true,
+      "evidence": {
+        "return_operator": [
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ]
+        ],
+        "norm_invariant": true,
+        "configuration_unchanged": false
+      },
+      "packet_ids": [
+        "P_topology_invariant_matching",
+        "P_anomaly_matching",
+        "P_generalized_symmetry"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_8/P_topology_invariant_matching_v0_1.json",
+          "sha256": "17b402a58ee95d9720fa3ebc5df261fe18525f77d11f4562c45dcc417e38047f"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_anomaly_matching_v0_1.json",
+          "sha256": "b9b26170b72a5df4206fbfcbd2ebb5aaf9c55eceb69ca55e0b852d5c236021d4"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_generalized_symmetry_v0_1.json",
+          "sha256": "b6a935cabae4a0d82e6a3a82c07147c57c868b83b56bd3d25731eede7da564ce"
+        }
+      ],
+      "boundary": "Exact finite control for insufficiency of one invariant; not an implementation of quantum anomaly or topological matching.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W08",
+      "claim": "Compatible pure-coordinate transports telescope; declared noncommuting operations need a different return interpretation.",
+      "passed": true,
+      "evidence": {
+        "pure_gauge_loop": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "noncommuting_control": [
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ]
+        ]
+      },
+      "packet_ids": [
+        "P_same_same_comparator",
+        "P_holographic_dictionary",
+        "P_ads_cft_holography"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_11/P_same_same_comparator_v0_1.json",
+          "sha256": "5092d72dc8841b02329db53a661b3bbc0ad100eddc71744ab2cbdbf85bc76558"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_10/P_holographic_dictionary_v0_1.json",
+          "sha256": "63bb56e7d82f4dee628572d489d5f50375a701b0b369ef6d2328979e8a8288da"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_ads_cft_holography_v0_1.json",
+          "sha256": "d8f9ea756176d168d55c5f75a359066b7b51f14c99b325297e9bd1685bd75570"
+        }
+      ],
+      "boundary": "A finite transport control. A shared generating-functional declaration does not supply a missing physical dictionary.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W09",
+      "claim": "A multiplier action can encode a supplied dynamics without selecting a unique native physical action.",
+      "passed": true,
+      "evidence": {
+        "multiplier_stationarity": "-force - x + xnext",
+        "native_action_uniqueness_inferred": false
+      },
+      "packet_ids": [
+        "P_runner",
+        "P_general_relativity",
+        "P_eddington_affine_gravity"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_3/P_runner_v0_1.json",
+          "sha256": "b393bfb91e30baf3c17c597b7d93b568af37143a8a8e1f355d37f2c2ff6157c1"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_6/P_general_relativity_v0_1.json",
+          "sha256": "0e1390a00955910dc511a1f6746759444401c25fb9157414231298513190ff4a"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_12/P_eddington_affine_gravity_v0_1.json",
+          "sha256": "a0d310fa6ab4b0ddb14e71ac73dafb228fc68744258b3db7191878074a0d82a4"
+        }
+      ],
+      "boundary": "Matches the generative pile constrained-action role. Physical variables, multiplier elimination and variational boundary conditions remain extra obligations.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W10",
+      "claim": "A gravitational trace relation leaves its calibration scale unspecified.",
+      "passed": true,
+      "evidence": {
+        "trace_solution": "scalar*(d - 2)/(2*d)",
+        "declared_scalar_seat": 11,
+        "dimension_four_readout": "11/4",
+        "two_length_calibrations": [
+          "11/4",
+          "11/16"
+        ]
+      },
+      "packet_ids": [
+        "P_gravity_bridge_family",
+        "P_eddington_affine_gravity",
+        "P_jacobson_thermodynamic_gr",
+        "P_general_relativity"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_12/P_gravity_bridge_family_v0_10.json",
+          "sha256": "8fa115dada33d3e80fe224b5857a0e9da46a8e5c9bb9983545f98bb84298cd2c"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_12/P_eddington_affine_gravity_v0_1.json",
+          "sha256": "a0d310fa6ab4b0ddb14e71ac73dafb228fc68744258b3db7191878074a0d82a4"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_7/P_jacobson_thermodynamic_gr_v0_1.json",
+          "sha256": "0b5fc8ab647916d5c02f4f40b6f0b5af3e25d1bed3691c5d806d0d004f7b2833"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_6/P_general_relativity_v0_1.json",
+          "sha256": "0e1390a00955910dc511a1f6746759444401c25fb9157414231298513190ff4a"
+        }
+      ],
+      "boundary": "The scalar seat and unit exporter are supplied candidate data; this does not derive a measured cosmological or Newton constant.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W11",
+      "claim": "A bulk/matter split can remain undetermined by its projected balance.",
+      "passed": true,
+      "evidence": {
+        "readout": "visible = matter - bulk",
+        "unseen_joint_change": [
+          [
+            "1"
+          ],
+          [
+            "1"
+          ]
+        ]
+      },
+      "packet_ids": [
+        "P_warped_brane_sms",
+        "P_general_relativity"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_warped_brane_sms_v0_1.json",
+          "sha256": "7ee9b4566bf9f4539adc211157566ab559a1926c20e21851cbd8356d0ec23fef"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_6/P_general_relativity_v0_1.json",
+          "sha256": "0e1390a00955910dc511a1f6746759444401c25fb9157414231298513190ff4a"
+        }
+      ],
+      "boundary": "Finite balance countercontrol for omitted residue; not a numerical solution of the SMS bulk/brane system.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W12",
+      "claim": "A coincident projected metric value does not fix its hidden-direction dependence.",
+      "passed": true,
+      "evidence": {
+        "same_on_surface_value": 1,
+        "normal_derivative": "-2*kappa",
+        "unfixed_parameter": "kappa"
+      },
+      "packet_ids": [
+        "P_warped_brane_sms"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_warped_brane_sms_v0_1.json",
+          "sha256": "7ee9b4566bf9f4539adc211157566ab559a1926c20e21851cbd8356d0ec23fef"
+        }
+      ],
+      "boundary": "One-sided smooth face of the declared warp. Signed residuals alone do not fix a normal metric, junction law or curvature.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W13",
+      "claim": "Boundary gluing retains explicit identifications and is associative up to the resulting quotient.",
+      "passed": true,
+      "evidence": {
+        "classes": [
+          [
+            "L0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "Q0",
+            "R1"
+          ],
+          [
+            "Q1"
+          ]
+        ],
+        "without_boundary_identifications": 6
+      },
+      "packet_ids": [
+        "P_structured_cospans",
+        "P_systems_theory"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_10/P_structured_cospans_v0_1.json",
+          "sha256": "6ca593b966db1695968f1c6b1dc4f24759783c92600c863226e2fed2b0cd466c"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_systems_theory_v0_3.json",
+          "sha256": "dd1b696ea5c703d9f82b44f97edc0c71714b991647d0cdcb548564a4c3953aa6"
+        }
+      ],
+      "boundary": "Finite-set cospan witness; graph, geometric and physical boundary objects require their own typed pushouts.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W14",
+      "claim": "Changing coupling can change observable rank, so a smooth global frame cannot be presumed across every operating stratum.",
+      "passed": true,
+      "evidence": {
+        "zero_coupling_rank": 2,
+        "nonzero_coupling_rank": 3,
+        "smooth_global_frame_inferred": false
+      },
+      "packet_ids": [
+        "P_rg_relative_entropy",
+        "P_eft_inflation",
+        "P_quantum_gravity_generic"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_rg_relative_entropy_v0_1.json",
+          "sha256": "020bb73dd2d7f6a6730e6dd9d227a6a53e1ece686230f8d3ee53efb11321bebd"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_5/P_eft_inflation_v0_1.json",
+          "sha256": "081dd81b4ea3d56149c011658ffe9b507a589cfc63265808e6555dec6317ff2d"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_12/P_quantum_gravity_generic_v0_3.json",
+          "sha256": "6bce19cc4424ec82945bc38c99d8737562bb3ec48a25d8e310f17aab103a4976"
+        }
+      ],
+      "boundary": "An exact finite rank-change countercontrol; no identification with a physical RG flow or semiclassical limit.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W15",
+      "claim": "A shared packet grammar does not establish a shared physical mechanism; foreign controls carry the same grammar.",
+      "passed": true,
+      "evidence": {
+        "all_heads_share_interface": true,
+        "foreign_controls": [
+          "P_factorio",
+          "P_ideal_gas",
+          "P_marketing_theory",
+          "P_movie_making",
+          "P_music_theory"
+        ],
+        "foreign_physical_laws_supplied": false,
+        "mechanism_equivalence_from_schema_rejected": true
+      },
+      "packet_ids": [
+        "P_factorio",
+        "P_ideal_gas",
+        "P_marketing_theory",
+        "P_movie_making",
+        "P_music_theory"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_foreign_v0_1/P_factorio_v0_1.json",
+          "sha256": "147dddb5ff16dc9ebbcb88d970ed248a946fcd04a2e7c8a777589eb1fec48a69"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_foreign_v0_1/P_ideal_gas_v0_1.json",
+          "sha256": "b07bef8bd6b680e7e6fe3300005e6e999e238ed9c72b2c4a30a9ae15c17974ac"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_foreign_v0_1/P_marketing_theory_v0_1.json",
+          "sha256": "edfa840fb5bca80c76f481d127abb315909ea820acedc1f963c6faac4d91fe35"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_foreign_v0_1/P_movie_making_v0_1.json",
+          "sha256": "7971271306da112c82dd691d7cbde1d1d54a16ae1e4a7f29fc545b2c67be6628"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_foreign_v0_1/P_music_theory_v0_1.json",
+          "sha256": "bf6035eaa3fa3cd77487baf2105242f177cec94df47ded3e0c0f174c0412f084"
+        }
+      ],
+      "boundary": "This tests the imported framework and its falsification controls, not whether those other domains can have useful constructions.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    },
+    {
+      "id": "W16",
+      "claim": "The same numerical entries can specify incompatible compositions and require different constructors.",
+      "passed": true,
+      "evidence": {
+        "min_plus_result": 3,
+        "ordinary_sum_product_result": 14,
+        "required_runtime_binding": [
+          "declared algebra",
+          "coordinate/query units",
+          "source law",
+          "task and operation family"
+        ]
+      },
+      "packet_ids": [
+        "P_structured_cospans",
+        "P_same_same_comparator",
+        "P_null_readability_operator"
+      ],
+      "source_bindings": [
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_10/P_structured_cospans_v0_1.json",
+          "sha256": "6ca593b966db1695968f1c6b1dc4f24759783c92600c863226e2fed2b0cd466c"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_11/P_same_same_comparator_v0_1.json",
+          "sha256": "5092d72dc8841b02329db53a661b3bbc0ad100eddc71744ab2cbdbf85bc76558"
+        },
+        {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/candidates/theory_import_packets_v0_11/P_null_readability_operator_v0_1.json",
+          "sha256": "37a00ebf681e105b8122325924368b7f43d84b4d226bd009525dc40a1b63deae"
+        }
+      ],
+      "boundary": "Typed constructor obligation; the rational-linear executor must withhold a min-plus or uncalibrated physical interpretation.",
+      "face_provenance": "coordinator-constructed exact mathematical test, tied to the declared packet face; not a whole-theory implementation"
+    }
+  ],
+  "origin_record_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_COLLISION.json",
+  "origin_record_sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce",
+  "source_role": "Actual bounded mathematical results, with each original packet face and limit retained."
+}

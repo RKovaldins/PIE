@@ -1,0 +1,30 @@
+{
+  "schema": "inquiry-continuation-mechanism-v0.1",
+  "status": "CONDITIONAL_DERIVATION_WITH_NARRATIVE_ROLE_MAP",
+  "premises": [
+    "One finite-dimensional carrier V.",
+    "Fixed query rows Q.",
+    "Finite admitted families of linear endomorphisms A contained in A_prime.",
+    "Least observation spaces as in the parent task-frame theorem."
+  ],
+  "conclusions": [
+    "The old word set is contained in the new word set, so the old query row span is contained in the new one.",
+    "If row-space inclusion is strict, finite-dimensional duality supplies a direction n annihilated by the old frame but separated by one new word query.",
+    "Such source alternatives require an additional evidence channel or a declared source restriction to recover that new consequence.",
+    "Equality of observation spaces can preserve the frame; current induced action maps still require binding."
+  ],
+  "proof": [
+    "Every old word is admitted under the enlarged family.",
+    "Taking spans preserves inclusion.",
+    "A row outside the old span has nonzero evaluation on some member of its annihilator.",
+    "Rows in the old span annihilate that same member, giving the separating source direction."
+  ],
+  "narrative_roles": {
+    "10": "A previously sufficient quotient fails under a new operation.",
+    "11": "The operation family generates future observations; equal carrier dimension and maximal rank do not identify dynamics.",
+    "12": "Extraction and incorporation can themselves depend on state or task; their changes enter the differential.",
+    "13-14": "Comparison supplies transports, equivalence conditions and counterexamples; numerical agreement is one readout.",
+    "15-16": "Actual execution consequences change the retained frame or its induced action law."
+  },
+  "interpretation": "Continuing inquiry is the organizing object of comparison; particular links have their stated mathematical and executable scopes."
+}

@@ -1,0 +1,89 @@
+{
+  "mode": "frozen",
+  "contract": {
+    "actions": {
+      "move": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "dimension": 4,
+    "epoch": "cluster_expand",
+    "queries": {
+      "task": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "source_bindings": [],
+    "test_depth": 3
+  },
+  "observations": [
+    {
+      "row": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "3",
+      "origin": "external measured source coordinate"
+    },
+    {
+      "row": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "value": "-2",
+      "origin": "external measured source coordinate"
+    },
+    {
+      "row": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "value": "7",
+      "origin": "external measured source coordinate"
+    }
+  ],
+  "word": [
+    "move",
+    "move",
+    "move",
+    "move",
+    "move",
+    "move"
+  ],
+  "query": "task",
+  "runtime_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin",
+  "work": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\frozen\\call_000",
+  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "FINAL_RECOMPILE_REQUIRES_DIRECTION",
+  "manuscript_content_revised": true,
+  "prior_compile_succeeded": true,
+  "prior_pdf_pages": 21,
+  "compiled_draft_sha256": "81e08c3c900f33b0b99798fd2321f113580a67f6732bec50b74cf3e5efa934cb",
+  "current_draft_sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e",
+  "changes_after_compile": ["Compact contents spacing to stabilize pagination", "Align producer sign convention between main text and appendix"],
+  "pdf_matches_current_draft": false,
+  "runtime_return": "REOPEN_CURRENT",
+  "required_relation": "BIND_CURRENT_MATCHING_EXECUTION_WITNESS",
+  "readout": "MISSING_TRACE_OR_INTERFACE",
+  "automatic_retry_authorized": false,
+  "instruction": "Runtime hook requires reporting reopened obstruction and requesting direction. No further compilation executed."
+}

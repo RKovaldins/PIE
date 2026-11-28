@@ -1,0 +1,23 @@
+{
+  "pages_rendered": 15,
+  "page_edge_warnings": [],
+  "contacts": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\qa\\contact-01.png",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\qa\\contact-02.png",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\qa\\contact-03.png",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\qa\\contact-04.png"
+  ],
+  "visual_inspection": "ALL_15_FINAL_PAGES_REVIEWED",
+  "reviewed_contacts": [
+    "contact-01.png",
+    "contact-02.png",
+    "contact-03.png",
+    "contact-04.png"
+  ],
+  "observations": [
+    "Contents page numbers match the final body.",
+    "Equations and tables fit the page.",
+    "No clipped text, overlapping content or blank pages.",
+    "The workflow equation and appendix heading were corrected after the first rendered build."
+  ]
+}

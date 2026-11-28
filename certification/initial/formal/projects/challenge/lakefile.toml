@@ -1,0 +1,7 @@
+name = "challenge"
+
+[[lean_lib]]
+name = "Definitions"
+
+[[lean_lib]]
+name = "Challenge"

@@ -1,0 +1,82 @@
+{
+  "schema": "rh-method-formal-certification-run-v0.1",
+  "candidate_label": "proof of cognition",
+  "formal_definition": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Definitions.lean",
+    "sha256": "e6134d81cd91cfa0895560fa4e026385942d535b5bebf967ae2a85081e80635a"
+  },
+  "independent_challenge": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Challenge.lean",
+    "sha256": "3bcaa7cfee8dafe9a320514f718a86b15fc4ab69616062ec898d2d947022d1d8"
+  },
+  "solution": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Main.lean",
+    "sha256": "d3dedf0c2277abdab6a3acbc06552cde7519ce1d8e16f37ae74f449099b543cb"
+  },
+  "exported_challenge": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\challenge.export",
+    "sha256": "681017508cbdee8eace4141c4bd3de1887e44997b93e207bdff2162d21ba5b73"
+  },
+  "exported_solution": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\solution.export",
+    "sha256": "90b2efecb285a344f2ee12806db73d718d7399fdc642f14eac38a9ddb4167aab"
+  },
+  "config": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.json",
+    "sha256": "cb9bc2deb3a08404433c59f19ba21504c7073ef088747af623380f307ef1f9b8"
+  },
+  "original_rh_config": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_comparator.json",
+    "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff"
+  },
+  "toolchain": "Lean v4.36.0",
+  "checker_executables": {
+    "lake.exe": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+      "sha256": "fd15d19aedd70272e2b405bd4f26ce936a9198b9748996dd0bcddcdde0423218"
+    },
+    "leanchecker.exe": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanchecker.exe",
+      "sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853"
+    },
+    "leanchecker-paranoid.exe": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanchecker-paranoid.exe",
+      "sha256": "982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37"
+    },
+    "nanoda_bin.exe": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\nanoda_bin.exe",
+      "sha256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+    }
+  },
+  "actual_comparator_return": {
+    "label": "comparator",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+      "comparator",
+      "--config",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.json",
+      "--challenge-from-export",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\challenge.export",
+      "--solution-from-export",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\solution.export",
+      "--inadvisably-no-sandbox"
+    ],
+    "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001",
+    "exit": 0,
+    "elapsed_s": 1.109,
+    "stdout_file": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+      "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+    },
+    "stderr_file": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stderr",
+      "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+    }
+  },
+  "export_target_rule": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\EXPORT_TARGETS.json",
+    "sha256": "e803a53f4340b44f79055ee155128a8004ea18a0969235bea5305d094969d8f3"
+  },
+  "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved.",
+  "formalized_scope": "The written continuation and nonunique-source statements; remaining manuscript claim roles are retained separately."
+}

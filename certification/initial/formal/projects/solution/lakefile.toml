@@ -1,0 +1,7 @@
+name = "solution"
+
+[[lean_lib]]
+name = "Definitions"
+
+[[lean_lib]]
+name = "Main"

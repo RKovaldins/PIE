@@ -1,0 +1,773 @@
+{
+  "transaction": {
+    "schema": "pie_plugin_update_transaction_v0_1",
+    "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+    "state": "ENGINE_RUNNING",
+    "scope": "cognition_claim_certification_v0_1",
+    "question_sha256": "9652d606053f72dcaaa2cedeabb087c854260e46d65034ecb8164684dd93c7e0",
+    "anchor_hashes": {
+      "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+      "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+      "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+    },
+    "brain_sync_verified": false,
+    "orchestration_owner": "PIEplugin.orchestration",
+    "brain_owner": "PIEplugin.BRAIN",
+    "model_split": {
+      "ZP": {
+        "owner": "PIEplugin.BRAIN",
+        "role": "FROZEN_CERTIFIED_SYSTEM_REFERENCE",
+        "update_law": "FROZEN_WITHIN_TRANSACTION"
+      },
+      "ZS": {
+        "owner": "PIEsolver.BRAIN",
+        "role": "MUTABLE_DOMAIN_RESEARCH_MODEL",
+        "update_law": "RECOVERABLE_DESCENDANT_ONLY",
+        "domain_id": "cognition_claim_certification_v0_1",
+        "solver_parent": "PIE_v2.0",
+        "memory_head": null,
+        "grammar_ref": null
+      },
+      "chi": {
+        "role": "TYPED_INVARIANT_COMPARISON_INTERFACE",
+        "structural_equality_required": false
+      }
+    },
+    "resident_projections": {
+      "schema": "pie_six_resident_projection_v0_1",
+      "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+      "coherent_transaction_identity": true,
+      "projections": {
+        "K_t": {
+          "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+          "phase": "ENGINE_RUNNING",
+          "parent_recoverable": true,
+          "owner": "PIE.core",
+          "role": "CORE_LEGALITY",
+          "parent_projection": "IDENTITY",
+          "anchor_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+        },
+        "O_t": {
+          "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+          "phase": "ENGINE_RUNNING",
+          "parent_recoverable": true,
+          "owner": "PIE.operators",
+          "role": "OPERATOR_AUTHORITY",
+          "parent_projection": "IDENTITY",
+          "anchor_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+        },
+        "T_t": {
+          "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+          "phase": "ENGINE_RUNNING",
+          "parent_recoverable": true,
+          "owner": "PIE.tools",
+          "role": "EXECUTABLE_SURFACE",
+          "action_class": "operator_refinement",
+          "primitive": "CoreMechanismPullUp::dispatch_request"
+        },
+        "A_t": {
+          "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+          "phase": "ENGINE_RUNNING",
+          "parent_recoverable": true,
+          "owner": "PIEplugin.orchestration",
+          "role": "SCHEDULE_AND_TRANSACTION",
+          "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+          "engine_identity": "pie-engine::ee78c3cc8981dff47c8d20bf",
+          "state": "ENGINE_RUNNING"
+        },
+        "B_t": {
+          "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+          "phase": "ENGINE_RUNNING",
+          "parent_recoverable": true,
+          "owner": "PIEplugin.BRAIN",
+          "role": "MODEL_AND_CHECK",
+          "ZP_projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412",
+          "ZS_owner": "PIEsolver.BRAIN",
+          "ZS_parent": "PIE_v2.0",
+          "domain_id": "cognition_claim_certification_v0_1",
+          "Align_B": false
+        },
+        "Xi_t": {
+          "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+          "phase": "ENGINE_RUNNING",
+          "parent_recoverable": true,
+          "owner": "PIEplugin.Xi",
+          "role": "WRITE_AHEAD_RECOVERY",
+          "journal_schema": "pie_plugin_xi_event_v0_1",
+          "heads_schema": "pie_plugin_xi_heads_v0_1"
+        }
+      }
+    },
+    "active_cell_identity": "pie-cell::0f0a74c7f48cd45b887dd8cc",
+    "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+    "plan_projection_digest": "f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c",
+    "plan_solution_digest": "39483747a00e5738f6311e677b02da3e8780dbfa0f44a128623cb7bc7f5dde4a",
+    "plan_conjugacy_verified": true,
+    "engine_identity": "pie-engine::ee78c3cc8981dff47c8d20bf",
+    "engine_path": [
+      "request_aperture",
+      "invariants",
+      "generic_engine",
+      "variation",
+      "field_equation",
+      "dynamics",
+      "expand",
+      "select",
+      "project",
+      "close"
+    ],
+    "engine_current_stage": "invariants",
+    "plugin_projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412",
+    "plugin_solution_digest": "beeabfdd47a58abab11933a1c7a0123383f2a5ddea0ce6f2776105531084999f",
+    "plugin_projection": {
+      "schema": "pie_plugin_z3_projection_v0_1",
+      "owner": "PIEplugin.BRAIN",
+      "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+      "anchor_hashes": {
+        "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+        "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+        "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+      },
+      "typed_coordinates": {
+        "constraint_identifiers": [
+          "operator_refinement",
+          "CoreMechanismPullUp::dispatch_request"
+        ],
+        "types": {
+          "command": "Cmd_A_to_B",
+          "result": "Result_B_to_A",
+          "comparison_interface": "chi_d"
+        },
+        "model_role": "ZP_SYSTEM_REFERENCE",
+        "authority_owner": "PIEplugin.BRAIN",
+        "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+        "closure_verdict": "OPEN",
+        "residue_verdict": "CARRIED",
+        "witness_class": "under_specified",
+        "engine_path": [
+          "request_aperture",
+          "invariants",
+          "generic_engine",
+          "variation",
+          "field_equation",
+          "dynamics",
+          "expand",
+          "select",
+          "project",
+          "close"
+        ],
+        "system_model_mode": "FROZEN_WITHIN_TRANSACTION",
+        "domain_model_mode": "RECOVERABLE_DESCENDANT_ONLY",
+        "domain_id": "cognition_claim_certification_v0_1",
+        "structural_equality_required": false,
+        "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+        "plan_projection_digest": "f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c",
+        "plan_conjugacy_verified": true,
+        "protected_law_coverage": [
+          "candidate_level_separation",
+          "description_execution_separation",
+          "returned_ancestry_before_enactment"
+        ]
+      },
+      "model_source": "from z3 import Bool, Solver, String, StringVal, sat\nsolver = Solver()\nplugin_projection_well_typed = Bool('plugin_projection_well_typed')\nsolver.add(plugin_projection_well_typed)\nfrom z3 import Bool, Int, Implies, Not, Or\ncandidate_is_meta = Bool('candidate_is_meta')\ncandidate_route = Int('candidate_route')\ncandidate_is_description = Bool('candidate_is_description')\ncandidate_has_actual_return = Bool('candidate_has_actual_return')\ncandidate_enacts_change = Bool('candidate_enacts_change')\nsolver.add(Implies(candidate_is_meta, candidate_route == 1))\nsolver.add(Implies(Not(candidate_is_meta), Or(candidate_route == 0, candidate_route == 2)))\nsolver.add(Implies(candidate_enacts_change, candidate_has_actual_return))\nsolver.add(Implies(candidate_is_description, Not(candidate_enacts_change)))\n\nanchor_core = String('anchor_core')\nsolver.add(anchor_core == StringVal('f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515'))\nanchor_operators = String('anchor_operators')\nsolver.add(anchor_operators == StringVal('f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e'))\nanchor_pile = String('anchor_pile')\nsolver.add(anchor_pile == StringVal('e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d'))\ncoord_constraint_identifiers = String('coord_constraint_identifiers')\nsolver.add(coord_constraint_identifiers == StringVal('[\"operator_refinement\",\"CoreMechanismPullUp::dispatch_request\"]'))\ncoord_types = String('coord_types')\nsolver.add(coord_types == StringVal('{\"command\":\"Cmd_A_to_B\",\"comparison_interface\":\"chi_d\",\"result\":\"Result_B_to_A\"}'))\ncoord_model_role = String('coord_model_role')\nsolver.add(coord_model_role == StringVal('\"ZP_SYSTEM_REFERENCE\"'))\ncoord_authority_owner = String('coord_authority_owner')\nsolver.add(coord_authority_owner == StringVal('\"PIEplugin.BRAIN\"'))\ncoord_transaction_identity = String('coord_transaction_identity')\nsolver.add(coord_transaction_identity == StringVal('\"pie-tx::6d9cc32ee2a3de50d7812e5b\"'))\ncoord_closure_verdict = String('coord_closure_verdict')\nsolver.add(coord_closure_verdict == StringVal('\"OPEN\"'))\ncoord_residue_verdict = String('coord_residue_verdict')\nsolver.add(coord_residue_verdict == StringVal('\"CARRIED\"'))\ncoord_witness_class = String('coord_witness_class')\nsolver.add(coord_witness_class == StringVal('\"under_specified\"'))\ncoord_engine_path = String('coord_engine_path')\nsolver.add(coord_engine_path == StringVal('[\"request_aperture\",\"invariants\",\"generic_engine\",\"variation\",\"field_equation\",\"dynamics\",\"expand\",\"select\",\"project\",\"close\"]'))\ncoord_system_model_mode = String('coord_system_model_mode')\nsolver.add(coord_system_model_mode == StringVal('\"FROZEN_WITHIN_TRANSACTION\"'))\ncoord_domain_model_mode = String('coord_domain_model_mode')\nsolver.add(coord_domain_model_mode == StringVal('\"RECOVERABLE_DESCENDANT_ONLY\"'))\ncoord_domain_id = String('coord_domain_id')\nsolver.add(coord_domain_id == StringVal('\"cognition_claim_certification_v0_1\"'))\ncoord_structural_equality_required = String('coord_structural_equality_required')\nsolver.add(coord_structural_equality_required == StringVal('false'))\ncoord_plan_identity = String('coord_plan_identity')\nsolver.add(coord_plan_identity == StringVal('\"pie-plan::a4834358cfe3097da25e8587\"'))\ncoord_plan_projection_digest = String('coord_plan_projection_digest')\nsolver.add(coord_plan_projection_digest == StringVal('\"f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c\"'))\ncoord_plan_conjugacy_verified = String('coord_plan_conjugacy_verified')\nsolver.add(coord_plan_conjugacy_verified == StringVal('true'))\ncoord_protected_law_coverage = String('coord_protected_law_coverage')\nsolver.add(coord_protected_law_coverage == StringVal('[\"candidate_level_separation\",\"description_execution_separation\",\"returned_ancestry_before_enactment\"]'))\nvariables = {'plugin_projection_well_typed': plugin_projection_well_typed, 'candidate_is_meta': candidate_is_meta, 'candidate_route': candidate_route, 'candidate_is_description': candidate_is_description, 'candidate_has_actual_return': candidate_has_actual_return, 'candidate_enacts_change': candidate_enacts_change, 'anchor_core': anchor_core, 'anchor_operators': anchor_operators, 'anchor_pile': anchor_pile, 'coord_constraint_identifiers': coord_constraint_identifiers, 'coord_types': coord_types, 'coord_model_role': coord_model_role, 'coord_authority_owner': coord_authority_owner, 'coord_transaction_identity': coord_transaction_identity, 'coord_closure_verdict': coord_closure_verdict, 'coord_residue_verdict': coord_residue_verdict, 'coord_witness_class': coord_witness_class, 'coord_engine_path': coord_engine_path, 'coord_system_model_mode': coord_system_model_mode, 'coord_domain_model_mode': coord_domain_model_mode, 'coord_domain_id': coord_domain_id, 'coord_structural_equality_required': coord_structural_equality_required, 'coord_plan_identity': coord_plan_identity, 'coord_plan_projection_digest': coord_plan_projection_digest, 'coord_plan_conjugacy_verified': coord_plan_conjugacy_verified, 'coord_protected_law_coverage': coord_protected_law_coverage}\nif solver.check() == sat:\n    export_solution(solver=solver, variables=variables)\nelse:\n    export_solution(satisfiable=False)\n",
+      "model_source_sha256": "047e7878e3b2df051f19293576b25425a57ff964e86222e9612d79512f22e1d6",
+      "satisfiable": null,
+      "projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412"
+    },
+    "plugin_solution": {
+      "schema": "pie_plugin_executable_z3_receipt_v0_1",
+      "execution_engine": "mcp_solver.z3.environment.execute_z3_code",
+      "runtime": "handoff-derived custom MCP-Solver v3 Z3",
+      "runtime_executable": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "runtime_fingerprint": "eeb5ee2dcb0f9e471d504520a528f88b20f1d08b3116ec2ae4df63115e749e68",
+      "runtime_source_hashes": {
+        "environment_source": "f1de1c4f4efe7f05bdf4d834d7ca07e9ba02b7549213dee96a6f6ad24fad3c60",
+        "model_manager_source": "95d7c98aca082a8b2ad4d3fa95c81f1d73a4ad4cf9aa99ce33763b6a33aafa7a"
+      },
+      "model_source_sha256": "047e7878e3b2df051f19293576b25425a57ff964e86222e9612d79512f22e1d6",
+      "status": "success",
+      "satisfiable": true,
+      "values": {
+        "anchor_core": "\"f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515\"",
+        "anchor_operators": "\"f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e\"",
+        "anchor_pile": "\"e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d\"",
+        "candidate_enacts_change": false,
+        "candidate_has_actual_return": false,
+        "candidate_is_description": true,
+        "candidate_is_meta": false,
+        "candidate_route": 2,
+        "coord_authority_owner": "\"\"PIEplugin.BRAIN\"\"",
+        "coord_closure_verdict": "\"\"OPEN\"\"",
+        "coord_constraint_identifiers": "\"[\"operator_refinement\",\"CoreMechanismPullUp::dispatch_request\"]\"",
+        "coord_domain_id": "\"\"cognition_claim_certification_v0_1\"\"",
+        "coord_domain_model_mode": "\"\"RECOVERABLE_DESCENDANT_ONLY\"\"",
+        "coord_engine_path": "\"[\"request_aperture\",\"invariants\",\"generic_engine\",\"variation\",\"field_equation\",\"dynamics\",\"expand\",\"select\",\"project\",\"close\"]\"",
+        "coord_model_role": "\"\"ZP_SYSTEM_REFERENCE\"\"",
+        "coord_plan_conjugacy_verified": "\"true\"",
+        "coord_plan_identity": "\"\"pie-plan::a4834358cfe3097da25e8587\"\"",
+        "coord_plan_projection_digest": "\"\"f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c\"\"",
+        "coord_protected_law_coverage": "\"[\"candidate_level_separation\",\"description_execution_separation\",\"returned_ancestry_before_enactment\"]\"",
+        "coord_residue_verdict": "\"\"CARRIED\"\"",
+        "coord_structural_equality_required": "\"false\"",
+        "coord_system_model_mode": "\"\"FROZEN_WITHIN_TRANSACTION\"\"",
+        "coord_transaction_identity": "\"\"pie-tx::6d9cc32ee2a3de50d7812e5b\"\"",
+        "coord_types": "\"{\"command\":\"Cmd_A_to_B\",\"comparison_interface\":\"chi_d\",\"result\":\"Result_B_to_A\"}\"",
+        "coord_witness_class": "\"\"under_specified\"\"",
+        "plugin_projection_well_typed": true
+      },
+      "execution_time": 0.03901410102844238,
+      "receipt_digest": "beeabfdd47a58abab11933a1c7a0123383f2a5ddea0ce6f2776105531084999f",
+      "model_digest": "beeabfdd47a58abab11933a1c7a0123383f2a5ddea0ce6f2776105531084999f"
+    }
+  },
+  "cell": {
+    "current_scope": {
+      "label": "cognition_claim_certification_v0_1",
+      "authority": "CALLER_DECLARED_HOST_SCOPE",
+      "active_cell_identity": "pie-cell::0f0a74c7f48cd45b887dd8cc"
+    },
+    "active_obstruction": {
+      "selected": "under_specified",
+      "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+    },
+    "routed_action": {
+      "action_class": "operator_refinement",
+      "routed_surface": "CoreMechanismPullUp",
+      "primitive": "CoreMechanismPullUp::dispatch_request",
+      "verdict": "ACTUATION_REFUSED",
+      "certificate_scope": "PIE_TOOL_ROUTE_ONLY",
+      "forcing_recovery": null,
+      "contract_location": null,
+      "composition": null,
+      "lemma_cache": {
+        "verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY",
+        "qwen_faces_generated": false
+      },
+      "construction_gap": null,
+      "construction_check": null,
+      "construction_return": null,
+      "actual_consequence": null,
+      "derivation": null
+    },
+    "intake": null,
+    "construction_continuation": null,
+    "next_action": null,
+    "admitted_files": [
+      "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+      "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+      "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+      "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+      "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+    ],
+    "declared_output_files": [],
+    "effect_residue": [],
+    "work_cone": {
+      "schema": "pie-work-cone-v0.1",
+      "cell_identity": "pie-cell::0f0a74c7f48cd45b887dd8cc",
+      "scope": "cognition_claim_certification_v0_1",
+      "source_aperture_id": null,
+      "serena": {
+        "endpoint": "http://127.0.0.1:9121/mcp",
+        "project": "PIE_v1.0",
+        "connection": "EXISTING_SHARED_SINGLETON",
+        "targets": [
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+              "sha256": "36ea71dcb897b5cd7e5a18b05ebd5eefbc658b8c67c62a243ac0368c9549e5fa"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_open_summary_v0_1.json",
+              "sha256": "158683c4b220472c19e01ab47720a495e579a384fdec997d049deeb1dff1ee21"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_theory_import_scaffold_v0_2\\epoch_5_theory_import_scaffold_v0_2.json",
+              "sha256": "8bcf0e7c34d705c59e9a70f1827c5ddcc799df068fa32dc0be85b91bff3a7921"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\CABBAGE UNIVERSE\\Tamagotchi v0.2\\run_world_first_runtime_v0_7.py",
+              "sha256": "5fd72f825e101bb06ca86287e652dd8da99aa592cf8620952aeb5fdb044f0826"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "get_symbols_overview",
+              "arguments": {
+                "relative_path": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_import_scaffold_v0_2.py",
+              "sha256": "d285b04fbbb10b4362fb8316c0e73dc83f7eabf05a36dd7aca19be1fe4c8323b"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "get_symbols_overview",
+              "arguments": {
+                "relative_path": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py"
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py",
+              "sha256": "b9f990696267fd064e7f1d55c32e213397f5dc5d879a300b6287c90dcf5a4ea9"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "get_symbols_overview",
+              "arguments": {
+                "relative_path": "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+              }
+            }
+          }
+        ]
+      },
+      "executor": {
+        "admitted_files": [
+          "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+          "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+          "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+          "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+          "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+        ],
+        "declared_output_files": []
+      },
+      "qwen": {
+        "component_identities": [],
+        "role": "ADMITTED_COMPONENT_COORDINATES_NOT_EXECUTION_AUTHORITY"
+      },
+      "verification": {
+        "affected_interfaces": [
+          {
+            "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+          },
+          {
+            "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+          },
+          {
+            "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "PIE_v2.0/tools/run_runtime_construction_audit_bridge_v0_1.py"
+          },
+          {
+            "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "operators/pie_main_operator_v1_12.py"
+          },
+          {
+            "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+          },
+          {
+            "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json"
+          }
+        ]
+      },
+      "residue": [],
+      "authority": "RETRIEVAL_PROJECTION_NOT_EXECUTION_OR_EDIT_ADMISSION"
+    },
+    "affected_interfaces": [
+      {
+        "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+      },
+      {
+        "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+      },
+      {
+        "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "PIE_v2.0/tools/run_runtime_construction_audit_bridge_v0_1.py"
+      },
+      {
+        "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "operators/pie_main_operator_v1_12.py"
+      },
+      {
+        "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+      },
+      {
+        "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json"
+      }
+    ],
+    "stopping_condition": {
+      "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+      "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+      "enforced": false
+    },
+    "carried_residue": {
+      "items": [
+        "operator_refinement_awaiting_CoreMechanismPullUp_run"
+      ],
+      "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+      "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+      "lemma_cache_verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY"
+    }
+  },
+  "planning": {
+    "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+    "plan_projection_digest": "f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c",
+    "conjugacy_verified": true
+  },
+  "brain": {
+    "Z_plugin": {
+      "schema": "pie_plugin_z3_projection_v0_1",
+      "owner": "PIEplugin.BRAIN",
+      "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+      "anchor_hashes": {
+        "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+        "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+        "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+      },
+      "typed_coordinates": {
+        "constraint_identifiers": [
+          "operator_refinement",
+          "CoreMechanismPullUp::dispatch_request"
+        ],
+        "types": {
+          "command": "Cmd_A_to_B",
+          "result": "Result_B_to_A",
+          "comparison_interface": "chi_d"
+        },
+        "model_role": "ZP_SYSTEM_REFERENCE",
+        "authority_owner": "PIEplugin.BRAIN",
+        "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+        "closure_verdict": "OPEN",
+        "residue_verdict": "CARRIED",
+        "witness_class": "under_specified",
+        "engine_path": [
+          "request_aperture",
+          "invariants",
+          "generic_engine",
+          "variation",
+          "field_equation",
+          "dynamics",
+          "expand",
+          "select",
+          "project",
+          "close"
+        ],
+        "system_model_mode": "FROZEN_WITHIN_TRANSACTION",
+        "domain_model_mode": "RECOVERABLE_DESCENDANT_ONLY",
+        "domain_id": "cognition_claim_certification_v0_1",
+        "structural_equality_required": false,
+        "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+        "plan_projection_digest": "f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c",
+        "plan_conjugacy_verified": true,
+        "protected_law_coverage": [
+          "candidate_level_separation",
+          "description_execution_separation",
+          "returned_ancestry_before_enactment"
+        ]
+      },
+      "model_source": "from z3 import Bool, Solver, String, StringVal, sat\nsolver = Solver()\nplugin_projection_well_typed = Bool('plugin_projection_well_typed')\nsolver.add(plugin_projection_well_typed)\nfrom z3 import Bool, Int, Implies, Not, Or\ncandidate_is_meta = Bool('candidate_is_meta')\ncandidate_route = Int('candidate_route')\ncandidate_is_description = Bool('candidate_is_description')\ncandidate_has_actual_return = Bool('candidate_has_actual_return')\ncandidate_enacts_change = Bool('candidate_enacts_change')\nsolver.add(Implies(candidate_is_meta, candidate_route == 1))\nsolver.add(Implies(Not(candidate_is_meta), Or(candidate_route == 0, candidate_route == 2)))\nsolver.add(Implies(candidate_enacts_change, candidate_has_actual_return))\nsolver.add(Implies(candidate_is_description, Not(candidate_enacts_change)))\n\nanchor_core = String('anchor_core')\nsolver.add(anchor_core == StringVal('f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515'))\nanchor_operators = String('anchor_operators')\nsolver.add(anchor_operators == StringVal('f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e'))\nanchor_pile = String('anchor_pile')\nsolver.add(anchor_pile == StringVal('e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d'))\ncoord_constraint_identifiers = String('coord_constraint_identifiers')\nsolver.add(coord_constraint_identifiers == StringVal('[\"operator_refinement\",\"CoreMechanismPullUp::dispatch_request\"]'))\ncoord_types = String('coord_types')\nsolver.add(coord_types == StringVal('{\"command\":\"Cmd_A_to_B\",\"comparison_interface\":\"chi_d\",\"result\":\"Result_B_to_A\"}'))\ncoord_model_role = String('coord_model_role')\nsolver.add(coord_model_role == StringVal('\"ZP_SYSTEM_REFERENCE\"'))\ncoord_authority_owner = String('coord_authority_owner')\nsolver.add(coord_authority_owner == StringVal('\"PIEplugin.BRAIN\"'))\ncoord_transaction_identity = String('coord_transaction_identity')\nsolver.add(coord_transaction_identity == StringVal('\"pie-tx::6d9cc32ee2a3de50d7812e5b\"'))\ncoord_closure_verdict = String('coord_closure_verdict')\nsolver.add(coord_closure_verdict == StringVal('\"OPEN\"'))\ncoord_residue_verdict = String('coord_residue_verdict')\nsolver.add(coord_residue_verdict == StringVal('\"CARRIED\"'))\ncoord_witness_class = String('coord_witness_class')\nsolver.add(coord_witness_class == StringVal('\"under_specified\"'))\ncoord_engine_path = String('coord_engine_path')\nsolver.add(coord_engine_path == StringVal('[\"request_aperture\",\"invariants\",\"generic_engine\",\"variation\",\"field_equation\",\"dynamics\",\"expand\",\"select\",\"project\",\"close\"]'))\ncoord_system_model_mode = String('coord_system_model_mode')\nsolver.add(coord_system_model_mode == StringVal('\"FROZEN_WITHIN_TRANSACTION\"'))\ncoord_domain_model_mode = String('coord_domain_model_mode')\nsolver.add(coord_domain_model_mode == StringVal('\"RECOVERABLE_DESCENDANT_ONLY\"'))\ncoord_domain_id = String('coord_domain_id')\nsolver.add(coord_domain_id == StringVal('\"cognition_claim_certification_v0_1\"'))\ncoord_structural_equality_required = String('coord_structural_equality_required')\nsolver.add(coord_structural_equality_required == StringVal('false'))\ncoord_plan_identity = String('coord_plan_identity')\nsolver.add(coord_plan_identity == StringVal('\"pie-plan::a4834358cfe3097da25e8587\"'))\ncoord_plan_projection_digest = String('coord_plan_projection_digest')\nsolver.add(coord_plan_projection_digest == StringVal('\"f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c\"'))\ncoord_plan_conjugacy_verified = String('coord_plan_conjugacy_verified')\nsolver.add(coord_plan_conjugacy_verified == StringVal('true'))\ncoord_protected_law_coverage = String('coord_protected_law_coverage')\nsolver.add(coord_protected_law_coverage == StringVal('[\"candidate_level_separation\",\"description_execution_separation\",\"returned_ancestry_before_enactment\"]'))\nvariables = {'plugin_projection_well_typed': plugin_projection_well_typed, 'candidate_is_meta': candidate_is_meta, 'candidate_route': candidate_route, 'candidate_is_description': candidate_is_description, 'candidate_has_actual_return': candidate_has_actual_return, 'candidate_enacts_change': candidate_enacts_change, 'anchor_core': anchor_core, 'anchor_operators': anchor_operators, 'anchor_pile': anchor_pile, 'coord_constraint_identifiers': coord_constraint_identifiers, 'coord_types': coord_types, 'coord_model_role': coord_model_role, 'coord_authority_owner': coord_authority_owner, 'coord_transaction_identity': coord_transaction_identity, 'coord_closure_verdict': coord_closure_verdict, 'coord_residue_verdict': coord_residue_verdict, 'coord_witness_class': coord_witness_class, 'coord_engine_path': coord_engine_path, 'coord_system_model_mode': coord_system_model_mode, 'coord_domain_model_mode': coord_domain_model_mode, 'coord_domain_id': coord_domain_id, 'coord_structural_equality_required': coord_structural_equality_required, 'coord_plan_identity': coord_plan_identity, 'coord_plan_projection_digest': coord_plan_projection_digest, 'coord_plan_conjugacy_verified': coord_plan_conjugacy_verified, 'coord_protected_law_coverage': coord_protected_law_coverage}\nif solver.check() == sat:\n    export_solution(solver=solver, variables=variables)\nelse:\n    export_solution(satisfiable=False)\n",
+      "model_source_sha256": "047e7878e3b2df051f19293576b25425a57ff964e86222e9612d79512f22e1d6",
+      "satisfiable": null,
+      "projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412"
+    },
+    "Z_plugin_solution": {
+      "schema": "pie_plugin_executable_z3_receipt_v0_1",
+      "execution_engine": "mcp_solver.z3.environment.execute_z3_code",
+      "runtime": "handoff-derived custom MCP-Solver v3 Z3",
+      "runtime_executable": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "runtime_fingerprint": "eeb5ee2dcb0f9e471d504520a528f88b20f1d08b3116ec2ae4df63115e749e68",
+      "runtime_source_hashes": {
+        "environment_source": "f1de1c4f4efe7f05bdf4d834d7ca07e9ba02b7549213dee96a6f6ad24fad3c60",
+        "model_manager_source": "95d7c98aca082a8b2ad4d3fa95c81f1d73a4ad4cf9aa99ce33763b6a33aafa7a"
+      },
+      "model_source_sha256": "047e7878e3b2df051f19293576b25425a57ff964e86222e9612d79512f22e1d6",
+      "status": "success",
+      "satisfiable": true,
+      "values": {
+        "anchor_core": "\"f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515\"",
+        "anchor_operators": "\"f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e\"",
+        "anchor_pile": "\"e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d\"",
+        "candidate_enacts_change": false,
+        "candidate_has_actual_return": false,
+        "candidate_is_description": true,
+        "candidate_is_meta": false,
+        "candidate_route": 2,
+        "coord_authority_owner": "\"\"PIEplugin.BRAIN\"\"",
+        "coord_closure_verdict": "\"\"OPEN\"\"",
+        "coord_constraint_identifiers": "\"[\"operator_refinement\",\"CoreMechanismPullUp::dispatch_request\"]\"",
+        "coord_domain_id": "\"\"cognition_claim_certification_v0_1\"\"",
+        "coord_domain_model_mode": "\"\"RECOVERABLE_DESCENDANT_ONLY\"\"",
+        "coord_engine_path": "\"[\"request_aperture\",\"invariants\",\"generic_engine\",\"variation\",\"field_equation\",\"dynamics\",\"expand\",\"select\",\"project\",\"close\"]\"",
+        "coord_model_role": "\"\"ZP_SYSTEM_REFERENCE\"\"",
+        "coord_plan_conjugacy_verified": "\"true\"",
+        "coord_plan_identity": "\"\"pie-plan::a4834358cfe3097da25e8587\"\"",
+        "coord_plan_projection_digest": "\"\"f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c\"\"",
+        "coord_protected_law_coverage": "\"[\"candidate_level_separation\",\"description_execution_separation\",\"returned_ancestry_before_enactment\"]\"",
+        "coord_residue_verdict": "\"\"CARRIED\"\"",
+        "coord_structural_equality_required": "\"false\"",
+        "coord_system_model_mode": "\"\"FROZEN_WITHIN_TRANSACTION\"\"",
+        "coord_transaction_identity": "\"\"pie-tx::6d9cc32ee2a3de50d7812e5b\"\"",
+        "coord_types": "\"{\"command\":\"Cmd_A_to_B\",\"comparison_interface\":\"chi_d\",\"result\":\"Result_B_to_A\"}\"",
+        "coord_witness_class": "\"\"under_specified\"\"",
+        "plugin_projection_well_typed": true
+      },
+      "execution_time": 0.03901410102844238,
+      "receipt_digest": "beeabfdd47a58abab11933a1c7a0123383f2a5ddea0ce6f2776105531084999f",
+      "model_digest": "beeabfdd47a58abab11933a1c7a0123383f2a5ddea0ce6f2776105531084999f"
+    },
+    "Z_solver": {
+      "owner": "PIEsolver.BRAIN",
+      "state": "MUTABLE_DOMAIN_PARENT_DECLARED",
+      "domain": {
+        "domain_id": "cognition_claim_certification_v0_1",
+        "solver_parent": "PIE_v2.0",
+        "memory_head": null,
+        "grammar_ref": null
+      }
+    },
+    "Sync_B": false
+  },
+  "engine": {
+    "schema": "pie_generic_engine_process_v0_2",
+    "engine_identity": "pie-engine::ee78c3cc8981dff47c8d20bf",
+    "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+    "status": "RUNNING",
+    "planning": {
+      "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+      "projection_digest": "f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c",
+      "H": {
+        "anchor_hashes": {
+          "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+          "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+          "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+        },
+        "engine_path": [
+          "request_aperture",
+          "invariants",
+          "generic_engine",
+          "variation",
+          "field_equation",
+          "dynamics",
+          "expand",
+          "select",
+          "project",
+          "close"
+        ],
+        "comparison_interface": "chi_d",
+        "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+        "domain_id": "cognition_claim_certification_v0_1",
+        "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b"
+      },
+      "Sigma_isotropic_digest": "b608b4d6cfcdfb314635f304265ab46fbf4828e714717837523ac17e8cf22598",
+      "Sigma_anisotropic_digest": "35a8b81f24b85d4ab6453f997833cbc7901455093b167069b8a84b25ad0bcd3b",
+      "J_H_digest": "15cd9483038d011451cc02d903d615c25ea6a315f28ba8b2d0b52241e05ad0db"
+    },
+    "stage_order": [
+      "request_aperture",
+      "invariants",
+      "generic_engine",
+      "variation",
+      "field_equation",
+      "dynamics",
+      "expand",
+      "select",
+      "project",
+      "close"
+    ],
+    "current_stage": "invariants",
+    "completed_stages": [
+      "request_aperture"
+    ],
+    "stage_records": {
+      "request_aperture": {
+        "attempts": 1,
+        "decision": "ADVANCE",
+        "result": {
+          "scope": {
+            "label": "cognition_claim_certification_v0_1",
+            "authority": "CALLER_DECLARED_HOST_SCOPE",
+            "active_cell_identity": "pie-cell::0f0a74c7f48cd45b887dd8cc"
+          },
+          "obstruction": {
+            "selected": "under_specified",
+            "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+          },
+          "routed_action": {
+            "action_class": "operator_refinement",
+            "routed_surface": "CoreMechanismPullUp",
+            "primitive": "CoreMechanismPullUp::dispatch_request",
+            "verdict": "ACTUATION_REFUSED",
+            "certificate_scope": "PIE_TOOL_ROUTE_ONLY",
+            "forcing_recovery": null,
+            "contract_location": null,
+            "composition": null,
+            "lemma_cache": {
+              "verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY",
+              "qwen_faces_generated": false
+            },
+            "construction_gap": null,
+            "construction_check": null,
+            "construction_return": null,
+            "actual_consequence": null,
+            "derivation": null
+          },
+          "admitted_files": [
+            "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+            "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+            "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+            "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+            "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+            "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+          ],
+          "affected_interfaces": [
+            {
+              "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+              "relation": "EXPLICIT_REFERENCE",
+              "target": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+            },
+            {
+              "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+              "relation": "EXPLICIT_REFERENCE",
+              "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+            },
+            {
+              "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+              "relation": "EXPLICIT_REFERENCE",
+              "target": "PIE_v2.0/tools/run_runtime_construction_audit_bridge_v0_1.py"
+            },
+            {
+              "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+              "relation": "EXPLICIT_REFERENCE",
+              "target": "operators/pie_main_operator_v1_12.py"
+            },
+            {
+              "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+              "relation": "EXPLICIT_REFERENCE",
+              "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+            },
+            {
+              "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+              "relation": "EXPLICIT_REFERENCE",
+              "target": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json"
+            }
+          ]
+        },
+        "residue": [
+          "operator_refinement_awaiting_CoreMechanismPullUp_run",
+          "route_verdict:ACTUATION_REFUSED"
+        ]
+      },
+      "invariants": {
+        "attempts": 0,
+        "decision": "PENDING",
+        "result": {
+          "anchor_hashes": {
+            "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+            "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+            "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+          },
+          "plugin_projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412",
+          "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+          "domain_parent": "PIE_v2.0"
+        },
+        "residue": [
+          "operator_refinement_awaiting_CoreMechanismPullUp_run",
+          "route_verdict:ACTUATION_REFUSED"
+        ]
+      }
+    },
+    "fixed_system_reference": {
+      "model": "ZP",
+      "mode": "FROZEN_WITHIN_TRANSACTION",
+      "anchor_hashes": {
+        "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+        "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+        "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+      },
+      "projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412"
+    },
+    "mutable_domain_reference": {
+      "model": "ZS",
+      "mode": "MUTABLE_RECOVERABLE_DESCENDANT",
+      "domain_id": "cognition_claim_certification_v0_1",
+      "solver_parent": "PIE_v2.0",
+      "memory_head": null,
+      "grammar_ref": null
+    },
+    "comparison_interface": {
+      "name": "chi_d",
+      "structural_equality_required": false,
+      "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+      "mutation_law": "DeltaZS_in_kernel_chi_d_requires_no_core_update"
+    },
+    "carried_residue": [
+      "operator_refinement_awaiting_CoreMechanismPullUp_run",
+      "route_verdict:ACTUATION_REFUSED"
+    ],
+    "lineage": {
+      "parent_transaction": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+      "parent_plan": "pie-plan::a4834358cfe3097da25e8587",
+      "event_digests": []
+    },
+    "next_operation": "supply the recovered invariant face to pie_engine_step"
+  }
+}

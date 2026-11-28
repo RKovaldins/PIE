@@ -1,0 +1,250 @@
+{
+  "current_scope": {
+    "label": "multifaceted_holonomy_manuscript_20261031",
+    "authority": "CALLER_DECLARED_HOST_SCOPE",
+    "active_cell_identity": "pie-cell::44570109265bd7fb2600e8a3"
+  },
+  "active_obstruction": {
+    "selected": "FORCED_WITHIN_DECLARED_FIBER",
+    "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+  },
+  "routed_action": {
+    "action_class": "runtime_contract_recovery",
+    "routed_surface": "KnownContract",
+    "primitive": "ReadoutTransport::aef5e1a1bb07880692f6",
+    "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+    "forcing_recovery": {
+      "schema": "pie-forcing-recovery-v0.1",
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+      "survivors": [
+        "ReadoutTransport::aef5e1a1bb07880692f6"
+      ],
+      "excluded": [],
+      "residue": [],
+      "coverage": {
+        "complete": true,
+        "boundary": "only the explicitly requested source-declared composition; not all owner laws",
+        "source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+          "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+          "pointer": "/operations/1531"
+        }
+      },
+      "qwen_faces_generated": false,
+      "proof_receipt_opened": false,
+      "execution_certified": false,
+      "survivor_classes": [
+        [
+          "ReadoutTransport::aef5e1a1bb07880692f6"
+        ]
+      ],
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "necessity_scope": "only the explicitly requested source-declared composition; not all owner laws",
+      "domain_memory_head": "fdf6b9ec407f6adb0fc7cae26b3c31b11a304cecec6b302d560934c68ab7e12a"
+    },
+    "contract_location": {
+      "sources": [],
+      "authority": "LOCATION_NOT_APPLICABILITY",
+      "cached_candidates": []
+    },
+    "composition": {
+      "identity": "ReadoutTransport::aef5e1a1bb07880692f6",
+      "steps": [
+        {
+          "identity": "ReadoutTransport.execute::c02d2fe2806a80df669a",
+          "symbol": "readout_transport",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\readout_transport.py",
+            "sha256": "37bd7dba553ba2a49395c1e73ec815390f9d609efa6500d076b2df4b0d4100a2"
+          },
+          "input_port": "BoundObserverCase",
+          "output_port": "ReadoutTransportResult"
+        }
+      ],
+      "interfaces": [],
+      "authority": "CURRENT_CHECKED_CONTRACT_NOT_EXECUTION"
+    },
+    "lemma_cache": {
+      "verdict": "FORCING_CACHE_COLD",
+      "qwen_faces_generated": false,
+      "execution_certified": false,
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION"
+    },
+    "construction_gap": null,
+    "construction_check": {
+      "construction_state": "COMPILED_AWAITING_ACTUAL_RETURN",
+      "ratio_closure": "CONSTRUCTION_OPEN_CARRIED",
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER"
+    },
+    "construction_return": null,
+    "actual_consequence": null,
+    "derivation": null
+  },
+  "intake": {
+    "status": "COMPILED",
+    "schema_id": "pie.intake.readouttransport",
+    "schema_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+      "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+      "pointer": "/operations/1531"
+    },
+    "pressure_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\pressures\\aaaba83f13e810dcfdb2ecc61e20fc292500a111d5687427833e4d37e0c20880.json",
+      "sha256": "8346cfbc45e8e4140bcc1df36f3dd1cf1c125672c543300fa67a06112316af8c"
+    },
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\0b69cf164261d553a7e529b39051fed5ac62965fb33d6fe516c8877ef0f455f6.json",
+      "sha256": "7c282ad2c0b53b8d3862468db3ee2721486d871eedda69582edc939cff1e632f"
+    },
+    "obligation_digest": "5ce678708320badbe41c32c0b8e99a28ead62672d617cf7e8380caf78389e243",
+    "translation": {
+      "contract_id": "PIE.UNIVERSAL_TRANSLATION.v0_1",
+      "verdict": "TRANSLATED_EXACT",
+      "receipt_sha256": "0d3bb181cd6d2862a657d0f0805f3602dfae079799941c2570abb97d9f396571"
+    },
+    "unencoded_demand": "ReadoutTransport",
+    "prose_entailment_claimed": false,
+    "operation_recovery": {
+      "method": "caller-selected operation/form; not semantic entailment",
+      "candidates": [
+        {
+          "identity": "ReadoutTransport",
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+            "pointer": "/operations/1531"
+          },
+          "evidence": {
+            "mode": "caller_selected_form",
+            "matched_groups": []
+          }
+        }
+      ],
+      "referents": [
+        {
+          "identity": "ReadoutTransport",
+          "matched_aliases": [
+            "ReadoutTransport",
+            "ReadoutTransport"
+          ],
+          "role": "REFERENCE_NOT_EXECUTION"
+        }
+      ],
+      "request_aperture": {
+        "aperture_id": "request_aperture_016d298938b58d78",
+        "structural_signature_digest": "64569e405c36ecec691b51c2e73d2cdd116f5151bf665bbd5356f2b4566454d1",
+        "role": "DEMAND_RELATIVE_DOMAIN_EVIDENCE"
+      }
+    }
+  },
+  "construction_continuation": null,
+  "next_action": {
+    "tool": "pie_execute_contract",
+    "arguments": {
+      "question": "ReadoutTransport",
+      "scope": "multifaceted_holonomy_manuscript_20261031",
+      "context": {
+        "intake": {
+          "schema_id": "pie.intake.readouttransport",
+          "values": {
+            "case_source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\cases\\conjugate.json",
+              "sha256": "22983966ab466c6d35cbb5363b1a576f89cb99e91c2b391f6636ccb506b3b053"
+            }
+          }
+        },
+        "engine_work": {
+          "engine_identity": "pie-engine::88a88d2917875cbbb4fb4937",
+          "stage": "expand",
+          "work_identity": "manuscript-conjugate",
+          "operation": "ReadoutTransport"
+        }
+      }
+    },
+    "requires": "context.execution_authorized=true for this current action"
+  },
+  "admitted_files": [],
+  "declared_output_files": [],
+  "effect_residue": [],
+  "work_cone": {
+    "schema": "pie-work-cone-v0.1",
+    "cell_identity": "pie-cell::44570109265bd7fb2600e8a3",
+    "scope": "multifaceted_holonomy_manuscript_20261031",
+    "source_aperture_id": "request_aperture_016d298938b58d78",
+    "serena": {
+      "endpoint": "http://127.0.0.1:9121/mcp",
+      "project": "PIE_v1.0",
+      "connection": "EXISTING_SHARED_SINGLETON",
+      "targets": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\readout_transport.py",
+            "sha256": "37bd7dba553ba2a49395c1e73ec815390f9d609efa6500d076b2df4b0d4100a2"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "readout_transport",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/readout_transport.py",
+              "name_path_pattern": "readout_transport",
+              "include_body": false
+            }
+          }
+        }
+      ]
+    },
+    "executor": {
+      "admitted_files": [],
+      "declared_output_files": []
+    },
+    "qwen": {
+      "component_identities": [
+        "ReadoutTransport::aef5e1a1bb07880692f6"
+      ],
+      "role": "ADMITTED_COMPONENT_COORDINATES_NOT_EXECUTION_AUTHORITY"
+    },
+    "verification": {
+      "affected_interfaces": []
+    },
+    "residue": [],
+    "authority": "RETRIEVAL_PROJECTION_NOT_EXECUTION_OR_EDIT_ADMISSION"
+  },
+  "affected_interfaces": [],
+  "stopping_condition": {
+    "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+    "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+    "enforced": false
+  },
+  "carried_residue": {
+    "items": [],
+    "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+    "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+    "lemma_cache_verdict": "FORCING_CACHE_COLD"
+  },
+  "source_retrieval": {
+    "status": "CONE_BOUND",
+    "cone_identity": "efdb1d795f68d89f9964848dbf3a4d0320a747e6992fa2f6ea9c8b56e9025419",
+    "next_action": {
+      "tool": "pie_source_query",
+      "arguments": {
+        "cone_identity": "efdb1d795f68d89f9964848dbf3a4d0320a747e6992fa2f6ea9c8b56e9025419"
+      }
+    },
+    "query_inputs": {
+      "mode": [
+        "text",
+        "symbol",
+        "overview"
+      ],
+      "query": "literal text or symbol name"
+    },
+    "scope": "READ_ONLY_RETRIEVAL_NOT_EDIT_OR_EXECUTION_AUTHORITY",
+    "open_gaps": [
+      "LSP_INITIAL_INDEX_NOT_CONE_SCOPED",
+      "LSP_FRESHNESS_POLL_NOT_CONE_SCOPED"
+    ]
+  }
+}

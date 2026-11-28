@@ -1,0 +1,272 @@
+[
+  {
+    "mode": "reconstructing",
+    "case": "R01_continuation",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_010\\request.json",
+      "sha256": "c5002b5382f4e1a94fc944a2f0afcd99482952bc1c23414761e3ff78466eea4b"
+    },
+    "exit": 1,
+    "elapsed_s": 0.203,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_010\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_010\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R02_nonvacuous_readout",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_011\\request.json",
+      "sha256": "1ae5316cce0b28417f144da79696dd07fd3956cf06ae33fedfa88a0a0fdbd860"
+    },
+    "exit": 1,
+    "elapsed_s": 0.172,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_011\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_011\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R03_changed_induced_law",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_012\\request.json",
+      "sha256": "dae088700a2d10e38dd7995c68244d2ba615eaf1e67339fa3a4e2f46cda98f36"
+    },
+    "exit": 1,
+    "elapsed_s": 0.187,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_012\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_012\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R04_expanded_operations",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_013\\request.json",
+      "sha256": "7ab8d0a614d347b13a524485e2affff294d650d565880eba47c95a47935f93df"
+    },
+    "exit": 1,
+    "elapsed_s": 0.172,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_013\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_013\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R05_select_separating_probe",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_014\\request.json",
+      "sha256": "eb87ba2ee963cc0a7643fee029ff7d64c82664334351fbac257e87a2bec9ceeb"
+    },
+    "exit": 1,
+    "elapsed_s": 0.188,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_014\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_014\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_015\\request.json",
+      "sha256": "9571489fde072319a7415131b25fcfe27efd587c3b147bc77ba2a6040117b0cc"
+    },
+    "exit": 1,
+    "elapsed_s": 0.203,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_015\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_015\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_016\\request.json",
+      "sha256": "03159a9f53a8801a481c140c78b4427e87a7b5f9cfe069cea768e9fc53a72faf"
+    },
+    "exit": 1,
+    "elapsed_s": 0.219,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_016\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_016\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_017\\request.json",
+      "sha256": "b296639d3f731922178b03c24f648dcb1d206b16be86c0db3a42d03bc96ab4d8"
+    },
+    "exit": 1,
+    "elapsed_s": 0.187,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_017\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_017\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R07_withhold_unread_source",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_018\\request.json",
+      "sha256": "cf7ad47124001e4c132d90a1d76aa06b9b3ef23cdf64125ca46ae0bb2a6df632"
+    },
+    "exit": 1,
+    "elapsed_s": 0.172,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_018\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_018\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R08_changed_measured_state",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_019\\request.json",
+      "sha256": "42c52afedd07539ae2e54f502b8b00c19af7a219fd37a3391656b89b9cca9c57"
+    },
+    "exit": 1,
+    "elapsed_s": 0.156,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_019\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_001\\reconstructing\\call_019\\stderr.txt",
+      "sha256": "a6b4f9ed36b8b9810fc026ad3000cc5397bb8c837e3aeca6980ee0cf2cf8af2e"
+    },
+    "returned": {
+      "status": "EXECUTOR_ERROR",
+      "exit": 1,
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 83, in <module>\n    main()\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py\", line 30, in main\n    from pie_runtime.thought_gremlin import quotient_domain as domain\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py\", line 3, in <module>\n    from .development_assistant import PIEDevelopmentAssistant\n  File \"C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py\", line 22, in <module>\n    from factorio_factory.dual_qwen_lineage import (\nModuleNotFoundError: No module named 'factorio_factory'\n"
+    }
+  }
+]

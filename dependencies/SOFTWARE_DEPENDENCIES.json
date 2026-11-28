@@ -1,0 +1,50 @@
+{
+  "schema": "publication-software-dependencies-v0.1",
+  "certification_runtime": "The exact frozen trial constructor and verification implementation are the readable copies in source/workspace. These reference archives do not replace the frozen candidate.",
+  "opencode": {
+    "version": "2.4.1",
+    "upstream": "https://github.com/anomalyco/opencode",
+    "revision_status": "Downloaded source tree; no independent Git metadata in that directory. File digests identify these actual bytes.",
+    "source": {
+      "archive": "dependencies/software/opencode-2.4.1-local-source.zip",
+      "sha256": "8dc468f96e115daa524094afb05cf5043ab5d58afeb8fe3b61ae01ea6bdf2344",
+      "file_count": 14229,
+      "index": "dependencies/software/opencode-2.4.1-local-source.files.json"
+    },
+    "build_lock": "bun.lock inside archive",
+    "role": "Coding environment and execution API; a running installation is not required for the fixed certification replay."
+  },
+  "pie_plugin": {
+    "source": {
+      "archive": "dependencies/software/pie-plugin-reference-source.zip",
+      "sha256": "3e66a01f6bd6ddc44a26ba459ba96cf1c4d928f7d36b47884dc183b04abfe716",
+      "file_count": 1398,
+      "index": "dependencies/software/pie-plugin-reference-source.files.json"
+    },
+    "role": "Reference plugin source, MCP proxies, hooks, skills and bundled runtime code. Model weights, training/cache directories and local installation config are excluded; the deterministic experiment has no model endpoint dependency."
+  },
+  "serena": {
+    "upstream": "https://github.com/oraios/serena",
+    "role": "Source retrieval and navigation used in research; no server dependency in certification replay."
+  },
+  "mcp_solver": {
+    "upstream": "https://github.com/szeider/mcp-solver",
+    "role": "Research/solver integration cited in the manuscript; the preserved Lean and deterministic trial replay do not invoke its service."
+  },
+  "lean": {
+    "version": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "archive": "dependencies/lean/lean-4.36.0-windows.zip",
+    "archive_sha256": "5af5f955df6cfe37082d71c56c7d47fe620faa9f59e14b917b43976c08dc676b"
+  },
+  "mathlib": {
+    "version": "v4.36.0",
+    "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "source_pin": "dependencies/mathlib/PIN.json"
+  },
+  "python": "CPython 3.12 x64; numerical distributions and licenses in dependencies/python/python312-windows-packages.zip",
+  "other_environment_requirements": [
+    "Git for Windows supplies git/env preflight utilities for the original Comparator.",
+    "A TeX distribution with the article, amsmath, listings and hyperref packages rebuilds the manuscript."
+  ]
+}

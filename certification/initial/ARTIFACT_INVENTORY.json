@@ -1,0 +1,1677 @@
+{
+  "schema": "cognition-experiment-artifact-inventory-v0.1",
+  "root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1",
+  "files": [
+    {
+      "path": "__pycache__/certify_claim.cpython-312.pyc",
+      "bytes": 7241,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "bootstrap_verification_sources.py",
+      "bytes": 2732,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "build_model.py",
+      "bytes": 5383,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "BUILD_RECEIPT.json",
+      "bytes": 592,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "certify_claim.py",
+      "bytes": 4085,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "CLAIM_CONTROL_RESULTS.json",
+      "bytes": 6771,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "CLAIM_SCHEMA.json",
+      "bytes": 641,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "COGNITION_CLAIM.json",
+      "bytes": 2096,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "COGNITION_CLAIM_RESULT.json",
+      "bytes": 835,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "ENGINE_FINAL.json",
+      "bytes": 22512,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "ENGINE_START.json",
+      "bytes": 45676,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "EVIDENCE_BINDINGS.json",
+      "bytes": 4595,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/Audit.lean",
+      "bytes": 145,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/Challenge.lean",
+      "bytes": 170,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/Definitions.lean",
+      "bytes": 974,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/lakefile.toml",
+      "bytes": 120,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/lean-toolchain",
+      "bytes": 25,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/Main.lean",
+      "bytes": 851,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/ir/Challenge.c",
+      "bytes": 1354,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/ir/Challenge.c.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/ir/Challenge.setup.json",
+      "bytes": 343,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/ir/Definitions.c",
+      "bytes": 8615,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/ir/Definitions.c.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/ir/Definitions.setup.json",
+      "bytes": 135,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Challenge.ilean",
+      "bytes": 754,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Challenge.ilean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Challenge.olean",
+      "bytes": 8224,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Challenge.olean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Challenge.trace",
+      "bytes": 2657,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Definitions.ilean",
+      "bytes": 3498,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Definitions.ilean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Definitions.olean",
+      "bytes": 119800,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Definitions.olean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/Definitions.trace",
+      "bytes": 2392,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/.lake/build/lib/lean/WrongChallenge.olean",
+      "bytes": 8120,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/Challenge.lean",
+      "bytes": 176,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/Definitions.lean",
+      "bytes": 1010,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/lake-manifest.json",
+      "bytes": 141,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/lakefile.toml",
+      "bytes": 94,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/lean-toolchain",
+      "bytes": 26,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/challenge/WrongChallenge.lean",
+      "bytes": 167,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/ir/Definitions.c",
+      "bytes": 8588,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/ir/Definitions.c.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/ir/Definitions.setup.json",
+      "bytes": 134,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/ir/Main.c",
+      "bytes": 1341,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/ir/Main.c.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/ir/Main.setup.json",
+      "bytes": 336,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Definitions.ilean",
+      "bytes": 3498,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Definitions.ilean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Definitions.olean",
+      "bytes": 119800,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Definitions.olean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Definitions.trace",
+      "bytes": 2382,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Main.ilean",
+      "bytes": 3281,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Main.ilean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Main.olean",
+      "bytes": 23400,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Main.olean.hash",
+      "bytes": 16,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/.lake/build/lib/lean/Main.trace",
+      "bytes": 2430,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/Audit.lean",
+      "bytes": 151,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/Definitions.lean",
+      "bytes": 1010,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/lake-manifest.json",
+      "bytes": 140,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/lakefile.toml",
+      "bytes": 88,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/lean-toolchain",
+      "bytes": 26,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "formal/projects/solution/Main.lean",
+      "bytes": 878,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "FORMAL_CLAIM.json",
+      "bytes": 775,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "FORMAL_CLAIM_RESULT.json",
+      "bytes": 1009,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "INITIAL_INTAKE_OBSTRUCTION.json",
+      "bytes": 2034,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/ACTIVE_RUN.json",
+      "bytes": 160,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/audit_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/audit_solution.stdout",
+      "bytes": 335,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/build_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/build_challenge.stdout",
+      "bytes": 221,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/build_solution.stderr",
+      "bytes": 114,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/build_solution.stdout",
+      "bytes": 107,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/challenge.export",
+      "bytes": 626560,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/comparator_original_method.stderr",
+      "bytes": 99,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/comparator_original_method.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/EXECUTOR_JOURNAL.json",
+      "bytes": 7145,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/FORMAL_CERTIFICATION.json",
+      "bytes": 5311,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/judge/comparator.json",
+      "bytes": 733,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_001/solution.export",
+      "bytes": 120046,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/audit_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/audit_solution.stdout",
+      "bytes": 335,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/build_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/build_challenge.stdout",
+      "bytes": 180,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/build_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/build_solution.stdout",
+      "bytes": 40,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/challenge.export",
+      "bytes": 626560,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/comparator_native_exports.stderr",
+      "bytes": 131,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/comparator_native_exports.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/comparator_original_method.stderr",
+      "bytes": 99,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/comparator_original_method.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/EXECUTOR_JOURNAL.json",
+      "bytes": 8861,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/FORMAL_CERTIFICATION.json",
+      "bytes": 5607,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/judge/comparator.json",
+      "bytes": 733,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_002/solution.export",
+      "bytes": 120046,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/audit_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/audit_solution.stdout",
+      "bytes": 335,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/build_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/build_challenge.stdout",
+      "bytes": 180,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/build_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/build_solution.stdout",
+      "bytes": 40,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/challenge.export",
+      "bytes": 626560,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/comparator_native_exports.stderr",
+      "bytes": 267,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/comparator_native_exports.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/comparator_original_method.stderr",
+      "bytes": 99,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/comparator_original_method.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/EXECUTOR_JOURNAL.json",
+      "bytes": 8858,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/FORMAL_CERTIFICATION.json",
+      "bytes": 5606,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/judge/comparator.json",
+      "bytes": 733,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_003/solution.export",
+      "bytes": 120046,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/audit_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/audit_solution.stdout",
+      "bytes": 335,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/build_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/build_challenge.stdout",
+      "bytes": 180,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/build_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/build_solution.stdout",
+      "bytes": 40,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/challenge.export",
+      "bytes": 626560,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/comparator_native_exports.stderr",
+      "bytes": 105,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/comparator_native_exports.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/comparator_original_method.stderr",
+      "bytes": 99,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/comparator_original_method.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/EXECUTOR_JOURNAL.json",
+      "bytes": 8858,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/FORMAL_CERTIFICATION.json",
+      "bytes": 5607,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/judge/comparator.json",
+      "bytes": 423,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_004/solution.export",
+      "bytes": 120046,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/audit_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/audit_solution.stdout",
+      "bytes": 335,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/build_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/build_challenge.stdout",
+      "bytes": 180,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/build_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/build_solution.stdout",
+      "bytes": 40,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/challenge.export",
+      "bytes": 635521,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/comparator_native_exports.stderr",
+      "bytes": 109,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/comparator_native_exports.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/comparator_original_method.stderr",
+      "bytes": 99,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/comparator_original_method.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/EXECUTOR_JOURNAL.json",
+      "bytes": 8992,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/FORMAL_CERTIFICATION.json",
+      "bytes": 5607,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/judge/comparator.json",
+      "bytes": 423,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_005/solution.export",
+      "bytes": 129284,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/audit_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/audit_solution.stdout",
+      "bytes": 335,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/build_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/build_challenge.stdout",
+      "bytes": 180,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/build_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/build_solution.stdout",
+      "bytes": 40,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/challenge.export",
+      "bytes": 347863806,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/comparator_native_exports.stderr",
+      "bytes": 175,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/comparator_native_exports.stdout",
+      "bytes": 255,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/comparator_original_method.stderr",
+      "bytes": 99,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/comparator_original_method.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/EXECUTOR_JOURNAL.json",
+      "bytes": 8721,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/FORMAL_CERTIFICATION.json",
+      "bytes": 5609,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/judge/comparator.json",
+      "bytes": 423,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/attempt_006/solution.export",
+      "bytes": 347875637,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/build_challenge.stderr",
+      "bytes": 136,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/build_challenge.stdout",
+      "bytes": 1687,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/CURRENT_MINIMAL_RUN.json",
+      "bytes": 462,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/CURRENT_RUN.json",
+      "bytes": 462,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/EXECUTOR_JOURNAL.json",
+      "bytes": 1038,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/challenge.export",
+      "bytes": 1040488,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/comparator.json",
+      "bytes": 707,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/comparator.stderr",
+      "bytes": 56,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/comparator.stdout",
+      "bytes": 256,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/EXECUTOR_JOURNAL.json",
+      "bytes": 5190,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/export_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/export_solution.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/EXPORT_TARGETS.json",
+      "bytes": 1071,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/FORMAL_CERTIFICATION.json",
+      "bytes": 5660,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/minimal_001/solution.export",
+      "bytes": 1049487,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_001/COMMAND.json",
+      "bytes": 1124,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_001/comparator.json",
+      "bytes": 431,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_001/comparator.stderr",
+      "bytes": 173,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_001/comparator.stdout",
+      "bytes": 249,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_001/FORMAL_CERTIFICATION.json",
+      "bytes": 5992,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_002/COMMAND.json",
+      "bytes": 1124,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_002/comparator.json",
+      "bytes": 707,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_002/comparator.stderr",
+      "bytes": 56,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_002/comparator.stdout",
+      "bytes": 308,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/rejudge_002/FORMAL_CERTIFICATION.json",
+      "bytes": 5991,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/build_wrong_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/build_wrong_challenge.stdout",
+      "bytes": 118,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/comparator.json",
+      "bytes": 712,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/compare_different_statement.stderr",
+      "bytes": 137,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/compare_different_statement.stdout",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/EXECUTOR_JOURNAL.json",
+      "bytes": 4690,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/export_wrong_challenge.stderr",
+      "bytes": 0,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "lean_runs/statement_control/wrong_challenge.export",
+      "bytes": 1026045,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "MODEL.json",
+      "bytes": 336827,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "MODEL_DEPENDENCIES.json",
+      "bytes": 219402,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "NATIVE_LINEAGE.json",
+      "bytes": 8679,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "NATIVE_PILE.json",
+      "bytes": 21113,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "objects/05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767.md",
+      "bytes": 11570,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911.py",
+      "bytes": 5779,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/0bd23dedcf6795c87c6516d4dcf30e894c5606e857628885a84d6dd6d63ba1f6.json",
+      "bytes": 23985,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/1077f265cb8a5d3e390b9951b567b170767139a9188d27266ceb01a98db5e142.json",
+      "bytes": 42368,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/1207fc44eff55845397aa0afd3a8a6ece6b79d885e5bbdc656b1ab951d53a090.json",
+      "bytes": 3433,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b.md",
+      "bytes": 7063,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387.py",
+      "bytes": 10416,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/137f5ebee7f4e7ac346b4b7f7beed29b2d577a83fb41520ea07e587712de3217.json",
+      "bytes": 66339,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e.md",
+      "bytes": 31019,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/16e22a59e5d1eee9a080f663139f07d9802987c15c507c5e8b10fad1f6c10850.json",
+      "bytes": 224003,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb.txt",
+      "bytes": 8253,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af.md",
+      "bytes": 6133,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1.json",
+      "bytes": 27430,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b.md",
+      "bytes": 8368,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/2017acfb4ffd2bd619925dc153821b90acf0448fd6960a01162bb0c40d2266b2.json",
+      "bytes": 3207,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a.json",
+      "bytes": 2940,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/2a5ffb3bae313c4e70732c788cbdece3746b933cd941d1f6efe012df52a0b3cd.json",
+      "bytes": 81109,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/3787d9b5637e3d40b66283698b5657b02ae715c3aceb37460abb1fa81c1b903e.json",
+      "bytes": 12858,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/397cf0b5757a9554ec4b38796d7785927418b802186ece667a32e4c1e72d934d.json",
+      "bytes": 4306,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09.md",
+      "bytes": 33727,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/3eeaa54874962dfeecf9e3bf06b02a0fa48c6c875eaa2d7d96e2901fdc9dbfa2.json",
+      "bytes": 155172,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219.md",
+      "bytes": 22950,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3.md",
+      "bytes": 9768,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce.json",
+      "bytes": 690425,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517.json",
+      "bytes": 4617,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/4dbb92d1ed78587d5ecf4a8baecf99d550da7dce314ef7b99c9f262033474481.json",
+      "bytes": 1629,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1.pdf",
+      "bytes": 373704,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/4f39f3efadf5d7049ed8f2bd7a52dd76f954642704acf48e6e6e165753a87fb6.json",
+      "bytes": 76549,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/5075e4577a97d2ab0846d90ffb3604e288943bacf6faf009b8f087c09b510de6.json",
+      "bytes": 9307,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33.md",
+      "bytes": 38411,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/51964c762005cc5391a96c02ea3eadf8ce261178c7f36400c6ce149ca351832e.tex",
+      "bytes": 16513,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/525a06e6814b0b978359fe417cf5d6aa69a3ec35c6e4dba5783e9f734e8e1c98.json",
+      "bytes": 15759,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f.md",
+      "bytes": 20200,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/5e8063cf8a52996093a20e33c68b5ddb74d748a6665c9b9ea4cd5519cef70f3a.md",
+      "bytes": 38870,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba.py",
+      "bytes": 4617,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/62ca0a8bd17ea5228865c50915f5a24789d7884f724d634de89a947d26464504.json",
+      "bytes": 2906,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5.py",
+      "bytes": 18718,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954.md",
+      "bytes": 5776,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6.md",
+      "bytes": 6937,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/69289ff86fab5bc7fd0242af6a2d7ce1aba84faa3bdbb28e8f8fe63df6bae748.json",
+      "bytes": 2200,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7.json",
+      "bytes": 16844,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e.txt",
+      "bytes": 6684,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/701c80896a3ca0ca1be05b3c018e35bf198d7ce863eda623f68b0bfe68900d0b.json",
+      "bytes": 1968,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626.tex",
+      "bytes": 6725,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/7612c4b942a0db85899ec4252eeb00617061707ef49225b9b2f588352bc20676.log",
+      "bytes": 16437,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/7bfcbfb347cd1e8ac0c564908c684635d783ad123d4ce305b2c13e96339e084a.json",
+      "bytes": 331,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38.txt",
+      "bytes": 465717,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/84bd406a7069e15e8114b32b6b086267ceee57e778b0adab4730345ab4323cca.py",
+      "bytes": 4570,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/898d7b54a9045f7694b680960a47d236acf4969208069b89cd39c26b7bf5ea92.tex",
+      "bytes": 152106,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/8bee60c60b03f5fb171fcec2082219050afa64cc01fb3833c92422a115feadf8.json",
+      "bytes": 24405,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/8d18af61ae8e18c8dceb1ec65245b475dc360f9679134971c01bfc0dfcd930b2.json",
+      "bytes": 3421,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242.json",
+      "bytes": 24887,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2.json",
+      "bytes": 2199,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9100c268113b3586bf33487ce7ff4618189ee8f639328fd03b1d0931e79d9931.aux",
+      "bytes": 29427,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d.md",
+      "bytes": 26277,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3.txt",
+      "bytes": 1220,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/956b93cac96fab1a751c032e2149023f664f8ad3c69b4162aa9bd4568722448a.json",
+      "bytes": 14591,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9686e64a166c1fa7954ad592c5dacb1986f114456a5f01a11c572b7b1165878a.tex",
+      "bytes": 3992,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5.json",
+      "bytes": 2717,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/985949001d62f48b41ec3b807d691bfb6f011634a43cb14b4433417694589ae4.txt",
+      "bytes": 41867,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4.json",
+      "bytes": 1732782,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a.md",
+      "bytes": 6219,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9d90bd713bc3925734b280e8aa56f27c0844e395e77e5c2138beec231480c868.txt",
+      "bytes": 2752,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e.md",
+      "bytes": 11725,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+      "bytes": 162712,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/a2f3e2c26abbe82d72000f5d15cf3c6a4710d0aa5dde3320577673b26e806732.json",
+      "bytes": 3323,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3.md",
+      "bytes": 8328,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497.md",
+      "bytes": 6145,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/aba2ad632864573537b33725acc997b09ac1630255c8f7d9e9f64a8431aa73ae.json",
+      "bytes": 11877,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46.py",
+      "bytes": 1246,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92.md",
+      "bytes": 6837,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b089374437e57d20953ecd3eb96d92dae6cf63ba15ffe70c839e0f557397152e.json",
+      "bytes": 22286,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b0986829fbcc9420ff9db2b7604f430d93a276474e3d75e96c5c9f8c2ce65906.json",
+      "bytes": 784,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b25b12a6636c80f3b06c69c2a4455b72e3842065b87b04f04ecc0b1e6414dd7e.json",
+      "bytes": 1342,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812.py",
+      "bytes": 10284,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b86cfd13c6d1b163f35c6724f5525666023c57a940e633287340ccf1f63e3b3c.out",
+      "bytes": 26611,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/b9df45f0601f06c0d04f6fa4b1ac55a9cf100b2e74438fa2ae407cb5d3bc56b4.json",
+      "bytes": 9307,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc.json",
+      "bytes": 2597,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/bd85c5af44ef81b9f88231bbbb93e31d57b83a90b417d76e40c3bba1cb39f4f4.json",
+      "bytes": 379789,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/be59f18ff45070e9a9b04afec565e9feacdada7b9bd2d06dd56e48d54723c7a6.json",
+      "bytes": 2287,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9.md",
+      "bytes": 15913,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0.py",
+      "bytes": 15790,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b.md",
+      "bytes": 17757,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/c34927bb11c4e4e7cf44172ea62fe598c71da06bab090ac875f1df595f73bd9d.txt",
+      "bytes": 574,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91.tex",
+      "bytes": 107673,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/c7169d8ccbb26c0ded3e170c75e17208b2fddf1e6d62e0518b67cd0ad10f793a.json",
+      "bytes": 691284,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7.md",
+      "bytes": 6000,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "bytes": 1048,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079.txt",
+      "bytes": 1918,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5.md",
+      "bytes": 8094,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d.py",
+      "bytes": 25565,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/ec3e3133446340f1b838f2ebbd76225590e587113d3f221fbbc6fbdf8888dbb4.log",
+      "bytes": 34287,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e.tex",
+      "bytes": 58831,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/ed23f8e4b01de73250eeab61699aa792cfe3007f34ae165364932c62bbfcb3ff.json",
+      "bytes": 15561,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/ee7d1946208ba3dd8cd88c483b61e20dcd9637376c5e3d1fc24674bd8e32d922.json",
+      "bytes": 715,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd.pdf",
+      "bytes": 868711,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515.txt",
+      "bytes": 8086,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237.md",
+      "bytes": 11332,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f30dbe30f9e5c174894fdb6901fbed080d866e5162a05383fdd346fb11071e6a.md",
+      "bytes": 2582,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f47bca69e5c07f40c6534abc1f5eb0f34d4d23c322266e09b75aa3de7f813ede.json",
+      "bytes": 2023,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f5bc3e7bbc19696bfdd3e9b52840c80176b263647c189eb4fdf91e41a925406d.json",
+      "bytes": 519,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e.py",
+      "bytes": 3767,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f851bf9afec1c5fd39ae85665d6855e83bb07a7686d4cdd3175db2dac431c8c6.log",
+      "bytes": 31461,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/f8fd183f9596978e3e0bafd1bacf0722242dab1a1cf36d4250cbb4dec06e5484.py",
+      "bytes": 5000,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/fa5230b28f2f5bebd6ea3e0bfc1fdb40a34d24063f8167e4798c4d5adcd9a203.json",
+      "bytes": 1053,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c.py",
+      "bytes": 4285,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "objects/ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e.pdf",
+      "bytes": 226133,
+      "role": "frozen_dependency"
+    },
+    {
+      "path": "PILE_INTAKE.json",
+      "bytes": 14180,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "PILE_RECEIPT.json",
+      "bytes": 4633,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "PILE_SPEC.json",
+      "bytes": 11872,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "PLAN.json",
+      "bytes": 28703,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1568,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "rejudge_exports.py",
+      "bytes": 2624,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 8481,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "REQUEST.json",
+      "bytes": 1616,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 3265,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "run_claim_controls.py",
+      "bytes": 2400,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "run_lean_certification.py",
+      "bytes": 6440,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "run_minimal_certification.py",
+      "bytes": 4155,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "run_statement_control.py",
+      "bytes": 2954,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "STATEMENT_CONTROL_RESULT.json",
+      "bytes": 2878,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/lake_checker_help.lean",
+      "bytes": 42710,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/lean_release.json",
+      "bytes": 22671,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/remark.txt",
+      "bytes": 12334,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/rh_Audit.lean",
+      "bytes": 1828,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/rh_comparator.json",
+      "bytes": 460,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/rh_verification_page.html",
+      "bytes": 34119,
+      "role": "experiment_artifact"
+    },
+    {
+      "path": "verification_sources/WINDOWS_EXECUTABLE_ALIASES.json",
+      "bytes": 829,
+      "role": "experiment_artifact"
+    }
+  ],
+  "tooling": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling",
+    "role": "ignored_official_toolchain_and_downloaded_verifiers",
+    "source_manifest": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\SOURCE_MANIFEST.json",
+    "official_archive_sha256": "5af5f955df6cfe37082d71c56c7d47fe620faa9f59e14b917b43976c08dc676b"
+  },
+  "mutable_closure_records": [
+    "CURRENT_STATE.json",
+    "WORKFLOW_RETURN.json",
+    "SOURCE_MANIFEST.json"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/leanprover-community/mathlib4",
+  "tag": "v4.36.0",
+  "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source_archive": "mathlib-v4.36.0-source.zip",
+  "source_archive_sha256": "75db45e95cf79e175c5db6938b7b6eba9ac39418475afb2ccd07db9d61a928dd"
+}

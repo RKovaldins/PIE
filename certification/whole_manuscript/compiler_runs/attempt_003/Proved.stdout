@@ -1,0 +1,50 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:57:18: error: unsolved goals
+case succ
+B : Type
+inst✝² : MetricSpace B
+inst✝¹ : CompleteSpace B
+inst✝ : Nonempty B
+f : B → B
+c : NNReal
+hf : ContractingWith c f
+x : B
+n : ℕ
+ih :
+  dist (f^[n] x) (f^[n] (ContractingWith.fixedPoint f hf)) ≤ ↑(c ^ n) * dist x (ContractingWith.fixedPoint f hf) →
+    f^[n] (ContractingWith.fixedPoint f hf) = ContractingWith.fixedPoint f hf
+h :
+  dist (f^[n + 1] x) (f^[n + 1] (ContractingWith.fixedPoint f hf)) ≤
+    ↑(c ^ (n + 1)) * dist x (ContractingWith.fixedPoint f hf)
+⊢ dist (f^[n] x) (f^[n] (ContractingWith.fixedPoint f hf)) ≤ ↑(c ^ n) * dist x (ContractingWith.fixedPoint f hf)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:58:4: error: Type mismatch: After simplification, term
+  h
+ has type
+  @LE.le ℝ Real.instLE (dist (f^[n] x) (ContractingWith.fixedPoint f hf))
+    (↑(c ^ n) * dist x (ContractingWith.fixedPoint f hf))
+but is expected to have type
+  @LE.le ℝ Real.instLE (dist (f^[n] x) (ContractingWith.fixedPoint f hf))
+    (↑c ^ n * dist x (ContractingWith.fixedPoint f hf))
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:83:14: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:124:47: error: unsolved goals
+case right
+a b : ℚ
+⊢ True ∧ True ∧ True ∧ True ∧ True
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:137:67: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:148:28: warning: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲

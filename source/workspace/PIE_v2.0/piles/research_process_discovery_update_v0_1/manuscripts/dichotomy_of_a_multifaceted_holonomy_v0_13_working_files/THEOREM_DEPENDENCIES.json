@@ -1,0 +1,274 @@
+{
+  "manuscript": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\dichotomy_of_a_multifaceted_holonomy_v0_13.pdf",
+    "sha256": "f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd"
+  },
+  "theorem_count": 15,
+  "numbered_theorems": 14,
+  "additional_unnumbered_theorems": 1,
+  "theorems": [
+    {
+      "id": "T1",
+      "category": "01_Recovery_and_distinction",
+      "name": "T01_Sufficient_recovery.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_NECESSITY_OF_SUFFICIENT_RECOVERY_WITHIN_PARTITIONED_DESCENDANTS_OF_DESCENDANTS_v0_1.md",
+          "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T01_Sufficient_recovery.md",
+        "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f"
+      }
+    },
+    {
+      "id": "T2",
+      "category": "02_Dynamics_and_stability",
+      "name": "T02_Conditional_fixed_point_uniqueness.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_CONDITIONAL_FIXED_POINT_UNIQUENESS_OF_A_FULLY_DESCRIBABLE_UNIVERSE_v0_1.md",
+          "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\02_Dynamics_and_stability\\T02_Conditional_fixed_point_uniqueness.md",
+        "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767"
+      }
+    },
+    {
+      "id": "T3",
+      "category": "02_Dynamics_and_stability",
+      "name": "T03_Tail_end_spectral_signature.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_TAIL_END_SPECTRAL_SIGNATURE_OF_INTERNAL_RECOVERY_v0_1.md",
+          "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\02_Dynamics_and_stability\\T03_Tail_end_spectral_signature.md",
+        "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b"
+      }
+    },
+    {
+      "id": "T4",
+      "category": "01_Recovery_and_distinction",
+      "name": "T04_Description_independent_ancestral_recovery.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+          "sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+          "sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9"
+        }
+      ],
+      "assembly": "Base theorem followed by its required constitutive amendment; source text preserved.",
+      "sha256": "5e8063cf8a52996093a20e33c68b5ddb74d748a6665c9b9ea4cd5519cef70f3a",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T04_Description_independent_ancestral_recovery.md",
+        "sha256": "5e8063cf8a52996093a20e33c68b5ddb74d748a6665c9b9ea4cd5519cef70f3a"
+      }
+    },
+    {
+      "id": "T5",
+      "category": "01_Recovery_and_distinction",
+      "name": "T05_Cross_aperture_witness.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+          "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T05_Cross_aperture_witness.md",
+        "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a"
+      }
+    },
+    {
+      "id": "T6",
+      "category": "03_Realization_and_lineage",
+      "name": "T06_Descendant_realization.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+          "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T06_Descendant_realization.md",
+        "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af"
+      }
+    },
+    {
+      "id": "T7",
+      "category": "03_Realization_and_lineage",
+      "name": "T07_Hereditary_recovery.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+          "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T07_Hereditary_recovery.md",
+        "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954"
+      }
+    },
+    {
+      "id": "T8",
+      "category": "03_Realization_and_lineage",
+      "name": "T08_Generative_lineage_identity.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+          "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T08_Generative_lineage_identity.md",
+        "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7"
+      }
+    },
+    {
+      "id": "T9",
+      "category": "03_Realization_and_lineage",
+      "name": "T09_Operative_closure_with_residue.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+          "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T09_Operative_closure_with_residue.md",
+        "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92"
+      }
+    },
+    {
+      "id": "T10",
+      "category": "04_Theorem_and_law_construction",
+      "name": "T10_Second_order_recovery_of_the_generative_law.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+          "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\04_Theorem_and_law_construction\\T10_Second_order_recovery_of_the_generative_law.md",
+        "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5"
+      }
+    },
+    {
+      "id": "T11",
+      "category": "04_Theorem_and_law_construction",
+      "name": "T11_Overarching_recoverable_fixed_point_closure.pdf",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+          "sha256": "ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+          "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1"
+        }
+      ],
+      "assembly": "Unchanged 17-page appendix edition, which includes the identical 13-page main theorem followed by Appendix A; no duplicate main text.",
+      "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\04_Theorem_and_law_construction\\T11_Overarching_recoverable_fixed_point_closure.pdf",
+        "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1"
+      }
+    },
+    {
+      "id": "T12",
+      "category": "01_Recovery_and_distinction",
+      "name": "T12_Resolution_indexed_recovery_of_typed_residue.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+          "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T12_Resolution_indexed_recovery_of_typed_residue.md",
+        "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09"
+      }
+    },
+    {
+      "id": "T13",
+      "category": "05_Interfaces_and_interrogation",
+      "name": "T13_Dimension_amplified_interface_residue.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+          "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\05_Interfaces_and_interrogation\\T13_Dimension_amplified_interface_residue.md",
+        "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d"
+      }
+    },
+    {
+      "id": "T14",
+      "category": "05_Interfaces_and_interrogation",
+      "name": "T14_Honesty_induced_by_counterfactual_interrogation.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+          "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237"
+        }
+      ],
+      "assembly": "Unchanged canonical theorem source.",
+      "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\05_Interfaces_and_interrogation\\T14_Honesty_induced_by_counterfactual_interrogation.md",
+        "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237"
+      }
+    },
+    {
+      "id": "Theorem_construction",
+      "category": "04_Theorem_and_law_construction",
+      "name": "Lawful_construction_of_theorems_by_recoverable_proof_closure.md",
+      "sources": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\proof.md",
+          "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+        }
+      ],
+      "assembly": "Existing unnumbered theorem; not renumbered as Theorem 15.",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e",
+      "output": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\04_Theorem_and_law_construction\\Lawful_construction_of_theorems_by_recoverable_proof_closure.md",
+        "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+      }
+    }
+  ]
+}

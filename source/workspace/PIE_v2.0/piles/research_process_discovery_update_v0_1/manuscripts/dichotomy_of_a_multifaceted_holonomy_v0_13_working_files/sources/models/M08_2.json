@@ -1,0 +1,43 @@
+{
+  "schema": "action-relative-executable-model-view-v0.3",
+  "equations": {
+    "cognition": "Delta s = B D_g (V-P s), on compatible numerical coordinates; typed edits otherwise",
+    "evidence": "F_t = {x : M_t x = y_t}",
+    "query_support": "ker(M_t) subset ker(q) and F_t nonempty",
+    "operation_support": "R A_a = reduced_A_a R for every currently declared operation",
+    "minimal_frame": "row(R) = span{row(Q) A_word : admitted finite action words}",
+    "history_update": "admit actual measured consequences in their source epoch; retain inconsistent/intervened returns separately",
+    "operating_change": "recheck the frame AND rederive reduced operation maps when the law contract changes"
+  },
+  "state": [
+    "retained evidence/source fibre",
+    "current task queries",
+    "declared operation family",
+    "derived frame and induced maps",
+    "law/algebra/units contract",
+    "history and authority"
+  ],
+  "wider_survivors": [
+    "Conditional recovery is relative to a source/task family; it is not a universal inverse.",
+    "An invariant/readout match is insufficient to identify whole dynamics.",
+    "Frames, metrics, algebras, units, scope windows and source ancestry are consequential inputs.",
+    "A source family can remain nonunique while an executable task representation is fully supported.",
+    "Shared construction grammar is useful and reusable, but foreign controls prohibit inferring a common physical mechanism from that grammar alone."
+  ],
+  "remaining_breaks": [
+    "No unrestricted natural-language constructor is supplied.",
+    "The finite rational-linear model is not globally conjugate to the full nonlinear neural/cognition models.",
+    "No full physical equivalence or completed generating dynamics is inferred for all imported theories.",
+    "Petz/entropy, spectral quotient and physical metric statements keep their distinct hypotheses."
+  ],
+  "protocol": {
+    "algebra": "rational_linear",
+    "coordinate_units": "dimensionless",
+    "query_units": "dimensionless",
+    "source_binding": "exact current grant model sources",
+    "actual_returns": "durable before typed admission"
+  },
+  "origin_record_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_v0_3.json",
+  "origin_record_sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a",
+  "scope": "Executable finite comparison face; the full construction history remains in the original model and trial records."
+}

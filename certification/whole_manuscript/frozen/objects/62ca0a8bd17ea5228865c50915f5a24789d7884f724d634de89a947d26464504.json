@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "results": {
+    "polynomial": {
+      "passed": true,
+      "operations": 13,
+      "solution": {
+        "id": "982efcc6680b4ce074e17c2dd46dfcce7056ab88864752946218d9710fedfc8b",
+        "path": "candidate_982efcc6680b4ce074e17c2dd46dfcce7056ab88864752946218d9710fedfc8b.py",
+        "degree": 2,
+        "coefficients": [
+          "11",
+          "-5",
+          "3"
+        ],
+        "witness": "sh_218e07600001l3iNF3u77XKIgn",
+        "scope": "13 exact rational test inputs; polynomial carrier degree <= 3 declared by task"
+      }
+    },
+    "quotient_v1": {
+      "passed": true,
+      "operations": 7,
+      "solution": {
+        "id": "5aca854a2b84beb29b18297155ada78437d6663a4f36bf3619f9d5cd1e07b43c",
+        "path": "candidate_5aca854a2b84beb29b18297155ada78437d6663a4f36bf3619f9d5cd1e07b43c.py",
+        "degree": null,
+        "coefficients": null,
+        "frame": {
+          "dimension": 4,
+          "rank": 2,
+          "hidden_dimension": 2,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "coordinates": [
+          "3",
+          "-2"
+        ],
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 2,
+          "rank": 2,
+          "consistent": true,
+          "remaining_dimension": 2
+        },
+        "contract_digest": "a1591c7a8b324b36d053b25e7144abc1004d5a1ed08b1ea1f321a8383db9d17e",
+        "witness": "sh_218e08948001nhyq7e48zyZHLU",
+        "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique"
+      }
+    }
+  }
+}

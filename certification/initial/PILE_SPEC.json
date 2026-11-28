@@ -1,0 +1,281 @@
+{
+  "pile_id": "cognition_claim_certification_v0_1",
+  "unknown": "What do the RH-style formal checks establish for the manuscript construction, and which further bindings are required by a claim of cognition?",
+  "historical_parent_epoch": "The Dichotomy of a Multifaceted Holonomy v0.13; recorded construction and software, no core promotion",
+  "construction_triad": {
+    "actor": "Codex working for the author",
+    "actionable_surface": "Frozen manuscript dependencies, original certification-method sources and isolated candidate/checker files",
+    "action": "Build the model, replay the checking method, and test the corrected claim-binding path."
+  },
+  "residents": [
+    {
+      "id": "K_model",
+      "relation": "Recover the manuscript, its executable construction and declared dependencies as a typed model with each claim and boundary retained.",
+      "scope": "cognition claim certification experiment",
+      "independence_family": "K_model",
+      "aptitudo": [
+        "source-bound model or checking input"
+      ],
+      "valentia": [
+        "inspectable certification relation"
+      ],
+      "obligations": [
+        "Recover the manuscript, its executable construction and declared dependencies as a typed model with each claim and boundary retained."
+      ],
+      "source_ids": [
+        "manuscript_pdf",
+        "manuscript_text"
+      ]
+    },
+    {
+      "id": "K_method",
+      "relation": "Recover the actual RH certification procedure and preserve its separate challenge, statement-comparison, axiom and kernel checks.",
+      "scope": "cognition claim certification experiment",
+      "independence_family": "K_method",
+      "aptitudo": [
+        "source-bound model or checking input"
+      ],
+      "valentia": [
+        "inspectable certification relation"
+      ],
+      "obligations": [
+        "Recover the actual RH certification procedure and preserve its separate challenge, statement-comparison, axiom and kernel checks."
+      ],
+      "source_ids": [
+        "rh_note",
+        "rh_config",
+        "checker_contract"
+      ]
+    },
+    {
+      "id": "K_interpretation",
+      "relation": "Expose the binding from checked formal statements to the cognition claim and its intended domain.",
+      "scope": "cognition claim certification experiment",
+      "independence_family": "K_interpretation",
+      "aptitudo": [
+        "source-bound model or checking input"
+      ],
+      "valentia": [
+        "inspectable certification relation"
+      ],
+      "obligations": [
+        "Expose the binding from checked formal statements to the cognition claim and its intended domain."
+      ],
+      "source_ids": [
+        "request",
+        "manuscript_pdf",
+        "checker_contract"
+      ]
+    },
+    {
+      "id": "K_replay",
+      "relation": "Run the available original checking executors on a declared formal model and preserve actual outputs and missing executor bindings.",
+      "scope": "cognition claim certification experiment",
+      "independence_family": "K_replay",
+      "aptitudo": [
+        "source-bound model or checking input"
+      ],
+      "valentia": [
+        "inspectable certification relation"
+      ],
+      "obligations": [
+        "Run the available original checking executors on a declared formal model and preserve actual outputs and missing executor bindings."
+      ],
+      "source_ids": [
+        "rh_config",
+        "checker_contract"
+      ]
+    },
+    {
+      "id": "K_correction",
+      "relation": "Build a reusable claim-binding extension; preserve formal check success and require evidence for the broader interpreted claim.",
+      "scope": "cognition claim certification experiment",
+      "independence_family": "K_correction",
+      "aptitudo": [
+        "source-bound model or checking input"
+      ],
+      "valentia": [
+        "inspectable certification relation"
+      ],
+      "obligations": [
+        "Build a reusable claim-binding extension; preserve formal check success and require evidence for the broader interpreted claim."
+      ],
+      "source_ids": [
+        "request",
+        "checker_contract"
+      ]
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "E_formal_and_interpreted_claim",
+      "members": [
+        "K_model",
+        "K_method",
+        "K_interpretation",
+        "K_replay",
+        "K_correction"
+      ],
+      "joint_obligations": [
+        "Compare actual formal certification with the claimed interpretation under the same declared object; preserve all missing relations and never substitute the requested outcome for an observed return."
+      ]
+    }
+  ],
+  "constituents": [
+    {
+      "id": "C_manuscript_pdf",
+      "label": "manuscript_pdf",
+      "reference": {
+        "source_id": "manuscript_pdf",
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\dichotomy_of_a_multifaceted_holonomy_v0_13.pdf",
+        "sha256": "f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd"
+      },
+      "provenance_class": "local manuscript, source or checking configuration",
+      "source_contribution": "Source-bound input to the declared certification experiment.",
+      "user_cross_connection": "User requested modelling the manuscript and replaying the RH checking procedure, followed by a claim-binding correction.",
+      "pie_inference": "No certification result assumed.",
+      "attribution_boundary": "Verification-method sources do not import the RH proof as mathematical support for cognition.",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_model",
+        "K_interpretation"
+      ],
+      "maps_to_hyperedges": [
+        "E_formal_and_interpreted_claim"
+      ]
+    },
+    {
+      "id": "C_manuscript_text",
+      "label": "manuscript_text",
+      "reference": {
+        "source_id": "manuscript_text",
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\dichotomy_of_a_multifaceted_holonomy.tex",
+        "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd"
+      },
+      "provenance_class": "local manuscript, source or checking configuration",
+      "source_contribution": "Source-bound input to the declared certification experiment.",
+      "user_cross_connection": "User requested modelling the manuscript and replaying the RH checking procedure, followed by a claim-binding correction.",
+      "pie_inference": "No certification result assumed.",
+      "attribution_boundary": "Verification-method sources do not import the RH proof as mathematical support for cognition.",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_model"
+      ],
+      "maps_to_hyperedges": [
+        "E_formal_and_interpreted_claim"
+      ]
+    },
+    {
+      "id": "C_rh_note",
+      "label": "rh_note",
+      "reference": {
+        "source_id": "rh_note",
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\remark.pdf",
+        "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d"
+      },
+      "provenance_class": "local manuscript, source or checking configuration",
+      "source_contribution": "Source-bound input to the declared certification experiment.",
+      "user_cross_connection": "User requested modelling the manuscript and replaying the RH checking procedure, followed by a claim-binding correction.",
+      "pie_inference": "No certification result assumed.",
+      "attribution_boundary": "Verification-method sources do not import the RH proof as mathematical support for cognition.",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_method"
+      ],
+      "maps_to_hyperedges": [
+        "E_formal_and_interpreted_claim"
+      ]
+    },
+    {
+      "id": "C_rh_config",
+      "label": "rh_config",
+      "reference": {
+        "source_id": "rh_config",
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_comparator.json",
+        "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff"
+      },
+      "provenance_class": "local manuscript, source or checking configuration",
+      "source_contribution": "Source-bound input to the declared certification experiment.",
+      "user_cross_connection": "User requested modelling the manuscript and replaying the RH checking procedure, followed by a claim-binding correction.",
+      "pie_inference": "No certification result assumed.",
+      "attribution_boundary": "Verification-method sources do not import the RH proof as mathematical support for cognition.",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_method",
+        "K_replay"
+      ],
+      "maps_to_hyperedges": [
+        "E_formal_and_interpreted_claim"
+      ]
+    },
+    {
+      "id": "C_checker_contract",
+      "label": "checker_contract",
+      "reference": {
+        "source_id": "checker_contract",
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\lake_checker_help.lean",
+        "sha256": "ecbfacd3bfca0eabbe873f0b235f88058238d5ecc981c63db37c9fd09c65f826"
+      },
+      "provenance_class": "local manuscript, source or checking configuration",
+      "source_contribution": "Source-bound input to the declared certification experiment.",
+      "user_cross_connection": "User requested modelling the manuscript and replaying the RH checking procedure, followed by a claim-binding correction.",
+      "pie_inference": "No certification result assumed.",
+      "attribution_boundary": "Verification-method sources do not import the RH proof as mathematical support for cognition.",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_method",
+        "K_interpretation",
+        "K_replay",
+        "K_correction"
+      ],
+      "maps_to_hyperedges": [
+        "E_formal_and_interpreted_claim"
+      ]
+    },
+    {
+      "id": "C_request",
+      "label": "request",
+      "reference": {
+        "source_id": "request",
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REQUEST.json",
+        "sha256": "3049241abc014c439c84c4b4f2da1ab0e5d0c82bcad711f52d1eb17edabcd4c5"
+      },
+      "provenance_class": "local manuscript, source or checking configuration",
+      "source_contribution": "Source-bound input to the declared certification experiment.",
+      "user_cross_connection": "User requested modelling the manuscript and replaying the RH checking procedure, followed by a claim-binding correction.",
+      "pie_inference": "No certification result assumed.",
+      "attribution_boundary": "Verification-method sources do not import the RH proof as mathematical support for cognition.",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_interpretation",
+        "K_correction"
+      ],
+      "maps_to_hyperedges": [
+        "E_formal_and_interpreted_claim"
+      ]
+    }
+  ],
+  "candidates": [],
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "candidate_contract": {
+    "required_parts": [
+      "construction_procedure",
+      "dynamics",
+      "readout_maps",
+      "residue"
+    ]
+  }
+}

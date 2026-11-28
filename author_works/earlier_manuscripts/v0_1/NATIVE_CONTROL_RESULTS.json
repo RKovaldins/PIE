@@ -1,0 +1,497 @@
+{
+  "commutator": {
+    "port": "ReadoutTransportResult",
+    "transport_processed": true,
+    "status": "TRANSPORT_EXECUTED",
+    "scope": {
+      "domain": "synthetic_closed_four_edge_graph",
+      "basis": "commutator",
+      "units": "dimensionless exact coordinates"
+    },
+    "composite": [
+      [
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0"
+      ]
+    ],
+    "visible_map": [
+      [
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0"
+      ]
+    ],
+    "residue_map": [],
+    "visible_rank": 3,
+    "joint_rank": 3,
+    "joint_recoverable": true,
+    "visible_kernel_basis": [],
+    "joint_recovery_map": [
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "-1",
+        "0",
+        "0"
+      ]
+    ],
+    "states": [
+      {
+        "id": "state_0",
+        "source": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3"
+          ]
+        ],
+        "visible": [
+          [
+            "-3"
+          ],
+          [
+            "1"
+          ],
+          [
+            "-2"
+          ]
+        ],
+        "residue": []
+      },
+      {
+        "id": "state_1",
+        "source": [
+          [
+            "3"
+          ],
+          [
+            "1"
+          ],
+          [
+            "-2"
+          ]
+        ],
+        "visible": [
+          [
+            "2"
+          ],
+          [
+            "3"
+          ],
+          [
+            "-1"
+          ]
+        ],
+        "residue": []
+      }
+    ],
+    "comparisons": [
+      {
+        "left": "state_0",
+        "right": "state_1",
+        "source_equal": false,
+        "visible_equal": false,
+        "residue_equal": true,
+        "difference": [
+          [
+            "2"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "-5"
+          ]
+        ],
+        "visible_difference": [
+          [
+            "5"
+          ],
+          [
+            "2"
+          ],
+          [
+            "1"
+          ]
+        ],
+        "residue_difference": [],
+        "status": "DISTINGUISHED"
+      }
+    ],
+    "probes": [],
+    "order_test": null,
+    "next_construction": {
+      "requirements": [],
+      "execution_authorized": false
+    },
+    "case_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\cases\\commutator.json",
+      "sha256": "ef00edea69cf629caeb1dcfe94dab10811dfd3abed4bfce0dc1438118e794433"
+    },
+    "certificate_scope": "SOURCE_BOUND_OBSERVER_CONSTRUCTION_NOT_PHYSICAL_CERTIFICATION",
+    "residue": []
+  },
+  "conjugate": {
+    "port": "ReadoutTransportResult",
+    "transport_processed": true,
+    "status": "TRANSPORT_EXECUTED",
+    "scope": {
+      "domain": "synthetic_closed_four_edge_graph",
+      "basis": "conjugate",
+      "units": "dimensionless exact coordinates"
+    },
+    "composite": [
+      [
+        "1",
+        "-1",
+        "-1/2"
+      ],
+      [
+        "1",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "-2",
+        "0"
+      ]
+    ],
+    "visible_map": [
+      [
+        "1",
+        "-1",
+        "-1/2"
+      ],
+      [
+        "1",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "-2",
+        "0"
+      ]
+    ],
+    "residue_map": [],
+    "visible_rank": 3,
+    "joint_rank": 3,
+    "joint_recoverable": true,
+    "visible_kernel_basis": [],
+    "joint_recovery_map": [
+      [
+        "0",
+        "1",
+        "-1/2"
+      ],
+      [
+        "0",
+        "0",
+        "-1/2"
+      ],
+      [
+        "-2",
+        "2",
+        "0"
+      ]
+    ],
+    "states": [
+      {
+        "id": "state_0",
+        "source": [
+          [
+            "3"
+          ],
+          [
+            "2"
+          ],
+          [
+            "6"
+          ]
+        ],
+        "visible": [
+          [
+            "-2"
+          ],
+          [
+            "1"
+          ],
+          [
+            "-4"
+          ]
+        ],
+        "residue": []
+      },
+      {
+        "id": "state_1",
+        "source": [
+          [
+            "4"
+          ],
+          [
+            "1"
+          ],
+          [
+            "-4"
+          ]
+        ],
+        "visible": [
+          [
+            "5"
+          ],
+          [
+            "3"
+          ],
+          [
+            "-2"
+          ]
+        ],
+        "residue": []
+      }
+    ],
+    "comparisons": [
+      {
+        "left": "state_0",
+        "right": "state_1",
+        "source_equal": false,
+        "visible_equal": false,
+        "residue_equal": true,
+        "difference": [
+          [
+            "1"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "-10"
+          ]
+        ],
+        "visible_difference": [
+          [
+            "7"
+          ],
+          [
+            "2"
+          ],
+          [
+            "2"
+          ]
+        ],
+        "residue_difference": [],
+        "status": "DISTINGUISHED"
+      }
+    ],
+    "probes": [],
+    "order_test": null,
+    "next_construction": {
+      "requirements": [],
+      "execution_authorized": false
+    },
+    "case_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\cases\\conjugate.json",
+      "sha256": "22983966ab466c6d35cbb5363b1a576f89cb99e91c2b391f6636ccb506b3b053"
+    },
+    "certificate_scope": "SOURCE_BOUND_OBSERVER_CONSTRUCTION_NOT_PHYSICAL_CERTIFICATION",
+    "residue": []
+  },
+  "pure_gauge": {
+    "port": "ReadoutTransportResult",
+    "transport_processed": true,
+    "status": "TRANSPORT_EXECUTED",
+    "scope": {
+      "domain": "synthetic_closed_four_edge_graph",
+      "basis": "pure_gauge",
+      "units": "dimensionless exact coordinates"
+    },
+    "composite": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "visible_map": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "residue_map": [],
+    "visible_rank": 3,
+    "joint_rank": 3,
+    "joint_recoverable": true,
+    "visible_kernel_basis": [],
+    "joint_recovery_map": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "states": [
+      {
+        "id": "state_0",
+        "source": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3"
+          ]
+        ],
+        "visible": [
+          [
+            "1"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3"
+          ]
+        ],
+        "residue": []
+      },
+      {
+        "id": "state_1",
+        "source": [
+          [
+            "3"
+          ],
+          [
+            "1"
+          ],
+          [
+            "-2"
+          ]
+        ],
+        "visible": [
+          [
+            "3"
+          ],
+          [
+            "1"
+          ],
+          [
+            "-2"
+          ]
+        ],
+        "residue": []
+      }
+    ],
+    "comparisons": [
+      {
+        "left": "state_0",
+        "right": "state_1",
+        "source_equal": false,
+        "visible_equal": false,
+        "residue_equal": true,
+        "difference": [
+          [
+            "2"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "-5"
+          ]
+        ],
+        "visible_difference": [
+          [
+            "2"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "-5"
+          ]
+        ],
+        "residue_difference": [],
+        "status": "DISTINGUISHED"
+      }
+    ],
+    "probes": [],
+    "order_test": null,
+    "next_construction": {
+      "requirements": [],
+      "execution_authorized": false
+    },
+    "case_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\cases\\pure_gauge.json",
+      "sha256": "af05870d7929db7c7368597af8a304bcd4d6275faa6cf663ff3ebf69ce87c7fd"
+    },
+    "certificate_scope": "SOURCE_BOUND_OBSERVER_CONSTRUCTION_NOT_PHYSICAL_CERTIFICATION",
+    "residue": []
+  }
+}

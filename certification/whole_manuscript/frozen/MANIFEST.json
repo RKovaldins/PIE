@@ -1,0 +1,2710 @@
+{
+  "schema": "whole-manuscript-frozen-source-closure-v0.1",
+  "manuscript_version": "dichotomy_of_a_multifaceted_holonomy_v0_13",
+  "working_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files",
+  "publication_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13",
+  "policy": {
+    "repair_candidate": false,
+    "weaken_claims": false,
+    "weaken_trials": false,
+    "replace_candidate_with_passing_control": false,
+    "allow_formalization_and_test_apparatus_only": true,
+    "stopping_condition": "Record the actual verdict and formalization obstructions, then stop."
+  },
+  "files": [
+    {
+      "original_path": "C:\\Users\\Administrator\\.codex\\attachments\\470e4d6b-84e8-465c-ba40-c8706e38dd35\\Pasted text.txt",
+      "sha256": "187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb",
+      "bytes": 8253,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/40/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\.codex\\attachments\\e7663d37-7097-4bbb-b6cf-60aa7ce25c01\\Pasted text.txt",
+      "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e",
+      "bytes": 6684,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/40/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\11D_FreOS_buried_development_data_dump.txt",
+      "sha256": "985949001d62f48b41ec3b807d691bfb6f011634a43cb14b4433417694589ae4",
+      "bytes": 41867,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\985949001d62f48b41ec3b807d691bfb6f011634a43cb14b4433417694589ae4.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/39/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_CONDITIONAL_FIXED_POINT_UNIQUENESS_OF_A_FULLY_DESCRIBABLE_UNIVERSE_v0_1.md",
+      "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767",
+      "bytes": 11570,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/7/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_NECESSITY_OF_SUFFICIENT_RECOVERY_WITHIN_PARTITIONED_DESCENDANTS_OF_DESCENDANTS_v0_1.md",
+      "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f",
+      "bytes": 20200,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/6/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_TAIL_END_SPECTRAL_SIGNATURE_OF_INTERNAL_RECOVERY_v0_1.md",
+      "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b",
+      "bytes": 8368,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/8/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_and_infrastructure_model.md",
+      "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3",
+      "bytes": 8328,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/43/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_semantic_relational_transport_repair.md",
+      "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e",
+      "bytes": 11725,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/43/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\constructive_and_pathological_pathway_model_of_cognition\\constructive and pathological pathway model of cognition.md",
+      "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b",
+      "bytes": 17757,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/2/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\README.md",
+      "sha256": "c9c97e2baa355974d725a691d512a86212aec990fb850e19f00cd218561be5e4",
+      "bytes": 2230,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c9c97e2baa355974d725a691d512a86212aec990fb850e19f00cd218561be5e4.md",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\__init__.py",
+      "sha256": "3490b928d5cd5111c15347a149d9fb12974f9517c54befc42efbda115ef0a2ec",
+      "bytes": 164,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3490b928d5cd5111c15347a149d9fb12974f9517c54befc42efbda115ef0a2ec.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\assisted_planning.py",
+      "sha256": "fd1611c629090797c014bc55e6ac18f6ca18b44f028e1e37b13b99c623b595bf",
+      "bytes": 31552,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fd1611c629090797c014bc55e6ac18f6ca18b44f028e1e37b13b99c623b595bf.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\calibration.py",
+      "sha256": "5e4245720aaf909cd27076633a2ba765c0ef7bd3286c5c667a7a5f8f8df899ee",
+      "bytes": 21661,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5e4245720aaf909cd27076633a2ba765c0ef7bd3286c5c667a7a5f8f8df899ee.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\construction_preparation.py",
+      "sha256": "d6ac03ebbf9b78f884b42028916fe8d35bd68110d119e476390b8c23674e29d4",
+      "bytes": 6767,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\d6ac03ebbf9b78f884b42028916fe8d35bd68110d119e476390b8c23674e29d4.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "dabcc909c13f086d12e41494162b6922f0bb0110c343fa96033f2deb8858e704",
+      "bytes": 82257,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\dabcc909c13f086d12e41494162b6922f0bb0110c343fa96033f2deb8858e704.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "cbb769742004c8c7e72fe4b76ab2093c561968c3235ed919408a3b6db2569aad",
+      "bytes": 85549,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cbb769742004c8c7e72fe4b76ab2093c561968c3235ed919408a3b6db2569aad.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\forcing_map.py",
+      "sha256": "7b1a72c8e0fb3d99c94af29cd8ca003bba947d74bcdd137ee9b30468b73dd1f9",
+      "bytes": 27311,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7b1a72c8e0fb3d99c94af29cd8ca003bba947d74bcdd137ee9b30468b73dd1f9.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\inquiry_context.py",
+      "sha256": "50fda3db43051ef8b667ff2019e197659dcfc1f236c68ae4b590a692f1b7ef16",
+      "bytes": 15338,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\50fda3db43051ef8b667ff2019e197659dcfc1f236c68ae4b590a692f1b7ef16.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "bbc43f6f4d1ae23936281916e249575381724748b22001b0788fb989a76d7678",
+      "bytes": 19123,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\bbc43f6f4d1ae23936281916e249575381724748b22001b0788fb989a76d7678.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\manuscript.py",
+      "sha256": "ee4fc4ef1c4b6a84cbb5df25d192a40320c2bd959d3c52744a532e721ab35215",
+      "bytes": 13513,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\ee4fc4ef1c4b6a84cbb5df25d192a40320c2bd959d3c52744a532e721ab35215.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\modular_operations.py",
+      "sha256": "be56e55024c6efe9902be4647ec9fedea253efce54f79c5f3ea42a293ff8837b",
+      "bytes": 23761,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\be56e55024c6efe9902be4647ec9fedea253efce54f79c5f3ea42a293ff8837b.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\obligation_intake.py",
+      "sha256": "22410e5031556b1947c9fb4d3ea995cd66208e4efd366d80a9eb204e485a93e4",
+      "bytes": 25612,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\22410e5031556b1947c9fb4d3ea995cd66208e4efd366d80a9eb204e485a93e4.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+      "sha256": "febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460",
+      "bytes": 35896,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_catalogue.py",
+      "sha256": "49a367ed0450dd49b8c3fefd66cefd8b69bba3fda260f026a1841a57060bf760",
+      "bytes": 62780,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\49a367ed0450dd49b8c3fefd66cefd8b69bba3fda260f026a1841a57060bf760.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_worker.py",
+      "sha256": "fbca60aebf329fff27ccc4df628cf36ffddd9d71050ed6dc47aa2f74e8bd1c9e",
+      "bytes": 569,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fbca60aebf329fff27ccc4df628cf36ffddd9d71050ed6dc47aa2f74e8bd1c9e.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\primitive_family_construction.py",
+      "sha256": "0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668",
+      "bytes": 12213,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\readout_transport.py",
+      "sha256": "37bd7dba553ba2a49395c1e73ec815390f9d609efa6500d076b2df4b0d4100a2",
+      "bytes": 18218,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\37bd7dba553ba2a49395c1e73ec815390f9d609efa6500d076b2df4b0d4100a2.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\recoverable_understanding.py",
+      "sha256": "9e581b9db273db8e4f7a10fdf151d85ddbc7d26c2fde12d580ec94b6b3bcc224",
+      "bytes": 30434,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9e581b9db273db8e4f7a10fdf151d85ddbc7d26c2fde12d580ec94b6b3bcc224.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\recovery_library.py",
+      "sha256": "b70f8270d8407459dc91498be38ad7e137d26c2729a7d1790db44e762be83b01",
+      "bytes": 6738,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b70f8270d8407459dc91498be38ad7e137d26c2729a7d1790db44e762be83b01.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\research_compositions.py",
+      "sha256": "cf3d3cb07960903d7303554fb18a2abdb6340ad79e93d521233a49e619006214",
+      "bytes": 3355,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cf3d3cb07960903d7303554fb18a2abdb6340ad79e93d521233a49e619006214.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\research_discovery.py",
+      "sha256": "f5b9d95b981fc08b1f0481009e6e52d818a5a99a5a925be80163df74087ff1fa",
+      "bytes": 18998,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f5b9d95b981fc08b1f0481009e6e52d818a5a99a5a925be80163df74087ff1fa.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\response_geometry.py",
+      "sha256": "fc54f31b2428e36e82954e986f177781edf44a6fd80f505c872fede844bf1176",
+      "bytes": 4957,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fc54f31b2428e36e82954e986f177781edf44a6fd80f505c872fede844bf1176.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\response_producer.py",
+      "sha256": "93667682291c68fa0c0314d2039acbec6f52ad153bdc98b60512a4815216269d",
+      "bytes": 8305,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\93667682291c68fa0c0314d2039acbec6f52ad153bdc98b60512a4815216269d.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\response_selection.py",
+      "sha256": "161879537f2c63e6feffc61ce8ac12820e2c63722cda2c62d6d813e95ba19f24",
+      "bytes": 19100,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\161879537f2c63e6feffc61ce8ac12820e2c63722cda2c62d6d813e95ba19f24.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\run_factorio_domain_cycle_v0_1.py",
+      "sha256": "03a8eae9a82844f757056d1c8c107f620ab530b066050e1424b28689d95ebee3",
+      "bytes": 8503,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\03a8eae9a82844f757056d1c8c107f620ab530b066050e1424b28689d95ebee3.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\runtime_contracts.py",
+      "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c",
+      "bytes": 12620,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\coding.py",
+      "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5",
+      "bytes": 18718,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/9/sources/1/original",
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\coding_domain.py",
+      "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911",
+      "bytes": 5779,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/9/sources/2/original",
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\constructive.py",
+      "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0",
+      "bytes": 15790,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/8/sources/1/original",
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\context.py",
+      "sha256": "5cbb68f090551e8a45b3ea3a3a7300f733f1282a1db9d49f5d5854c46b161eef",
+      "bytes": 21724,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5cbb68f090551e8a45b3ea3a3a7300f733f1282a1db9d49f5d5854c46b161eef.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/38/evidence/1/source",
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\opencode.py",
+      "sha256": "dae79c5dca4c05ab63fb17cd47504dfcbf603e3da301f5b8fbc1d64b3a8fe81d",
+      "bytes": 7998,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\dae79c5dca4c05ab63fb17cd47504dfcbf603e3da301f5b8fbc1d64b3a8fe81d.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\packets.py",
+      "sha256": "9aedd7173d3fac1fc976e313aae4f145f2820c479b92eb2373fb9adeba44a466",
+      "bytes": 28893,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9aedd7173d3fac1fc976e313aae4f145f2820c479b92eb2373fb9adeba44a466.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+      "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812",
+      "bytes": 10284,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery.py",
+      "sha256": "897f34ba7c093f3c762b85e470c340250b63b4fbd4150d180ead7b36a5fc3aa8",
+      "bytes": 16674,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\897f34ba7c093f3c762b85e470c340250b63b4fbd4150d180ead7b36a5fc3aa8.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+      "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c",
+      "bytes": 4285,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\runtime.py",
+      "sha256": "58a7b9490efd385f5b1343d626705d0796f4a55150423f254db13c4ed7438a29",
+      "bytes": 38688,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\58a7b9490efd385f5b1343d626705d0796f4a55150423f254db13c4ed7438a29.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\server.py",
+      "sha256": "9ba0c217f6e013ea53577a0b4dcd37e774d4602e63308617b5e356ff121955be",
+      "bytes": 34427,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9ba0c217f6e013ea53577a0b4dcd37e774d4602e63308617b5e356ff121955be.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+      "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2",
+      "bytes": 29224,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\workflow_continuation.py",
+      "sha256": "3b68ef59cf81c8948e7e48bef6ab40a372dd346b94db123b6f9c575bc618bb3c",
+      "bytes": 6990,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3b68ef59cf81c8948e7e48bef6ab40a372dd346b94db123b6f9c575bc618bb3c.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\workflow_runtime.py",
+      "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25",
+      "bytes": 27288,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25.py",
+      "roles": [
+        "runtime_dependency_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+      "sha256": "c96034997a0c52d8d216fc7f6f4e93c32561a064be8062f76fd7bb8ba11b7105",
+      "bytes": 9400437,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c96034997a0c52d8d216fc7f6f4e93c32561a064be8062f76fd7bb8ba11b7105.json",
+      "roles": [
+        "certification_or_grammar_dependency"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+      "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7",
+      "bytes": 16844,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/20/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\FINAL_HEALTH.json",
+      "sha256": "b25b12a6636c80f3b06c69c2a4455b72e3842065b87b04f04ecc0b1e6414dd7e",
+      "bytes": 1342,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b25b12a6636c80f3b06c69c2a4455b72e3842065b87b04f04ecc0b1e6414dd7e.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/32/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\FINAL_NATIVE_VERIFICATION.json",
+      "sha256": "c7169d8ccbb26c0ded3e170c75e17208b2fddf1e6d62e0518b67cd0ad10f793a",
+      "bytes": 691284,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c7169d8ccbb26c0ded3e170c75e17208b2fddf1e6d62e0518b67cd0ad10f793a.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/31/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\LIVE_CLUSTER.json",
+      "sha256": "3eeaa54874962dfeecf9e3bf06b02a0fa48c6c875eaa2d7d96e2901fdc9dbfa2",
+      "bytes": 155172,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3eeaa54874962dfeecf9e3bf06b02a0fa48c6c875eaa2d7d96e2901fdc9dbfa2.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/27/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\LIVE_WIDE_FEEDBACK.json",
+      "sha256": "bd85c5af44ef81b9f88231bbbb93e31d57b83a90b417d76e40c3bba1cb39f4f4",
+      "bytes": 379789,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\bd85c5af44ef81b9f88231bbbb93e31d57b83a90b417d76e40c3bba1cb39f4f4.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/28/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_EXECUTABLE_VIEW.json",
+      "sha256": "bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc",
+      "bytes": 2597,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/7/sources/1/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_v0_3.json",
+      "sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a",
+      "bytes": 2940,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/7/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\POST_WIDE_COMPATIBILITY.json",
+      "sha256": "62ca0a8bd17ea5228865c50915f5a24789d7884f724d634de89a947d26464504",
+      "bytes": 2906,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\62ca0a8bd17ea5228865c50915f5a24789d7884f724d634de89a947d26464504.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/30/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\RECEIVED_RETURN_RECOVERY.json",
+      "sha256": "1077f265cb8a5d3e390b9951b567b170767139a9188d27266ceb01a98db5e142",
+      "bytes": 42368,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1077f265cb8a5d3e390b9951b567b170767139a9188d27266ceb01a98db5e142.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/29/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\SOURCE_INVENTORY.json",
+      "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4",
+      "bytes": 1732782,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/26/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\TECHNICAL_SPEC.md",
+      "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497",
+      "bytes": 6145,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/32/evidence/2/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\TYPED_PROTOCOL_CONTROLS.json",
+      "sha256": "16e22a59e5d1eee9a080f663139f07d9802987c15c507c5e8b10fad1f6c10850",
+      "bytes": 224003,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\16e22a59e5d1eee9a080f663139f07d9802987c15c507c5e8b10fad1f6c10850.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/30/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_COLLISION.json",
+      "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce",
+      "bytes": 690425,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/26/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_OPERATIONAL_FACES.json",
+      "sha256": "1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1",
+      "bytes": 27430,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/13/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WORKSPACE_CONTROLS.json",
+      "sha256": "fa5230b28f2f5bebd6ea3e0bfc1fdb40a34d24063f8167e4798c4d5adcd9a203",
+      "bytes": 1053,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fa5230b28f2f5bebd6ea3e0bfc1fdb40a34d24063f8167e4798c4d5adcd9a203.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/30/evidence/2/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\gremlin_constructive_inquiry_v0_1\\RESULT.json",
+      "sha256": "956b93cac96fab1a751c032e2149023f664f8ad3c69b4162aa9bd4568722448a",
+      "bytes": 14591,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\956b93cac96fab1a751c032e2149023f664f8ad3c69b4162aa9bd4568722448a.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/32/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\gremlin_constructive_inquiry_v0_1\\TECHNICAL_SPECIFICATION.md",
+      "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b",
+      "bytes": 7063,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/8/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\human_conjugate_continuation_v0_1\\BROWSER_PILE.json",
+      "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242",
+      "bytes": 24887,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/5/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\human_conjugate_continuation_v0_1\\CONSTRUCTION.md",
+      "sha256": "68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6",
+      "bytes": 6937,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/6/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\BUILD_RECEIPT.json",
+      "sha256": "7acbfa3682631036ed9b9a433e783f691bbc8a591575ac6eee20f5faa8481e34",
+      "bytes": 592,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7acbfa3682631036ed9b9a433e783f691bbc8a591575ac6eee20f5faa8481e34.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+      "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a",
+      "bytes": 336827,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL_DEPENDENCIES.json",
+      "sha256": "3c22826f17a03bcfdaa06c5efa000a24ac160f54c2fce17433cbe7eeb1ad07f4",
+      "bytes": 219402,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3c22826f17a03bcfdaa06c5efa000a24ac160f54c2fce17433cbe7eeb1ad07f4.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ACTION_PARAMETERS.json",
+      "sha256": "653b9e0dc00e3db3e778cc74030697c4a2b9056ba219d2099a251c22c15fc828",
+      "bytes": 609,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\653b9e0dc00e3db3e778cc74030697c4a2b9056ba219d2099a251c22c15fc828.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\AUTHORITY.json",
+      "sha256": "5c58f654d1b23f8f3bcd6ce94945095258059df180f1b6cd6885cf3b15a56d8a",
+      "bytes": 11633,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5c58f654d1b23f8f3bcd6ce94945095258059df180f1b6cd6885cf3b15a56d8a.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\CURRENT_RUN.json",
+      "sha256": "0076ae2e785031e8ce1f6e8e8c35cdc559528d4b40d23353c3f70511c84bf733",
+      "bytes": 3027,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\0076ae2e785031e8ce1f6e8e8c35cdc559528d4b40d23353c3f70511c84bf733.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\TRIAL_FIELD.json",
+      "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd",
+      "bytes": 11876,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py",
+      "sha256": "c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d",
+      "bytes": 3603,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d.py",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\judge_trials.py",
+      "sha256": "d6849716cbc7cfcfdfbef5279190fac61df99430e19cb8761724341362e77686",
+      "bytes": 3350,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\d6849716cbc7cfcfdfbef5279190fac61df99430e19cb8761724341362e77686.py",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_trials.py",
+      "sha256": "6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2",
+      "bytes": 17351,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2.py",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Audit.lean",
+      "sha256": "00e02b174a60c30f003205af3471b16329e3b17276ad5d2629cf713cde0e536f",
+      "bytes": 145,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\00e02b174a60c30f003205af3471b16329e3b17276ad5d2629cf713cde0e536f.lean",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Challenge.lean",
+      "sha256": "3bcaa7cfee8dafe9a320514f718a86b15fc4ab69616062ec898d2d947022d1d8",
+      "bytes": 170,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3bcaa7cfee8dafe9a320514f718a86b15fc4ab69616062ec898d2d947022d1d8.lean",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Definitions.lean",
+      "sha256": "e6134d81cd91cfa0895560fa4e026385942d535b5bebf967ae2a85081e80635a",
+      "bytes": 974,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\e6134d81cd91cfa0895560fa4e026385942d535b5bebf967ae2a85081e80635a.lean",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Main.lean",
+      "sha256": "d3dedf0c2277abdab6a3acbc06552cde7519ce1d8e16f37ae74f449099b543cb",
+      "bytes": 851,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\d3dedf0c2277abdab6a3acbc06552cde7519ce1d8e16f37ae74f449099b543cb.lean",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+      "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e",
+      "bytes": 5660,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\challenge.export",
+      "sha256": "681017508cbdee8eace4141c4bd3de1887e44997b93e207bdff2162d21ba5b73",
+      "bytes": 1040488,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\681017508cbdee8eace4141c4bd3de1887e44997b93e207bdff2162d21ba5b73.export",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.json",
+      "sha256": "cb9bc2deb3a08404433c59f19ba21504c7073ef088747af623380f307ef1f9b8",
+      "bytes": 707,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cb9bc2deb3a08404433c59f19ba21504c7073ef088747af623380f307ef1f9b8.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\solution.export",
+      "sha256": "90b2efecb285a344f2ee12806db73d718d7399fdc642f14eac38a9ddb4167aab",
+      "bytes": 1049487,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\90b2efecb285a344f2ee12806db73d718d7399fdc642f14eac38a9ddb4167aab.export",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\SOURCE_MANIFEST.json",
+      "sha256": "efd959f48d1ca83f095ec897924e8bc438dfaa042dd45d69ba7a8155ef3f1b3d",
+      "bytes": 1994,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\efd959f48d1ca83f095ec897924e8bc438dfaa042dd45d69ba7a8155ef3f1b3d.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_Audit.lean",
+      "sha256": "5d54e164c67969da6169bd9a4d5b990ae9e7a7ffe16345dcebef257b0227d346",
+      "bytes": 1828,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5d54e164c67969da6169bd9a4d5b990ae9e7a7ffe16345dcebef257b0227d346.lean",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_comparator.json",
+      "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff",
+      "bytes": 460,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff.json",
+      "roles": [
+        "prior_candidate_or_trial_apparatus"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_019\\paired_trace_feedback.py",
+      "sha256": "eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d",
+      "bytes": 25565,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/3/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\PROBE_SELECTION_CONTROLS.json",
+      "sha256": "69289ff86fab5bc7fd0242af6a2d7ce1aba84faa3bdbb28e8f8fe63df6bae748",
+      "bytes": 2200,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\69289ff86fab5bc7fd0242af6a2d7ce1aba84faa3bdbb28e8f8fe63df6bae748.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/47/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\PROBE_SELECTION_DERIVATION.json",
+      "sha256": "f47bca69e5c07f40c6534abc1f5eb0f34d4d23c322266e09b75aa3de7f813ede",
+      "bytes": 2023,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f47bca69e5c07f40c6534abc1f5eb0f34d4d23c322266e09b75aa3de7f813ede.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/47/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\dichotomy_of_a_multifaceted_holonomy.tex",
+      "sha256": "898d7b54a9045f7694b680960a47d236acf4969208069b89cd39c26b7bf5ea92",
+      "bytes": 152106,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\898d7b54a9045f7694b680960a47d236acf4969208069b89cd39c26b7bf5ea92.tex",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/48/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_11_working_files\\NARRATIVE_MECHANISM.json",
+      "sha256": "701c80896a3ca0ca1be05b3c018e35bf198d7ce863eda623f68b0bfe68900d0b",
+      "bytes": 1968,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\701c80896a3ca0ca1be05b3c018e35bf198d7ce863eda623f68b0bfe68900d0b.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/48/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_12_working_files\\SOURCE_MANIFEST.json",
+      "sha256": "aba2ad632864573537b33725acc997b09ac1630255c8f7d9e9f64a8431aa73ae",
+      "bytes": 11877,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\aba2ad632864573537b33725acc997b09ac1630255c8f7d9e9f64a8431aa73ae.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/parent_manifest"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T01_Sufficient_recovery.md",
+      "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f",
+      "bytes": 20200,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/0/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T04_Description_independent_ancestral_recovery.md",
+      "sha256": "5e8063cf8a52996093a20e33c68b5ddb74d748a6665c9b9ea4cd5519cef70f3a",
+      "bytes": 38870,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5e8063cf8a52996093a20e33c68b5ddb74d748a6665c9b9ea4cd5519cef70f3a.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/3/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T05_Cross_aperture_witness.md",
+      "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a",
+      "bytes": 6219,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/4/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\01_Recovery_and_distinction\\T12_Resolution_indexed_recovery_of_typed_residue.md",
+      "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09",
+      "bytes": 33727,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/11/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\02_Dynamics_and_stability\\T02_Conditional_fixed_point_uniqueness.md",
+      "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767",
+      "bytes": 11570,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/1/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\02_Dynamics_and_stability\\T03_Tail_end_spectral_signature.md",
+      "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b",
+      "bytes": 8368,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/2/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T06_Descendant_realization.md",
+      "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af",
+      "bytes": 6133,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/5/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T07_Hereditary_recovery.md",
+      "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954",
+      "bytes": 5776,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/6/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T08_Generative_lineage_identity.md",
+      "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7",
+      "bytes": 6000,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/7/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\03_Realization_and_lineage\\T09_Operative_closure_with_residue.md",
+      "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92",
+      "bytes": 6837,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/8/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\04_Theorem_and_law_construction\\Lawful_construction_of_theorems_by_recoverable_proof_closure.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e",
+      "bytes": 31019,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/14/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\04_Theorem_and_law_construction\\T10_Second_order_recovery_of_the_generative_law.md",
+      "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+      "bytes": 8094,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/9/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\04_Theorem_and_law_construction\\T11_Overarching_recoverable_fixed_point_closure.pdf",
+      "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1",
+      "bytes": 373704,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1.pdf",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/10/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\05_Interfaces_and_interrogation\\T13_Dimension_amplified_interface_residue.md",
+      "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d",
+      "bytes": 26277,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/12/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\05_Interfaces_and_interrogation\\T14_Honesty_induced_by_counterfactual_interrogation.md",
+      "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237",
+      "bytes": 11332,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237.md",
+      "roles": [
+        "declared_dependency:theorem_dependencies/theorems/13/output",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\dichotomy_of_a_multifaceted_holonomy_v0_13.pdf",
+      "sha256": "f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd",
+      "bytes": 868711,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd.pdf",
+      "roles": [
+        "declared_dependency:theorem_dependencies/manuscript",
+        "entire_publication_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CLAIM_LEDGER.json",
+      "sha256": "137f5ebee7f4e7ac346b4b7f7beed29b2d577a83fb41520ea07e587712de3217",
+      "bytes": 66339,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\137f5ebee7f4e7ac346b4b7f7beed29b2d577a83fb41520ea07e587712de3217.json",
+      "roles": [
+        "declared_dependency:model_root/CLAIM_LEDGER.json",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CODE_CONTROLS.json",
+      "sha256": "f5bc3e7bbc19696bfdd3e9b52840c80176b263647c189eb4fdf91e41a925406d",
+      "bytes": 519,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f5bc3e7bbc19696bfdd3e9b52840c80176b263647c189eb4fdf91e41a925406d.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/1",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CODE_SOURCE_BINDINGS.json",
+      "sha256": "397cf0b5757a9554ec4b38796d7785927418b802186ece667a32e4c1e72d934d",
+      "bytes": 4306,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\397cf0b5757a9554ec4b38796d7785927418b802186ece667a32e4c1e72d934d.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/2",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CURRENT_AUTHORING.json",
+      "sha256": "1207fc44eff55845397aa0afd3a8a6ece6b79d885e5bbdc656b1ab951d53a090",
+      "bytes": 3433,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1207fc44eff55845397aa0afd3a8a6ece6b79d885e5bbdc656b1ab951d53a090.json",
+      "roles": [
+        "declared_dependency:model_root/CURRENT_AUTHORING.json",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CURRENT_CLAIM_LEDGER.json",
+      "sha256": "137f5ebee7f4e7ac346b4b7f7beed29b2d577a83fb41520ea07e587712de3217",
+      "bytes": 66339,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\137f5ebee7f4e7ac346b4b7f7beed29b2d577a83fb41520ea07e587712de3217.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/5",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\CURRENT_MODEL_INVENTORY.json",
+      "sha256": "8bee60c60b03f5fb171fcec2082219050afa64cc01fb3833c92422a115feadf8",
+      "bytes": 24405,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8bee60c60b03f5fb171fcec2082219050afa64cc01fb3833c92422a115feadf8.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/6",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\FINAL_RESULT.json",
+      "sha256": "6e212624ed77a9110ac17d5bbe7ac2813d5ab9031b1d62af8f6eb40cd7493b71",
+      "bytes": 1551,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\6e212624ed77a9110ac17d5bbe7ac2813d5ab9031b1d62af8f6eb40cd7493b71.json",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\FRAME_INCLUSION_CONTROL.json",
+      "sha256": "ee7d1946208ba3dd8cd88c483b61e20dcd9637376c5e3d1fc24674bd8e32d922",
+      "bytes": 715,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\ee7d1946208ba3dd8cd88c483b61e20dcd9637376c5e3d1fc24674bd8e32d922.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/10",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\MANUSCRIPT_CASE.json",
+      "sha256": "4f39f3efadf5d7049ed8f2bd7a52dd76f954642704acf48e6e6e165753a87fb6",
+      "bytes": 76549,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4f39f3efadf5d7049ed8f2bd7a52dd76f954642704acf48e6e6e165753a87fb6.json",
+      "roles": [
+        "declared_dependency:model_root/MANUSCRIPT_CASE.json",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\MODEL_INVENTORY.json",
+      "sha256": "8bee60c60b03f5fb171fcec2082219050afa64cc01fb3833c92422a115feadf8",
+      "bytes": 24405,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8bee60c60b03f5fb171fcec2082219050afa64cc01fb3833c92422a115feadf8.json",
+      "roles": [
+        "declared_dependency:model_root/MODEL_INVENTORY.json",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\NATIVE_COMPILATION.json",
+      "sha256": "5075e4577a97d2ab0846d90ffb3604e288943bacf6faf009b8f087c09b510de6",
+      "bytes": 9307,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5075e4577a97d2ab0846d90ffb3604e288943bacf6faf009b8f087c09b510de6.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/15",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\NATIVE_COMPILATION_FIRST.json",
+      "sha256": "b9df45f0601f06c0d04f6fa4b1ac55a9cf100b2e74438fa2ae407cb5d3bc56b4",
+      "bytes": 9307,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b9df45f0601f06c0d04f6fa4b1ac55a9cf100b2e74438fa2ae407cb5d3bc56b4.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/16",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\NATIVE_PREPARATION.json",
+      "sha256": "8d18af61ae8e18c8dceb1ec65245b475dc360f9679134971c01bfc0dfcd930b2",
+      "bytes": 3421,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8d18af61ae8e18c8dceb1ec65245b475dc360f9679134971c01bfc0dfcd930b2.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/17",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\PDF_READOUT.json",
+      "sha256": "7bfcbfb347cd1e8ac0c564908c684635d783ad123d4ce305b2c13e96339e084a",
+      "bytes": 331,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7bfcbfb347cd1e8ac0c564908c684635d783ad123d4ce305b2c13e96339e084a.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/18",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\PRESERVATION_CHECKS.json",
+      "sha256": "b0986829fbcc9420ff9db2b7604f430d93a276474e3d75e96c5c9f8c2ce65906",
+      "bytes": 784,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b0986829fbcc9420ff9db2b7604f430d93a276474e3d75e96c5c9f8c2ce65906.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/19",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\PRINTED_CONTROLS.json",
+      "sha256": "a2f3e2c26abbe82d72000f5d15cf3c6a4710d0aa5dde3320577673b26e806732",
+      "bytes": 3323,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a2f3e2c26abbe82d72000f5d15cf3c6a4710d0aa5dde3320577673b26e806732.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/21",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\REVISION_EDITS.json",
+      "sha256": "3787d9b5637e3d40b66283698b5657b02ae715c3aceb37460abb1fa81c1b903e",
+      "bytes": 12858,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3787d9b5637e3d40b66283698b5657b02ae715c3aceb37460abb1fa81c1b903e.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/25",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\SOURCE_MANIFEST.json",
+      "sha256": "ed23f8e4b01de73250eeab61699aa792cfe3007f34ae165364932c62bbfcb3ff",
+      "bytes": 15561,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\ed23f8e4b01de73250eeab61699aa792cfe3007f34ae165364932c62bbfcb3ff.json",
+      "roles": [
+        "declared_dependency:model_root/SOURCE_MANIFEST.json",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\THEOREM_DEPENDENCIES.json",
+      "sha256": "525a06e6814b0b978359fe417cf5d6aa69a3ec35c6e4dba5783e9f734e8e1c98",
+      "bytes": 15759,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\525a06e6814b0b978359fe417cf5d6aa69a3ec35c6e4dba5783e9f734e8e1c98.json",
+      "roles": [
+        "declared_dependency:model_root/THEOREM_DEPENDENCIES.json",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\coverage_appendix.tex",
+      "sha256": "71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626",
+      "bytes": 6725,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626.tex",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/1/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\dichotomy_of_a_multifaceted_holonomy.tex",
+      "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd",
+      "bytes": 162712,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+      "roles": [
+        "declared_dependency:model_root/dichotomy_of_a_multifaceted_holonomy.tex",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\field_source.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/5/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\finalize_code_revision.py",
+      "sha256": "f8fd183f9596978e3e0bafd1bacf0722242dab1a1cf36d4250cbb4dec06e5484",
+      "bytes": 5000,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f8fd183f9596978e3e0bafd1bacf0722242dab1a1cf36d4250cbb4dec06e5484.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/9",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_display.py",
+      "sha256": "aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46",
+      "bytes": 1246,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/6/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+      "sha256": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+      "bytes": 1048,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/12",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\BUILD.json",
+      "sha256": "be59f18ff45070e9a9b04afec565e9feacdada7b9bd2d06dd56e48d54723c7a6",
+      "bytes": 2287,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\be59f18ff45070e9a9b04afec565e9feacdada7b9bd2d06dd56e48d54723c7a6.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/0",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\INPUTS.json",
+      "sha256": "2a5ffb3bae313c4e70732c788cbdece3746b933cd941d1f6efe012df52a0b3cd",
+      "bytes": 81109,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\2a5ffb3bae313c4e70732c788cbdece3746b933cd941d1f6efe012df52a0b3cd.json",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/6",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\compile-1.log",
+      "sha256": "f851bf9afec1c5fd39ae85665d6855e83bb07a7686d4cdd3175db2dac431c8c6",
+      "bytes": 31461,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f851bf9afec1c5fd39ae85665d6855e83bb07a7686d4cdd3175db2dac431c8c6.log",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/1",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\compile-2.log",
+      "sha256": "7612c4b942a0db85899ec4252eeb00617061707ef49225b9b2f588352bc20676",
+      "bytes": 16437,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7612c4b942a0db85899ec4252eeb00617061707ef49225b9b2f588352bc20676.log",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/2",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\coverage_appendix.tex",
+      "sha256": "71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626",
+      "bytes": 6725,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626.tex",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/3",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\field_source.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/4",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\generated_quotient_display.py",
+      "sha256": "aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46",
+      "bytes": 1246,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/5",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\paper.aux",
+      "sha256": "9100c268113b3586bf33487ce7ff4618189ee8f639328fd03b1d0931e79d9931",
+      "bytes": 29427,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9100c268113b3586bf33487ce7ff4618189ee8f639328fd03b1d0931e79d9931.aux",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/7",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\paper.log",
+      "sha256": "ec3e3133446340f1b838f2ebbd76225590e587113d3f221fbbc6fbdf8888dbb4",
+      "bytes": 34287,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\ec3e3133446340f1b838f2ebbd76225590e587113d3f221fbbc6fbdf8888dbb4.log",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/8",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\paper.out",
+      "sha256": "b86cfd13c6d1b163f35c6724f5525666023c57a940e633287340ccf1f63e3b3c",
+      "bytes": 26611,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b86cfd13c6d1b163f35c6724f5525666023c57a940e633287340ccf1f63e3b3c.out",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/9",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\paper.pdf",
+      "sha256": "f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd",
+      "bytes": 868711,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd.pdf",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/10",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\paper.tex",
+      "sha256": "a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd",
+      "bytes": 162712,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a1e47f9ecb3d2814b5630c6c2b73eb06e3b06fb5b013dd64f7edf76390a173dd.tex",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/11",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\primary_controller_source.py",
+      "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5",
+      "bytes": 18718,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/12",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\quotient_constructor_source.py",
+      "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812",
+      "bytes": 10284,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/13",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\references.tex",
+      "sha256": "51964c762005cc5391a96c02ea3eadf8ce261178c7f36400c6ce149ca351832e",
+      "bytes": 16513,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\51964c762005cc5391a96c02ea3eadf8ce261178c7f36400c6ce149ca351832e.tex",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/14",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\native_build\\task_frame_source.py",
+      "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c",
+      "bytes": 4285,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/native_build/15",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\primary_controller_source.py",
+      "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5",
+      "bytes": 18718,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/4/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\printed_controls.py",
+      "sha256": "84bd406a7069e15e8114b32b6b086267ceee57e778b0adab4730345ab4323cca",
+      "bytes": 4570,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\84bd406a7069e15e8114b32b6b086267ceee57e778b0adab4730345ab4323cca.py",
+      "roles": [
+        "declared_dependency:research_record_dependencies/source_bindings/22",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\contact_1.png",
+      "sha256": "3bb6a1a86593bae96b026b9fa7874ceb0a631bd7a8847a557e3db45fa72246e6",
+      "bytes": 674467,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3bb6a1a86593bae96b026b9fa7874ceb0a631bd7a8847a557e3db45fa72246e6.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\contact_2.png",
+      "sha256": "984a1e77a886227b0814ef1ec1a2a190adb0308b205b9b66f5e8ba860134f916",
+      "bytes": 690984,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\984a1e77a886227b0814ef1ec1a2a190adb0308b205b9b66f5e8ba860134f916.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\contact_3.png",
+      "sha256": "29b59c1cb730d09a3b3a0e8bd333d090fa4426c6b5e014b85318bb771fbfbc5e",
+      "bytes": 226022,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\29b59c1cb730d09a3b3a0e8bd333d090fa4426c6b5e014b85318bb771fbfbc5e.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_23.png",
+      "sha256": "9e0941a4475b75f69c177721d445782f5af0d92a4f58cc4eca27a9c079fc9265",
+      "bytes": 154835,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9e0941a4475b75f69c177721d445782f5af0d92a4f58cc4eca27a9c079fc9265.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_31.png",
+      "sha256": "cfd58a59b893e8fc1896d9ef892a57f7a81179767bc5d8afee920a98087c5050",
+      "bytes": 172954,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cfd58a59b893e8fc1896d9ef892a57f7a81179767bc5d8afee920a98087c5050.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_32.png",
+      "sha256": "f0aa82595dedd5919161cb754420490a04d9d6719bede8747d98099d23cabcde",
+      "bytes": 139958,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f0aa82595dedd5919161cb754420490a04d9d6719bede8747d98099d23cabcde.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_33.png",
+      "sha256": "4bfb7a41780e221c82d10b60d6e13a5618601d69c7a4db0c1eaa35b2562297cb",
+      "bytes": 141917,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4bfb7a41780e221c82d10b60d6e13a5618601d69c7a4db0c1eaa35b2562297cb.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_34.png",
+      "sha256": "67336eb10ec3f599653d4cd9e5fbaf1ba3951906990b5e8c1b56f2314ab0fd04",
+      "bytes": 158817,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\67336eb10ec3f599653d4cd9e5fbaf1ba3951906990b5e8c1b56f2314ab0fd04.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_35.png",
+      "sha256": "04be933b13ec3ae12a354da815f3e51d61e91d85090521599a3f69537571eef7",
+      "bytes": 139288,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\04be933b13ec3ae12a354da815f3e51d61e91d85090521599a3f69537571eef7.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_36.png",
+      "sha256": "5aff502c57b9965b7b7d3385725077b8449795dcf9c22f5f3c01b0600753cd91",
+      "bytes": 138534,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\5aff502c57b9965b7b7d3385725077b8449795dcf9c22f5f3c01b0600753cd91.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_37.png",
+      "sha256": "d2cd7ec9086e22b32d6c46c378cc58632e2a1a0123e3c4602f0343abfb29f656",
+      "bytes": 170690,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\d2cd7ec9086e22b32d6c46c378cc58632e2a1a0123e3c4602f0343abfb29f656.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_38.png",
+      "sha256": "386209a3339cc267613c6b28f2b9522f258808e808b0b99c3474e0426483ab36",
+      "bytes": 154408,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\386209a3339cc267613c6b28f2b9522f258808e808b0b99c3474e0426483ab36.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\qa\\page_39.png",
+      "sha256": "c96c89c3408494fdc5207b7a54f02a6840dc32a353053723ad5ed5d60e49df9b",
+      "bytes": 183249,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c96c89c3408494fdc5207b7a54f02a6840dc32a353053723ad5ed5d60e49df9b.png",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\quotient_constructor_source.py",
+      "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812",
+      "bytes": 10284,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/3/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\references.tex",
+      "sha256": "51964c762005cc5391a96c02ea3eadf8ce261178c7f36400c6ce149ca351832e",
+      "bytes": 16513,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\51964c762005cc5391a96c02ea3eadf8ce261178c7f36400c6ce149ca351832e.tex",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/0/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\chapter3_v0_6_ancestry.tex",
+      "sha256": "9ac38be62a314c3e78aa380c42ada3237bbf9749bbc1394c7ff6c1c49cc4a829",
+      "bytes": 7907,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9ac38be62a314c3e78aa380c42ada3237bbf9749bbc1394c7ff6c1c49cc4a829.tex",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\field_source_snapshot.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba.py",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\grammar_undertaking.txt",
+      "sha256": "9de558b78c4f385b48305d6377df35ae4b6df7d085e9745f9f8f9b6db4c570a8",
+      "bytes": 7422,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9de558b78c4f385b48305d6377df35ae4b6df7d085e9745f9f8f9b6db4c570a8.txt",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\historical_R11_table.txt",
+      "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3",
+      "bytes": 1220,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3.txt",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\historical_fivefold.txt",
+      "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079",
+      "bytes": 1918,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079.txt",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M01_1.md",
+      "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3",
+      "bytes": 8328,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/0/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M02_1.md",
+      "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e",
+      "bytes": 11725,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/1/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M03_1.md",
+      "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b",
+      "bytes": 17757,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/2/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M04_1.py",
+      "sha256": "eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d",
+      "bytes": 25565,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/3/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M05_1.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/4/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M05_2.json",
+      "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5",
+      "bytes": 2717,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/4/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M06_1.json",
+      "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242",
+      "bytes": 24887,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/5/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M06_2.txt",
+      "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38",
+      "bytes": 465717,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38.txt",
+      "roles": [
+        "declared_dependency:model_dependencies/models/5/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M07_1.md",
+      "sha256": "68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6",
+      "bytes": 6937,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/6/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M07_2.json",
+      "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/6/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M08_1.json",
+      "sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a",
+      "bytes": 2940,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/7/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M08_2.json",
+      "sha256": "bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc",
+      "bytes": 2597,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/7/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M09_1.md",
+      "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b",
+      "bytes": 7063,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/8/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M09_2.py",
+      "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0",
+      "bytes": 15790,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/8/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_1.md",
+      "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497",
+      "bytes": 6145,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/9/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_2.py",
+      "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5",
+      "bytes": 18718,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/9/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_3.py",
+      "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911",
+      "bytes": 5779,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/9/sources/2/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_1.txt",
+      "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+      "bytes": 8086,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515.txt",
+      "roles": [
+        "declared_dependency:model_dependencies/models/10/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_2.py",
+      "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+      "bytes": 3767,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/10/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_3.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+      "bytes": 38411,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/10/sources/2/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M12_1.tex",
+      "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91",
+      "bytes": 107673,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91.tex",
+      "roles": [
+        "declared_dependency:model_dependencies/models/11/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M12_2.md",
+      "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e",
+      "bytes": 11725,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e.md",
+      "roles": [
+        "declared_dependency:model_dependencies/models/11/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_1.txt",
+      "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079",
+      "bytes": 1918,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079.txt",
+      "roles": [
+        "declared_dependency:model_dependencies/models/12/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_2.txt",
+      "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3",
+      "bytes": 1220,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3.txt",
+      "roles": [
+        "declared_dependency:model_dependencies/models/12/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_3.json",
+      "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/12/sources/2/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_1.json",
+      "sha256": "1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1",
+      "bytes": 27430,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/13/sources/0/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_2.json",
+      "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce",
+      "bytes": 690425,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/13/sources/1/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_3.json",
+      "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4",
+      "bytes": 1732782,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4.json",
+      "roles": [
+        "declared_dependency:model_dependencies/models/13/sources/2/portable",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\original_manuscript_guidance.txt",
+      "sha256": "187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb",
+      "bytes": 8253,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb.txt",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\original_scientific_discipline.txt",
+      "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e",
+      "bytes": 6684,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e.txt",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\ratio_construendi_core_v0_33.txt",
+      "sha256": "9d90bd713bc3925734b280e8aa56f27c0844e395e77e5c2138beec231480c868",
+      "bytes": 2752,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9d90bd713bc3925734b280e8aa56f27c0844e395e77e5c2138beec231480c868.txt",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\ratio_construendi_operator_v1_13.py",
+      "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387",
+      "bytes": 10416,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387.py",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\v03_parent_draft.tex",
+      "sha256": "fa19688e10b8db41ef6bbec2cabe4396b2968dfb263eeb14bbc23d9ba56a8f6f",
+      "bytes": 91862,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fa19688e10b8db41ef6bbec2cabe4396b2968dfb263eeb14bbc23d9ba56a8f6f.tex",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\v04_parent_draft.tex",
+      "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91",
+      "bytes": 107673,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91.tex",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\v05_parent_draft.tex",
+      "sha256": "9c41f867f594810330ef62dc79a01b097ea3bc3cd627f22ee9ba73124a28f8c9",
+      "bytes": 132657,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9c41f867f594810330ef62dc79a01b097ea3bc3cd627f22ee9ba73124a28f8c9.tex",
+      "roles": [
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\task_frame_source.py",
+      "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c",
+      "bytes": 4285,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/assets/2/source",
+        "entire_authoring_package"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_3\\README_AUTHORING.txt",
+      "sha256": "c34927bb11c4e4e7cf44172ea62fe598c71da06bab090ac875f1df595f73bd9d",
+      "bytes": 574,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c34927bb11c4e4e7cf44172ea62fe598c71da06bab090ac875f1df595f73bd9d.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/33/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_3\\sources\\masullo_chapters_4_5.txt",
+      "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38",
+      "bytes": 465717,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/25/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\NEURAL_OBSERVATION_PROBE.json",
+      "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5",
+      "bytes": 2717,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/38/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+      "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517",
+      "bytes": 4617,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/36/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_PRESSURE.json",
+      "sha256": "2017acfb4ffd2bd619925dc153821b90acf0448fd6960a01162bb0c40d2266b2",
+      "bytes": 3207,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\2017acfb4ffd2bd619925dc153821b90acf0448fd6960a01162bb0c40d2266b2.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/34/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\dichotomy_of_a_multifaceted_holonomy.tex",
+      "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91",
+      "bytes": 107673,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91.tex",
+      "roles": [
+        "declared_dependency:model_dependencies/models/11/sources/0/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_R11_table.txt",
+      "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3",
+      "bytes": 1220,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3.txt",
+      "roles": [
+        "declared_dependency:model_dependencies/models/12/sources/1/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_fivefold.txt",
+      "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079",
+      "bytes": 1918,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/37/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_5\\REVISION_PRESSURE.json",
+      "sha256": "4dbb92d1ed78587d5ecf4a8baecf99d550da7dce314ef7b99c9f262033474481",
+      "bytes": 1629,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4dbb92d1ed78587d5ecf4a8baecf99d550da7dce314ef7b99c9f262033474481.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/41/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_6\\MODEL_INVENTORY.json",
+      "sha256": "0bd23dedcf6795c87c6516d4dcf30e894c5606e857628885a84d6dd6d63ba1f6",
+      "bytes": 23985,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\0bd23dedcf6795c87c6516d4dcf30e894c5606e857628885a84d6dd6d63ba1f6.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/42/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\BIBLIOGRAPHY.json",
+      "sha256": "b089374437e57d20953ecd3eb96d92dae6cf63ba15ffe70c839e0f557397152e",
+      "bytes": 22286,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b089374437e57d20953ecd3eb96d92dae6cf63ba15ffe70c839e0f557397152e.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/44/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\REVISION_PRESSURE.json",
+      "sha256": "90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2",
+      "bytes": 2199,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2.json",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/40/evidence/2/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+      "bytes": 38411,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/6"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\orx.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3",
+      "bytes": 9768,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/1"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\proof.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e",
+      "bytes": 31019,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/0"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+      "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e",
+      "bytes": 58831,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e.tex",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/0/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\pie_language_index_v0_1.py",
+      "sha256": "4dd0e79a6ec890e7bb395ba94c20a2942f3c282dce661fcc89410b9f4404f2b8",
+      "bytes": 7093,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4dd0e79a6ec890e7bb395ba94c20a2942f3c282dce661fcc89410b9f4404f2b8.py",
+      "roles": [
+        "certification_or_grammar_dependency"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\run_pie_universal_translation_v0_1.py",
+      "sha256": "2661878d5352119dd0932a0abe13fac98570f27c195aac60b2b6a181346be7af",
+      "bytes": 15647,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\2661878d5352119dd0932a0abe13fac98570f27c195aac60b2b6a181346be7af.py",
+      "roles": [
+        "certification_or_grammar_dependency"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE.txt",
+      "sha256": "9d90bd713bc3925734b280e8aa56f27c0844e395e77e5c2138beec231480c868",
+      "bytes": 2752,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9d90bd713bc3925734b280e8aa56f27c0844e395e77e5c2138beec231480c868.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/44/evidence/3/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt",
+      "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+      "bytes": 8086,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515.txt",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/7"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\instructions\\TRANSLATION_CORRECTION_LEDGER_v0_1.md",
+      "sha256": "7be788fa0ef78c41351f15b94ffae29fc50b533dd44ff654cfff4aa75cfd6bb0",
+      "bytes": 9773,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7be788fa0ef78c41351f15b94ffae29fc50b533dd44ff654cfff4aa75cfd6bb0.md",
+      "roles": [
+        "certification_or_grammar_dependency"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\2015.74738.Longinus-On-The-Sublime.pdf",
+      "sha256": "e365477b38665debe2ac502106eb515bee6f265350d2da37012efa563d457624",
+      "bytes": 5123002,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\e365477b38665debe2ac502106eb515bee6f265350d2da37012efa563d457624.pdf",
+      "roles": [
+        "available_local_literature"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\Paradise_Lost.pdf",
+      "sha256": "367c58d9badce9b25e984495113c3662d32fbdc8adffc0f16c3a24d4c9a8a252",
+      "bytes": 6972647,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\367c58d9badce9b25e984495113c3662d32fbdc8adffc0f16c3a24d4c9a8a252.pdf",
+      "roles": [
+        "available_local_literature"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\remark.pdf",
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d",
+      "bytes": 245114,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d.pdf",
+      "roles": [
+        "certification_or_grammar_dependency"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\the-music-of-the-primes.pdf",
+      "sha256": "e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5",
+      "bytes": 6756996,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5.pdf",
+      "roles": [
+        "available_local_literature"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lit\\zeta-paper_v2.pdf",
+      "sha256": "b49de5037af55c6df66843db710332a358c4eb1d2799581c673cd2ea17e8ea40",
+      "bytes": 2426599,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b49de5037af55c6df66843db710332a358c4eb1d2799581c673cd2ea17e8ea40.pdf",
+      "roles": [
+        "available_local_literature"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+      "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387",
+      "bytes": 10416,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387.py",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/44/evidence/4/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+      "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+      "bytes": 3767,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e.py",
+      "roles": [
+        "declared_dependency:model_dependencies/models/10/sources/1/original"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+      "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+      "bytes": 8094,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/15/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+      "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1",
+      "bytes": 373704,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1.pdf",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/5"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+      "sha256": "ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e",
+      "bytes": 226133,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e.pdf",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/4"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+      "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09",
+      "bytes": 33727,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/17/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+      "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d",
+      "bytes": 26277,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/18/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+      "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237",
+      "bytes": 11332,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/19/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+      "sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219",
+      "bytes": 22950,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/2"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_MAIN_SEAT_NOTICE_v0_1.md",
+      "sha256": "f30dbe30f9e5c174894fdb6901fbed080d866e5162a05383fdd346fb11071e6a",
+      "bytes": 2582,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\f30dbe30f9e5c174894fdb6901fbed080d866e5162a05383fdd346fb11071e6a.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/9/evidence/1/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+      "sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9",
+      "bytes": 15913,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/law_sources/3"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+      "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a",
+      "bytes": 6219,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/10/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+      "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af",
+      "bytes": 6133,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/11/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+      "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954",
+      "bytes": 5776,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/12/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+      "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7",
+      "bytes": 6000,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/13/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+      "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92",
+      "bytes": 6837,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92.md",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/14/evidence/0/source"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "bytes": 11536,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee.py",
+      "roles": [
+        "certification_or_grammar_dependency"
+      ],
+      "matches_prior_binding": true
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\new stuff\\physics_R11_atlas_2026_05_24\\paper\\physics_r11_explicit_operator_table_source.tex",
+      "sha256": "9686e64a166c1fa7954ad592c5dacb1986f114456a5f01a11c572b7b1165878a",
+      "bytes": 3992,
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9686e64a166c1fa7954ad592c5dacb1986f114456a5f01a11c572b7b1165878a.tex",
+      "roles": [
+        "declared_dependency:claim_and_authoring_dependencies/claims/39/evidence/2/source"
+      ],
+      "matches_prior_binding": true
+    }
+  ],
+  "compiler_and_kernel_dependencies": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+      "sha256": "fd15d19aedd70272e2b405bd4f26ce936a9198b9748996dd0bcddcdde0423218"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanexport.exe",
+      "sha256": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanchecker.exe",
+      "sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanchecker-paranoid.exe",
+      "sha256": "982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\nanoda_bin.exe",
+      "sha256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+    }
+  ],
+  "prior_declared_dependency_nodes": 162,
+  "claim_records": 49,
+  "model_groups": 14,
+  "dependency_boundary": "Complete authoring/publication directories, every declared model dependency, runtime package and exact trial/certification inputs. External scholarly URLs are retained as references; unfetched external contents are not invented.",
+  "source_changes_during_freeze": []
+}

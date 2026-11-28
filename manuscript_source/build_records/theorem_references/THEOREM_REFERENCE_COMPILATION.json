@@ -1,0 +1,169 @@
+{
+  "contract_identity": "CompileManuscript::117c1de7e9cde0e25789",
+  "executed_step_count": 1,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\BUILD.json",
+      "sha256": "acc347a8678a50bcf78c310092bb87fa454e414f5b03dfd8daea2ea4979ace5e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\certification_appendix.tex",
+      "sha256": "acaa9f67716b8a34110c76172c2b4ee606fabd8857e72331b20c1513864d254d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\compile-1.log",
+      "sha256": "f943b5cf83954f785c87b61fe4b43f972a694a6bf204846f28d615cd9b41bae5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\compile-2.log",
+      "sha256": "8c9aa529eaa7c794fef93c17838b0b2df919584f42a9f64baa616a0ea18700b3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\coverage_appendix.tex",
+      "sha256": "71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\field_source.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\generated_quotient_display.py",
+      "sha256": "aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\INPUTS.json",
+      "sha256": "34d6689f46486fbe1b7839bd9a85b43df2cb1d721153b2dbf8ebfee630fac26d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.aux",
+      "sha256": "d35afddb7fa80ddb2a3a616547efc9f27eeea67804711f2bd3df5af3f2f2b287"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.log",
+      "sha256": "f3fbc781233f3f240e6895f54d14c23a0c9b1c020db301b73d3e663af77fd3a5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.out",
+      "sha256": "88c11af21fd4b64532d0a60545c9898d9efc7e1ce977e5be99f3a4d1106f1740"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.pdf",
+      "sha256": "f8094330ee214202d58ff09681479ff0acf38bee4b13be35ae320f7af1dbd2ae"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.tex",
+      "sha256": "f091892113c5feaa8dfb70a4e4ad3f848121653e9b3ec40a9999cd018ace7fbf"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\primary_controller_source.py",
+      "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\quotient_constructor_source.py",
+      "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\references.tex",
+      "sha256": "bde8fed522b628643aed42ec861dfb3b16abe0836d0bedb98bc5223e366aa9c5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\task_frame_source.py",
+      "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+    }
+  ],
+  "observed_values": {
+    "pdf_compiled": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+  "execution_witness": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\0c6fc265d3c484da6c9463413f168a2c8fea8c891f35b8afea631639a3ef9235.json",
+    "sha256": "3a1589a91933b7db6d5eb2a8d82098ee658a1c3db31e8551b99762f12cbd5892"
+  },
+  "output": {
+    "port": "ManuscriptBuild",
+    "pdf_compiled": true,
+    "status": "PDF_COMPILED",
+    "pdf_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.pdf",
+      "sha256": "f8094330ee214202d58ff09681479ff0acf38bee4b13be35ae320f7af1dbd2ae"
+    },
+    "build_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\BUILD.json",
+      "sha256": "acc347a8678a50bcf78c310092bb87fa454e414f5b03dfd8daea2ea4979ace5e"
+    },
+    "produced_artifacts": [
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\BUILD.json",
+        "sha256": "acc347a8678a50bcf78c310092bb87fa454e414f5b03dfd8daea2ea4979ace5e"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\certification_appendix.tex",
+        "sha256": "acaa9f67716b8a34110c76172c2b4ee606fabd8857e72331b20c1513864d254d"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\compile-1.log",
+        "sha256": "f943b5cf83954f785c87b61fe4b43f972a694a6bf204846f28d615cd9b41bae5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\compile-2.log",
+        "sha256": "8c9aa529eaa7c794fef93c17838b0b2df919584f42a9f64baa616a0ea18700b3"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\coverage_appendix.tex",
+        "sha256": "71e25126987facb3ca5df3dd7fc843757f319ea776f843675d875b2ea9e7f626"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\field_source.py",
+        "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\generated_quotient_display.py",
+        "sha256": "aebcb898c9bf2329d3239d8b65845c5bb25e0f36d15b8fb2e1c49056561cca46"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\INPUTS.json",
+        "sha256": "34d6689f46486fbe1b7839bd9a85b43df2cb1d721153b2dbf8ebfee630fac26d"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.aux",
+        "sha256": "d35afddb7fa80ddb2a3a616547efc9f27eeea67804711f2bd3df5af3f2f2b287"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.log",
+        "sha256": "f3fbc781233f3f240e6895f54d14c23a0c9b1c020db301b73d3e663af77fd3a5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.out",
+        "sha256": "88c11af21fd4b64532d0a60545c9898d9efc7e1ce977e5be99f3a4d1106f1740"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.pdf",
+        "sha256": "f8094330ee214202d58ff09681479ff0acf38bee4b13be35ae320f7af1dbd2ae"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.tex",
+        "sha256": "f091892113c5feaa8dfb70a4e4ad3f848121653e9b3ec40a9999cd018ace7fbf"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\primary_controller_source.py",
+        "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\quotient_constructor_source.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\references.tex",
+        "sha256": "bde8fed522b628643aed42ec861dfb3b16abe0836d0bedb98bc5223e366aa9c5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\task_frame_source.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      }
+    ],
+    "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+    "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+  }
+}

@@ -1,0 +1,4521 @@
+{
+  "passed": true,
+  "task_id": "95617218474a4e7583ae460804d0c11c",
+  "generation_before": 22,
+  "generation_after": 23,
+  "identity": "ffced37b790d493290b5fadcd6b7625f",
+  "recovered_job_id": "sh_218c8848a001qRwzO04ZkY1yUQ",
+  "recovered_without_duplicate_dispatch": true,
+  "snapshots": {
+    "initial": {
+      "artifacts": {
+        "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8": {
+          "coefficients": null,
+          "compiled": true,
+          "degree": null,
+          "epoch": "cluster_live",
+          "frame": {
+            "actions": {
+              "move": [
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "dimension": 4,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            ],
+            "hidden_dimension": 2,
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "queries": {
+              "task": [
+                "1",
+                "0"
+              ]
+            },
+            "rank": 2
+          },
+          "passed": true,
+          "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+          "read": true,
+          "returns": [
+            {
+              "api": "experimental.fs.write",
+              "return": {
+                "data": {
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+                },
+                "location": {
+                  "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+                }
+              }
+            },
+            {
+              "api": "fs.read",
+              "bytes": 986,
+              "sha256": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8"
+            },
+            {
+              "exit": 0,
+              "job_id": "sh_218c8ea39001BLghTlRxaNCnyg",
+              "output": "",
+              "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "status": "exited"
+            },
+            {
+              "exit": 0,
+              "job_id": "sh_218c8ffe0001mMzpzO0OAm8EXG",
+              "output": "{\"epoch\": \"cluster_live\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+              "output_sha256": "e9a84bea2cae3762f554a33341de0a6cd125770438b04452236e82784476caa0",
+              "status": "exited",
+              "value": {
+                "epoch": "cluster_live",
+                "passed": true,
+                "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+                "tests": 4
+              }
+            }
+          ],
+          "validated": true,
+          "written": true
+        }
+      },
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_live",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "epoch": "cluster_live",
+      "epochs": [],
+      "fault": null,
+      "grant": {
+        "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live",
+        "domain": "quotient_transition_program_v0_1",
+        "epoch": "cluster_live",
+        "evaluator": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\evaluators\\cluster_live.py",
+          "sha256": "4aec8080f664fb4783225d6ec399d04bc8288f299b674d498cfd42600112981c"
+        },
+        "execution_authorized": true,
+        "executor_binding": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\deterministic_primary_controller_v0_1\\EXECUTOR_BINDING.json",
+          "sha256": "6ad69c75d00ae1719f8f603545c87180774f1151ee903b9156e72e1da8ced875"
+        },
+        "grant_id": "user-GO-cluster-zoo-cluster_live",
+        "max_operations": 120,
+        "python": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+          "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+        },
+        "timeout_ms": 30000
+      },
+      "history": [
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": null,
+            "contract_digest": null,
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": null,
+            "frame_rank": null,
+            "frame_supported": false,
+            "nullity": null,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "describe",
+          "outcome": "actual_action_contract_frame_recovered",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c86a3f001wP2Jr3D7h363WR",
+            "output": "{\"epoch\": \"cluster_live\", \"dimension\": 4, \"actions\": {\"move\": [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 2]]}, \"queries\": {\"task\": [\"1\", \"0\", \"0\", \"0\"]}, \"test_depth\": 3, \"source_bindings\": []}\r\n",
+            "output_sha256": "22f20c0f7ad632172d2bead80fca877502b97f42dda6e73a55dc79aa6e992e5c",
+            "status": "exited",
+            "value": {
+              "actions": {
+                "move": [
+                  [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              },
+              "dimension": 4,
+              "epoch": "cluster_live",
+              "queries": {
+                "task": [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              "source_bindings": [],
+              "test_depth": 3
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 1,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8848a001qRwzO04ZkY1yUQ",
+            "output": "{\"epoch\": \"cluster_live\", \"row\": [\"0\", \"1\", \"0\", \"0\"], \"value\": \"-2\"}\r\n",
+            "output_sha256": "1d56fee0d4b0ed9ae206d9753f3493dba9fb7a56a6764ed5c59bcf11f72951b1",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "-2"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 1,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8b063001gh5DpIzcYOtHcb",
+            "output": "{\"epoch\": \"cluster_live\", \"row\": [\"1\", \"0\", \"0\", \"0\"], \"value\": \"3\"}\r\n",
+            "output_sha256": "19e1bb2462f27436734c3881a4aeed31c791d30146a865defa2b7d7ebdaa6e2b",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "write",
+          "outcome": "actual_write_witness",
+          "result": {
+            "api": "experimental.fs.write",
+            "return": {
+              "data": {
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+              },
+              "location": {
+                "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+              }
+            }
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "read",
+          "outcome": "actual_read_witness",
+          "result": {
+            "api": "fs.read",
+            "bytes": 986,
+            "sha256": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8"
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "compile",
+          "outcome": "actual_compile_witness",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8ea39001BLghTlRxaNCnyg",
+            "output": "",
+            "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "exited"
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "completed"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "validate",
+          "outcome": "validated_action_closed_quotient_program",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8ffe0001mMzpzO0OAm8EXG",
+            "output": "{\"epoch\": \"cluster_live\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+            "output_sha256": "e9a84bea2cae3762f554a33341de0a6cd125770438b04452236e82784476caa0",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "passed": true,
+              "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+              "tests": 4
+            }
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        }
+      ],
+      "id": "95617218474a4e7583ae460804d0c11c",
+      "observations": [
+        {
+          "origin": "sh_218c8848a001qRwzO04ZkY1yUQ",
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "origin": "sh_218c8b063001gh5DpIzcYOtHcb",
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        }
+      ],
+      "operations": 7,
+      "parent_candidate": null,
+      "parent_challenge_done": false,
+      "pending": null,
+      "refutations": [],
+      "solution": {
+        "coefficients": null,
+        "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+        "coordinates": [
+          "3",
+          "-2"
+        ],
+        "degree": null,
+        "frame": {
+          "actions": {
+            "move": [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "dimension": 4,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "hidden_dimension": 2,
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "queries": {
+            "task": [
+              "1",
+              "0"
+            ]
+          },
+          "rank": 2
+        },
+        "id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+        "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+        "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+        "source_fibre": {
+          "consistent": true,
+          "dimension": 4,
+          "observations": 2,
+          "rank": 2,
+          "remaining_dimension": 2
+        },
+        "witness": "sh_218c8ffe0001mMzpzO0OAm8EXG"
+      },
+      "status": "completed"
+    },
+    "cluster_rebind": {
+      "artifacts": {
+        "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d": {
+          "coefficients": null,
+          "compiled": true,
+          "degree": null,
+          "epoch": "cluster_rebind",
+          "frame": {
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "dimension": 4,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            ],
+            "hidden_dimension": 2,
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "queries": {
+              "task": [
+                "1",
+                "0"
+              ]
+            },
+            "rank": 2
+          },
+          "passed": true,
+          "path": "candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py",
+          "read": true,
+          "returns": [
+            {
+              "api": "experimental.fs.write",
+              "return": {
+                "data": {
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py"
+                },
+                "location": {
+                  "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+                }
+              }
+            },
+            {
+              "api": "fs.read",
+              "bytes": 986,
+              "sha256": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d"
+            },
+            {
+              "exit": 0,
+              "job_id": "sh_218c96869001omM8KOFb5rxwXD",
+              "output": "",
+              "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "status": "exited"
+            },
+            {
+              "exit": 0,
+              "job_id": "sh_218c98160001yMfxYKb2nxPtl2",
+              "output": "{\"epoch\": \"cluster_rebind\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+              "output_sha256": "4c70552edcda357be062ef62031352353c0e59bd7db5ff966ea80b455c9ab6fd",
+              "status": "exited",
+              "value": {
+                "epoch": "cluster_rebind",
+                "passed": true,
+                "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+                "tests": 4
+              }
+            }
+          ],
+          "validated": true,
+          "written": true
+        }
+      },
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_rebind",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "epoch": "cluster_rebind",
+      "epochs": [
+        {
+          "artifacts": {
+            "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8": {
+              "coefficients": null,
+              "compiled": true,
+              "degree": null,
+              "epoch": "cluster_live",
+              "frame": {
+                "actions": {
+                  "move": [
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "1",
+                      "0"
+                    ]
+                  ]
+                },
+                "closure_ranks": [
+                  1,
+                  2
+                ],
+                "condition": "R A_a = reduced_A_a R for each declared action",
+                "dimension": 4,
+                "frame": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "hidden_dimension": 2,
+                "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+                "projector": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "queries": {
+                  "task": [
+                    "1",
+                    "0"
+                  ]
+                },
+                "rank": 2
+              },
+              "passed": true,
+              "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+              "read": true,
+              "returns": [
+                {
+                  "api": "experimental.fs.write",
+                  "return": {
+                    "data": {
+                      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+                    },
+                    "location": {
+                      "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+                    }
+                  }
+                },
+                {
+                  "api": "fs.read",
+                  "bytes": 986,
+                  "sha256": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8"
+                },
+                {
+                  "exit": 0,
+                  "job_id": "sh_218c8ea39001BLghTlRxaNCnyg",
+                  "output": "",
+                  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                  "status": "exited"
+                },
+                {
+                  "exit": 0,
+                  "job_id": "sh_218c8ffe0001mMzpzO0OAm8EXG",
+                  "output": "{\"epoch\": \"cluster_live\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+                  "output_sha256": "e9a84bea2cae3762f554a33341de0a6cd125770438b04452236e82784476caa0",
+                  "status": "exited",
+                  "value": {
+                    "epoch": "cluster_live",
+                    "passed": true,
+                    "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+                    "tests": 4
+                  }
+                }
+              ],
+              "validated": true,
+              "written": true
+            }
+          },
+          "contract": {
+            "actions": {
+              "move": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  2
+                ]
+              ]
+            },
+            "dimension": 4,
+            "epoch": "cluster_live",
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            "source_bindings": [],
+            "test_depth": 3
+          },
+          "distinctions": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "completed"
+          },
+          "epoch": "cluster_live",
+          "grant": {
+            "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live",
+            "domain": "quotient_transition_program_v0_1",
+            "epoch": "cluster_live",
+            "evaluator": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\evaluators\\cluster_live.py",
+              "sha256": "4aec8080f664fb4783225d6ec399d04bc8288f299b674d498cfd42600112981c"
+            },
+            "execution_authorized": true,
+            "executor_binding": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\deterministic_primary_controller_v0_1\\EXECUTOR_BINDING.json",
+              "sha256": "6ad69c75d00ae1719f8f603545c87180774f1151ee903b9156e72e1da8ced875"
+            },
+            "grant_id": "user-GO-cluster-zoo-cluster_live",
+            "max_operations": 120,
+            "python": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+              "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+            },
+            "timeout_ms": 30000
+          },
+          "observations": [
+            {
+              "origin": "sh_218c8848a001qRwzO04ZkY1yUQ",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "-2"
+            },
+            {
+              "origin": "sh_218c8b063001gh5DpIzcYOtHcb",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          ],
+          "refutations": [],
+          "solution": {
+            "coefficients": null,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "coordinates": [
+              "3",
+              "-2"
+            ],
+            "degree": null,
+            "frame": {
+              "actions": {
+                "move": [
+                  [
+                    "0",
+                    "1"
+                  ],
+                  [
+                    "1",
+                    "0"
+                  ]
+                ]
+              },
+              "closure_ranks": [
+                1,
+                2
+              ],
+              "condition": "R A_a = reduced_A_a R for each declared action",
+              "dimension": 4,
+              "frame": [
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ]
+              ],
+              "hidden_dimension": 2,
+              "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+              "projector": [
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "queries": {
+                "task": [
+                  "1",
+                  "0"
+                ]
+              },
+              "rank": 2
+            },
+            "id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+            "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+            "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+            "source_fibre": {
+              "consistent": true,
+              "dimension": 4,
+              "observations": 2,
+              "rank": 2,
+              "remaining_dimension": 2
+            },
+            "witness": "sh_218c8ffe0001mMzpzO0OAm8EXG"
+          }
+        }
+      ],
+      "fault": null,
+      "grant": {
+        "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live",
+        "domain": "quotient_transition_program_v0_1",
+        "epoch": "cluster_rebind",
+        "evaluator": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\evaluators\\cluster_rebind.py",
+          "sha256": "53ea1f88bdb1807740f60582cd3444a1f535d376247e6a8cdc9f35d2a39c62cf"
+        },
+        "execution_authorized": true,
+        "executor_binding": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\deterministic_primary_controller_v0_1\\EXECUTOR_BINDING.json",
+          "sha256": "6ad69c75d00ae1719f8f603545c87180774f1151ee903b9156e72e1da8ced875"
+        },
+        "grant_id": "user-GO-cluster-zoo-cluster_rebind",
+        "max_operations": 120,
+        "python": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+          "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+        },
+        "timeout_ms": 30000
+      },
+      "history": [
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": null,
+            "contract_digest": null,
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": null,
+            "frame_rank": null,
+            "frame_supported": false,
+            "nullity": null,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "describe",
+          "outcome": "actual_action_contract_frame_recovered",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c86a3f001wP2Jr3D7h363WR",
+            "output": "{\"epoch\": \"cluster_live\", \"dimension\": 4, \"actions\": {\"move\": [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 2]]}, \"queries\": {\"task\": [\"1\", \"0\", \"0\", \"0\"]}, \"test_depth\": 3, \"source_bindings\": []}\r\n",
+            "output_sha256": "22f20c0f7ad632172d2bead80fca877502b97f42dda6e73a55dc79aa6e992e5c",
+            "status": "exited",
+            "value": {
+              "actions": {
+                "move": [
+                  [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              },
+              "dimension": 4,
+              "epoch": "cluster_live",
+              "queries": {
+                "task": [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              "source_bindings": [],
+              "test_depth": 3
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 1,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8848a001qRwzO04ZkY1yUQ",
+            "output": "{\"epoch\": \"cluster_live\", \"row\": [\"0\", \"1\", \"0\", \"0\"], \"value\": \"-2\"}\r\n",
+            "output_sha256": "1d56fee0d4b0ed9ae206d9753f3493dba9fb7a56a6764ed5c59bcf11f72951b1",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "-2"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 1,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8b063001gh5DpIzcYOtHcb",
+            "output": "{\"epoch\": \"cluster_live\", \"row\": [\"1\", \"0\", \"0\", \"0\"], \"value\": \"3\"}\r\n",
+            "output_sha256": "19e1bb2462f27436734c3881a4aeed31c791d30146a865defa2b7d7ebdaa6e2b",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "write",
+          "outcome": "actual_write_witness",
+          "result": {
+            "api": "experimental.fs.write",
+            "return": {
+              "data": {
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+              },
+              "location": {
+                "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+              }
+            }
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "read",
+          "outcome": "actual_read_witness",
+          "result": {
+            "api": "fs.read",
+            "bytes": 986,
+            "sha256": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8"
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "compile",
+          "outcome": "actual_compile_witness",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8ea39001BLghTlRxaNCnyg",
+            "output": "",
+            "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "exited"
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "completed"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "validate",
+          "outcome": "validated_action_closed_quotient_program",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8ffe0001mMzpzO0OAm8EXG",
+            "output": "{\"epoch\": \"cluster_live\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+            "output_sha256": "e9a84bea2cae3762f554a33341de0a6cd125770438b04452236e82784476caa0",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "passed": true,
+              "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+              "tests": 4
+            }
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 0,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": null,
+            "contract_digest": null,
+            "empirical_constraints": 0,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": null,
+            "frame_rank": null,
+            "frame_supported": false,
+            "nullity": null,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "describe",
+          "outcome": "actual_action_contract_frame_recovered",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c917df00116XH4LukrinyEq",
+            "output": "{\"epoch\": \"cluster_rebind\", \"dimension\": 4, \"actions\": {\"move\": [[2, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 2]]}, \"queries\": {\"task\": [\"1\", \"0\", \"0\", \"0\"]}, \"test_depth\": 3, \"source_bindings\": []}\r\n",
+            "output_sha256": "11a12f850182b60c72f71a9c31894e9a680763cc4cf01d7256113ff0886c46d1",
+            "status": "exited",
+            "value": {
+              "actions": {
+                "move": [
+                  [
+                    2,
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              },
+              "dimension": 4,
+              "epoch": "cluster_rebind",
+              "queries": {
+                "task": [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              "source_bindings": [],
+              "test_depth": 3
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 1,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 0,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "challenge_parent",
+          "outcome": "retained_parent_refuted_new_constraint",
+          "result": {
+            "exit": 1,
+            "job_id": "sh_218c92edb001KbAFh5TOH5aqha",
+            "output": "{\"epoch\": \"cluster_rebind\", \"passed\": false, \"counterexample\": {\"word\": [\"move\"], \"query\": \"task\", \"row\": [\"2\", \"1\", \"0\", \"0\"], \"expected\": \"4\", \"actual\": \"-2\"}}\r\n",
+            "output_sha256": "cbd4173d9047561bb1cbc80365701621676736749c41442dc13492b978d22e56",
+            "status": "exited",
+            "value": {
+              "counterexample": {
+                "actual": "-2",
+                "expected": "4",
+                "query": "task",
+                "row": [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                "word": [
+                  "move"
+                ]
+              },
+              "epoch": "cluster_rebind",
+              "passed": false
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 1,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c944f8001n2YF4WY1haPHia",
+            "output": "{\"epoch\": \"cluster_rebind\", \"row\": [\"1\", \"0\", \"0\", \"0\"], \"value\": \"3\"}\r\n",
+            "output_sha256": "733e0f06b33d36ec04de623b40844cc9de379a81ad6e8a6df515918585ac18d5",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_rebind",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "write",
+          "outcome": "actual_write_witness",
+          "result": {
+            "api": "experimental.fs.write",
+            "return": {
+              "data": {
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py"
+              },
+              "location": {
+                "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+              }
+            }
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "read",
+          "outcome": "actual_read_witness",
+          "result": {
+            "api": "fs.read",
+            "bytes": 986,
+            "sha256": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d"
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "compile",
+          "outcome": "actual_compile_witness",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c96869001omM8KOFb5rxwXD",
+            "output": "",
+            "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "exited"
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "completed"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "validate",
+          "outcome": "validated_action_closed_quotient_program",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c98160001yMfxYKb2nxPtl2",
+            "output": "{\"epoch\": \"cluster_rebind\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+            "output_sha256": "4c70552edcda357be062ef62031352353c0e59bd7db5ff966ea80b455c9ab6fd",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_rebind",
+              "passed": true,
+              "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+              "tests": 4
+            }
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        }
+      ],
+      "id": "95617218474a4e7583ae460804d0c11c",
+      "observations": [
+        {
+          "origin": "sh_218c92edb001KbAFh5TOH5aqha",
+          "row": [
+            "2",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "4"
+        },
+        {
+          "origin": "sh_218c944f8001n2YF4WY1haPHia",
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        }
+      ],
+      "operations": 14,
+      "parent_candidate": {
+        "coefficients": null,
+        "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+        "coordinates": [
+          "3",
+          "-2"
+        ],
+        "degree": null,
+        "frame": {
+          "actions": {
+            "move": [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "dimension": 4,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "hidden_dimension": 2,
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "queries": {
+            "task": [
+              "1",
+              "0"
+            ]
+          },
+          "rank": 2
+        },
+        "id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+        "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+        "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+        "source_fibre": {
+          "consistent": true,
+          "dimension": 4,
+          "observations": 2,
+          "rank": 2,
+          "remaining_dimension": 2
+        },
+        "witness": "sh_218c8ffe0001mMzpzO0OAm8EXG"
+      },
+      "parent_challenge_done": true,
+      "parent_contrasts": [
+        {
+          "exit": 1,
+          "job_id": "sh_218c92edb001KbAFh5TOH5aqha",
+          "output": "{\"epoch\": \"cluster_rebind\", \"passed\": false, \"counterexample\": {\"word\": [\"move\"], \"query\": \"task\", \"row\": [\"2\", \"1\", \"0\", \"0\"], \"expected\": \"4\", \"actual\": \"-2\"}}\r\n",
+          "output_sha256": "cbd4173d9047561bb1cbc80365701621676736749c41442dc13492b978d22e56",
+          "status": "exited",
+          "value": {
+            "counterexample": {
+              "actual": "-2",
+              "expected": "4",
+              "query": "task",
+              "row": [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              "word": [
+                "move"
+              ]
+            },
+            "epoch": "cluster_rebind",
+            "passed": false
+          }
+        }
+      ],
+      "pending": null,
+      "refutations": [
+        {
+          "counterexample": {
+            "actual": "-2",
+            "expected": "4",
+            "query": "task",
+            "row": [
+              "2",
+              "1",
+              "0",
+              "0"
+            ],
+            "word": [
+              "move"
+            ]
+          },
+          "job_id": "sh_218c92edb001KbAFh5TOH5aqha",
+          "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+        }
+      ],
+      "solution": {
+        "coefficients": null,
+        "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+        "coordinates": [
+          "3",
+          "-2"
+        ],
+        "degree": null,
+        "frame": {
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "dimension": 4,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "hidden_dimension": 2,
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "queries": {
+            "task": [
+              "1",
+              "0"
+            ]
+          },
+          "rank": 2
+        },
+        "id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+        "path": "candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py",
+        "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+        "source_fibre": {
+          "consistent": true,
+          "dimension": 4,
+          "observations": 2,
+          "rank": 2,
+          "remaining_dimension": 2
+        },
+        "witness": "sh_218c98160001yMfxYKb2nxPtl2"
+      },
+      "status": "completed"
+    },
+    "cluster_expand": {
+      "artifacts": {
+        "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0": {
+          "coefficients": null,
+          "compiled": true,
+          "degree": null,
+          "epoch": "cluster_expand",
+          "frame": {
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1"
+                ]
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2,
+              3
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "dimension": 4,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            ],
+            "hidden_dimension": 1,
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            "rank": 3
+          },
+          "passed": true,
+          "path": "candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+          "read": true,
+          "returns": [
+            {
+              "api": "experimental.fs.write",
+              "return": {
+                "data": {
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py"
+                },
+                "location": {
+                  "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+                }
+              }
+            },
+            {
+              "api": "fs.read",
+              "bytes": 1048,
+              "sha256": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0"
+            },
+            {
+              "exit": 0,
+              "job_id": "sh_218ca0209001K617yKJPj6XLuL",
+              "output": "",
+              "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "status": "exited"
+            },
+            {
+              "exit": 0,
+              "job_id": "sh_218ca19e3001j2Hx0OcW4BYOLR",
+              "output": "{\"epoch\": \"cluster_expand\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+              "output_sha256": "a228f4d997facd4170c608ab397c500d908d145ed29bf3695e4f66c937f0c0a9",
+              "status": "exited",
+              "value": {
+                "epoch": "cluster_expand",
+                "passed": true,
+                "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+                "tests": 4
+              }
+            }
+          ],
+          "validated": true,
+          "written": true
+        }
+      },
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "epoch": "cluster_expand",
+      "epochs": [
+        {
+          "artifacts": {
+            "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8": {
+              "coefficients": null,
+              "compiled": true,
+              "degree": null,
+              "epoch": "cluster_live",
+              "frame": {
+                "actions": {
+                  "move": [
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "1",
+                      "0"
+                    ]
+                  ]
+                },
+                "closure_ranks": [
+                  1,
+                  2
+                ],
+                "condition": "R A_a = reduced_A_a R for each declared action",
+                "dimension": 4,
+                "frame": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "hidden_dimension": 2,
+                "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+                "projector": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "queries": {
+                  "task": [
+                    "1",
+                    "0"
+                  ]
+                },
+                "rank": 2
+              },
+              "passed": true,
+              "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+              "read": true,
+              "returns": [
+                {
+                  "api": "experimental.fs.write",
+                  "return": {
+                    "data": {
+                      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+                    },
+                    "location": {
+                      "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+                    }
+                  }
+                },
+                {
+                  "api": "fs.read",
+                  "bytes": 986,
+                  "sha256": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8"
+                },
+                {
+                  "exit": 0,
+                  "job_id": "sh_218c8ea39001BLghTlRxaNCnyg",
+                  "output": "",
+                  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                  "status": "exited"
+                },
+                {
+                  "exit": 0,
+                  "job_id": "sh_218c8ffe0001mMzpzO0OAm8EXG",
+                  "output": "{\"epoch\": \"cluster_live\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+                  "output_sha256": "e9a84bea2cae3762f554a33341de0a6cd125770438b04452236e82784476caa0",
+                  "status": "exited",
+                  "value": {
+                    "epoch": "cluster_live",
+                    "passed": true,
+                    "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+                    "tests": 4
+                  }
+                }
+              ],
+              "validated": true,
+              "written": true
+            }
+          },
+          "contract": {
+            "actions": {
+              "move": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  2
+                ]
+              ]
+            },
+            "dimension": 4,
+            "epoch": "cluster_live",
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            "source_bindings": [],
+            "test_depth": 3
+          },
+          "distinctions": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "completed"
+          },
+          "epoch": "cluster_live",
+          "grant": {
+            "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live",
+            "domain": "quotient_transition_program_v0_1",
+            "epoch": "cluster_live",
+            "evaluator": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\evaluators\\cluster_live.py",
+              "sha256": "4aec8080f664fb4783225d6ec399d04bc8288f299b674d498cfd42600112981c"
+            },
+            "execution_authorized": true,
+            "executor_binding": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\deterministic_primary_controller_v0_1\\EXECUTOR_BINDING.json",
+              "sha256": "6ad69c75d00ae1719f8f603545c87180774f1151ee903b9156e72e1da8ced875"
+            },
+            "grant_id": "user-GO-cluster-zoo-cluster_live",
+            "max_operations": 120,
+            "python": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+              "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+            },
+            "timeout_ms": 30000
+          },
+          "observations": [
+            {
+              "origin": "sh_218c8848a001qRwzO04ZkY1yUQ",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "-2"
+            },
+            {
+              "origin": "sh_218c8b063001gh5DpIzcYOtHcb",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          ],
+          "refutations": [],
+          "solution": {
+            "coefficients": null,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "coordinates": [
+              "3",
+              "-2"
+            ],
+            "degree": null,
+            "frame": {
+              "actions": {
+                "move": [
+                  [
+                    "0",
+                    "1"
+                  ],
+                  [
+                    "1",
+                    "0"
+                  ]
+                ]
+              },
+              "closure_ranks": [
+                1,
+                2
+              ],
+              "condition": "R A_a = reduced_A_a R for each declared action",
+              "dimension": 4,
+              "frame": [
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ]
+              ],
+              "hidden_dimension": 2,
+              "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+              "projector": [
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "queries": {
+                "task": [
+                  "1",
+                  "0"
+                ]
+              },
+              "rank": 2
+            },
+            "id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+            "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py",
+            "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+            "source_fibre": {
+              "consistent": true,
+              "dimension": 4,
+              "observations": 2,
+              "rank": 2,
+              "remaining_dimension": 2
+            },
+            "witness": "sh_218c8ffe0001mMzpzO0OAm8EXG"
+          }
+        },
+        {
+          "artifacts": {
+            "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d": {
+              "coefficients": null,
+              "compiled": true,
+              "degree": null,
+              "epoch": "cluster_rebind",
+              "frame": {
+                "actions": {
+                  "move": [
+                    [
+                      "2",
+                      "1"
+                    ],
+                    [
+                      "1",
+                      "0"
+                    ]
+                  ]
+                },
+                "closure_ranks": [
+                  1,
+                  2
+                ],
+                "condition": "R A_a = reduced_A_a R for each declared action",
+                "dimension": 4,
+                "frame": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "hidden_dimension": 2,
+                "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+                "projector": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "queries": {
+                  "task": [
+                    "1",
+                    "0"
+                  ]
+                },
+                "rank": 2
+              },
+              "passed": true,
+              "path": "candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py",
+              "read": true,
+              "returns": [
+                {
+                  "api": "experimental.fs.write",
+                  "return": {
+                    "data": {
+                      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py"
+                    },
+                    "location": {
+                      "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+                    }
+                  }
+                },
+                {
+                  "api": "fs.read",
+                  "bytes": 986,
+                  "sha256": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d"
+                },
+                {
+                  "exit": 0,
+                  "job_id": "sh_218c96869001omM8KOFb5rxwXD",
+                  "output": "",
+                  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                  "status": "exited"
+                },
+                {
+                  "exit": 0,
+                  "job_id": "sh_218c98160001yMfxYKb2nxPtl2",
+                  "output": "{\"epoch\": \"cluster_rebind\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+                  "output_sha256": "4c70552edcda357be062ef62031352353c0e59bd7db5ff966ea80b455c9ab6fd",
+                  "status": "exited",
+                  "value": {
+                    "epoch": "cluster_rebind",
+                    "passed": true,
+                    "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+                    "tests": 4
+                  }
+                }
+              ],
+              "validated": true,
+              "written": true
+            }
+          },
+          "contract": {
+            "actions": {
+              "move": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  2
+                ]
+              ]
+            },
+            "dimension": 4,
+            "epoch": "cluster_rebind",
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            "source_bindings": [],
+            "test_depth": 3
+          },
+          "distinctions": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "completed"
+          },
+          "epoch": "cluster_rebind",
+          "grant": {
+            "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live",
+            "domain": "quotient_transition_program_v0_1",
+            "epoch": "cluster_rebind",
+            "evaluator": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\evaluators\\cluster_rebind.py",
+              "sha256": "53ea1f88bdb1807740f60582cd3444a1f535d376247e6a8cdc9f35d2a39c62cf"
+            },
+            "execution_authorized": true,
+            "executor_binding": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\deterministic_primary_controller_v0_1\\EXECUTOR_BINDING.json",
+              "sha256": "6ad69c75d00ae1719f8f603545c87180774f1151ee903b9156e72e1da8ced875"
+            },
+            "grant_id": "user-GO-cluster-zoo-cluster_rebind",
+            "max_operations": 120,
+            "python": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+              "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+            },
+            "timeout_ms": 30000
+          },
+          "observations": [
+            {
+              "origin": "sh_218c92edb001KbAFh5TOH5aqha",
+              "row": [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "4"
+            },
+            {
+              "origin": "sh_218c944f8001n2YF4WY1haPHia",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          ],
+          "refutations": [
+            {
+              "counterexample": {
+                "actual": "-2",
+                "expected": "4",
+                "query": "task",
+                "row": [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                "word": [
+                  "move"
+                ]
+              },
+              "job_id": "sh_218c92edb001KbAFh5TOH5aqha",
+              "path": "candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+            }
+          ],
+          "solution": {
+            "coefficients": null,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "coordinates": [
+              "3",
+              "-2"
+            ],
+            "degree": null,
+            "frame": {
+              "actions": {
+                "move": [
+                  [
+                    "2",
+                    "1"
+                  ],
+                  [
+                    "1",
+                    "0"
+                  ]
+                ]
+              },
+              "closure_ranks": [
+                1,
+                2
+              ],
+              "condition": "R A_a = reduced_A_a R for each declared action",
+              "dimension": 4,
+              "frame": [
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ]
+              ],
+              "hidden_dimension": 2,
+              "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+              "projector": [
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "queries": {
+                "task": [
+                  "1",
+                  "0"
+                ]
+              },
+              "rank": 2
+            },
+            "id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+            "path": "candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py",
+            "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+            "source_fibre": {
+              "consistent": true,
+              "dimension": 4,
+              "observations": 2,
+              "rank": 2,
+              "remaining_dimension": 2
+            },
+            "witness": "sh_218c98160001yMfxYKb2nxPtl2"
+          }
+        }
+      ],
+      "fault": null,
+      "grant": {
+        "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live",
+        "domain": "quotient_transition_program_v0_1",
+        "epoch": "cluster_expand",
+        "evaluator": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\evaluators\\cluster_expand.py",
+          "sha256": "a1422923ba029f6c83e894369f6c165e3617f42c5dc0f4167de9b8b690b6db05"
+        },
+        "execution_authorized": true,
+        "executor_binding": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\deterministic_primary_controller_v0_1\\EXECUTOR_BINDING.json",
+          "sha256": "6ad69c75d00ae1719f8f603545c87180774f1151ee903b9156e72e1da8ced875"
+        },
+        "grant_id": "user-GO-cluster-zoo-cluster_expand",
+        "max_operations": 120,
+        "python": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+          "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+        },
+        "timeout_ms": 30000
+      },
+      "history": [
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": null,
+            "contract_digest": null,
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": null,
+            "frame_rank": null,
+            "frame_supported": false,
+            "nullity": null,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "describe",
+          "outcome": "actual_action_contract_frame_recovered",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c86a3f001wP2Jr3D7h363WR",
+            "output": "{\"epoch\": \"cluster_live\", \"dimension\": 4, \"actions\": {\"move\": [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 2]]}, \"queries\": {\"task\": [\"1\", \"0\", \"0\", \"0\"]}, \"test_depth\": 3, \"source_bindings\": []}\r\n",
+            "output_sha256": "22f20c0f7ad632172d2bead80fca877502b97f42dda6e73a55dc79aa6e992e5c",
+            "status": "exited",
+            "value": {
+              "actions": {
+                "move": [
+                  [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              },
+              "dimension": 4,
+              "epoch": "cluster_live",
+              "queries": {
+                "task": [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              "source_bindings": [],
+              "test_depth": 3
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 1,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 0,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8848a001qRwzO04ZkY1yUQ",
+            "output": "{\"epoch\": \"cluster_live\", \"row\": [\"0\", \"1\", \"0\", \"0\"], \"value\": \"-2\"}\r\n",
+            "output_sha256": "1d56fee0d4b0ed9ae206d9753f3493dba9fb7a56a6764ed5c59bcf11f72951b1",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "-2"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 1,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8b063001gh5DpIzcYOtHcb",
+            "output": "{\"epoch\": \"cluster_live\", \"row\": [\"1\", \"0\", \"0\", \"0\"], \"value\": \"3\"}\r\n",
+            "output_sha256": "19e1bb2462f27436734c3881a4aeed31c791d30146a865defa2b7d7ebdaa6e2b",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "write",
+          "outcome": "actual_write_witness",
+          "result": {
+            "api": "experimental.fs.write",
+            "return": {
+              "data": {
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8.py"
+              },
+              "location": {
+                "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+              }
+            }
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "read",
+          "outcome": "actual_read_witness",
+          "result": {
+            "api": "fs.read",
+            "bytes": 986,
+            "sha256": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8"
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "compile",
+          "outcome": "actual_compile_witness",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8ea39001BLghTlRxaNCnyg",
+            "output": "",
+            "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "exited"
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "completed"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "f68f53ae64b4dbb3d1211c091042aa5ae4b34589549b95217d167c915e53ac46",
+            "empirical_constraints": 2,
+            "epoch": "cluster_live",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "validate",
+          "outcome": "validated_action_closed_quotient_program",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c8ffe0001mMzpzO0OAm8EXG",
+            "output": "{\"epoch\": \"cluster_live\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+            "output_sha256": "e9a84bea2cae3762f554a33341de0a6cd125770438b04452236e82784476caa0",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_live",
+              "passed": true,
+              "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+              "tests": 4
+            }
+          },
+          "source_id": "8df1a552945f3f7a20aece88f13f39ced6ee7d443d080850f37ae36ed6baaef8",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 0,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": null,
+            "contract_digest": null,
+            "empirical_constraints": 0,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": null,
+            "frame_rank": null,
+            "frame_supported": false,
+            "nullity": null,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "describe",
+          "outcome": "actual_action_contract_frame_recovered",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c917df00116XH4LukrinyEq",
+            "output": "{\"epoch\": \"cluster_rebind\", \"dimension\": 4, \"actions\": {\"move\": [[2, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 2]]}, \"queries\": {\"task\": [\"1\", \"0\", \"0\", \"0\"]}, \"test_depth\": 3, \"source_bindings\": []}\r\n",
+            "output_sha256": "11a12f850182b60c72f71a9c31894e9a680763cc4cf01d7256113ff0886c46d1",
+            "status": "exited",
+            "value": {
+              "actions": {
+                "move": [
+                  [
+                    2,
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              },
+              "dimension": 4,
+              "epoch": "cluster_rebind",
+              "queries": {
+                "task": [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              "source_bindings": [],
+              "test_depth": 3
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 1,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 0,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "challenge_parent",
+          "outcome": "retained_parent_refuted_new_constraint",
+          "result": {
+            "exit": 1,
+            "job_id": "sh_218c92edb001KbAFh5TOH5aqha",
+            "output": "{\"epoch\": \"cluster_rebind\", \"passed\": false, \"counterexample\": {\"word\": [\"move\"], \"query\": \"task\", \"row\": [\"2\", \"1\", \"0\", \"0\"], \"expected\": \"4\", \"actual\": \"-2\"}}\r\n",
+            "output_sha256": "cbd4173d9047561bb1cbc80365701621676736749c41442dc13492b978d22e56",
+            "status": "exited",
+            "value": {
+              "counterexample": {
+                "actual": "-2",
+                "expected": "4",
+                "query": "task",
+                "row": [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                "word": [
+                  "move"
+                ]
+              },
+              "epoch": "cluster_rebind",
+              "passed": false
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 1,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c944f8001n2YF4WY1haPHia",
+            "output": "{\"epoch\": \"cluster_rebind\", \"row\": [\"1\", \"0\", \"0\", \"0\"], \"value\": \"3\"}\r\n",
+            "output_sha256": "733e0f06b33d36ec04de623b40844cc9de379a81ad6e8a6df515918585ac18d5",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_rebind",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "write",
+          "outcome": "actual_write_witness",
+          "result": {
+            "api": "experimental.fs.write",
+            "return": {
+              "data": {
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py"
+              },
+              "location": {
+                "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+              }
+            }
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "read",
+          "outcome": "actual_read_witness",
+          "result": {
+            "api": "fs.read",
+            "bytes": 986,
+            "sha256": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d"
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "compile",
+          "outcome": "actual_compile_witness",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c96869001omM8KOFb5rxwXD",
+            "output": "",
+            "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "exited"
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "completed"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+            "empirical_constraints": 2,
+            "epoch": "cluster_rebind",
+            "frame_hidden_dimension": 2,
+            "frame_rank": 2,
+            "frame_supported": true,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "validate",
+          "outcome": "validated_action_closed_quotient_program",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c98160001yMfxYKb2nxPtl2",
+            "output": "{\"epoch\": \"cluster_rebind\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+            "output_sha256": "4c70552edcda357be062ef62031352353c0e59bd7db5ff966ea80b455c9ab6fd",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_rebind",
+              "passed": true,
+              "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+              "tests": 4
+            }
+          },
+          "source_id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 0,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": null,
+            "contract_digest": null,
+            "empirical_constraints": 0,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": null,
+            "frame_rank": null,
+            "frame_supported": false,
+            "nullity": null,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "describe",
+          "outcome": "actual_action_contract_frame_recovered",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c991610016u8xi1uh3eI2GV",
+            "output": "{\"epoch\": \"cluster_expand\", \"dimension\": 4, \"actions\": {\"move\": [[2, 1, 0, 0], [1, 0, 1, 0], [0, 0, 1, 0], [0, 0, 0, 2]]}, \"queries\": {\"task\": [\"1\", \"0\", \"0\", \"0\"]}, \"test_depth\": 3, \"source_bindings\": []}\r\n",
+            "output_sha256": "fb95d583e60f46a49b230a9f8c96a3cd65a005a62d8a0ad328ff62c57da7ad73",
+            "status": "exited",
+            "value": {
+              "actions": {
+                "move": [
+                  [
+                    2,
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              },
+              "dimension": 4,
+              "epoch": "cluster_expand",
+              "queries": {
+                "task": [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              "source_bindings": [],
+              "test_depth": 3
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 1,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 0,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": false,
+            "nullity": 4,
+            "provisional_degree": null,
+            "rank": 0,
+            "refutations": 0,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "challenge_parent",
+          "outcome": "retained_parent_refuted_new_constraint",
+          "result": {
+            "exit": 1,
+            "job_id": "sh_218c9a3780017XdOkalxQuqxK1",
+            "output": "{\"epoch\": \"cluster_expand\", \"passed\": false, \"counterexample\": {\"word\": [\"move\", \"move\"], \"query\": \"task\", \"row\": [\"5\", \"2\", \"1\", \"0\"], \"expected\": \"18\", \"actual\": \"11\"}}\r\n",
+            "output_sha256": "32eb954fddd7de6f8aacedf0b516cc91c340f9a4c16f116b65cefbd7dd9a756b",
+            "status": "exited",
+            "value": {
+              "counterexample": {
+                "actual": "11",
+                "expected": "18",
+                "query": "task",
+                "row": [
+                  "5",
+                  "2",
+                  "1",
+                  "0"
+                ],
+                "word": [
+                  "move",
+                  "move"
+                ]
+              },
+              "epoch": "cluster_expand",
+              "passed": false
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 2,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": false,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 1,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": false,
+            "nullity": 3,
+            "provisional_degree": null,
+            "rank": 1,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c9b82c001ZIfoqFx7fBNgl6",
+            "output": "{\"epoch\": \"cluster_expand\", \"row\": [\"0\", \"0\", \"1\", \"0\"], \"value\": \"7\"}\r\n",
+            "output_sha256": "7b4bc1102f3de4875371aa5eea926665ae8d1684c30b6b5e2bcb494b26dad48f",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_expand",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              "value": "7"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 2,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": false,
+            "nullity": 2,
+            "provisional_degree": null,
+            "rank": 2,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "probe",
+          "outcome": "actual_separating_observation",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218c9cd5b001X2QPHyfIW2dL5E",
+            "output": "{\"epoch\": \"cluster_expand\", \"row\": [\"0\", \"1\", \"0\", \"0\"], \"value\": \"-2\"}\r\n",
+            "output_sha256": "cdf807640c94543ee6bd7f15eebe762312f64fcd6de78df40e319c4c4888a617",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_expand",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "-2"
+            }
+          },
+          "source_id": null,
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "write",
+          "outcome": "actual_write_witness",
+          "result": {
+            "api": "experimental.fs.write",
+            "return": {
+              "data": {
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py"
+              },
+              "location": {
+                "directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\workspaces\\relational_construction_v0_4\\quotient_cluster_live"
+              }
+            }
+          },
+          "source_id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "read",
+          "outcome": "actual_read_witness",
+          "result": {
+            "api": "fs.read",
+            "bytes": 1048,
+            "sha256": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0"
+          },
+          "source_id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "compile",
+          "outcome": "actual_compile_witness",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218ca0209001K617yKJPj6XLuL",
+            "output": "",
+            "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "exited"
+          },
+          "source_id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        },
+        {
+          "after": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "completed"
+          },
+          "before": {
+            "carrier_dimension": 4,
+            "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+            "empirical_constraints": 3,
+            "epoch": "cluster_expand",
+            "frame_hidden_dimension": 1,
+            "frame_rank": 3,
+            "frame_supported": true,
+            "nullity": 1,
+            "provisional_degree": null,
+            "rank": 3,
+            "refutations": 1,
+            "status": "running"
+          },
+          "kind": "actual_return",
+          "operation": "validate",
+          "outcome": "validated_action_closed_quotient_program",
+          "result": {
+            "exit": 0,
+            "job_id": "sh_218ca19e3001j2Hx0OcW4BYOLR",
+            "output": "{\"epoch\": \"cluster_expand\", \"passed\": true, \"tests\": 4, \"scope\": \"Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique\"}\r\n",
+            "output_sha256": "a228f4d997facd4170c608ab397c500d908d145ed29bf3695e4f66c937f0c0a9",
+            "status": "exited",
+            "value": {
+              "epoch": "cluster_expand",
+              "passed": true,
+              "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+              "tests": 4
+            }
+          },
+          "source_id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+          "task": "95617218474a4e7583ae460804d0c11c"
+        }
+      ],
+      "id": "95617218474a4e7583ae460804d0c11c",
+      "observations": [
+        {
+          "origin": "sh_218c9a3780017XdOkalxQuqxK1",
+          "row": [
+            "5",
+            "2",
+            "1",
+            "0"
+          ],
+          "value": "18"
+        },
+        {
+          "origin": "sh_218c9b82c001ZIfoqFx7fBNgl6",
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        },
+        {
+          "origin": "sh_218c9cd5b001X2QPHyfIW2dL5E",
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        }
+      ],
+      "operations": 22,
+      "parent_candidate": {
+        "coefficients": null,
+        "contract_digest": "c30c33cf7aa5d6fe59283a53d5f72d932743a047db6b366a66251f6e3bc214f6",
+        "coordinates": [
+          "3",
+          "-2"
+        ],
+        "degree": null,
+        "frame": {
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "dimension": 4,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "hidden_dimension": 2,
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "queries": {
+            "task": [
+              "1",
+              "0"
+            ]
+          },
+          "rank": 2
+        },
+        "id": "bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d",
+        "path": "candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py",
+        "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+        "source_fibre": {
+          "consistent": true,
+          "dimension": 4,
+          "observations": 2,
+          "rank": 2,
+          "remaining_dimension": 2
+        },
+        "witness": "sh_218c98160001yMfxYKb2nxPtl2"
+      },
+      "parent_challenge_done": true,
+      "parent_contrasts": [
+        {
+          "exit": 1,
+          "job_id": "sh_218c92edb001KbAFh5TOH5aqha",
+          "output": "{\"epoch\": \"cluster_rebind\", \"passed\": false, \"counterexample\": {\"word\": [\"move\"], \"query\": \"task\", \"row\": [\"2\", \"1\", \"0\", \"0\"], \"expected\": \"4\", \"actual\": \"-2\"}}\r\n",
+          "output_sha256": "cbd4173d9047561bb1cbc80365701621676736749c41442dc13492b978d22e56",
+          "status": "exited",
+          "value": {
+            "counterexample": {
+              "actual": "-2",
+              "expected": "4",
+              "query": "task",
+              "row": [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              "word": [
+                "move"
+              ]
+            },
+            "epoch": "cluster_rebind",
+            "passed": false
+          }
+        },
+        {
+          "exit": 1,
+          "job_id": "sh_218c9a3780017XdOkalxQuqxK1",
+          "output": "{\"epoch\": \"cluster_expand\", \"passed\": false, \"counterexample\": {\"word\": [\"move\", \"move\"], \"query\": \"task\", \"row\": [\"5\", \"2\", \"1\", \"0\"], \"expected\": \"18\", \"actual\": \"11\"}}\r\n",
+          "output_sha256": "32eb954fddd7de6f8aacedf0b516cc91c340f9a4c16f116b65cefbd7dd9a756b",
+          "status": "exited",
+          "value": {
+            "counterexample": {
+              "actual": "11",
+              "expected": "18",
+              "query": "task",
+              "row": [
+                "5",
+                "2",
+                "1",
+                "0"
+              ],
+              "word": [
+                "move",
+                "move"
+              ]
+            },
+            "epoch": "cluster_expand",
+            "passed": false
+          }
+        }
+      ],
+      "pending": null,
+      "refutations": [
+        {
+          "counterexample": {
+            "actual": "11",
+            "expected": "18",
+            "query": "task",
+            "row": [
+              "5",
+              "2",
+              "1",
+              "0"
+            ],
+            "word": [
+              "move",
+              "move"
+            ]
+          },
+          "job_id": "sh_218c9a3780017XdOkalxQuqxK1",
+          "path": "candidate_bbd6567b704228a4ad47b170e3653da42d29f004c53fcfc5062806a16cab2d5d.py"
+        }
+      ],
+      "solution": {
+        "coefficients": null,
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3",
+        "coordinates": [
+          "3",
+          "-2",
+          "7"
+        ],
+        "degree": null,
+        "frame": {
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "dimension": 4,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "hidden_dimension": 1,
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric",
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "rank": 3
+        },
+        "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+        "path": "candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+        "scope": "Exact declared rational linear task and all action words of length <= 3; source state may remain nonunique",
+        "source_fibre": {
+          "consistent": true,
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "remaining_dimension": 1
+        },
+        "witness": "sh_218ca19e3001j2Hx0OcW4BYOLR"
+      },
+      "status": "completed"
+    }
+  },
+  "same_frame_new_map_detected": true,
+  "frame_expanded_from_actual_contract": true,
+  "parent_refutations": 2,
+  "operations": 22,
+  "actual_shell_jobs": 16,
+  "llm_generation_routes_called": [],
+  "api_journal": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\thought_gremlin_v0_1\\coding\\95617218474a4e7583ae460804d0c11c_api.jsonl",
+  "final_health": {
+    "identity": "ffced37b790d493290b5fadcd6b7625f",
+    "pid": 12476,
+    "generation": 23,
+    "error": null,
+    "model_time": 47883.28800220481,
+    "cpu_seconds": 93.640625,
+    "schema": 5,
+    "recovery_version": 3,
+    "implementation": {
+      "runtime.py": "58a7b9490efd385f5b1343d626705d0796f4a55150423f254db13c4ed7438a29",
+      "field.py": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+      "server.py": "9ba0c217f6e013ea53577a0b4dcd37e774d4602e63308617b5e356ff121955be",
+      "recovery.py": "897f34ba7c093f3c762b85e470c340250b63b4fbd4150d180ead7b36a5fc3aa8",
+      "context.py": "5cbb68f090551e8a45b3ea3a3a7300f733f1282a1db9d49f5d5854c46b161eef",
+      "packets.py": "9aedd7173d3fac1fc976e313aae4f145f2820c479b92eb2373fb9adeba44a466",
+      "constructive.py": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0",
+      "coding.py": "ba44839958fdf2441979dd70d8d4af8caebc9bb59964259efb7332032139320a",
+      "coding_domain.py": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911",
+      "opencode.py": "dae79c5dca4c05ab63fb17cd47504dfcbf603e3da301f5b8fbc1d64b3a8fe81d",
+      "recovery_kernel.py": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c",
+      "quotient_domain.py": "63d0b2faa912268164ad743c38dda20610e2d00c63f649dc2e9ea6f26c5bbc3f"
+    },
+    "llm_disabled": true
+  }
+}

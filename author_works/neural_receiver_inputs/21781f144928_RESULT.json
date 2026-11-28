@@ -1,0 +1,928 @@
+{
+  "schema": "kernel-plasticity-reciprocal-join-v0.1",
+  "passed": true,
+  "source_bindings": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\collect.py",
+      "sha256": "3e770cc8264a5dffd4f69f558c3476733b131c9c5afc331190142cf9a1a47429"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\population_field_001\\collect.py",
+      "sha256": "48391a9abb7b1de410e7a43078e2fb884bc3e7c23b8621020ea8d9470d2a8562"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\REPORT.md",
+      "sha256": "4ad8d20557313aff5c085bbd597ae3ddde73784f979fa7e4c3fc89fe08f45b77"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\NEXT_PRESSURE.md",
+      "sha256": "4c15e79f3a8a09b5f6e54b974ac447748ffd9cd8b0a559b3e6e0bb954d7e42a7"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\RESULTS.json",
+      "sha256": "c177bbb1bd986b758837fdbe59d110666aab35024adf24dfcaf932d5523704cb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\REPORT.md",
+      "sha256": "587f0c10c775bbeee57b356270d0ae1eddc0e0360c87b2e1eeb5e4fecb261269"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\DEVELOPMENT_CONTRIBUTION.json",
+      "sha256": "09deed61ca81eec27f69890017dd753afabad815fe2f0ea5cb228531f7973d9b"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\SOURCE_BINDINGS.json",
+      "sha256": "beb10eb3640127c11df08c376d221f501430e8844cce3642da79f89a16af069e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\HANDOFF.json",
+      "sha256": "e7556260c74c78ef4909b8a30189ea46d4589b2c0b49628ea4e30f770d0910dc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\recurrent_activity_001\\RESULT.json",
+      "sha256": "8645622a2d0b80ffeeb226cdf24e259f36bcb194fcf0a3d3a66d66bfc4141bc6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\recurrent_activity_001\\REPORT.md",
+      "sha256": "a0057702cff017c6460385de3533317a5dc13a8dc1ac1533c1a0585a976579df"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\recurrent_activity_001\\NEXT_PRESSURE.md",
+      "sha256": "70ee07a9b5fb206f22a35ee4be5b5cfee5c811762015afba8deec812a48317e9"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\recurrent_activity_001\\rate_potential_bridge.py",
+      "sha256": "91e46c0ae8c18755662b771b9fe48223ef52b351cfc9e049c4ebe6356673c4bc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\recurrent_activity_001\\RATE_POTENTIAL_RESULT.json",
+      "sha256": "a0ebefeff63dcd185e144ad37935ca70e1dffa200b6f078fa89e2b9bd2c8e768"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_017\\RESULTS.json",
+      "sha256": "771c6f682d868792f23ddb991a549b7a38eed3d2e5032841e2dc9c091866c703"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_016\\dynamical_activity_extension.py",
+      "sha256": "36ff2671d9b75aded92d0bbac9c67887e12e39d98894be92545aae52eb968069"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_016\\RESULTS.json",
+      "sha256": "21bd6a149ee4ce202a1743cb8ea360e9a23eb9aa171e733030ed786da89b01c2"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_015\\population_adapter.py",
+      "sha256": "218b05aa6804730ec4c64e282a6ac616e8e245e1f83c76c01fbce6611b3489a8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\downloads\\incoming\\Flesch_Nagy_etal_HebbCL-main\\hebbcl\\model.py",
+      "sha256": "cd81a9344f7e5c8a7afe671b1c8b8eb4cade96980f6c510567854dd1d3fa6eca"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\downloads\\incoming\\Flesch_Nagy_etal_HebbCL-main\\hebbcl\\trainer.py",
+      "sha256": "01003815dce83679e614be50bc964b327ee3f1c0d5c16ce81ae533f86eff5802"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\kernel_constrained_successor.py",
+      "sha256": "eac71f1b0ffd20476566e045e832973a3a039957b85b489a449eda8676177bec"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\probe_kernel_constrained_successor.py",
+      "sha256": "7b803dc492b916f16719c13e8be3290f9ecd4dbf9e008b9b9d650614946f9a75"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\RESULTS.json",
+      "sha256": "7a606dc291779a74f58456a1b36f04508fb7df65e08baf70f020532068b6f459"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\REPORT.md",
+      "sha256": "4797d7863607e610f6db8239a362d6d077f9f6505484ddc24b0cd2d31126b6bb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\DEVELOPMENT_CONTRIBUTION.json",
+      "sha256": "42246ecdc43af6743f7e3a47e3fa9be29e5ffbba4bb4a3501c56e096d0bb4fb0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\SOURCE_BINDINGS.json",
+      "sha256": "dfb723afcd6072a19f4760416ab4b1a7221b61b2e6f41c4828ed32797ead8b9a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\HANDOFF.json",
+      "sha256": "e89b790f91c38306e82958f9df3d5f4dcf9e3910dade5863b3e545e76637872e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_015\\RESULTS.json",
+      "sha256": "1ed4304be853937c3a5a46e5968f32bdec188279f4c28c0715f40b753f424313"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_015\\gale_etal_2022_mna8390.pdf",
+      "sha256": "bff645eb76087a21cc0212d7f351cb81173365bb2d4d592edf1ba6c89ea6cde6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_017\\amari_1977_dynamics.pdf",
+      "sha256": "b05757fbd78ee6ab2ffcc9b2fc4656454672794d9facf5705fc6a5d9beecf054"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_015\\amari_1982_self_organizing_nerve_nets.pdf",
+      "sha256": "d52d52efbab08f074d9a695f59d7e41551d9ddeefe5663085b6322a414639990"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\coupled_activity_plasticity.py",
+      "sha256": "42fd226ac023e3cac2dd44d32d49603fa1db99480cf69a0d666ba71830899602"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\KERNEL_OBSERVER_RESULT.json",
+      "sha256": "5ad42fb8c94d24dbee7aa3ff993c753094c02ffefe702a5b18ca1232a549eb02"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\kernel_observer.py",
+      "sha256": "917e950f24985986ce035727e9b36ed9202929f5ab60c55764dad98846c2491a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_016\\probe_dynamical_activity.py",
+      "sha256": "ba14e62b23ac9066fae1aafc8191617ed7c80b85141350a78406ccad4fcb02d4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\CONSTRAINED_OBSERVER_RESULT.json",
+      "sha256": "1c2778392c494e3b342299600e0048399d0218ccd822fb4fa321772a1a7e6d22"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\constrained_observer.py",
+      "sha256": "7acbbc9873753c4a3a26ed269a1db67c8435f50793e64fd3bca07aab6e3799bc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\LAG_LOOP_RESULT.json",
+      "sha256": "204f528aff58daf3e4cd003586991ff2f9847c8e2a3b91d83c52122f33a00cc4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\lag_loop_control.py",
+      "sha256": "f39a9f041bea19df0326a2860905c9a00671d7e0fe8b2092bca7a94532523a8a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\trace_probe.py",
+      "sha256": "cb2e105dd13f72d909b0eedbdfeb5c617817b04a45fb9bea6db48138239be462"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\RESULT.json",
+      "sha256": "13e1a74b1448cd787958a0d332cfd5ff98459476385568bfd046d659db5c226d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\READOUT_CASE.json",
+      "sha256": "6682a71ab19d5b5e3d4daed0508e6952fff9ab30cfe91a8a09fced2499e6adba"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\NATIVE_WITNESS.json",
+      "sha256": "138942080e25f713213490f05bd3d1a85a630ac7fde3068c57f6f3154eb73f6a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\NATIVE_COMPLETION.json",
+      "sha256": "8d4fcafa03e56aff35924f883def808bf5c3ea18d8fc8e8d76e0862dbe638874"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\bc507057844d854e533fee8739f2ac27521788e0e46f5035ab1f98bcb83ddd70.json",
+      "sha256": "0bc57e5a3bca36b4a795fa8c736f54a54b24020aa451660151709a8e8e88a78e"
+    }
+  ],
+  "connections": [
+    {
+      "id": "SOURCE_KERNEL_EXAMPLE_AND_DECLARED_FINITE_FAMILY_ARE_BOUND_SEPARATELY",
+      "direction": "bidirectional",
+      "finding": "Gale supplies a visually checked analytic Fourier kernel; PIE supplies a separately declared three-site family with actual admissibility and rejection witnesses.",
+      "development_implication": "Expose source kernel, finite construction choices and checked family membership as separate contract fields.",
+      "smallest_future_test": "Evaluate the bound primary example and reject wrong-sign/high-gain/out-of-step-size finite controls.",
+      "remaining": "The finite controls are not fitted cortical parameters or the unique discretization of the primary kernel."
+    },
+    {
+      "id": "SPATIAL_MEASURE_IS_EXPLICIT_IN_THE_KERNEL_CONSTRUCTOR",
+      "direction": "neuro_to_pie",
+      "finding": "The tested constructor binds positions, periodic boundary and J_ij=q_j*w(distance); its spatial quadrature remains distinct from learner probability mass.",
+      "development_implication": "Require the measure and boundary in the kernel port rather than inferring them from equal numeric mass arrays.",
+      "smallest_future_test": "Check family reconstruction, atom count and spatial normalization with the actual constructor.",
+      "remaining": "Physical lengths and a physiological time map remain to be seated."
+    },
+    {
+      "id": "ACTION_ORDER_SEPARATES_ACTIVITY_FROM_LEARNER_RETURN",
+      "direction": "bidirectional",
+      "finding": "Actual activity-then-learning and learning-then-activity have equal learner returns but different activity returns in both supported source learning modes.",
+      "development_implication": "Bind which predecessor each action reads and compare returned state sectors separately.",
+      "smallest_future_test": "Compare the two execution orders on the same initial state, input and actual source reward.",
+      "remaining": "This local noncommutation is not evidence of recurrent activity feeding the source learner."
+    },
+    {
+      "id": "CONSTRAINED_ACTIVITY_TRANSPORT_REQUIRES_PLASTIC_DRIVE_INCREMENT",
+      "direction": "bidirectional",
+      "finding": "The kernel-constrained module preserves exact rate/potential transport only when actual learning-driven d_next-d is retained.",
+      "development_implication": "Carry changing input as an effect of plasticity while keeping ownership of recurrent J distinct.",
+      "smallest_future_test": "Execute source learning between activity steps, compare corrected transport and omission control.",
+      "remaining": "The published field learns feed-forward S; making lateral W plastic would be a different action."
+    },
+    {
+      "id": "RECURRENT_ACTIVITY_TO_LEARNING_IS_A_LOCATED_CONSUMPTION_SEAM",
+      "direction": "bidirectional",
+      "finding": "The published rule consumes U=Q(u) and lagged presynaptic correlation; retained SGD/Oja consumes the original feed-forward computation and not the added activity state.",
+      "development_implication": "Define a proposed feedback action by the actual state it consumes and preserve source learning as a control.",
+      "smallest_future_test": "Hold source input/reward fixed, perturb recurrent activity and compare next learning increments under each explicitly declared action.",
+      "remaining": "No new recurrent-activity learning rule is installed or silently substituted."
+    },
+    {
+      "id": "COUPLED_STABILITY_REQUIRES_BOUND_LOOP_GAIN",
+      "direction": "neuro_to_pie",
+      "finding": "The conditional three-stage block has a tested Routh-Hurwitz gain interval; stable isolated activity/trace/plastic-decay terms alone do not guarantee loop stability.",
+      "development_implication": "Test coupled return structure and cross-derivatives, not only isolated component passes.",
+      "smallest_future_test": "Check characteristic coefficients and stable/marginal/positive-unstable/signed-oscillatory controls.",
+      "remaining": "Full lag-functional derivatives, baseline/measure factors and common clock remain unbound; the modal interval is not full Gale certification."
+    },
+    {
+      "id": "FULL_LAG_CANCELLATION_CONSTRAINS_SELECTED_MODE_GAINS",
+      "direction": "bidirectional",
+      "finding": "The bound odd-window control has nonzero individual lobes and pointwise trace reads but zero averaged learning for constant presynaptic input; correlated varying inputs restore opposite signed updates.",
+      "development_implication": "Preserve paired history channels and averaging scope when recovering a feedback derivative.",
+      "smallest_future_test": "Check both complete lag means and individual lobes for constant and phase-reversed varying inputs.",
+      "remaining": "This applies to the declared antisymmetric aperture and stationary histories, not every plasticity kernel."
+    },
+    {
+      "id": "MULTIPLE_SOURCE_CONTEXTS_RECOVER_HIDDEN_KERNEL_ROWS",
+      "direction": "pie_to_neuro",
+      "finding": "Small actual activity probes under three existing task inputs recover the declared recurrent kernel; a single context hides a row change. Native ReadoutTransport verifies rank-one to rank-three recovery.",
+      "development_implication": "Use context-conditioned intervention design to read construction directions invisible under one aperture.",
+      "smallest_future_test": "Subtract known leak, form S=B*K and solve only when the measured observer rows have full rank.",
+      "remaining": "Known gains, pulse coordinates, fixed kernel and response charts are assumptions of the controlled software experiment."
+    },
+    {
+      "id": "KERNEL_OBSERVER_MUST_BIND_THE_LEARNING_EPOCH",
+      "direction": "bidirectional",
+      "finding": "A real learning step changes observer gains/drive; old gains produce a false kernel change while the updated observer recovers the unchanged kernel.",
+      "development_implication": "Timestamp the observer as well as the observed artifact; rebind its consumed predecessor after learning.",
+      "smallest_future_test": "Compare current and stale observer reconstruction after the same source-reward update.",
+      "remaining": "This result does not establish an anatomical kernel from uncontrolled recordings."
+    },
+    {
+      "id": "DYNAMICAL_KERNEL_RANK_AND_PARAMETER_IDENTIFICATION_RANK_DIFFER",
+      "direction": "bidirectional",
+      "finding": "The independently measured constrained kernel has rank two but the context-conditioned observer has rank three and recovers its coefficients before and after learning.",
+      "development_implication": "Keep dynamical null fibers distinct from the rank of an experiment that identifies operator coefficients.",
+      "smallest_future_test": "Check kernel singularity and full observer rank on the same actual returned module.",
+      "remaining": "Transient rate readouts can still require the retained kernel-null activity component."
+    }
+  ],
+  "activity_summary": {
+    "admissible_contraction_bound": 0.6815,
+    "maximum_rate_potential_error": 0.0,
+    "minimum_omitted_drive_jump_error": 0.039525123217742264,
+    "kernel_null_output_difference": 0.06000000000000005,
+    "maximum_source_learning_state_error": 0.0,
+    "maximum_source_learning_cache_error": 5.551115123125783e-17,
+    "minimum_order_activity_difference": 0.013833793126209804
+  },
+  "published_kernel": {
+    "source": "Gale et al. 2022 Section 3.1, p. 10; parameters from Table 2, p. 11.",
+    "fourier_form": "W_hat(k)=r1*exp(-k^2*r1^2/2)-R1*r2*exp(-k^2*r2^2)",
+    "parameters": {
+      "R1": 1.08,
+      "r1_mm": 0.129,
+      "r2_mm": 0.136
+    },
+    "role": "Fixed homogeneous recurrent post-to-post kernel; it is not the plastic S state.",
+    "measure": "Eq. 2.3 integrates W(x,x')Q(u(x',t)) over Lebesgue dx' on R; the homogeneous analysis uses W(x-x') and Fourier k.",
+    "numerical_scan": {
+      "k_range_inverse_mm": [
+        0.0,
+        100.0
+      ],
+      "points": 200001,
+      "max_W_hat": 0.033211492553488584,
+      "k_at_max_W_hat": 9.553,
+      "max_abs_W_hat": 0.033211492553488584,
+      "k_at_max_abs_W_hat": 9.553,
+      "purpose": "Direct evaluation of the published example, not parameter fitting."
+    },
+    "boundary": "This is an analytic Fourier-space example actually supplied by the primary paper. It does not determine anatomical positions or a finite quadrature for the source learner."
+  },
+  "causal_path": {
+    "activity": "Eq. 2.3 evolves postsynaptic membrane potential u under fixed recurrent W and feed-forward drive d_S(x,t)=integral S(x,y,T)A(y,t)dy.",
+    "rate": "Eq. 2.2 gives U=Q(u); the plasticity law consumes U, not membrane potential u directly.",
+    "lag": "Eqs. 2.4-2.7 consume the lag functional P=integral <U(x,T+s)H(s)A(y,s)> ds. Equal instantaneous U*A is not sufficient.",
+    "plasticity": "tau' d_T S=P-lambda*S+kappa*eta changes feed-forward S only; W is assumed constant throughout development.",
+    "return_to_activity": "With fixed presynaptic baseline A0 and delta_A=0, delta_d_S=A0*delta_S, which returns plasticity changes to Eq. 2.3.",
+    "chain": "delta_u -> delta_U=Q'(u0)delta_u -> published lag/trace mode delta_z -> delta_P -> delta_S -> A0*delta_S -> delta_u"
+  },
+  "conditional_modal_block": {
+    "status": "DERIVED_LOCAL_MODE_WITH_UNBOUND_SOURCE_DERIVATIVES",
+    "state": [
+      "delta_u",
+      "delta_z",
+      "delta_S"
+    ],
+    "equations": [
+      "delta_u_dot=-a*delta_u+b*delta_S",
+      "delta_z_dot=c*delta_u-d*delta_z",
+      "delta_S_dot=e*delta_z-g*delta_S"
+    ],
+    "matrix": "[[-a,0,b],[c,-d,0],[0,e,-g]]",
+    "parameter_binding": {
+      "a": "(1-Q'(u0)*W_hat(k))/tau for the selected homogeneous Fourier mode",
+      "b": "selected-mode derivative of integral S*A with respect to S; includes baseline A0 and spatial measure",
+      "c": "Q'(u0) times the bound derivative of the selected exponential lag-trace mode under A0",
+      "d": "1/t_p for one exponential trace mode",
+      "e": "rho/tau' times the trace-to-correlation coefficient, where rho=dT/dt is unbound",
+      "g": "rho*lambda/tau'"
+    },
+    "trace_boundary": "Gale's two-sided CDP/STDP H has two exponential lobes. A full realization may require paired pre/post traces; delta_z is one selected signed trace eigenmode, not an arbitrary instantaneous Hebb replacement.",
+    "clock_boundary": "Fast t, lag s, and slow T remain distinct. Gale prints T=epsilon*t on p. 4 and t=epsilon*T on p. 5, so rho=dT/dt is retained symbolically."
+  },
+  "conditional_block_stability": {
+    "characteristic_polynomial": "(r+a)(r+d)(r+g)-L, with L=b*c*e",
+    "coefficients": "r^3+A1*r^2+A2*r+A3; A1=a+d+g, A2=ad+ag+dg, A3=adg-L",
+    "routh_hurwitz": "A1>0, A2>0, A3>0, and A1*A2>A3",
+    "positive_loop": "When a,d,g>0 and L>=0, stability reduces to L<adg; L=adg is marginal and L>adg is unstable.",
+    "signed_loop": "For signed H, the complete interval is adg-A1*A2 < L < adg.",
+    "answer": "Separate stable activity, trace decay, and S decay are not sufficient: the closed loop can be unstable when its product gain leaves the Routh-Hurwitz interval.",
+    "normalized_controls_not_source_fitted": {
+      "stable": {
+        "loop_gain": 0.5,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "STABLE",
+          "spectral_abscissa": -0.2062994740159003,
+          "eigenvalues": [
+            {
+              "real": -1.3968502629920505,
+              "imag": 0.6873648184993013
+            },
+            {
+              "real": -1.3968502629920505,
+              "imag": -0.6873648184993013
+            },
+            {
+              "real": -0.2062994740159003,
+              "imag": 0.0
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          3.0000000000000013,
+          3.000000000000002,
+          0.5000000000000004
+        ],
+        "coefficient_error": 2.220446049250313e-15,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": 0.5,
+          "stable": true,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      },
+      "marginal": {
+        "loop_gain": 1.0,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "MARGINAL",
+          "spectral_abscissa": -6.57443754375879e-17,
+          "eigenvalues": [
+            {
+              "real": -1.5000000000000004,
+              "imag": 0.866025403784439
+            },
+            {
+              "real": -1.5000000000000004,
+              "imag": -0.866025403784439
+            },
+            {
+              "real": -6.57443754375879e-17,
+              "imag": 0.0
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          3.000000000000001,
+          3.0000000000000018,
+          1.972331263127638e-16
+        ],
+        "coefficient_error": 1.7763568394002505e-15,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": 0.0,
+          "stable": false,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      },
+      "positive_loop_unstable": {
+        "loop_gain": 1.5,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.5,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "UNSTABLE",
+          "spectral_abscissa": 0.14471424255333196,
+          "eigenvalues": [
+            {
+              "real": -1.5723571212766663,
+              "imag": 0.991351614125047
+            },
+            {
+              "real": -1.5723571212766663,
+              "imag": -0.991351614125047
+            },
+            {
+              "real": 0.14471424255333196,
+              "imag": 0.0
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          3.0000000000000004,
+          3.0000000000000004,
+          -0.5000000000000004
+        ],
+        "coefficient_error": 4.440892098500626e-16,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": -0.5,
+          "stable": false,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      },
+      "negative_loop_unstable": {
+        "loop_gain": -9.0,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -9.0,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "UNSTABLE",
+          "spectral_abscissa": 0.04004191152595171,
+          "eigenvalues": [
+            {
+              "real": -3.0800838230519028,
+              "imag": 0.0
+            },
+            {
+              "real": 0.04004191152595171,
+              "imag": 1.801405432764003
+            },
+            {
+              "real": 0.04004191152595171,
+              "imag": -1.801405432764003
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          2.9999999999999996,
+          2.9999999999999982,
+          9.999999999999984
+        ],
+        "coefficient_error": 1.5987211554602254e-14,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": 10.0,
+          "stable": false,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      }
+    },
+    "frozen_drive_control": {
+      "operation": "Set b=0, equivalently hold the S-dependent drive perturbation fixed at zero for the activity response.",
+      "classification": {
+        "label": "STABLE",
+        "spectral_abscissa": -1.0,
+        "eigenvalues": [
+          {
+            "real": -1.0,
+            "imag": 0.0
+          },
+          {
+            "real": -1.0,
+            "imag": 0.0
+          },
+          {
+            "real": -1.0,
+            "imag": 0.0
+          }
+        ]
+      },
+      "boundary": "Freezing S itself makes it a held parameter rather than an asymptotically decaying state; the conditional activity/trace subsystem remains the relevant stability readout."
+    }
+  },
+  "coordinator_probes": {
+    "KERNEL_OBSERVER_RESULT.json": {
+      "schema": "source-conditioned-recurrent-kernel-observer-v0.1",
+      "passed": true,
+      "checks": {
+        "three_source_contexts_have_full_kernel_row_rank": true,
+        "executed_activity_probes_recover_declared_kernel": true,
+        "small_probes_stay_in_the_declared_response_charts": true,
+        "one_context_misses_the_perturbed_kernel_row": true,
+        "another_source_context_reads_that_same_change": true,
+        "updated_learning_epoch_still_identifies_kernel": true,
+        "old_observer_gains_misidentify_after_learning": true
+      },
+      "before_learning": {
+        "readout_rows": [
+          [
+            0.0,
+            -0.6,
+            0.0
+          ],
+          [
+            0.7,
+            -0.0,
+            0.5
+          ],
+          [
+            0.0,
+            -0.0,
+            0.5
+          ]
+        ],
+        "readout_rank": 3,
+        "observed_sensitivities": [
+          [
+            -0.03600000000017114,
+            7.517795909604632e-14,
+            -0.018000000000104443
+          ],
+          [
+            9.037215420448775e-13,
+            0.11399999999835733,
+            -2.609024107869118e-13
+          ],
+          [
+            1.1070509588405133e-13,
+            0.029999999999748325,
+            1.3560581229350128e-13
+          ]
+        ],
+        "recovered_kernel": [
+          [
+            1.1328806373726088e-12,
+            0.11999999999801286,
+            -5.664403186863044e-13
+          ],
+          [
+            0.060000000000285235,
+            -1.2529659849341053e-13,
+            0.03000000000017407
+          ],
+          [
+            2.2141019176810267e-13,
+            0.05999999999949665,
+            2.7121162458700256e-13
+          ]
+        ],
+        "recovery_max_error": 1.9871326806253364e-12,
+        "sensitivity_model_error": 1.642658231659766e-12,
+        "minimum_pre_response_chart_margin": 0.049988000000000005
+      },
+      "after_learning": {
+        "readout_rows": [
+          [
+            0.0,
+            -0.6,
+            0.0
+          ],
+          [
+            0.7157906485402881,
+            -0.0,
+            0.5116524096124885
+          ],
+          [
+            0.0,
+            -0.0,
+            0.5116524096124885
+          ]
+        ],
+        "readout_rank": 3,
+        "observed_sensitivities": [
+          [
+            -0.03600000000007566,
+            7.517795909604632e-14,
+            -0.01800000000003402
+          ],
+          [
+            -1.181594504779631e-12,
+            0.11659402240158602,
+            -1.9747695542296893e-12
+          ],
+          [
+            4.0443838754202134e-13,
+            0.030699144576900993,
+            4.0427978425278916e-13
+          ]
+        ],
+        "recovered_kernel": [
+          [
+            -2.2157776097746587e-12,
+            0.11999999999979108,
+            -3.323666414661988e-12
+          ],
+          [
+            0.0600000000001261,
+            -1.2529659849341053e-13,
+            0.0300000000000567
+          ],
+          [
+            7.904553559091648e-13,
+            0.06000000000029646,
+            7.901453734166514e-13
+          ]
+        ],
+        "recovery_max_error": 3.323666414661988e-12,
+        "sensitivity_model_error": 1.9747695542296893e-12,
+        "minimum_pre_response_chart_margin": 0.0499454843071295
+      },
+      "single_context_hidden_difference": 0.0,
+      "other_context_revealed_difference": 2.4499999995430954e-07,
+      "stale_learning_epoch_kernel_error": 0.002706968320978609,
+      "law": "S = B*K; B_c = output_gain^T*D_ReLU(d_c). One context yields only B_c*K; multiple independent rows can identify K.",
+      "assumptions": [
+        "known alpha, output gains and rate-reset/kick coordinates",
+        "fixed K during observation",
+        "declared ReLU chart margins",
+        "specified source inputs and learner epoch",
+        "direct control of proposed rate activity; no biological intervention equivalence claimed"
+      ],
+      "remaining": "This identifies an already proposed finite kernel from its own controlled responses. It does not recover a physical spatial coordinate, kernel or biological time map."
+    },
+    "CONSTRAINED_OBSERVER_RESULT.json": {
+      "schema": "constrained-kernel-independent-observer-v0.1",
+      "passed": true,
+      "checks": {
+        "returned_kernel_has_rank_two": true,
+        "response_observer_has_rank_three": true,
+        "constrained_kernel_recovered_from_actual_activity": true,
+        "after_learning_observer_recovers_same_kernel": true
+      },
+      "before_learning": {
+        "readout_rows": [
+          [
+            0.0,
+            -0.6,
+            0.0
+          ],
+          [
+            0.7,
+            -0.0,
+            0.5
+          ],
+          [
+            0.0,
+            -0.0,
+            0.5
+          ]
+        ],
+        "readout_rank": 3,
+        "observed_sensitivities": [
+          [
+            0.01799999999975599,
+            -0.03600000000000841,
+            0.017999999999582638
+          ],
+          [
+            0.026999999998587362,
+            -0.036000000000404916,
+            0.008999999998966978
+          ],
+          [
+            -0.01500000000032063,
+            -0.015000000000356157,
+            0.029999999999808753
+          ]
+        ],
+        "recovered_kernel": [
+          [
+            0.05999999999843999,
+            -0.030000000000069655,
+            -0.030000000001202533
+          ],
+          [
+            -0.029999999999593317,
+            0.060000000000014014,
+            -0.0299999999993044
+          ],
+          [
+            -0.03000000000064126,
+            -0.030000000000712315,
+            0.059999999999617505
+          ]
+        ],
+        "recovery_max_error": 1.560009066370327e-12,
+        "sensitivity_model_error": 1.4126338987452414e-12,
+        "minimum_pre_response_chart_margin": 0.049994000000000004
+      },
+      "after_learning": {
+        "readout_rows": [
+          [
+            0.0,
+            -0.6,
+            0.0
+          ],
+          [
+            0.7157906485402881,
+            -0.0,
+            0.5116524096124885
+          ],
+          [
+            0.0,
+            -0.0,
+            0.5116524096124885
+          ]
+        ],
+        "readout_rank": 3,
+        "observed_sensitivities": [
+          [
+            0.018000000000049723,
+            -0.03600000000000841,
+            0.018000000000049563
+          ],
+          [
+            0.027597866622549753,
+            -0.03682329174629327,
+            0.009225425123437889
+          ],
+          [
+            -0.015349572288206723,
+            -0.015349572288139475,
+            0.030699144576833585
+          ]
+        ],
+        "recovered_kernel": [
+          [
+            0.05999999999767976,
+            -0.030000000002717492,
+            -0.029999999996070156
+          ],
+          [
+            -0.030000000000082874,
+            0.060000000000014014,
+            -0.030000000000082606
+          ],
+          [
+            -0.029999999999671786,
+            -0.029999999999540353,
+            0.06000000000016471
+          ]
+        ],
+        "recovery_max_error": 3.929842562477859e-12,
+        "sensitivity_model_error": 2.8972223925505247e-12,
+        "minimum_pre_response_chart_margin": 0.0499514843071295
+      },
+      "consequence": "Kernel rank is not identification rank: a singular recurrent operator can still be identified using several source-conditioned scalar response rows."
+    },
+    "LAG_LOOP_RESULT.json": {
+      "schema": "full-lag-loop-cancellation-control-v0.1",
+      "passed": true,
+      "checks": {
+        "constant_presynaptic_input_cancels_period_averaged_odd_lag": true,
+        "individual_positive_lobe_is_not_zero": true,
+        "instantaneous_trace_read_can_be_nonzero_when_full_average_is_zero": true,
+        "correlated_varying_input_restores_nonzero_learning": true,
+        "reversing_relative_phase_reverses_learning": true
+      },
+      "cases": {
+        "constant_A_plus": {
+          "positive_lobe_mean": "4",
+          "negative_lobe_mean": "4",
+          "full_lag_mean": "0",
+          "point_readout": [
+            "4/5",
+            "12/5",
+            "-4/5",
+            "-12/5"
+          ]
+        },
+        "constant_A_minus": {
+          "positive_lobe_mean": "4",
+          "negative_lobe_mean": "4",
+          "full_lag_mean": "0",
+          "point_readout": [
+            "-4/5",
+            "-12/5",
+            "4/5",
+            "12/5"
+          ]
+        },
+        "varying_A_plus": {
+          "positive_lobe_mean": "21/5",
+          "negative_lobe_mean": "19/5",
+          "full_lag_mean": "2/5",
+          "point_readout": [
+            "-6/5",
+            "18/5",
+            "2",
+            "-14/5"
+          ]
+        },
+        "varying_A_minus": {
+          "positive_lobe_mean": "19/5",
+          "negative_lobe_mean": "21/5",
+          "full_lag_mean": "-2/5",
+          "point_readout": [
+            "-18/5",
+            "-2",
+            "14/5",
+            "6/5"
+          ]
+        }
+      },
+      "general_law": "For stationary/periodic averaging with A(t)=A0, C_UA(s)=A0*mean(U) is lag independent. An integrable odd H has integral zero, so its full averaged contribution is zero.",
+      "scope": "The already bound antisymmetric STDP aperture with stationary trace initialization. Not all plasticity rules; not a full spatial-field trajectory.",
+      "coupled_loop_consequence": "The three-stage cubic remains valid for its declared modal block. It is not yet the exact full Gale lag-plasticity Jacobian: selected-mode coefficients must respect paired-trace cancellation and the presynaptic ensemble.",
+      "next_required_relation": "Differentiate the complete paired-trace/averaged-correlation functional at an explicit driven ensemble, then bind the resulting activity-to-plasticity blocks and common clock."
+    }
+  },
+  "native_completion": "CLOSE_CURRENT",
+  "native_scope": "Declared finite kernel-column observer calibration only.",
+  "callable_module": {
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\pie\\batch_017\\kernel_constrained_successor.py",
+      "sha256": "eac71f1b0ffd20476566e045e832973a3a039957b85b489a449eda8676177bec"
+    },
+    "identity": "ThreeSiteEvenKernelFamily",
+    "installed": false
+  },
+  "field_hypothesis": {
+    "status": "ACTIVE_EXPLORATORY",
+    "required_outcome": false,
+    "source_models_replaced": false
+  },
+  "installed_changes": false
+}

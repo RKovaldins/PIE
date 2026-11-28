@@ -1,0 +1,46 @@
+{
+  "port": "ManuscriptInputs",
+  "manuscript_prepared": true,
+  "status": "MANUSCRIPT_INPUTS_PREPARED",
+  "input_source": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\879513d11f46c8821a48da689e6ef9b33027ebaeaad0c92727910b52761c69f5.json",
+    "sha256": "be9e20ebc4f5238bf6a934a1cc202d2fd3c94df1fe253e048299ae4a5175c9bd"
+  },
+  "claim_ids": [
+    "local_distinction",
+    "project_holonomy",
+    "conjugate_rank",
+    "path_invariant",
+    "loop_conjugacy",
+    "pure_gauge",
+    "loss_obstruction",
+    "doodle_pullback",
+    "discovery_execution",
+    "producer_selection",
+    "producer_geometry",
+    "null_recovery",
+    "shell_recovery",
+    "research_return",
+    "cross_realization",
+    "native_commutator",
+    "native_conjugate",
+    "native_pure_gauge",
+    "prior_work",
+    "self_contained_revision"
+  ],
+  "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+  "residue": [
+    "The cognitive/physical/automated cross-realization remains a research hypothesis.",
+    "The full functional action selecting the response producer is not solved by the clean finite family.",
+    "Dedicated generator-fixed realization and seat-free project holonomy remain open in the internal source.",
+    "The numerical force-hierarchy candidate remains recorded rather than empirically certified.",
+    "No exhaustive literature or novelty claim is made."
+  ],
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\879513d11f46c8821a48da689e6ef9b33027ebaeaad0c92727910b52761c69f5.json",
+      "sha256": "be9e20ebc4f5238bf6a934a1cc202d2fd3c94df1fe253e048299ae4a5175c9bd"
+    }
+  ],
+  "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+}

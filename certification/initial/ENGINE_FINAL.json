@@ -1,0 +1,442 @@
+{
+  "schema": "pie_generic_engine_process_v0_2",
+  "engine_identity": "pie-engine::ee78c3cc8981dff47c8d20bf",
+  "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+  "status": "AWAITING_RETURN",
+  "planning": {
+    "plan_identity": "pie-plan::a4834358cfe3097da25e8587",
+    "projection_digest": "f51f1871494577bf93ef00f7bcbfacac46280b29b482eb426266ff85458cc24c",
+    "H": {
+      "anchor_hashes": {
+        "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+        "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+        "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+      },
+      "engine_path": [
+        "request_aperture",
+        "invariants",
+        "generic_engine",
+        "variation",
+        "field_equation",
+        "dynamics",
+        "expand",
+        "select",
+        "project",
+        "close"
+      ],
+      "comparison_interface": "chi_d",
+      "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+      "domain_id": "cognition_claim_certification_v0_1",
+      "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b"
+    },
+    "Sigma_isotropic_digest": "b608b4d6cfcdfb314635f304265ab46fbf4828e714717837523ac17e8cf22598",
+    "Sigma_anisotropic_digest": "35a8b81f24b85d4ab6453f997833cbc7901455093b167069b8a84b25ad0bcd3b",
+    "J_H_digest": "15cd9483038d011451cc02d903d615c25ea6a315f28ba8b2d0b52241e05ad0db"
+  },
+  "stage_order": [
+    "request_aperture",
+    "invariants",
+    "generic_engine",
+    "variation",
+    "field_equation",
+    "dynamics",
+    "expand",
+    "select",
+    "project",
+    "close"
+  ],
+  "current_stage": null,
+  "completed_stages": [
+    "request_aperture",
+    "invariants",
+    "generic_engine",
+    "variation",
+    "field_equation",
+    "dynamics",
+    "expand",
+    "select",
+    "project",
+    "close"
+  ],
+  "stage_records": {
+    "request_aperture": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "scope": {
+          "label": "cognition_claim_certification_v0_1",
+          "authority": "CALLER_DECLARED_HOST_SCOPE",
+          "active_cell_identity": "pie-cell::0f0a74c7f48cd45b887dd8cc"
+        },
+        "obstruction": {
+          "selected": "under_specified",
+          "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+        },
+        "routed_action": {
+          "action_class": "operator_refinement",
+          "routed_surface": "CoreMechanismPullUp",
+          "primitive": "CoreMechanismPullUp::dispatch_request",
+          "verdict": "ACTUATION_REFUSED",
+          "certificate_scope": "PIE_TOOL_ROUTE_ONLY",
+          "forcing_recovery": null,
+          "contract_location": null,
+          "composition": null,
+          "lemma_cache": {
+            "verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY",
+            "qwen_faces_generated": false
+          },
+          "construction_gap": null,
+          "construction_check": null,
+          "construction_return": null,
+          "actual_consequence": null,
+          "derivation": null
+        },
+        "admitted_files": [
+          "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+          "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+          "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+          "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+          "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+        ],
+        "affected_interfaces": [
+          {
+            "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+          },
+          {
+            "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+          },
+          {
+            "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "PIE_v2.0/tools/run_runtime_construction_audit_bridge_v0_1.py"
+          },
+          {
+            "source": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "operators/pie_main_operator_v1_12.py"
+          },
+          {
+            "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+          },
+          {
+            "source": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json"
+          }
+        ]
+      },
+      "residue": [
+        "operator_refinement_awaiting_CoreMechanismPullUp_run",
+        "route_verdict:ACTUATION_REFUSED",
+        "Semantic cognition target and its interpretation bridge remain unbound; inspect after formal checking.",
+        "The generic planned route's core-pull-up residue is outside this domain experiment and is not executed.",
+        "The intended cognition domain and interpretation bridge remain unbound.",
+        "Formal checking has not yet returned.",
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed.",
+        "Native Windows preserved statement comparison, axiom rules and all configured kernels; the Linux source-build sandbox was not reproduced.",
+        "Generic CoreMechanismPullUp planning residue was outside the authorized isolated certification experiment and was not executed."
+      ]
+    },
+    "invariants": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "pile_source": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\PILE_SPEC.json",
+          "sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+        },
+        "lineage_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\56af03c15f12f360bbd76e25d7198fd3535acf0fb6e9bba8eae5b29c48f1ae2e.json",
+          "sha256": "a65f0492d4f2aebe2ceb99c235e99bab23d8a8648e76a92616e17e5b0195644a"
+        },
+        "source_integrity": "VALID per native factory receipt",
+        "checking_contract": "Independent challenge; axiom whitelist; matched statement; actual kernel acceptance; interpreted claim binding kept explicit.",
+        "authority": "Isolated domain construction; freeze the core and original checking sources."
+      },
+      "residue": [
+        "Semantic cognition target and its interpretation bridge remain unbound; inspect after formal checking.",
+        "The generic planned route's core-pull-up residue is outside this domain experiment and is not executed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "generic_engine": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "artifact": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/cognition_claim_certification_v0_1/MODEL.json",
+        "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a",
+        "claims": 49,
+        "model_groups": 14,
+        "theorem_documents": 15,
+        "dependency_nodes": 162,
+        "all_declared_bytes_match": true,
+        "formal_scope": "Selected continuation construction; the model retains the other manuscript claim roles and proof/evidence boundaries."
+      },
+      "residue": [
+        "The intended cognition domain and interpretation bridge remain unbound.",
+        "Formal checking has not yet returned."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "variation": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "model": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+          "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+        },
+        "formal_claim": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\FORMAL_CLAIM.json",
+          "sha256": "13c149d26380bb2746c5ea6815b630020f1fe02edb0e0fe358707d74645e80d0"
+        },
+        "interpreted_claim": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM.json",
+          "sha256": "87b8ac5bd44fe132bae0c7cae56a9d93eaaec666d192fd27a086f3f51ac47c16"
+        },
+        "claim_controls": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_CONTROL_RESULTS.json",
+          "sha256": "a52b4a94509dc9b3cf7f96e4149e763eb2b0a062c09ec7478af8db82181e8093"
+        },
+        "distinction": "Same actual formal certificate, independently varied claim scope and label."
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "field_equation": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "definition": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Definitions.lean",
+          "sha256": "e6134d81cd91cfa0895560fa4e026385942d535b5bebf967ae2a85081e80635a"
+        },
+        "proof": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Main.lean",
+          "sha256": "d3dedf0c2277abdab6a3acbc06552cde7519ce1d8e16f37ae74f449099b543cb"
+        },
+        "challenge": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Challenge.lean",
+          "sha256": "3bcaa7cfee8dafe9a320514f718a86b15fc4ab69616062ec898d2d947022d1d8"
+        },
+        "claim_schema": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_SCHEMA.json",
+          "sha256": "faceefebf2830dd751ae9cbecd788a010de564c4cde42d9ad0f9f732d3541717"
+        },
+        "formal_relation": "R A^n x = reduced_A^n R x for every finite n; distinct sources can share the recovered state."
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "dynamics": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "formal_certificate": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+          "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+        },
+        "full_environment_repeat": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\rejudge_002\\FORMAL_CERTIFICATION.json",
+          "sha256": "4f45e629518ab86d3e2c7e81779a41f011620bebdd6df877df1df5de93f285e8"
+        },
+        "formal_status": "All three configured kernels accept; statement comparison and axiom checks accepted.",
+        "environment_difference": "Native Windows inert-export checking with documented no-sandbox option; Linux isolation was not reproduced."
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "expand": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "controls": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_CONTROL_RESULTS.json",
+          "sha256": "a52b4a94509dc9b3cf7f96e4149e763eb2b0a062c09ec7478af8db82181e8093"
+        },
+        "statement_control": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\STATEMENT_CONTROL_RESULT.json",
+          "sha256": "038a6e3c2eee44027e94bc9c218db93e8272ca4caf6caa09aafa524cc23e6356"
+        },
+        "outcomes": "Six claim-boundary controls passed. Original checker rejected a different challenge statement against the unchanged solution export."
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "select": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "selected_source": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\certify_claim.py",
+          "sha256": "e13383c0bafa252eca435edd8665a7c1b84be5fb98bdc0950d12328f6b8e1400"
+        },
+        "selection_reason": "Preserves the accepted formal result and identifies missing interpretation bindings; positive scoped claim passes; no label blacklist.",
+        "interpreted_result": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM_RESULT.json",
+          "sha256": "b0e6d803b69f7185165ad53f9345db60439f06b3d121ff3597d680ae0637ab88"
+        }
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "project": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "domain_result": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\RESULT.json",
+          "sha256": "17716eeff4b7945341fdb44f9f71fd7c1e923427d3f91eef69a2c8dcb7021e7e"
+        },
+        "report": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REPORT.md",
+          "sha256": "64458c0c7082610f707dd94d0b59504f3138d10fe3568b7c775030ae7516f67f"
+        },
+        "core_update_required": false,
+        "core_promotion_requested": false
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "close": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "scope": "COGNITION_CLAIM_CERTIFICATION_EXPERIMENT",
+        "completion": "COMPLETE_WITH_INTERPRETATION_BINDINGS_OPEN",
+        "result": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\RESULT.json",
+          "sha256": "17716eeff4b7945341fdb44f9f71fd7c1e923427d3f91eef69a2c8dcb7021e7e"
+        },
+        "report": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REPORT.md",
+          "sha256": "64458c0c7082610f707dd94d0b59504f3138d10fe3568b7c775030ae7516f67f"
+        },
+        "formal_certificate": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+          "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+        },
+        "additional_full_environment_check": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\rejudge_002\\FORMAL_CERTIFICATION.json",
+          "sha256": "4f45e629518ab86d3e2c7e81779a41f011620bebdd6df877df1df5de93f285e8"
+        },
+        "formal_claim": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\FORMAL_CLAIM_RESULT.json",
+          "sha256": "0c3cda24b205c1a17054211ad4654a2493485a305600792f29a4ae6a8eede5d4"
+        },
+        "interpreted_claim": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM_RESULT.json",
+          "sha256": "b0e6d803b69f7185165ad53f9345db60439f06b3d121ff3597d680ae0637ab88"
+        },
+        "controls": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_CONTROL_RESULTS.json",
+          "sha256": "a52b4a94509dc9b3cf7f96e4149e763eb2b0a062c09ec7478af8db82181e8093"
+        },
+        "original_statement_mismatch_control": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\STATEMENT_CONTROL_RESULT.json",
+          "sha256": "038a6e3c2eee44027e94bc9c218db93e8272ca4caf6caa09aafa524cc23e6356"
+        },
+        "model": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+          "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+        },
+        "parent_manuscript_changed": false,
+        "pie_core_changed": false,
+        "promotion_requested": false
+      },
+      "residue": [
+        "BIND_INTERPRETATION_RELATION",
+        "BIND_INTERPRETATION_WITNESS",
+        "Native Windows preserved statement comparison, axiom rules and all configured kernels; the Linux source-build sandbox was not reproduced.",
+        "Generic CoreMechanismPullUp planning residue was outside the authorized isolated certification experiment and was not executed."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    }
+  },
+  "fixed_system_reference": {
+    "model": "ZP",
+    "mode": "FROZEN_WITHIN_TRANSACTION",
+    "anchor_hashes": {
+      "core_sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515",
+      "operators_sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+      "pile_sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+    },
+    "projection_digest": "53a6e12a24351de084d6e53a1e3319097d9b7394a1cb3ad7ef00b93528bea412"
+  },
+  "mutable_domain_reference": {
+    "model": "ZS",
+    "mode": "MUTABLE_RECOVERABLE_DESCENDANT",
+    "domain_id": "cognition_claim_certification_v0_1",
+    "solver_parent": "PIE_v2.0",
+    "memory_head": null,
+    "grammar_ref": null
+  },
+  "comparison_interface": {
+    "name": "chi_d",
+    "structural_equality_required": false,
+    "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+    "mutation_law": "DeltaZS_in_kernel_chi_d_requires_no_core_update"
+  },
+  "carried_residue": [
+    "operator_refinement_awaiting_CoreMechanismPullUp_run",
+    "route_verdict:ACTUATION_REFUSED",
+    "Semantic cognition target and its interpretation bridge remain unbound; inspect after formal checking.",
+    "The generic planned route's core-pull-up residue is outside this domain experiment and is not executed.",
+    "The intended cognition domain and interpretation bridge remain unbound.",
+    "Formal checking has not yet returned.",
+    "BIND_INTERPRETATION_RELATION",
+    "BIND_INTERPRETATION_WITNESS",
+    "Native Linux isolation is outside the completed Windows run; no original RH proof or PIE core was changed.",
+    "Native Windows preserved statement comparison, axiom rules and all configured kernels; the Linux source-build sandbox was not reproduced.",
+    "Generic CoreMechanismPullUp planning residue was outside the authorized isolated certification experiment and was not executed."
+  ],
+  "lineage": {
+    "parent_transaction": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+    "parent_plan": "pie-plan::a4834358cfe3097da25e8587",
+    "event_digests": [
+      "5473696d9aab33d3340e2ae0c0db6490b3b884e149bc5885574ed7e6e0265986",
+      "5e218f42df7986c2c1b6194c50036552257f7d004bf8c140b3db92b128afc5e9",
+      "69a43d46648023f7b44a3c4760ecf38929070afa1ab1cc4f6f3daf89dfd1565d",
+      "4993eb9c30247d81872925a04ffde50fecc65287cc49b0c907482290f334ff4e",
+      "206c93ef1d6491b3cff03aea5ac08bb8e6f098a1a017e4417192139db1ff0028",
+      "c2fe67a8c7ca40531f5b4eac6d1937c3d42fa1afe4300d20a859a46086098a3f",
+      "3036d95e9ac05cfe0e2117439279e48a4a502f93b77ee5d4205e7419d225d141",
+      "5f69c3865e1b9c0bf4a6f66caf345a5072d6a6e1d3dacc95552e768579d4bfb6",
+      "8cc0ecd7bd023edb5f7ae2b1609c345ba4e71518519b7e3e5eff05662625b5f2"
+    ]
+  },
+  "next_operation": "call pie_return_result; do not execute a child"
+}

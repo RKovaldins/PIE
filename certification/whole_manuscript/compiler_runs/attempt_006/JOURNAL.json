@@ -1,0 +1,14 @@
+[
+  {
+    "module": "RankProofs",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\RankProofs.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\RankProofs.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 13.171999999998661,
+    "source_sha256": "27198c08bc476f239aa8894dc401af11ba28df0c20e5c0166abeb2aa6a3ea897"
+  }
+]

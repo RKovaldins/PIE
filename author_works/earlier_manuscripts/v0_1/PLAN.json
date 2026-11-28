@@ -1,0 +1,532 @@
+{
+  "transaction": {
+    "schema": "pie_plugin_update_transaction_v0_1",
+    "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+    "state": "PLANNED",
+    "scope": "multifaceted_holonomy_manuscript_20261031",
+    "question_sha256": "7c298f70c0c056575efeab9b9963b84f019a9c4b1dec27b10ee3dc30b97dd00e",
+    "anchor_hashes": {
+      "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+      "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+      "pile_sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    },
+    "brain_sync_verified": false,
+    "orchestration_owner": "PIEplugin.orchestration",
+    "brain_owner": "PIEplugin.BRAIN",
+    "model_split": {
+      "ZP": {
+        "owner": "PIEplugin.BRAIN",
+        "role": "FROZEN_CERTIFIED_SYSTEM_REFERENCE",
+        "update_law": "FROZEN_WITHIN_TRANSACTION"
+      },
+      "ZS": {
+        "owner": "PIEsolver.BRAIN",
+        "role": "MUTABLE_DOMAIN_RESEARCH_MODEL",
+        "update_law": "RECOVERABLE_DESCENDANT_ONLY",
+        "domain_id": "source_bound_research_manuscript",
+        "solver_parent": "Z3",
+        "memory_head": null,
+        "grammar_ref": null
+      },
+      "chi": {
+        "role": "TYPED_INVARIANT_COMPARISON_INTERFACE",
+        "structural_equality_required": false
+      }
+    },
+    "resident_projections": {
+      "schema": "pie_six_resident_projection_v0_1",
+      "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+      "coherent_transaction_identity": true,
+      "projections": {
+        "K_t": {
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+          "phase": "PLANNED",
+          "parent_recoverable": true,
+          "owner": "PIE.core",
+          "role": "CORE_LEGALITY",
+          "parent_projection": "IDENTITY",
+          "anchor_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+        },
+        "O_t": {
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+          "phase": "PLANNED",
+          "parent_recoverable": true,
+          "owner": "PIE.operators",
+          "role": "OPERATOR_AUTHORITY",
+          "parent_projection": "IDENTITY",
+          "anchor_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+        },
+        "T_t": {
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+          "phase": "PLANNED",
+          "parent_recoverable": true,
+          "owner": "PIE.tools",
+          "role": "EXECUTABLE_SURFACE",
+          "action_class": "witness_search",
+          "primitive": "NullAperture::dispatch_request"
+        },
+        "A_t": {
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+          "phase": "PLANNED",
+          "parent_recoverable": true,
+          "owner": "PIEplugin.orchestration",
+          "role": "SCHEDULE_AND_TRANSACTION",
+          "plan_identity": "pie-plan::a113e01faed8502feff9c060",
+          "engine_identity": null,
+          "state": "PLANNED"
+        },
+        "B_t": {
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+          "phase": "PLANNED",
+          "parent_recoverable": true,
+          "owner": "PIEplugin.BRAIN",
+          "role": "MODEL_AND_CHECK",
+          "ZP_projection_digest": null,
+          "ZS_owner": "PIEsolver.BRAIN",
+          "ZS_parent": "Z3",
+          "domain_id": "source_bound_research_manuscript",
+          "Align_B": false
+        },
+        "Xi_t": {
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+          "phase": "PLANNED",
+          "parent_recoverable": true,
+          "owner": "PIEplugin.Xi",
+          "role": "WRITE_AHEAD_RECOVERY",
+          "journal_schema": "pie_plugin_xi_event_v0_1",
+          "heads_schema": "pie_plugin_xi_heads_v0_1"
+        }
+      }
+    },
+    "active_cell_identity": "pie-cell::9ce4aec5089bbddd7b9227a6",
+    "plan_identity": "pie-plan::a113e01faed8502feff9c060",
+    "plan_projection_digest": "5b84b3ed94c2e1b1425ed159f22f1055ea021c9aa46b7f56114f87e9214fad62",
+    "plan_solution_digest": "311c28ae56155aac028d28cfc9c463ed607feff24158270a3ddd97af4bee1c93",
+    "plan_conjugacy_verified": true
+  },
+  "cell": {
+    "current_scope": {
+      "label": "multifaceted_holonomy_manuscript_20261031",
+      "authority": "CALLER_DECLARED_HOST_SCOPE",
+      "active_cell_identity": "pie-cell::9ce4aec5089bbddd7b9227a6"
+    },
+    "active_obstruction": {
+      "selected": "missing_witness",
+      "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+    },
+    "routed_action": {
+      "action_class": "witness_search",
+      "routed_surface": "NullAperture",
+      "primitive": "NullAperture::dispatch_request",
+      "verdict": "ACTUATION_REFUSED",
+      "certificate_scope": "PIE_TOOL_ROUTE_ONLY",
+      "forcing_recovery": null,
+      "contract_location": null,
+      "composition": null,
+      "lemma_cache": {
+        "verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY",
+        "qwen_faces_generated": false
+      },
+      "construction_gap": null,
+      "construction_check": null,
+      "construction_return": null,
+      "actual_consequence": null,
+      "derivation": null
+    },
+    "intake": null,
+    "construction_continuation": null,
+    "next_action": null,
+    "admitted_files": [
+      "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+      "Fin/spec/manuscript",
+      "PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json",
+      "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+      "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json",
+      "operators/pie_main_operator_v1_10.py"
+    ],
+    "declared_output_files": [],
+    "effect_residue": [],
+    "work_cone": {
+      "schema": "pie-work-cone-v0.1",
+      "cell_identity": "pie-cell::9ce4aec5089bbddd7b9227a6",
+      "scope": "multifaceted_holonomy_manuscript_20261031",
+      "source_aperture_id": null,
+      "serena": {
+        "endpoint": "http://127.0.0.1:9121/mcp",
+        "project": "PIE_v1.0",
+        "connection": "EXISTING_SHARED_SINGLETON",
+        "targets": [
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\conjugate_operational_lanes_core_update_package_v0_1\\conjugate_operational_lanes_core_update_package_v0_1.json",
+              "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\expansions\\em_gravity_collision_v0_3\\PILE_SPEC_v0_3.json",
+              "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+              "sha256": "374f5084f0840d53c8c9b6cab7b05dad28ae969901819552998a395b3b02fe5d"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lane_q_observer_recovery_v0_1\\runs\\lane_q_inverted_primitive_generator_receipt_v0_1.json",
+              "sha256": "0eba0b1c187358b4728269e38dfe9ccddba4d19416d80f689648e15257ad93da"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "search_for_pattern",
+              "arguments": {
+                "relative_path": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json",
+                "substring_pattern": ".+",
+                "max_answer_chars": 4000
+              }
+            }
+          },
+          {
+            "source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+              "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+            },
+            "role": "DECLARED_TARGET",
+            "symbol": null,
+            "mapping": "IDENTICAL_BYTES",
+            "serena_call": {
+              "tool": "get_symbols_overview",
+              "arguments": {
+                "relative_path": "operators/pie_main_operator_v1_10.py"
+              }
+            }
+          }
+        ]
+      },
+      "executor": {
+        "admitted_files": [
+          "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+          "Fin/spec/manuscript",
+          "PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json",
+          "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+          "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json",
+          "operators/pie_main_operator_v1_10.py"
+        ],
+        "declared_output_files": []
+      },
+      "qwen": {
+        "component_identities": [],
+        "role": "ADMITTED_COMPONENT_COORDINATES_NOT_EXECUTION_AUTHORITY"
+      },
+      "verification": {
+        "affected_interfaces": [
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "ANCESTRY_PARENT",
+            "target": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt"
+          },
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "ANCESTRY_PARENT",
+            "target": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json"
+          },
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt"
+          },
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json"
+          },
+          {
+            "source": "operators/pie_main_operator_v1_10.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "operators/pie_main_operator_v1_9.py"
+          }
+        ]
+      },
+      "residue": [
+        {
+          "relation": "RECOVER_CURRENT_SOURCE",
+          "source": {
+            "path": "Fin/spec/manuscript"
+          }
+        }
+      ],
+      "authority": "RETRIEVAL_PROJECTION_NOT_EXECUTION_OR_EDIT_ADMISSION"
+    },
+    "affected_interfaces": [
+      {
+        "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+        "relation": "ANCESTRY_PARENT",
+        "target": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt"
+      },
+      {
+        "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+        "relation": "ANCESTRY_PARENT",
+        "target": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json"
+      },
+      {
+        "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt"
+      },
+      {
+        "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json"
+      },
+      {
+        "source": "operators/pie_main_operator_v1_10.py",
+        "relation": "EXPLICIT_REFERENCE",
+        "target": "operators/pie_main_operator_v1_9.py"
+      }
+    ],
+    "stopping_condition": {
+      "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+      "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+      "enforced": false
+    },
+    "carried_residue": {
+      "items": [
+        "witness_search_awaiting_NullAperture_run"
+      ],
+      "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+      "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+      "lemma_cache_verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY"
+    }
+  },
+  "planning": {
+    "plan": {
+      "schema": "pie_conjugate_update_plan_v0_1",
+      "plan_identity": "pie-plan::a113e01faed8502feff9c060",
+      "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+      "request_sha256": "7c298f70c0c056575efeab9b9963b84f019a9c4b1dec27b10ee3dc30b97dd00e",
+      "lineage": {
+        "mappings": [
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_open_separated_closure\", \"joint_obligations\": [\"Allow sufficient local construction while preserving unproved ancestry and separated evaluation.\"], \"members\": [\"K_formal_open_boundary\", \"K_separated_reference\", \"K_delivery\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/0\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_force_ratio_bridge\", \"joint_obligations\": [\"Carry the force-ratio/QCD mass bridge without converting abstract roles into shell realization.\"], \"members\": [\"K_phys_scaffold\", \"K_em_gravity_scaling\", \"K_qcd_chronology\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/1\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_qcd_two_ended_bridge\", \"joint_obligations\": [\"Retain the proton end and conditional axion end; do not require the ungraded numerical face for the standard factorization.\"], \"members\": [\"K_em_gravity_scaling\", \"K_qcd_chronology\", \"K_constant_branches\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/2\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_construction_event\", \"joint_obligations\": [\"Preserve discovery chronology, post-result interpretation and source/observation/certificate distinction.\"], \"members\": [\"K_qcd_chronology\", \"K_separated_reference\", \"K_research_formalism\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/3\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_collision_transport\", \"joint_obligations\": [\"Test whether an existing realization transports lawfully; retain exact family/bridge and effect-boundary gaps.\"], \"members\": [\"K_phys_scaffold\", \"K_collision_transport\", \"K_em_gravity_scaling\", \"K_inversion\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/4\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_rank_coordinate_cascade\", \"joint_obligations\": [\"Recover coordinates from the rank cut and retain the separate normalization constructions.\"], \"members\": [\"K_rank_cut\", \"K_coordinate_readouts\", \"K_normalization_split\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/5\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_constant_scaling_attachment\", \"joint_obligations\": [\"Carry executable status, normalization orientation, empirical anchors and missing morphisms per branch.\"], \"members\": [\"K_normalization_split\", \"K_constant_branches\", \"K_em_gravity_scaling\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/6\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_discovery_cycle\", \"joint_obligations\": [\"Recover candidate owner J, reverse through admitted faces, discriminate by variation/deletion and retain multivalued or blocked results.\"], \"members\": [\"K_abstraction\", \"K_inversion\", \"K_law_break\", \"K_research_formalism\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/7\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_discovery_evaluation\", \"joint_obligations\": [\"A proposal does not admit itself; actual discriminating results may close locally with typed residue.\"], \"members\": [\"K_law_break\", \"K_separated_reference\", \"K_formal_open_boundary\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/8\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_research_collision\", \"joint_obligations\": [\"Investigate the user-proposed research-process common structure without fixing input count or demanding universal completeness.\"], \"members\": [\"K_research_formalism\", \"K_phys_scaffold\", \"K_constant_branches\", \"K_collision_transport\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/9\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_callable_delivery\", \"joint_obligations\": [\"Join existing declarations and implementations in a callable composition with actual-return provenance; reference-only selectors do not count as execution.\"], \"members\": [\"K_delivery\", \"K_abstraction\", \"K_inversion\", \"K_law_break\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/10\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_update_theory_feedback\", \"joint_obligations\": [\"Keep the implementation and later theory attached to the same source pile; let actual consequences reopen incident relations.\"], \"members\": [\"K_delivery\", \"K_research_formalism\", \"K_formal_open_boundary\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/11\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_parent_demand\", \"joint_obligations\": [\"Recover parent candidates from their required descendants; discriminate attempted fillings without inventing internal contents.\"], \"members\": [\"K_parent_hole\", \"K_abstraction\", \"K_inversion\", \"K_law_break\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/12\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_variational_spine\", \"joint_obligations\": [\"Preserve the corrected action/producer/debt route, not a flattened union of incompatible historical stages.\"], \"members\": [\"K_parent_hole\", \"K_Xi_variation\", \"K_response_producer\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/13\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_producer_realization\", \"joint_obligations\": [\"Locate structural response-to-geometry and constant readout connections with separate concrete realization obligations.\"], \"members\": [\"K_response_producer\", \"K_phys_scaffold\", \"K_constant_branches\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/14\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_same_core_research\", \"joint_obligations\": [\"Recover the universe construction and research formalism within the same core/plugin lineage before the callable update.\"], \"members\": [\"K_same_work_spine\", \"K_research_formalism\", \"K_delivery\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/15\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_failure_reintegration\", \"joint_obligations\": [\"Transport actual typed failure into construction and bound witness while retaining residue and reference separation.\"], \"members\": [\"K_same_work_spine\", \"K_formal_open_boundary\", \"K_separated_reference\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/16\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_doodle_core_continuity\", \"joint_obligations\": [\"Recover the same support/split/carry construction and persistent residue across historical grammar and current plugin.\"], \"members\": [\"K_doodle_carrier\", \"K_same_work_spine\", \"K_formal_open_boundary\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/17\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_omega_grammar_return\", \"joint_obligations\": [\"Fine-structure closure returns constraints to its generating grammar without rewriting its origin.\"], \"members\": [\"K_doodle_carrier\", \"K_omega_admissibility\", \"K_rank_cut\", \"K_inversion\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/18\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_joint_physical_readout\", \"joint_obligations\": [\"Supply the common mass/readout transport, including any action/producer realization, without substituting numerical agreement for the missing morphism.\"], \"members\": [\"K_omega_admissibility\", \"K_joint_mass_transport\", \"K_em_gravity_scaling\", \"K_qcd_chronology\", \"K_response_producer\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/19\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_normalization_discrimination\", \"joint_obligations\": [\"Existing normalization has a calculable joint effect; carry its mismatch and demand transport rather than repair the comparator.\"], \"members\": [\"K_joint_normalization\", \"K_joint_mass_transport\", \"K_normalization_split\", \"K_law_break\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/20\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}",
+          "{\"authority\": \"RECORDED_PILE_RELATION_NOT_SEMANTIC_ENTAILMENT\", \"relation\": {\"id\": \"E_research_construction_collision\", \"joint_obligations\": [\"Make this collision a concrete callable research case: descendants constrain a missing relation, variations discriminate it, remainder drives construction.\"], \"members\": [\"K_collision_receipt\", \"K_abstraction\", \"K_inversion\", \"K_law_break\", \"K_research_formalism\", \"K_delivery\"]}, \"source\": {\"path\": \"C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json\", \"pointer\": \"/hyperedges/21\", \"sha256\": \"9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee\"}}"
+        ],
+        "contracts": [
+          "{\"authority\": \"DECLARED_COMPOSITION_NOT_CURRENT_APPLICABILITY_OR_EXECUTION\", \"components\": [{\"consequence\": {\"args\": [{\"var\": \"pile_constructed\"}, true], \"op\": \"eq\"}, \"description\": \"Admit source constituents, validate the pile grammar, intersect the recorded candidate fiber and retain residue.\", \"identity\": \"ConstructPile.factory\", \"implementation\": \"PIE_v2.0/Fin/pie_runtime/operation_adapters.py\", \"input_port\": \"PileConstituents\", \"output_port\": \"ConstructedPile\", \"precondition\": {\"args\": [{\"var\": \"inputs\"}, 1], \"op\": \"ge\"}, \"symbol\": \"construct_pile\", \"transition\": {\"args\": [{\"var\": \"pile_constructed\"}, true], \"op\": \"eq\"}}], \"identity\": \"ConstructPile\", \"implementations\": [{\"path\": \"C:\\\\Users\\\\Administrator\\\\.codex\\\\plugins\\\\cache\\\\personal\\\\pie-host-runtime\\\\0.1.0+codex.20260928180854\\\\runtime\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\pie_runtime\\\\operation_adapters.py\", \"sha256\": \"febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460\", \"symbol\": \"construct_pile\"}], \"interfaces\": [], \"source\": {\"path\": \"C:\\\\Users\\\\Administrator\\\\.codex\\\\plugins\\\\cache\\\\personal\\\\pie-host-runtime\\\\0.1.0+codex.20260928180854\\\\runtime\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\spec\\\\tool_operations_v0_1.json\", \"pointer\": \"/operations/1516\", \"sha256\": \"ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12\"}}",
+          "{\"authority\": \"DECLARED_COMPOSITION_NOT_CURRENT_APPLICABILITY_OR_EXECUTION\", \"components\": [{\"consequence\": {\"args\": [{\"var\": \"manuscript_prepared\"}, true], \"op\": \"eq\"}, \"description\": \"Preserve source-bound claims, roles, assumptions, evidence selectors, proof ancestry, boundaries and residue in an immutable authoring input. Not a proof checker.\", \"identity\": \"PrepareManuscript.execute\", \"implementation\": \"PIE_v2.0/Fin/pie_runtime/manuscript.py\", \"input_port\": \"ManuscriptRequest\", \"output_port\": \"ManuscriptInputs\", \"precondition\": {\"args\": [{\"var\": \"inputs\"}, 1], \"op\": \"eq\"}, \"service_ports\": [\"run_root\"], \"symbol\": \"prepare_manuscript\", \"transition\": {\"args\": [{\"var\": \"manuscript_prepared\"}, true], \"op\": \"eq\"}}], \"identity\": \"PrepareManuscript\", \"implementations\": [{\"path\": \"C:\\\\Users\\\\Administrator\\\\.codex\\\\plugins\\\\cache\\\\personal\\\\pie-host-runtime\\\\0.1.0+codex.20260928180854\\\\runtime\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\pie_runtime\\\\manuscript.py\", \"sha256\": \"ee4fc4ef1c4b6a84cbb5df25d192a40320c2bd959d3c52744a532e721ab35215\", \"symbol\": \"prepare_manuscript\"}], \"interfaces\": [], \"source\": {\"path\": \"C:\\\\Users\\\\Administrator\\\\.codex\\\\plugins\\\\cache\\\\personal\\\\pie-host-runtime\\\\0.1.0+codex.20260928180854\\\\runtime\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\spec\\\\tool_operations_v0_1.json\", \"pointer\": \"/operations/1540\", \"sha256\": \"ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12\"}}",
+          "{\"authority\": \"DECLARED_COMPOSITION_NOT_CURRENT_APPLICABILITY_OR_EXECUTION\", \"components\": [{\"consequence\": {\"args\": [{\"var\": \"pdf_compiled\"}, true], \"op\": \"eq\"}, \"description\": \"Compile an actual authored TeX against the current prepared source packet with local pdflatex; retain PDF, TeX, build receipt and logs. PDF compilation is not theorem seating.\", \"identity\": \"CompileManuscript.execute\", \"implementation\": \"PIE_v2.0/Fin/pie_runtime/manuscript.py\", \"input_port\": \"ManuscriptRequest\", \"output_port\": \"ManuscriptBuild\", \"precondition\": {\"args\": [{\"var\": \"inputs\"}, 1], \"op\": \"eq\"}, \"service_ports\": [\"run_root\"], \"symbol\": \"compile_manuscript\", \"transition\": {\"args\": [{\"var\": \"pdf_compiled\"}, true], \"op\": \"eq\"}}], \"identity\": \"CompileManuscript\", \"implementations\": [{\"path\": \"C:\\\\Users\\\\Administrator\\\\.codex\\\\plugins\\\\cache\\\\personal\\\\pie-host-runtime\\\\0.1.0+codex.20260928180854\\\\runtime\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\pie_runtime\\\\manuscript.py\", \"sha256\": \"ee4fc4ef1c4b6a84cbb5df25d192a40320c2bd959d3c52744a532e721ab35215\", \"symbol\": \"compile_manuscript\"}], \"interfaces\": [], \"source\": {\"path\": \"C:\\\\Users\\\\Administrator\\\\.codex\\\\plugins\\\\cache\\\\personal\\\\pie-host-runtime\\\\0.1.0+codex.20260928180854\\\\runtime\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\spec\\\\tool_operations_v0_1.json\", \"pointer\": \"/operations/1541\", \"sha256\": \"ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12\"}}"
+        ],
+        "source_artifacts": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\expansions\\em_gravity_collision_v0_3\\PILE_SPEC_v0_3.json",
+          "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json"
+        ],
+        "source_binding": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\8b7bab91b52929cfd8bee210c5d7e18149190ca4af3263620bf8ccfa139c14aa.json",
+          "sha256": "857990bf6292aa0cd0234789401518cfd263f14ec167910c0ab4d33f5713b639",
+          "pointer": "/actual_results/0"
+        },
+        "authority": "RECOVERED_SOURCE_RELATIONS_NOT_SEMANTIC_ENTAILMENT"
+      },
+      "lineage_digest": "f625ecb57351e33c3c269de15c297357d83cdea7da0582c0d023112d63fa98a3",
+      "H": {
+        "anchor_hashes": {
+          "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+          "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+          "pile_sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+        },
+        "engine_path": [
+          "request_aperture",
+          "invariants",
+          "generic_engine",
+          "variation",
+          "field_equation",
+          "dynamics",
+          "expand",
+          "select",
+          "project",
+          "close"
+        ],
+        "comparison_interface": "chi_d",
+        "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+        "domain_id": "source_bound_research_manuscript",
+        "transaction_identity": "pie-tx::62586a2c6bf3692de553f605"
+      },
+      "Sigma_isotropic": {
+        "fixed_under_J_H": true,
+        "invariant": {
+          "anchor_hashes": {
+            "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+            "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+            "pile_sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+          },
+          "engine_path": [
+            "request_aperture",
+            "invariants",
+            "generic_engine",
+            "variation",
+            "field_equation",
+            "dynamics",
+            "expand",
+            "select",
+            "project",
+            "close"
+          ],
+          "comparison_interface": "chi_d",
+          "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+          "domain_id": "source_bound_research_manuscript",
+          "transaction_identity": "pie-tx::62586a2c6bf3692de553f605"
+        }
+      },
+      "Sigma_anisotropic": {
+        "sign_under_J_H": -1,
+        "role_pairs": [
+          {
+            "coordinate": "model_role",
+            "positive": "ZP_SYSTEM_REFERENCE",
+            "negative": "ZS_DOMAIN_RESEARCH"
+          },
+          {
+            "coordinate": "update_mode",
+            "positive": "FROZEN_WITHIN_TRANSACTION",
+            "negative": "MUTABLE_RECOVERABLE_DESCENDANT"
+          },
+          {
+            "coordinate": "resident_authority",
+            "positive": "BRAIN_MODEL_AND_CHECK",
+            "negative": "ORCHESTRATION_SCHEDULE_AND_COMMIT"
+          },
+          {
+            "coordinate": "successor_disposition",
+            "positive": "PROMOTE_CERTIFIED_SUCCESSOR",
+            "negative": "CARRY_TYPED_RESIDUE"
+          }
+        ]
+      },
+      "Sigma_plus": {
+        "orientation": 1,
+        "required": [
+          "freeze ZP within the transaction",
+          "mutate only a recoverable ZS domain descendant",
+          "compare ZP and ZS through chi_d",
+          "keep BRAIN and orchestration authorities distinct",
+          "return exactly one promotion-or-residue decision"
+        ]
+      },
+      "Sigma_minus": {
+        "orientation": -1,
+        "forbidden": [
+          "structurally equate ZP and ZS",
+          "let a domain model rewrite ZP",
+          "merge BRAIN with orchestration",
+          "promote without world return and recoverable parent",
+          "auto-execute carried residue or child"
+        ]
+      },
+      "J_H": {
+        "involutive": true,
+        "fixed": [
+          "anchor_hashes",
+          "engine_path",
+          "comparison_interface",
+          "domain_id",
+          "transaction_identity"
+        ],
+        "swaps": [
+          {
+            "coordinate": "model_role",
+            "positive": "ZP_SYSTEM_REFERENCE",
+            "negative": "ZS_DOMAIN_RESEARCH"
+          },
+          {
+            "coordinate": "update_mode",
+            "positive": "FROZEN_WITHIN_TRANSACTION",
+            "negative": "MUTABLE_RECOVERABLE_DESCENDANT"
+          },
+          {
+            "coordinate": "resident_authority",
+            "positive": "BRAIN_MODEL_AND_CHECK",
+            "negative": "ORCHESTRATION_SCHEDULE_AND_COMMIT"
+          },
+          {
+            "coordinate": "successor_disposition",
+            "positive": "PROMOTE_CERTIFIED_SUCCESSOR",
+            "negative": "CARRY_TYPED_RESIDUE"
+          }
+        ]
+      },
+      "rho_H": {
+        "typed": true,
+        "items": [
+          "witness_search_awaiting_NullAperture_run",
+          "route_verdict:ACTUATION_REFUSED"
+        ],
+        "law": "operational residue may survive exact carrier conjugacy"
+      },
+      "model_source_sha256": "2b4dcd1f489fc988749ffa476b3d58c7a31265f37336817a814f904fcb379c19",
+      "satisfiable": null,
+      "projection_digest": "5b84b3ed94c2e1b1425ed159f22f1055ea021c9aa46b7f56114f87e9214fad62"
+    },
+    "solution": {
+      "satisfiable": true,
+      "plan_conjugacy_holds": true,
+      "receipt_digest": "311c28ae56155aac028d28cfc9c463ed607feff24158270a3ddd97af4bee1c93"
+    },
+    "next_operation": "call pie_engine_start with plan_identity"
+  }
+}

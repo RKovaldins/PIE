@@ -1,0 +1,104 @@
+{
+  "schema": "holonomy-section-9-3-controls-v0.1",
+  "passed": true,
+  "count": 5,
+  "checks": [
+    {
+      "id": "parity_identity",
+      "passed": true,
+      "evidence": {
+        "latent_models": 8
+      }
+    },
+    {
+      "id": "relation_recovered_with_source_ambiguity",
+      "passed": true,
+      "evidence": [
+        {
+          "answers": [
+            0,
+            0
+          ],
+          "objective_parity": 1,
+          "remaining_models": 2
+        },
+        {
+          "answers": [
+            0,
+            1
+          ],
+          "objective_parity": 0,
+          "remaining_models": 2
+        },
+        {
+          "answers": [
+            1,
+            0
+          ],
+          "objective_parity": 0,
+          "remaining_models": 2
+        },
+        {
+          "answers": [
+            1,
+            1
+          ],
+          "objective_parity": 1,
+          "remaining_models": 2
+        }
+      ]
+    },
+    {
+      "id": "strict_self_description_inconsistent",
+      "passed": true,
+      "evidence": "Truth of the assertion is l; a strict-role assertion requires truth 1-l."
+    },
+    {
+      "id": "safe_exit_swap_separates_policy_family",
+      "passed": true,
+      "evidence": {
+        "tracks_safety": [
+          0,
+          1
+        ],
+        "tracks_danger": [
+          1,
+          0
+        ],
+        "always_left": [
+          0,
+          0
+        ],
+        "always_right": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "probe_selected_from_target_distinct_pair",
+      "passed": true,
+      "evidence": {
+        "current_family": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "admitted_probes": [
+          0,
+          1
+        ],
+        "separating_probes": [
+          1
+        ]
+      }
+    }
+  ],
+  "source_sha256": "c4fad0f8246b8b5d76c463c27e22137b90aa15ad08d3265fc0272b2cacb3a3d5",
+  "scope": "Finite mathematical example and selection witness; no empirical motive inference or installed probe-selection mechanism."
+}

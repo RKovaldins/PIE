@@ -1,0 +1,165 @@
+{
+  "schema": "pie-readout-transport-case-v0.1",
+  "scope": {
+    "domain": "synthetic_closed_four_edge_graph",
+    "basis": "pure_gauge",
+    "units": "dimensionless exact coordinates"
+  },
+  "sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\FORMAL_MODEL.md",
+      "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+    }
+  ],
+  "input_axes": [
+    "base.x",
+    "base.y",
+    "base.z"
+  ],
+  "stages": [
+    {
+      "id": "edge_1",
+      "input_axes": [
+        "base.x",
+        "base.y",
+        "base.z"
+      ],
+      "output_axes": [
+        "chart1.x",
+        "chart1.y",
+        "chart1.z"
+      ],
+      "matrix": [
+        [
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "edge_2",
+      "input_axes": [
+        "chart1.x",
+        "chart1.y",
+        "chart1.z"
+      ],
+      "output_axes": [
+        "chart2.x",
+        "chart2.y",
+        "chart2.z"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "edge_3",
+      "input_axes": [
+        "chart2.x",
+        "chart2.y",
+        "chart2.z"
+      ],
+      "output_axes": [
+        "chart3.x",
+        "chart3.y",
+        "chart3.z"
+      ],
+      "matrix": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "edge_4",
+      "input_axes": [
+        "chart3.x",
+        "chart3.y",
+        "chart3.z"
+      ],
+      "output_axes": [
+        "base.x",
+        "base.y",
+        "base.z"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "-1",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "visible_rows": [
+    0,
+    1,
+    2
+  ],
+  "residue_rows": [],
+  "states": [
+    {
+      "id": "state_0",
+      "values": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "state_1",
+      "values": [
+        "3",
+        "1",
+        "-2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "pie-domain-model-build-v0.1",
+  "model": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "declared_claims": 49,
+  "model_groups": 14,
+  "theorem_documents": 15,
+  "dependency_nodes": 162,
+  "dependency_edges": 272,
+  "current_bound_nodes": 162,
+  "unresolved_nodes": [],
+  "scope": "Source-bound research model and formal-challenge input; no cognition certification asserted."
+}

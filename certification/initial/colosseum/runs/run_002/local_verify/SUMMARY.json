@@ -1,0 +1,20 @@
+{
+  "implementation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+    "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+  },
+  "contestants": [
+    {
+      "contestant": "reconstructing",
+      "matched": 8,
+      "failed": 0,
+      "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "unbound_obligations": [],
+      "result": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\local_verify\\reconstructing_3_VerificationResult.json",
+        "sha256": "36b268801aa05c60c4f30e95422b311a24888af2409b1f4bb446e05db858ad62"
+      }
+    }
+  ]
+}

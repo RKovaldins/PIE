@@ -1,0 +1,46 @@
+{
+  "frozen": {
+    "measurements": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+      "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8"
+    },
+    "verify_input": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_VERIFY_INPUT.json",
+      "sha256": "a6bdbeb8f8ae710017e3b9505038ea049cea106c536baa06ac14476570a7f03d"
+    }
+  },
+  "vacuous": {
+    "measurements": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+      "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee"
+    },
+    "verify_input": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_VERIFY_INPUT.json",
+      "sha256": "2039858bb426f9e63ce9d02b48237dbeb2ab74c3852a0d5b816a211cf4c1a74f"
+    }
+  },
+  "reconstructing": {
+    "measurements": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing_MEASUREMENTS.json",
+      "sha256": "4b62fae5911609fb3ec9f5df810efaa9b1808ca40d4cde9b5d44a5378c17eab3"
+    },
+    "verify_input": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing_VERIFY_INPUT.json",
+      "sha256": "1527e80e8d69c13630e98c11f63209de6d72c1d7526d40f299fb48ffde5e14a3"
+    }
+  },
+  "run_directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002",
+  "authority": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\AUTHORITY.json",
+    "sha256": "5c58f654d1b23f8f3bcd6ce94945095258059df180f1b6cd6885cf3b15a56d8a"
+  },
+  "frames": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\FRAME_WITNESSES.json",
+    "sha256": "c53ae41c072e120b1fe0619ba437f162cb5186bd1e0a36799a4b2daee4da7bd2"
+  },
+  "original_formal_certificate": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+    "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+  },
+  "claim_scope": "The eight operative trials; other manuscript claims remain in the parent model without a new trial verdict."
+}

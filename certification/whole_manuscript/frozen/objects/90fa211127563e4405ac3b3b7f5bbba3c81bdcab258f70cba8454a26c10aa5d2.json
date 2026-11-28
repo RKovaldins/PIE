@@ -1,0 +1,27 @@
+{
+  "schema": "holonomy-conjugate-revision-pressure-v0.1",
+  "date": "2026-11-27",
+  "scope": "Replace Chapter 3 and jointly correct the philosophical and constructive argument, including abstract, introduction, Chapter 17, software realization and conclusion.",
+  "user_constraints": [
+    "Chapter 3 must be replaced, rather than treating the definition-status paragraph as an isolated edit.",
+    "Decide whether each early definition is necessary for the independent argument.",
+    "The philosophical nuance and construction/analysis of construction form a conjugate correction.",
+    "An original structure must be introduced through its subject, definitions and consequences; comparing it with its own undeveloped grammar is circular exposition.",
+    "Case-specific criticism must not become a general requirement that academia complete explanatory recovery before publication.",
+    "Valere and necessity lead into Ratio Construendi; size and incompleteness are assessed through contribution, burden and continued use.",
+    "Doodles, desk toys and pleasing entry pressures are excluded.",
+    "No new analytical tool, runtime deployment, core promotion or repository publication is authorized."
+  ],
+  "removed_semantic_catalogue": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\sources\\chapter3_v0_6_ancestry.tex",
+    "sha256": "9ac38be62a314c3e78aa380c42ada3237bbf9749bbc1394c7ff6c1c49cc4a829"
+  },
+  "parent_tex": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_6\\dichotomy_of_a_multifaceted_holonomy.tex",
+    "sha256": "e3b65131b3c0e6fcf6ba1e17cffd92854e12f650808e23de9b16ba15d49c95f7"
+  },
+  "standalone_essay": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\reports\\2026-11-27_philosophy_valere\\Human_generation_Valere_and_Ratio_Construendi_v0_1.md",
+    "sha256": "5c6d9e1c87b2924a3f4f6d12db6290f01253f58b22301313701d288881f87467"
+  }
+}

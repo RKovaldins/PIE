@@ -1,0 +1,540 @@
+{
+  "schema": "independent-active-cluster-substantive-trials-v0.1",
+  "passed": true,
+  "results": [
+    {
+      "id": "C01",
+      "claim": "Selective incorporation and transported displacement share the stated numerical update.",
+      "passed": true,
+      "evidence": {
+        "identity": "V=P*s+F; s+g*(V-P*s)=s+g*F"
+      },
+      "active_source_ids": [
+        "cognition",
+        "pie_grammar"
+      ],
+      "boundary": "Compatible numerical coordinates; typed graph edits and independent gate dynamics remain separately bound."
+    },
+    {
+      "id": "C02",
+      "claim": "A moving extraction contributes a term absent from a fixed-projection update.",
+      "passed": true,
+      "evidence": {
+        "exact_delta": "dp*ds + dp*s + ds*p",
+        "omitted_term": "dp*(ds + s)"
+      },
+      "active_source_ids": [
+        "cognition",
+        "llm_repair"
+      ],
+      "boundary": "An algebraic update identity, not identification of an actual conversational failure cause."
+    },
+    {
+      "id": "C03",
+      "claim": "Fixed parameters coexist with changed operative attention relations.",
+      "passed": true,
+      "evidence": {
+        "attention_change_norm": 0.11424703005641752,
+        "parameters_changed": false
+      },
+      "active_source_ids": [
+        "whole_llm"
+      ],
+      "boundary": "Representative fixed-weight attention block; not a complete deployed LLM causal test."
+    },
+    {
+      "id": "C04",
+      "claim": "A common positive stacking factor cancels in normalized token weights.",
+      "passed": true,
+      "evidence": {
+        "normalized_identity": "x W/(x W+y W) = x/(x+y)",
+        "requires_positive_total_weight": true
+      },
+      "active_source_ids": [
+        "llm_repair",
+        "whole_llm"
+      ],
+      "boundary": "Fixed common factor; token-dependent factors and moving frames do not cancel in general."
+    },
+    {
+      "id": "C05",
+      "claim": "A hidden block can have equal value/first jet and a separating second response.",
+      "passed": true,
+      "evidence": {
+        "value": 1,
+        "first_jet": 0,
+        "second_jet": 16,
+        "constant_control_second_jet": 0
+      },
+      "active_source_ids": [
+        "llm_repair",
+        "masullo_ch4_5"
+      ],
+      "boundary": "Source-provided rotating-aperture example; spectral derivatives are not identified with neural time."
+    },
+    {
+      "id": "C06",
+      "claim": "The least task frame is recovered by closure under the actual declared operations.",
+      "passed": true,
+      "evidence": {
+        "frame": {
+          "dimension": 4,
+          "rank": 2,
+          "hidden_dimension": 2,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      },
+      "active_source_ids": [
+        "masullo_ch4_5",
+        "pie_operators",
+        "current_program_constructor"
+      ],
+      "boundary": "Finite rational linear action family; not a global nonlinear or infinite-dimensional theorem."
+    },
+    {
+      "id": "C07",
+      "claim": "A new operation can expose a formerly null direction and force frame expansion.",
+      "passed": true,
+      "evidence": {
+        "old_frame_rank": 2,
+        "new_frame_rank": 3,
+        "old_null_direction": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "new_visible_response": [
+          [
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      },
+      "active_source_ids": [
+        "masullo_ch4_5",
+        "cognition",
+        "learned_observation_recovery"
+      ],
+      "boundary": "Closure is relative to the operation family; new operations require rechecking it."
+    },
+    {
+      "id": "C08",
+      "claim": "An unchanged frame does not preserve an old reduced action map.",
+      "passed": true,
+      "evidence": {
+        "same_frame": [
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        "old_action": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "new_action": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ]
+      },
+      "active_source_ids": [
+        "masullo_ch4_5",
+        "primary_coding_controller",
+        "cognition"
+      ],
+      "boundary": "Both actions descend, but their induced maps differ. Frame identity alone cannot authorize reuse."
+    },
+    {
+      "id": "C09",
+      "claim": "The operative task coordinates can be recovered while the source remains nonunique.",
+      "passed": true,
+      "evidence": {
+        "admitted": true,
+        "status": "FRAME_SUPPORTED",
+        "coordinates": [
+          "3",
+          "-2"
+        ],
+        "queries": [
+          {
+            "status": "QUERY_IDENTIFIABLE",
+            "admitted": true,
+            "value": "3",
+            "conditional_on": "declared linear carrier and exact observation law"
+          },
+          {
+            "status": "QUERY_IDENTIFIABLE",
+            "admitted": true,
+            "value": "-2",
+            "conditional_on": "declared linear carrier and exact observation law"
+          }
+        ],
+        "snapshot": {
+          "dimension": 4,
+          "observations": 2,
+          "rank": 2,
+          "consistent": true,
+          "remaining_dimension": 2
+        }
+      },
+      "active_source_ids": [
+        "masullo_ch4_5",
+        "pie_grammar",
+        "current_program_constructor"
+      ],
+      "boundary": "Task-relative sufficiency; no recovery claim for discarded or unobserved source coordinates."
+    },
+    {
+      "id": "C10",
+      "claim": "An unsupported query retains a separating direction instead of inventing its value.",
+      "passed": true,
+      "evidence": {
+        "status": "QUERY_NOT_IDENTIFIABLE",
+        "admitted": false,
+        "same_observations": true,
+        "separating_direction": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "query_delta": "1"
+      },
+      "active_source_ids": [
+        "pie_grammar",
+        "masullo_ch4_5",
+        "learned_observation_recovery"
+      ],
+      "boundary": "Exact linear fibre and supplied measurement law."
+    },
+    {
+      "id": "C11",
+      "claim": "A nonorthogonal coordinate change requires transporting the metric with the projector.",
+      "passed": true,
+      "evidence": {
+        "transported_projector": [
+          [
+            "1",
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "source_coordinate_map": [
+          [
+            "1",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      "active_source_ids": [
+        "llm_repair",
+        "pie_operators"
+      ],
+      "boundary": "A declared Euclidean starting metric; not a derived physical metric or spacetime identification."
+    },
+    {
+      "id": "C12",
+      "claim": "Conflicting returns create an inconsistent fibre rather than a recovered answer.",
+      "passed": true,
+      "evidence": {
+        "status": "INCONSISTENT_FIBRE",
+        "admitted": false
+      },
+      "active_source_ids": [
+        "pie_grammar",
+        "primary_coding_controller"
+      ],
+      "boundary": "Contradictions may require an epoch or law revision; they cannot be averaged away silently."
+    },
+    {
+      "id": "C13",
+      "claim": "Eliminating a retained hidden coordinate makes a one-value dynamics insufficient.",
+      "passed": true,
+      "evidence": {
+        "visible_values": [
+          "2",
+          "5",
+          "13",
+          "34",
+          "89"
+        ],
+        "recovered_recurrence": "x[t+2]=3*x[t+1]-x[t]",
+        "same_current_value_different_next": true
+      },
+      "active_source_ids": [
+        "neural_dynamics",
+        "cognition",
+        "learned_observation_recovery"
+      ],
+      "boundary": "Declared two-dimensional linear dynamics; history is part of a sufficient carrier."
+    },
+    {
+      "id": "C14",
+      "claim": "A Hessian is not transported by congruence alone under a nonlinear chart away from stationarity.",
+      "passed": true,
+      "evidence": {
+        "f": "f(x)=x",
+        "chart": "x=u**2",
+        "actual_second_derivative": 2,
+        "congruence_only": 0
+      },
+      "active_source_ids": [
+        "pie_operators",
+        "llm_repair"
+      ],
+      "boundary": "Keep chart, action, gradient term and normalization; a support chart is not a behavioural metric."
+    },
+    {
+      "id": "C15",
+      "claim": "The numerical contraction form does not identify different algebras.",
+      "passed": true,
+      "evidence": {
+        "min_plus": 3,
+        "sum_product": 14
+      },
+      "active_source_ids": [
+        "cognition",
+        "pie_grammar"
+      ],
+      "boundary": "Boolean, min-plus, probability and rational-linear interfaces require their own typed transports."
+    },
+    {
+      "id": "C16",
+      "claim": "The neural/plasticity coupling is not globally a fixed linear source model.",
+      "passed": true,
+      "evidence": {
+        "mixed_coupling_derivative": 1,
+        "linear_reduction_requires_bound_conditions": true
+      },
+      "active_source_ids": [
+        "neural_dynamics",
+        "cognition"
+      ],
+      "boundary": "The exact linear kernel supplies local/declared faces; the full nonlinear field retains separate dynamics."
+    }
+  ],
+  "sources": [
+    {
+      "id": "whole_llm",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/LLMs and cognition/LLM_and_infrastructure_model.md",
+        "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "llm_repair",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/LLMs and cognition/LLM_semantic_relational_transport_repair.md",
+        "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "cognition",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/LLMs and cognition/constructive_and_pathological_pathway_model_of_cognition/constructive and pathological pathway model of cognition.md",
+        "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "masullo_ch4_5",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/human_conjugate_continuation_v0_1/BROWSER_PILE.json",
+        "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "neural_dynamics",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/field.py",
+        "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "learned_observation_recovery",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/constructive.py",
+        "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "primary_coding_controller",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/cluster_theory_zoo_collision_v0_1/parent_source_snapshots/coding.py",
+        "sha256": "93d46593a48cbff979a4744c7f78a64a1c0039392a4c10286250efbb8346f1dc"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "current_program_constructor",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py",
+        "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "pie_grammar",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/core/TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt",
+        "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "pie_operators",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/operators/pie_main_operator_v1_15.py",
+        "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+      },
+      "role": "independent active-cluster source"
+    },
+    {
+      "id": "theory_zoo_generative_pile",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+        "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432"
+      },
+      "role": "independent active-cluster source"
+    }
+  ],
+  "excluded_branch_used": false,
+  "recovered_construction": "A task-relative frame must be adequate under its operation family; supported coordinates may be recovered without identifying the full source. Rebind induced operations when the source law changes.",
+  "implementation_demand": "Add an actual-return-driven quotient program constructor to the gremlin, derive its frame and reduced action maps, challenge retained parents across operating changes, and retain hidden source ambiguity.",
+  "original_record_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS.json",
+  "original_record_sha256": "87fc2f3ba28ba9b075dad2d284bf8bf0559e7a95d9d9358760d8762d8e72ef23",
+  "source_transport_witness": {
+    "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/cluster_theory_zoo_collision_v0_1/ACTIVE_SOURCE_VIEW.json",
+    "sha256": "040576c794a36e919734788747c5c56eb2531f8351a1fc749ba07f1fbc003db7"
+  }
+}

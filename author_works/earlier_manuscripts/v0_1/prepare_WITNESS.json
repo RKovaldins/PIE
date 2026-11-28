@@ -1,0 +1,66 @@
+{
+  "contract_identity": "PrepareManuscript::3f3d6ad52d5ec80bc851",
+  "request_digest": "dd30f2787414433ee75969dc7de3f8cfbd4e7d08e7754f6a2ac1c7c1bc63cb49",
+  "input_paths": [],
+  "actual_results": [
+    {
+      "port": "ManuscriptInputs",
+      "manuscript_prepared": true,
+      "status": "MANUSCRIPT_INPUTS_PREPARED",
+      "input_source": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\90121f306f18e45ac3435dbbd5b605c8e99cdbe6c322f119f1178545775a89e5.json",
+        "sha256": "50c60ddcf573583737e3e3b6b047234412787913513f02c58943bdb1dfbd6e10"
+      },
+      "claim_ids": [
+        "local_distinction",
+        "project_holonomy",
+        "conjugate_rank",
+        "path_invariant",
+        "loop_conjugacy",
+        "pure_gauge",
+        "loss_obstruction",
+        "doodle_pullback",
+        "discovery_execution",
+        "producer_selection",
+        "producer_geometry",
+        "null_recovery",
+        "shell_recovery",
+        "research_return",
+        "cross_realization",
+        "native_commutator",
+        "native_conjugate",
+        "native_pure_gauge",
+        "prior_work"
+      ],
+      "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+      "residue": [
+        "The cognitive/physical/automated cross-realization remains a research hypothesis.",
+        "The full functional action selecting the response producer is not solved by the clean finite family.",
+        "Dedicated generator-fixed realization and seat-free project holonomy remain open in the internal source.",
+        "The numerical force-hierarchy candidate remains recorded rather than empirically certified.",
+        "No exhaustive literature or novelty claim is made."
+      ],
+      "produced_artifacts": [
+        {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\90121f306f18e45ac3435dbbd5b605c8e99cdbe6c322f119f1178545775a89e5.json",
+          "sha256": "50c60ddcf573583737e3e3b6b047234412787913513f02c58943bdb1dfbd6e10"
+        }
+      ],
+      "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+    }
+  ],
+  "executed_step_count": 1,
+  "unaffected_history_preserved": true,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\90121f306f18e45ac3435dbbd5b605c8e99cdbe6c322f119f1178545775a89e5.json",
+      "sha256": "50c60ddcf573583737e3e3b6b047234412787913513f02c58943bdb1dfbd6e10"
+    }
+  ],
+  "observed_values": {
+    "manuscript_prepared": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER"
+}

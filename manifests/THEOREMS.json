@@ -1,0 +1,209 @@
+[
+  {
+    "id": "T1",
+    "title": "T01_Sufficient_recovery.md",
+    "category": "01_Recovery_and_distinction",
+    "sources": [
+      {
+        "path": "theorems/01_Recovery_and_distinction/ON_THE_NECESSITY_OF_SUFFICIENT_RECOVERY_WITHIN_PARTITIONED_DESCENDANTS_OF_DESCENDANTS_v0_1.md",
+        "sha256": "4e311beae33275efe14b5174f24f7675f07b8f870546ec2e20991b44283d2eda",
+        "original_sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "title": "T02_Conditional_fixed_point_uniqueness.md",
+    "category": "02_Dynamics_and_stability",
+    "sources": [
+      {
+        "path": "theorems/02_Dynamics_and_stability/ON_THE_CONDITIONAL_FIXED_POINT_UNIQUENESS_OF_A_FULLY_DESCRIBABLE_UNIVERSE_v0_1.md",
+        "sha256": "fd596ab1f14fb384c26236e2a62cfac5dc03fabfec01437cea29a34834af01d6",
+        "original_sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T3",
+    "title": "T03_Tail_end_spectral_signature.md",
+    "category": "02_Dynamics_and_stability",
+    "sources": [
+      {
+        "path": "theorems/02_Dynamics_and_stability/ON_THE_TAIL_END_SPECTRAL_SIGNATURE_OF_INTERNAL_RECOVERY_v0_1.md",
+        "sha256": "9043796143d9b3707d0dc11831c3367c7802d715af9000f109c0254dd333e503",
+        "original_sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T4",
+    "title": "T04_Description_independent_ancestral_recovery.md",
+    "category": "01_Recovery_and_distinction",
+    "sources": [
+      {
+        "path": "theorems/01_Recovery_and_distinction/THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+        "sha256": "a44e67c1c987a75cf2dc7b308ceb199aadb6a9ac431d57e8b1759def13b73cb2",
+        "original_sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      },
+      {
+        "path": "theorems/01_Recovery_and_distinction/THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+        "sha256": "1305afb81e9eadbc37e383683b805da646f1160c52390f273dc527b157c5140e",
+        "original_sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T5",
+    "title": "T05_Cross_aperture_witness.md",
+    "category": "01_Recovery_and_distinction",
+    "sources": [
+      {
+        "path": "theorems/01_Recovery_and_distinction/THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+        "sha256": "fea0ce566bfc51fd3ee38f0b0cea35e2b1a32b202d6534e3252abc5b297a5a10",
+        "original_sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T6",
+    "title": "T06_Descendant_realization.md",
+    "category": "03_Realization_and_lineage",
+    "sources": [
+      {
+        "path": "theorems/03_Realization_and_lineage/THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+        "sha256": "b8792bb99139a8fca0bbf96d992281dc1dd2d68285427e02f365f0cde12a30be",
+        "original_sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T7",
+    "title": "T07_Hereditary_recovery.md",
+    "category": "03_Realization_and_lineage",
+    "sources": [
+      {
+        "path": "theorems/03_Realization_and_lineage/THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+        "sha256": "0d8545654fdfbfbe8354ae3e1e1722ba349f19bab3d62fd257e4bb2272e9bbb5",
+        "original_sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T8",
+    "title": "T08_Generative_lineage_identity.md",
+    "category": "03_Realization_and_lineage",
+    "sources": [
+      {
+        "path": "theorems/03_Realization_and_lineage/THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+        "sha256": "32d2d37cf8392c95769dfc1dc5215413d237c804e080f064425c195c42dd73dd",
+        "original_sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T9",
+    "title": "T09_Operative_closure_with_residue.md",
+    "category": "03_Realization_and_lineage",
+    "sources": [
+      {
+        "path": "theorems/03_Realization_and_lineage/THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+        "sha256": "a5188c572befccc8ecf3d8d5f85ab8717cc4ab5c8510f70b34f87b691ffbe93a",
+        "original_sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "title": "T10_Second_order_recovery_of_the_generative_law.md",
+    "category": "04_Theorem_and_law_construction",
+    "sources": [
+      {
+        "path": "theorems/04_Theorem_and_law_construction/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+        "sha256": "ec4ab964df8897891dab9adae3699d804e58b6580db2cd803e167622f8aa6fea",
+        "original_sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T11",
+    "title": "T11_Overarching_recoverable_fixed_point_closure.pdf",
+    "category": "04_Theorem_and_law_construction",
+    "sources": [
+      {
+        "path": "theorems/04_Theorem_and_law_construction/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+        "sha256": "3839c1a0a7dff468eee30676044e7a05b8a6e4c0604a1158cbe30af785a9dc6c",
+        "original_sha256": "ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      },
+      {
+        "path": "theorems/04_Theorem_and_law_construction/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+        "sha256": "05a511200c156a7cdb16c2afae12c1c76a3b675a714bbc2cfc47c56b13fe435c",
+        "original_sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T12",
+    "title": "T12_Resolution_indexed_recovery_of_typed_residue.md",
+    "category": "01_Recovery_and_distinction",
+    "sources": [
+      {
+        "path": "theorems/01_Recovery_and_distinction/THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+        "sha256": "ed37a18e60268ffe4b86d89a343468c5dd67e32e95d383b5f9efda4e01e3445f",
+        "original_sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T13",
+    "title": "T13_Dimension_amplified_interface_residue.md",
+    "category": "05_Interfaces_and_interrogation",
+    "sources": [
+      {
+        "path": "theorems/05_Interfaces_and_interrogation/THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+        "sha256": "37ebfba129222f6a1a817ab1a2f7ba4d243ae19b63f1257315dfbd59826357e2",
+        "original_sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "T14",
+    "title": "T14_Honesty_induced_by_counterfactual_interrogation.md",
+    "category": "05_Interfaces_and_interrogation",
+    "sources": [
+      {
+        "path": "theorems/05_Interfaces_and_interrogation/THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+        "sha256": "ab950c313e8f51974153aaf4fcfffd6b59bc274ed941cd7761fc89a915c30130",
+        "original_sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  },
+  {
+    "id": "Theorem_construction",
+    "title": "Lawful_construction_of_theorems_by_recoverable_proof_closure.md",
+    "category": "04_Theorem_and_law_construction",
+    "sources": [
+      {
+        "path": "theorems/04_Theorem_and_law_construction/proof.md",
+        "sha256": "48f02f23c4132c390b0846cd6fcc44c4c2a1f3d8a2a334500cce1ec91f12124e",
+        "original_sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e",
+        "editorial_addition": "References appended; original theorem text and mathematical content preserved."
+      }
+    ]
+  }
+]

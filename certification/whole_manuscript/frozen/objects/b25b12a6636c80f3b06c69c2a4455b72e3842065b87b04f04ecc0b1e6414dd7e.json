@@ -1,0 +1,25 @@
+{
+  "identity": "ffced37b790d493290b5fadcd6b7625f",
+  "pid": 17448,
+  "generation": 25,
+  "error": null,
+  "model_time": 48425.29700228207,
+  "cpu_seconds": 480.609375,
+  "schema": 5,
+  "recovery_version": 3,
+  "implementation": {
+    "runtime.py": "58a7b9490efd385f5b1343d626705d0796f4a55150423f254db13c4ed7438a29",
+    "field.py": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+    "server.py": "9ba0c217f6e013ea53577a0b4dcd37e774d4602e63308617b5e356ff121955be",
+    "recovery.py": "897f34ba7c093f3c762b85e470c340250b63b4fbd4150d180ead7b36a5fc3aa8",
+    "context.py": "5cbb68f090551e8a45b3ea3a3a7300f733f1282a1db9d49f5d5854c46b161eef",
+    "packets.py": "9aedd7173d3fac1fc976e313aae4f145f2820c479b92eb2373fb9adeba44a466",
+    "constructive.py": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0",
+    "coding.py": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5",
+    "coding_domain.py": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911",
+    "opencode.py": "dae79c5dca4c05ab63fb17cd47504dfcbf603e3da301f5b8fbc1d64b3a8fe81d",
+    "recovery_kernel.py": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c",
+    "quotient_domain.py": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+  },
+  "llm_disabled": true
+}

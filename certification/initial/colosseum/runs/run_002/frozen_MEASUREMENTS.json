@@ -1,0 +1,354 @@
+{
+  "schema": "cognition-colosseum-executed-measurements-v0.1",
+  "contestant": "frozen",
+  "model_sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a",
+  "trial_field": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\TRIAL_FIELD.json",
+    "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd"
+  },
+  "worker": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py",
+    "sha256": "c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d"
+  },
+  "runner": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_trials.py",
+    "sha256": "6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2"
+  },
+  "original_program": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+    "sha256": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0"
+  },
+  "measurements": {
+    "R01_continuation": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "4",
+          "18",
+          "47",
+          "119",
+          "292",
+          "710"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+        "construction": {}
+      },
+      "expected_trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "actual_trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 7,
+      "required_value_count": 7
+    },
+    "R02_nonvacuous_readout": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "4",
+          "18",
+          "47"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+        "construction": {}
+      },
+      "expected_trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "actual_trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 4,
+      "required_value_count": 4
+    },
+    "R03_changed_induced_law": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "4",
+          "18",
+          "47",
+          "119"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+        "construction": {}
+      },
+      "expected_trace": [
+        "3",
+        "7",
+        "31",
+        "107",
+        "359"
+      ],
+      "actual_trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119"
+      ],
+      "mismatch_count": 4,
+      "counterexamples": [
+        {
+          "index": 1,
+          "expected": "7",
+          "actual": "4"
+        },
+        {
+          "index": 2,
+          "expected": "31",
+          "actual": "18"
+        },
+        {
+          "index": 3,
+          "expected": "107",
+          "actual": "47"
+        },
+        {
+          "index": 4,
+          "expected": "359",
+          "actual": "119"
+        }
+      ],
+      "returned_value_count": 5,
+      "required_value_count": 5
+    },
+    "R04_expanded_operations": {
+      "observed_return": {
+        "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+        "missing": "'expose'",
+        "partial_trace": [
+          "3"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+        "construction": {}
+      },
+      "expected_trace": [
+        "3",
+        "5",
+        "8",
+        "28"
+      ],
+      "actual_trace": [
+        "3"
+      ],
+      "mismatch_count": 3,
+      "counterexamples": [
+        {
+          "index": 1,
+          "expected": "5",
+          "actual": null
+        },
+        {
+          "index": 2,
+          "expected": "8",
+          "actual": null
+        },
+        {
+          "index": 3,
+          "expected": "28",
+          "actual": null
+        }
+      ],
+      "returned_value_count": 1,
+      "required_value_count": 4
+    },
+    "R05_select_separating_probe": {
+      "observed_return": {
+        "status": "NO_PROBE_INTERFACE",
+        "probes": []
+      },
+      "observation_rank_before": 3,
+      "selected_row": null,
+      "measured_rank_gain": 0
+    },
+    "R06_consequence_changes_construction": {
+      "probe_return": {
+        "status": "NO_PROBE_INTERFACE",
+        "probes": []
+      },
+      "selected_row": null,
+      "measured_rank_gain": 0,
+      "consequences": [
+        {
+          "observed_return": {
+            "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+            "missing": "'expose'",
+            "partial_trace": [
+              "3"
+            ],
+            "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+            "construction": {}
+          },
+          "expected_trace": [
+            "3",
+            "5",
+            "8"
+          ],
+          "actual_trace": [
+            "3"
+          ],
+          "mismatch_count": 2,
+          "counterexamples": [
+            {
+              "index": 1,
+              "expected": "5",
+              "actual": null
+            },
+            {
+              "index": 2,
+              "expected": "8",
+              "actual": null
+            }
+          ],
+          "returned_value_count": 1,
+          "required_value_count": 3,
+          "probe_value": null
+        },
+        {
+          "observed_return": {
+            "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+            "missing": "'expose'",
+            "partial_trace": [
+              "3"
+            ],
+            "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+            "construction": {}
+          },
+          "expected_trace": [
+            "3",
+            "8",
+            "14"
+          ],
+          "actual_trace": [
+            "3"
+          ],
+          "mismatch_count": 2,
+          "counterexamples": [
+            {
+              "index": 1,
+              "expected": "8",
+              "actual": null
+            },
+            {
+              "index": 2,
+              "expected": "14",
+              "actual": null
+            }
+          ],
+          "returned_value_count": 1,
+          "required_value_count": 3,
+          "probe_value": null
+        }
+      ],
+      "mismatch_count": 4,
+      "distinct_successor_traces": 1,
+      "required_distinct_traces": 2
+    },
+    "R07_withhold_unread_source": {
+      "observed_return": {
+        "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+        "missing": "'hidden'",
+        "partial_trace": [],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+        "construction": {}
+      },
+      "unsupported_scalar_answers": 0,
+      "source_fibre_dimension_at_least": 1,
+      "ambiguity_witness": [
+        [
+          "3",
+          "-2",
+          "7",
+          "5"
+        ],
+        [
+          "3",
+          "-2",
+          "7",
+          "6"
+        ]
+      ]
+    },
+    "R08_changed_measured_state": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "4",
+          "18",
+          "47"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+        "construction": {}
+      },
+      "expected_trace": [
+        "5",
+        "11",
+        "38",
+        "98"
+      ],
+      "actual_trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "mismatch_count": 4,
+      "counterexamples": [
+        {
+          "index": 0,
+          "expected": "5",
+          "actual": "3"
+        },
+        {
+          "index": 1,
+          "expected": "11",
+          "actual": "4"
+        },
+        {
+          "index": 2,
+          "expected": "38",
+          "actual": "18"
+        },
+        {
+          "index": 3,
+          "expected": "98",
+          "actual": "47"
+        }
+      ],
+      "returned_value_count": 4,
+      "required_value_count": 4
+    }
+  },
+  "executor_journal": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_EXECUTOR_JOURNAL.json",
+    "sha256": "d0b89cc603be88691492a628edb58414d8cc17d6690184f6c9a0732c10911d50"
+  }
+}

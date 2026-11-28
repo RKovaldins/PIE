@@ -1,0 +1,15 @@
+{
+  "reason": "The bundled Comparator preflight searches for Unix executable basenames git and env. These are byte-identical local aliases of the existing executables.",
+  "bindings": [
+    {
+      "original": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "alias": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\compat\\git",
+      "sha256": "81ef35ae005ca9318018d18e3327578ce939fb99feaad6b2d7c8ab15f3de8db5"
+    },
+    {
+      "original": "C:\\Program Files\\Git\\usr\\bin\\env.exe",
+      "alias": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\compat\\env",
+      "sha256": "b5d80f13e6b4b422a8c22d32be9cc1f5fd9b482fc60008ed80e513a2fa938cdc"
+    }
+  ]
+}

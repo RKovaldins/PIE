@@ -1,0 +1,133 @@
+{
+  "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+  "generated_at": "2026-11-27T21:47:09.597787+00:00",
+  "pile_id": "cognition_claim_certification_v0_1",
+  "historical_parent_epoch": "The Dichotomy of a Multifaceted Holonomy v0.13; recorded construction and software, no core promotion",
+  "structural_family_source": null,
+  "unknown": "What do the RH-style formal checks establish for the manuscript construction, and which further bindings are required by a claim of cognition?",
+  "source_integrity": {
+    "status": "VALID",
+    "failures": []
+  },
+  "specification": {
+    "status": "VALID",
+    "failures": []
+  },
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "candidate_fiber": {
+    "state": "UNINSTANTIATED_CANDIDATE_FIBER",
+    "evaluated_count": 0,
+    "survivors": [],
+    "open_by_candidate": {},
+    "rejected": [],
+    "minimal_sufficient_pile": null
+  },
+  "constituent_intake": {
+    "state": "CONSTITUENT_EXACT_COVER_ADMITTED",
+    "count": 6,
+    "ids": [
+      "C_manuscript_pdf",
+      "C_manuscript_text",
+      "C_rh_note",
+      "C_rh_config",
+      "C_checker_contract",
+      "C_request"
+    ],
+    "direct_compile_forbidden": true,
+    "resident_support_complete": true
+  },
+  "valere": [
+    {
+      "resident_id": "K_model",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Recover the manuscript, its executable construction and declared dependencies as a typed model with each claim and boundary retained."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_formal_and_interpreted_claim"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_method",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Recover the actual RH certification procedure and preserve its separate challenge, statement-comparison, axiom and kernel checks."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_formal_and_interpreted_claim"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_interpretation",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Expose the binding from checked formal statements to the cognition claim and its intended domain."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_formal_and_interpreted_claim"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_replay",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Run the available original checking executors on a declared formal model and preserve actual outputs and missing executor bindings."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_formal_and_interpreted_claim"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_correction",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Build a reusable claim-binding extension; preserve formal check success and require evidence for the broader interpreted claim."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_formal_and_interpreted_claim"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    }
+  ],
+  "joint_edges": [
+    {
+      "id": "E_formal_and_interpreted_claim",
+      "members": [
+        "K_model",
+        "K_method",
+        "K_interpretation",
+        "K_replay",
+        "K_correction"
+      ],
+      "joint_obligations": [
+        "Compare actual formal certification with the claimed interpretation under the same declared object; preserve all missing relations and never substitute the requested outcome for an observed return."
+      ]
+    }
+  ],
+  "residue": [
+    "candidate realizations not yet supplied"
+  ],
+  "next_pressure": "generate candidate with dynamics, readout maps, construction procedure, and residue; then execute and perturb it",
+  "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN"
+}

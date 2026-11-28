@@ -1,0 +1,26 @@
+[
+  {
+    "module": "ClaimDefs",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\ClaimDefs.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\ClaimDefs.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 41.203999999997905,
+    "source_sha256": "be86fe6912ccf489bc96208c618c91f7dd228bb9665d7e53d301689cf412c13a"
+  },
+  {
+    "module": "Proved",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\Proved.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\Proved.lean"
+    ],
+    "exit": 1,
+    "elapsed_s": 12.031000000002678,
+    "source_sha256": "0fbb930f29fd0fe1b4857172388cae0e88b8bd766ae989d3f82f8a78319d335a"
+  }
+]

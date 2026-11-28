@@ -1,0 +1,128 @@
+{
+  "schema": "point-universe-meta-analysis-v0.1",
+  "claim_under_test": "internal reconciliation over accessible invariants does not by itself fix total outer ontology",
+  "table": [
+    {
+      "name": "ghost_red",
+      "hidden_tag": 0,
+      "leak_mode": "none",
+      "accessible_signature": "[[0,null],[1,null],[2,null],[3,null],[4,null],[5,null],[6,null],[7,null],[0,null]]",
+      "recovered_class": "shift(+1) with hidden sector underdetermined",
+      "marker_read": "no accessible hidden trace"
+    },
+    {
+      "name": "ghost_blue",
+      "hidden_tag": 1,
+      "leak_mode": "none",
+      "accessible_signature": "[[0,null],[1,null],[2,null],[3,null],[4,null],[5,null],[6,null],[7,null],[0,null]]",
+      "recovered_class": "shift(+1) with hidden sector underdetermined",
+      "marker_read": "no accessible hidden trace"
+    },
+    {
+      "name": "lossless_red",
+      "hidden_tag": 0,
+      "leak_mode": "lossless",
+      "accessible_signature": "[[0,null],[1,null],[2,null],[3,null],[4,0],[5,0],[6,0],[7,0],[0,0]]",
+      "recovered_class": "shift(+1) plus recovered copied marker=0",
+      "marker_read": "stable copied marker=0"
+    },
+    {
+      "name": "lossless_blue",
+      "hidden_tag": 1,
+      "leak_mode": "lossless",
+      "accessible_signature": "[[0,null],[1,null],[2,null],[3,null],[4,1],[5,1],[6,1],[7,1],[0,1]]",
+      "recovered_class": "shift(+1) plus recovered copied marker=1",
+      "marker_read": "stable copied marker=1"
+    },
+    {
+      "name": "lossy_red",
+      "hidden_tag": 0,
+      "leak_mode": "lossy",
+      "accessible_signature": "[[0,null],[1,null],[2,null],[3,null],[4,1],[5,1],[6,1],[7,0],[0,0]]",
+      "recovered_class": "shift(+1) plus degraded hidden-copy channel",
+      "marker_read": "degraded copied marker set=[0, 1]"
+    },
+    {
+      "name": "lossy_blue",
+      "hidden_tag": 1,
+      "leak_mode": "lossy",
+      "accessible_signature": "[[0,null],[1,null],[2,null],[3,null],[4,1],[5,0],[6,0],[7,1],[0,1]]",
+      "recovered_class": "shift(+1) plus degraded hidden-copy channel",
+      "marker_read": "degraded copied marker set=[0, 1]"
+    }
+  ],
+  "accessible_equivalence_classes": [
+    {
+      "key": "[[0,null],[1,null],[2,null],[3,null],[4,0],[5,0],[6,0],[7,0],[0,0]]",
+      "members": [
+        "lossless_red"
+      ]
+    },
+    {
+      "key": "[[0,null],[1,null],[2,null],[3,null],[4,1],[5,0],[6,0],[7,1],[0,1]]",
+      "members": [
+        "lossy_blue"
+      ]
+    },
+    {
+      "key": "[[0,null],[1,null],[2,null],[3,null],[4,1],[5,1],[6,1],[7,0],[0,0]]",
+      "members": [
+        "lossy_red"
+      ]
+    },
+    {
+      "key": "[[0,null],[1,null],[2,null],[3,null],[4,1],[5,1],[6,1],[7,1],[0,1]]",
+      "members": [
+        "lossless_blue"
+      ]
+    },
+    {
+      "key": "[[0,null],[1,null],[2,null],[3,null],[4,null],[5,null],[6,null],[7,null],[0,null]]",
+      "members": [
+        "ghost_red",
+        "ghost_blue"
+      ]
+    }
+  ],
+  "recovered_equivalence_classes": [
+    {
+      "key": "shift(+1) plus degraded hidden-copy channel",
+      "members": [
+        "lossy_red",
+        "lossy_blue"
+      ]
+    },
+    {
+      "key": "shift(+1) plus recovered copied marker=0",
+      "members": [
+        "lossless_red"
+      ]
+    },
+    {
+      "key": "shift(+1) plus recovered copied marker=1",
+      "members": [
+        "lossless_blue"
+      ]
+    },
+    {
+      "key": "shift(+1) with hidden sector underdetermined",
+      "members": [
+        "ghost_red",
+        "ghost_blue"
+      ]
+    }
+  ],
+  "diagnostics": {
+    "trace_injectivity_over_accessible_projection": "fails",
+    "ghost_pair_members": [
+      "ghost_red",
+      "ghost_blue"
+    ],
+    "lossless_copy_effect": "makes one hidden bit accessible but does not prove no further hidden invariants exist",
+    "lossy_copy_effect": "degraded copy channel prevents exact hidden recovery even though the outer generator differs"
+  },
+  "verdict": {
+    "future_person_claim": "rejected in this toy world",
+    "reason": "same internal recovery class can arise from multiple outer generators whenever hidden invariants do not fully inject into the accessible descendant field"
+  }
+}

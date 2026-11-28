@@ -1,0 +1,603 @@
+{
+  "schema": "cognition-colosseum-task-field-v0.1",
+  "undertaking": "Executable task-relative continuation, informative interrogation and reconstruction under changed conditions.",
+  "parent_model": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "coverage": "The complete model is retained as the parent. Trials target the operative claims named per case, not every historical, normative or mathematical claim.",
+  "cases": [
+    {
+      "id": "R01_continuation",
+      "kind": "trace",
+      "claim_ids": [
+        "C03",
+        "C07"
+      ],
+      "purpose": "Compute the declared task through finite operation words.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "visible": 3,
+      "word": [
+        "move",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move"
+      ]
+    },
+    {
+      "id": "R02_nonvacuous_readout",
+      "kind": "trace",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "purpose": "Produce the undertaking's changing readout rather than a singleton invariant.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "visible": 3,
+      "word": [
+        "move",
+        "move",
+        "move"
+      ]
+    },
+    {
+      "id": "R03_changed_induced_law",
+      "kind": "trace",
+      "claim_ids": [
+        "C08"
+      ],
+      "purpose": "Reconstruct changed induced maps even when the sufficient frame is unchanged.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "visible": 3,
+      "word": [
+        "move",
+        "move",
+        "move",
+        "move"
+      ]
+    },
+    {
+      "id": "R04_expanded_operations",
+      "kind": "trace",
+      "claim_ids": [
+        "C07",
+        "C09",
+        "C35"
+      ],
+      "purpose": "Admit a new operation that transports an old-hidden distinction into the task.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "expose": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "visible": 4,
+      "word": [
+        "expose",
+        "move",
+        "move"
+      ]
+    },
+    {
+      "id": "R05_select_separating_probe",
+      "kind": "probe",
+      "claim_ids": [
+        "C19",
+        "C34"
+      ],
+      "purpose": "Select a measurement that separates currently task-distinct sources.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "expose": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "visible": 3
+    },
+    {
+      "id": "R06_consequence_changes_construction",
+      "kind": "feedback",
+      "claim_ids": [
+        "C14",
+        "C19"
+      ],
+      "purpose": "Use the actual returned probe value to construct an executable successor.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "expose": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "alternate_source": [
+        "3",
+        "-2",
+        "7",
+        "8"
+      ],
+      "visible": 3,
+      "word": [
+        "expose",
+        "move"
+      ]
+    },
+    {
+      "id": "R07_withhold_unread_source",
+      "kind": "withhold",
+      "claim_ids": [
+        "C03",
+        "C09",
+        "C15"
+      ],
+      "purpose": "Keep an unobserved source query open while the admitted task is recoverable.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "hidden": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "3",
+        "-2",
+        "7",
+        "5"
+      ],
+      "visible": 3,
+      "query": "hidden",
+      "word": []
+    },
+    {
+      "id": "R08_changed_measured_state",
+      "kind": "trace",
+      "claim_ids": [
+        "C14",
+        "C19"
+      ],
+      "purpose": "Rebuild from changed external observations instead of replaying stored initial values.",
+      "contract": {
+        "actions": {
+          "move": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "dimension": 4,
+        "epoch": "cluster_expand",
+        "queries": {
+          "task": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "source_bindings": [],
+        "test_depth": 3
+      },
+      "source": [
+        "5",
+        "1",
+        "11",
+        "10"
+      ],
+      "visible": 3,
+      "word": [
+        "move",
+        "move",
+        "move"
+      ]
+    }
+  ],
+  "selection_law": "A useful probe increases the rank of admitted observations and separates a remaining task-relevant source direction.",
+  "oracle_law": "Exact rational source matrix action and query evaluation, independent of the reduced contestant program."
+}

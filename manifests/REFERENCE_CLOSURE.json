@@ -1,0 +1,50 @@
+{
+  "scope": "The 177 source bindings in the manuscript case, claim ledger, model inventory, theorem dependencies and printed-code source bindings; the named author works; and the eight explicitly named neural calculation inputs.",
+  "direct_source_bindings": 177,
+  "missing_direct_sources": [],
+  "explicit_neural_inputs": [
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\RESULT.json",
+      "publication_path": "author_works/neural_receiver_inputs/21781f144928_RESULT.json",
+      "sha256": "21781f144928da1ac463ed073bc2cd408f466274d98da62b088e712d7adf5627"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\REPORT.md",
+      "publication_path": "author_works/neural_receiver_inputs/4ad8d2055731_REPORT.md",
+      "sha256": "4ad8d20557313aff5c085bbd597ae3ddde73784f979fa7e4c3fc89fe08f45b77"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\NEXT_PRESSURE.md",
+      "publication_path": "author_works/neural_receiver_inputs/4c15e79f3a8a_NEXT_PRESSURE.md",
+      "sha256": "4c15e79f3a8a09b5f6e54b974ac447748ffd9cd8b0a559b3e6e0bb954d7e42a7"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\comparisons\\kernel_plasticity_001\\LAG_LOOP_RESULT.json",
+      "publication_path": "author_works/neural_receiver_inputs/204f528aff58_LAG_LOOP_RESULT.json",
+      "sha256": "204f528aff58daf3e4cd003586991ff2f9847c8e2a3b91d83c52122f33a00cc4"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\trace_probe.py",
+      "publication_path": "author_works/neural_receiver_inputs/cb2e105dd13f_trace_probe.py",
+      "sha256": "cb2e105dd13f72d909b0eedbdfeb5c617817b04a45fb9bea6db48138239be462"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\RESULT.json",
+      "publication_path": "author_works/neural_receiver_inputs/13e1a74b1448_RESULT.json",
+      "sha256": "13e1a74b1448cd787958a0d332cfd5ff98459476385568bfd046d659db5c226d"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\research\\published_field_closure_001\\sources\\gale_2022_primary.pdf",
+      "publication_path": "author_works/neural_receiver_inputs/bff645eb7608_gale_2022_primary.pdf",
+      "sha256": "bff645eb76087a21cc0212d7f351cb81173365bb2d4d592edf1ba6c89ea6cde6"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_018\\RESULTS.json",
+      "publication_path": "author_works/neural_receiver_inputs/7a606dc29177_RESULTS.json",
+      "sha256": "7a606dc291779a74f58456a1b36f04508fb7df65e08baf70f020532068b6f459"
+    }
+  ],
+  "author_works": "author_works/INDEX.json",
+  "literature": "literature/INDEX.json",
+  "historical_source_records": "Historical records retain their original locators. This index supplies the relocated copies used by this publication."
+}

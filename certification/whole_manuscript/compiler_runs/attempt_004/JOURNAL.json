@@ -1,0 +1,26 @@
+[
+  {
+    "module": "Proved",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\Proved.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\Proved.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 40.578999999997905,
+    "source_sha256": "99144a87eb67babb5ff0840c4e44ec264a342d15074051286cc47e0f9f410b18"
+  },
+  {
+    "module": "AlgebraicClaims",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\AlgebraicClaims.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\AlgebraicClaims.lean"
+    ],
+    "exit": 1,
+    "elapsed_s": 10.078000000001339,
+    "source_sha256": "8045ec11c912f222adec663dad039e16f91d2864b6993dc467be00c580cbff88"
+  }
+]

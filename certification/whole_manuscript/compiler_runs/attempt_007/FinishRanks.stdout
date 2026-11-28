@@ -1,0 +1,24 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\FinishRanks.lean:15:6: error: Type mismatch
+  orbitPrefix1Rank
+has type
+  orbitPrefix1.rank = 1
+but is expected to have type
+  (orbitMatrix.submatrix (fun i => ⟨↑i, ⋯⟩) id).rank = ↑((fun i => i) ⟨0, ⋯⟩) + 1
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\FinishRanks.lean:16:6: error: Type mismatch
+  orbitPrefix2Rank
+has type
+  orbitPrefix2.rank = 2
+but is expected to have type
+  (orbitMatrix.submatrix (fun i => ⟨↑i, ⋯⟩) id).rank = ↑((fun i => i) ⟨1, ⋯⟩) + 1
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\FinishRanks.lean:17:6: error: Type mismatch
+  orbitPrefix3Rank
+has type
+  orbitPrefix3.rank = 3
+but is expected to have type
+  (orbitMatrix.submatrix (fun i => ⟨↑i, ⋯⟩) id).rank = ↑((fun i => i) ⟨2, ⋯⟩) + 1
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\FinishRanks.lean:18:6: error: Type mismatch
+  orbitPrefix4Rank
+has type
+  orbitPrefix4.rank = 4
+but is expected to have type
+  (orbitMatrix.submatrix (fun i => ⟨↑i, ⋯⟩) id).rank = ↑((fun i => i) ⟨3, ⋯⟩) + 1

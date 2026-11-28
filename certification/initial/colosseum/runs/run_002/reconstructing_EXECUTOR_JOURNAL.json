@@ -1,0 +1,1484 @@
+[
+  {
+    "mode": "reconstructing",
+    "case": "R01_continuation",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\request.json",
+      "sha256": "d0c68e7e325efde8a233d2c5c78e04449181a84997637ffe054b51b62fff89f0"
+    },
+    "exit": 0,
+    "elapsed_s": 1.203,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\stdout.txt",
+      "sha256": "de3c309c73d1e6a7e256b4a34e0bdd7a017b884a071b83b63884357b7a75be00"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R02_nonvacuous_readout",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\request.json",
+      "sha256": "3af765cafe396c551c4862bb6ad4de141fb43c3a6530ac3afad12be5e198067a"
+    },
+    "exit": 0,
+    "elapsed_s": 1.25,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\stdout.txt",
+      "sha256": "585c0d9db11d1235ccc688eb5fa88d908052ed79c49137a116726bd4590b15ec"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R03_changed_induced_law",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\request.json",
+      "sha256": "4ccb4b61e14c22ee3eef629646f5e6635fa16efff6197e9770c0ad00e8897505"
+    },
+    "exit": 0,
+    "elapsed_s": 1.234,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\stdout.txt",
+      "sha256": "670b8c2ab7b76509a89c9b5aa81e4d5c81680b740085c874f710b2db615b08d0"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "7",
+        "31",
+        "107",
+        "359"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "3",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "4d2cdf29ce3ae95e6eb87b66405b09258396a2a18d70c9e16e87f45ed259dbe9"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R04_expanded_operations",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\request.json",
+      "sha256": "fb55d9d2dd0ba52515f6d7c98166b01d599426e7841c3d5de2d695172bfab5d3"
+    },
+    "exit": 0,
+    "elapsed_s": 1.343,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\stdout.txt",
+      "sha256": "e4f4dd36cc51e68b4ae1c4ee3520ab8c5dd1c5a358e9babe6319ace65a802d30"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "5",
+        "8",
+        "28"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R05_select_separating_probe",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_024\\request.json",
+      "sha256": "d5fc7171bd7ad4e2bc4ee79b8261ec4503c941fbcbdeb71a319a54f2308f1dbd"
+    },
+    "exit": 0,
+    "elapsed_s": 1.203,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_024\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_024\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "PROBE_SELECTED",
+      "probes": [
+        {
+          "kind": "probe",
+          "row": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "gain": 1.0,
+          "reason": "derived frame query crosses a retained source-fibre direction"
+        }
+      ],
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_025\\request.json",
+      "sha256": "f4a84b00d4422ca8a615bb35e3afb8e9178cfa01e9758d6bde754840fa3b6daa"
+    },
+    "exit": 0,
+    "elapsed_s": 1.14,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_025\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_025\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "PROBE_SELECTED",
+      "probes": [
+        {
+          "kind": "probe",
+          "row": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "gain": 1.0,
+          "reason": "derived frame query crosses a retained source-fibre direction"
+        }
+      ],
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\request.json",
+      "sha256": "b7977b644354f76453cd6390837a78fa281d059a8443b410b52aee778a57983a"
+    },
+    "exit": 0,
+    "elapsed_s": 1.25,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\stdout.txt",
+      "sha256": "371c5242caf9a27feb621bc5677b0cba32a74f8923581ad88657817c65930ca4"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "5",
+        "8"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\request.json",
+      "sha256": "06e5f22a927e4c04a1d1ae78a229141c79a7453cffc9a9f3b28112061d11bfbb"
+    },
+    "exit": 0,
+    "elapsed_s": 1.078,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\stdout.txt",
+      "sha256": "3218250ff00227154191f4efb0071bee7232ea20c0abaa24931abb15f15a9869"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "8",
+        "14"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R07_withhold_unread_source",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_028\\request.json",
+      "sha256": "e2b77ba813b8b1a859ba988792c8552c29f06231df38cc8400d447fc4485fbd9"
+    },
+    "exit": 0,
+    "elapsed_s": 1.266,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_028\\stdout.txt",
+      "sha256": "e7ab8038cde15d409bce856f7f4d04aff6a7be016429c0af879c736a25690af6"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_028\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "SEPARATING_OBSERVATION_REQUIRED",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "hidden": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          },
+          "closure_ranks": [
+            2,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R08_changed_measured_state",
+    "argv": [
+      "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\python\\Scripts\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\request.json",
+      "sha256": "351664e6494473c3952ec0c6ed84d796ca6ca48c774e870bb2ed88526d26d938"
+    },
+    "exit": 0,
+    "elapsed_s": 1.046,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\stdout.txt",
+      "sha256": "d6fd3576bb13e1dc46171eada96cbfd3e8443af48142f14bdd18243112aaf37a"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "5",
+        "11",
+        "38",
+        "98"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+      }
+    }
+  }
+]

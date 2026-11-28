@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://math.mit.edu/~drew/grh/comparator.json",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_comparator.json",
+    "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff",
+    "bytes": 460
+  },
+  {
+    "url": "https://math.mit.edu/~drew/grh/Audit.lean",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_Audit.lean",
+    "sha256": "5d54e164c67969da6169bd9a4d5b990ae9e7a7ffe16345dcebef257b0227d346",
+    "bytes": 1828
+  },
+  {
+    "url": "https://math.mit.edu/~drew/grh/",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_verification_page.html",
+    "sha256": "c77830e01e90c059f2b7f7919a328d647720c51db886cd89e3bddfc2110d1d69",
+    "bytes": 34119
+  },
+  {
+    "url": "https://raw.githubusercontent.com/leanprover/lean4/v4.36.0/src/lake/Lake/CLI/Help.lean",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\lake_checker_help.lean",
+    "sha256": "ecbfacd3bfca0eabbe873f0b235f88058238d5ecc981c63db37c9fd09c65f826",
+    "bytes": 42710
+  },
+  {
+    "url": "https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-windows.zip",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows.zip",
+    "bytes": 889655772,
+    "sha256": "5af5f955df6cfe37082d71c56c7d47fe620faa9f59e14b917b43976c08dc676b",
+    "release_asset_digest": "sha256:5af5f955df6cfe37082d71c56c7d47fe620faa9f59e14b917b43976c08dc676b",
+    "role": "same v4.36.0 release used for the independent RH Comparator judgement"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "model_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "formal_theorems": [
+    "proofOfCognition",
+    "sourceNeedNotBeUnique"
+  ],
+  "label": "proof of cognition",
+  "scope_kind": "interpreted",
+  "target_domain": {
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+      "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+    },
+    "pointer": "/model_groups",
+    "models": [
+      "M03",
+      "M04",
+      "M05",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11"
+    ],
+    "role": "The existing cognition, observation, construction and execution models; retained as distinct carriers."
+  },
+  "identity_criterion": {
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+      "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+    },
+    "pointer": "/claims",
+    "relation": "Task-relative recovery, preservation of consequential distinctions and continued admitted operations."
+  },
+  "scope_of_equivalence": {
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+      "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+    },
+    "pointer": "/residue",
+    "bound": "Existing finite comparison scopes and declared transports.",
+    "broader_cognition_correspondence": "Open in the manuscript."
+  },
+  "interpretation_relation": null,
+  "interpretation_witness": null,
+  "known_definitions_retained": true,
+  "scope": "The cognition interpretation of the manuscript-derived model, beyond the two written formal statements."
+}

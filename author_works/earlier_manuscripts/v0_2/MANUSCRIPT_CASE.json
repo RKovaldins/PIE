@@ -1,0 +1,441 @@
+{
+  "schema": "pie-manuscript-case-v0.1",
+  "target": "Self-contained revision of The Dichotomy of a Multifaceted Holonomy: definitions, proofs, inputs, transformations and recovery methods included; public references only in reader-facing bibliography.",
+  "law_sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\proof.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\orx.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\holonomy.md",
+      "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\gauge.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+    }
+  ],
+  "claims": [
+    {
+      "id": "local_distinction",
+      "kind": "hypothesis",
+      "statement": "Description is locally organized by a distinction between a subject and a reference under an aperture. This need not restrict the world to two states.",
+      "assumptions": [],
+      "boundary": "User-selected organizing thesis, not an empirical theorem about all language.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\thesis.md",
+            "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "project_holonomy",
+      "kind": "observation",
+      "statement": "Earlier PIE sources define a world-fixed action/information return and extend it to selectable invariant seats.",
+      "assumptions": [],
+      "boundary": "Reports what the sources specify; qualitative zero/bounded/divergent interpretations are not general holonomy theorems.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\holonomy.md",
+            "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\gauge.md",
+            "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "conjugate_rank",
+      "kind": "formal_result",
+      "statement": "P B5 P=B6, with spectra {61,0}, while the documented cyclic and DAG lanes retain different mechanisms.",
+      "assumptions": [],
+      "boundary": "Exact two-by-two matrices. Matrix similarity alone does not establish conjugacy of whole lanes.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\conjugate.json",
+            "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+          },
+          "role": "formal_derivation_or_declared_law"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\formal_model.md",
+            "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "path_invariant",
+      "kind": "formal_result",
+      "statement": "An invariant preserved by each edge is preserved by the closed path, even when the path operator is not identity.",
+      "assumptions": [],
+      "boundary": "Under the edgewise invariant hypotheses in Proposition 1.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\formal_model.md",
+            "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "loop_conjugacy",
+      "kind": "formal_result",
+      "statement": "Edgewise invertible intertwining induces conjugate closed-path operators.",
+      "assumptions": [],
+      "boundary": "Under the invertibility and commuting-square hypotheses in Proposition 2.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\formal_model.md",
+            "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "pure_gauge",
+      "kind": "formal_result",
+      "statement": "A loop consisting only of globally consistent coordinate changes telescopes to identity.",
+      "assumptions": [],
+      "boundary": "For a single-valued family of chart identifications and the specified edge maps.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\formal_model.md",
+            "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "loss_obstruction",
+      "kind": "formal_result",
+      "statement": "If a visible map identifies states with different target readouts, the target cannot be recovered by a function of that visible map alone.",
+      "assumptions": [],
+      "boundary": "Proposition 4; additional retained channels may change the situation.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\formal_model.md",
+            "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "doodle_pullback",
+      "kind": "observation",
+      "statement": "The archive records 11/(4 alpha)=Omega 2pi/beta, with the intended Omega closure distinct from dimensional exports.",
+      "assumptions": [],
+      "boundary": "Internal construct comparison and source genealogy, not empirical proof of the physical candidate.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\omega.json",
+            "sha256": "c68619e7eaa5e301e1cce6ed3170df9176dc30272510c4d394faeb49a7451892"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\pullback.md",
+            "sha256": "9f3d03314c748161166aee26f73fdedb65cb9758f36e7730f9edc1f4a8bcd9d5"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\factorization.json",
+            "sha256": "36fb11e715d99a67d09834d111c20b181bc3a7b52b62a199eca74821e65509ac"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "discovery_execution",
+      "kind": "observation",
+      "statement": "An actual four-component ResearchDiscovery return seats coupled_K_phys in the supplied finite formal face and retains deletion witnesses.",
+      "assumptions": [],
+      "boundary": "The finite admission rule is supplied; automatic extraction of physical laws from prose is not claimed.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\discovery_witness.json",
+            "sha256": "501bf59dd95c3d7c3461ba11e0ace634991244f69a1919ceba324640fd9dd5c8"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\discovery_report.md",
+            "sha256": "e38d9844117d4c2c46c2fbd997404d466cfbfb1776338b77c86bedb99b3b1b15"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "producer_selection",
+      "kind": "observation",
+      "statement": "The documented constructed producer families shrink 4 -> 2 -> 1 -> 0 under explicit branch, orientation and domain restrictions.",
+      "assumptions": [],
+      "boundary": "Historical execution reports, with the full variational-action pullback still open.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\selection_report.md",
+            "sha256": "f92208fc2e22acda257b2efcd1f075d0629d52c6a0f5a01d55d7a11cf2b492a0"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\action.json",
+            "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "producer_geometry",
+      "kind": "observation",
+      "statement": "The exercised clean producer yields metric diag(121/32,121/32,121/16) and longitudinal/transverse ratio 2.",
+      "assumptions": [],
+      "boundary": "Declared spatial chart and clean branch; not a solved general action or measured spacetime.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\observer_report.md",
+            "sha256": "7c1a0dc3548f5c838839d23b9ba4337a6249704711ffdf75107ef79bc7dadf9d"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\producer_report.md",
+            "sha256": "1d034a3471b44e0f04163a0327cff42c592256fc2ca71acdb861e5ba8f05cfac"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "null_recovery",
+      "kind": "observation",
+      "statement": "Actual erased and retained native signature transports have ranks 3 and 4; determinant signs distinguish the two clean variants.",
+      "assumptions": [],
+      "boundary": "The declared four-coordinate signature, not recovery of arbitrary response matrices.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\null_erased.json",
+            "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\null_retained.json",
+            "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c"
+          },
+          "role": "project_source_or_actual_execution"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\null_report.md",
+            "sha256": "82ffc45ebd1aecdd76e5667f16804757378c4c2b447635594e289c6b39bce2bb"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "shell_recovery",
+      "kind": "observation",
+      "statement": "The native shell transport retains a difference between (10,10) and (13,7) in its odd channel while the even outputs agree.",
+      "assumptions": [],
+      "boundary": "Explicit two-sector linear model.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\shell_witness.json",
+            "sha256": "51094a04bee0aeb3b6416b3a762dbd17452c03e478d59100d1ea993c2aa2844a"
+          },
+          "role": "project_source_or_actual_execution"
+        }
+      ]
+    },
+    {
+      "id": "research_return",
+      "kind": "design_commitment",
+      "statement": "Treat typed unresolved distinctions as construction inputs; preserve an actual transport and witness before comparison.",
+      "assumptions": [],
+      "boundary": "Operational design principle; unresolved work is not silently executed.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\proof.md",
+            "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+          },
+          "role": "formal_derivation_or_declared_law"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "cross_realization",
+      "kind": "hypothesis",
+      "statement": "Cognitive construction, physical constructions and automation may share a generative structure.",
+      "assumptions": [],
+      "boundary": "Motivating viewpoint; universal identity is not established by the finite executions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\thesis.md",
+            "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+          },
+          "role": "formal_derivation_or_declared_law"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\parent_pile.json",
+            "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+          },
+          "role": "formal_derivation_or_declared_law"
+        }
+      ]
+    },
+    {
+      "id": "native_commutator",
+      "kind": "observation",
+      "statement": "Installed ReadoutTransport executed the synthetic commutator four-edge case.",
+      "assumptions": [
+        "The explicitly declared exact matrices."
+      ],
+      "boundary": "Finite synthetic algebra control, not physical data.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\commutator_WITNESS.json",
+            "sha256": "62d3e682d291b6448f85a009197f4eaf33a7e3d0bd12374a3a3a06536d4e3812"
+          },
+          "role": "actual_native_execution"
+        }
+      ]
+    },
+    {
+      "id": "native_conjugate",
+      "kind": "observation",
+      "statement": "Installed ReadoutTransport executed the synthetic conjugate four-edge case.",
+      "assumptions": [
+        "The explicitly declared exact matrices."
+      ],
+      "boundary": "Finite synthetic algebra control, not physical data.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\conjugate_WITNESS.json",
+            "sha256": "7c31db85c74110aa96db9b25b52636983756981388c16184f4da85dc39b24bc8"
+          },
+          "role": "actual_native_execution"
+        }
+      ]
+    },
+    {
+      "id": "native_pure_gauge",
+      "kind": "observation",
+      "statement": "Installed ReadoutTransport executed the synthetic pure_gauge four-edge case.",
+      "assumptions": [
+        "The explicitly declared exact matrices."
+      ],
+      "boundary": "Finite synthetic algebra control, not physical data.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\pure_gauge_WITNESS.json",
+            "sha256": "b221478cb62053270ff1ba4a25bb1c518a33b5eb9664fb7b82ac26455c62b873"
+          },
+          "role": "actual_native_execution"
+        }
+      ]
+    },
+    {
+      "id": "prior_work",
+      "kind": "observation",
+      "statement": "Primary literature supplies holonomy, geometric phase, lattice loop and dynamical conjugacy antecedents.",
+      "assumptions": [],
+      "boundary": "Selective literature search with access limits recorded; no priority claim.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\LITERATURE.json",
+            "sha256": "889bafff55c9562f6d6b71aef3d6bc36c9a7716cfe584235a47d0055ee17b2f0"
+          },
+          "role": "verified_bibliographic_and_reading_record"
+        }
+      ]
+    },
+    {
+      "id": "self_contained_revision",
+      "kind": "design_commitment",
+      "statement": "The article supplies the finite mathematical content formerly delegated to internal references.",
+      "assumptions": [],
+      "boundary": "Local audit sources remain metadata; public literature is not substituted as evidence for original unpublished results.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\manuscript.tex",
+            "sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+          },
+          "role": "earlier_manuscript"
+        }
+      ]
+    }
+  ],
+  "residue": [
+    "The cognitive/physical/automated cross-realization remains a research hypothesis.",
+    "The full functional action selecting the response producer is not solved by the clean finite family.",
+    "Dedicated generator-fixed realization and seat-free project holonomy remain open in the internal source.",
+    "The numerical force-hierarchy candidate remains recorded rather than empirically certified.",
+    "No exhaustive literature or novelty claim is made."
+  ]
+}

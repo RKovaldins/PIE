@@ -1,0 +1,51 @@
+{
+  "schema": "holonomy-v04-user-revision-pressure-v0.1",
+  "source": "User messages in this chat, 26 November 2026",
+  "authorization": "GO. Integrate the six concepts and polynomial derivation, match existing grammar, preserve recovered versus extrapolated, rebuild the PDF. Repository later.",
+  "editorial_rule": "Retain negation when it establishes a consequential distinction. Express the scope of a result through its premises, domain and consequences rather than through an inventory of unrelated conclusions it does not establish.",
+  "concept_status": {
+    "entity": {
+      "status": "RECOVERED_IN_SUPPLIED_NOV_24_25_ACCOUNT",
+      "definition": "An entity is a dynamic geometric object that has a discrete boundary between inside and outside. Its motion is caused by its internal functions.",
+      "motion": "Includes changes in state, configuration and relations."
+    },
+    "purpose": {
+      "status": "RECOVERED_IN_SUPPLIED_NOV_24_25_ACCOUNT",
+      "definition": "The end for the sake of which an action is undertaken.",
+      "distinction": "Pressure can cross the boundary. Purpose must be instantiated."
+    },
+    "role": {
+      "status": "RECOVERED_IN_SUPPLIED_NOV_24_25_ACCOUNT",
+      "definition": "The relational capacity in which an entity participates in an undertaking.",
+      "dependence": "Participating entities, situation and purpose."
+    },
+    "reason": {
+      "status": "EXTRAPOLATED_CANDIDATE",
+      "definition": "The relation between existing conditions and a particular action or construction that accounts for why it is undertaken."
+    },
+    "meaning": {
+      "status": "EXTRAPOLATED_CANDIDATE",
+      "definition": "The relational structure through which an object, observation or expression acquires its significance within a construction.",
+      "constraint": "Retain creating pressure, ancestry and available consequential relations."
+    },
+    "intent": {
+      "status": "EXTRAPOLATED_CANDIDATE",
+      "definition": "The internally instantiated orientation of an entity's prospective action toward a purpose."
+    }
+  },
+  "polynomial_extension": {
+    "family": "f=3+2z+5z^2+(a+bz)z^2(z-1)",
+    "present_task": "Remainder modulo z^2(z-1), evaluated at 2",
+    "derivative_task": "q(Df)=22+8a+4b",
+    "operator_orbit": "span(q,qD,qD^2,qD^3,qD^4)",
+    "three_four_five": "rank(J)=3; rank(stack(J,qD))=4; rank(stack(J,qD,qD^2))=5",
+    "user_hypothesis": "3D reality -> 4D the process of observation -> 5D the brain",
+    "hypothesis_role": "Proposed cross-domain correspondence to investigate through explicit carriers, queries, operations and ranks."
+  },
+  "additional_collision": {
+    "request": "Compare the original R11 fivefold spectral construction and neural model using operator-generated observation spaces.",
+    "supplied_cycle_spectrum": "{2,1/phi,1/phi,-phi,-phi}",
+    "archive_search_authorized": "User does not know the original path; search the larger FIIIIIIn archive for exact derivations."
+  },
+  "provenance_boundary": "Recovered versus extrapolated labels retain the status reported in the supplied reconstruction. This record does not claim that its historical source messages have been independently re-recovered."
+}

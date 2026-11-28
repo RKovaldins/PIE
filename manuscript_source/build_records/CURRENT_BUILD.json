@@ -1,0 +1,8 @@
+{
+  "compilation_record": "theorem_references/THEOREM_REFERENCE_COMPILATION.json",
+  "prepared_case": "theorem_references/PREPARED_INPUT.json",
+  "pdf": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-zjoqfs_e\\paper.pdf",
+    "sha256": "f8094330ee214202d58ff09681479ff0acf38bee4b13be35ae320f7af1dbd2ae"
+  }
+}

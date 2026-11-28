@@ -1,0 +1,1327 @@
+{
+  "schema": "cognition-colosseum-source-manifest-v0.1",
+  "sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ACTION_PARAMETERS.json",
+      "sha256": "653b9e0dc00e3db3e778cc74030697c4a2b9056ba219d2099a251c22c15fc828",
+      "bytes": 609
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\AUTHORITY.json",
+      "sha256": "5c58f654d1b23f8f3bcd6ce94945095258059df180f1b6cd6885cf3b15a56d8a",
+      "bytes": 11633
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py",
+      "sha256": "c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d",
+      "bytes": 3603
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\CURRENT_RUN.json",
+      "sha256": "0076ae2e785031e8ce1f6e8e8c35cdc559528d4b40d23353c3f70511c84bf733",
+      "bytes": 3027
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\FROZEN_NATIVE_VERIFICATION.json",
+      "sha256": "6c0621fe5fb302c50e1d378f53787c8c15708265e566fbcfedacf9dcbfa465a1",
+      "bytes": 49063
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\FROZEN_VERIFICATION_RESULT.json",
+      "sha256": "caaf5e4826cba1553bff3c722200ce420dfbc49b7a4110882ccaef88736ad132",
+      "bytes": 173809
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\judge_trials.py",
+      "sha256": "d6849716cbc7cfcfdfbef5279190fac61df99430e19cb8761724341362e77686",
+      "bytes": 3350
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ORIGINAL_COMPARATOR.stderr",
+      "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+      "bytes": 56
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ORIGINAL_COMPARATOR.stdout",
+      "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd",
+      "bytes": 256
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ORIGINAL_COMPARATOR_RESULT.json",
+      "sha256": "35bd48b6b3f0a7cdeec4529a353e61b87c9e0736c07acc5e2809808c777b9185",
+      "bytes": 1988
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\RECONSTRUCTING_NATIVE_VERIFICATION.json",
+      "sha256": "1969ea9187831b0a791066c010235a14ed08e92f31a1b67a232c4579be9b59aa",
+      "bytes": 49343
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\RECONSTRUCTING_VERIFICATION_RESULT.json",
+      "sha256": "eb3bfc7606893bddd1c06cca6e2d777c7c51d3b40ca7bd06fcd68ab8306ace0b",
+      "bytes": 330786
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\REPORT.md",
+      "sha256": "df614a61a3af8206f08d230327b215d453174afa32af5498480d825a05771392",
+      "bytes": 8598
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\RESULT.json",
+      "sha256": "3b402f40248a8d8ce161ff7c4524f4a078a368191563abfad81ce4db77ed8a34",
+      "bytes": 63376
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_trials.py",
+      "sha256": "6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2",
+      "bytes": 17351
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_vacuous_certification.py",
+      "sha256": "6034c06245397188ec138da0eeda91b378de431532e18f8b7ff48c614b04d017",
+      "bytes": 6436
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\EXECUTOR_JOURNAL.json",
+      "sha256": "9620d94101254e44b771971e3bc631f4050d89ce2ce174875eeb99d5166cd828",
+      "bytes": 73100
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\FRAME_WITNESSES.json",
+      "sha256": "c53ae41c072e120b1fe0619ba437f162cb5186bd1e0a36799a4b2daee4da7bd2",
+      "bytes": 4279
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_000\\request.json",
+      "sha256": "b1a331c1776f5548aad44fed0277ee82f8d55ecfd676b270a71c309f95a78e9e",
+      "bytes": 1788
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_000\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_000\\stdout.txt",
+      "sha256": "c5e448187a429155ca36c593717984056881eb84ce602d04bcba1cb0376a72e0",
+      "bytes": 333
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_001\\request.json",
+      "sha256": "9988076aa2689a1d9771e1b1e2d411189d006bc7b6f238772714255387854878",
+      "bytes": 1749
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_001\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_001\\stdout.txt",
+      "sha256": "0044208c356fca7d5e5cccaf036ccae812637caaa2e56de172c59b9607a509e9",
+      "bytes": 312
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_002\\request.json",
+      "sha256": "efbf957a1c00311d992b31620c28067db2d2b7c717d8ec48d00739a7e4d4a693",
+      "bytes": 1762
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_002\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_002\\stdout.txt",
+      "sha256": "a35bf61fda2ee3de6274090d038ef4ea3cd795627466387dec953d1442cd7984",
+      "bytes": 319
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_003\\request.json",
+      "sha256": "483fd8f0d7746e5519ad92c178076db08c428b623cb72d4708851eeff8d4b38f",
+      "bytes": 2263
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_003\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_003\\stdout.txt",
+      "sha256": "c6ade843ed2f2626de568db87d2a9f32020e66fef90eb38970390771bc4c2a3a",
+      "bytes": 348
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_004\\request.json",
+      "sha256": "84e28c516e3a67ec43a5580956c9030e6873dbefb4d78e6724395466f72325a6",
+      "bytes": 2079
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_004\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_004\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_005\\request.json",
+      "sha256": "b4d2408b6cf64d8385521679ee251d5db83162d99241dfc55c16dd868deeeff1",
+      "bytes": 2079
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_005\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_005\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_006\\request.json",
+      "sha256": "ed46dfa3bee2fcb2c793795e7a6d496ccbcd0f8e38e34b617b7a4add101aac70",
+      "bytes": 2078
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_006\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_006\\stdout.txt",
+      "sha256": "c6ade843ed2f2626de568db87d2a9f32020e66fef90eb38970390771bc4c2a3a",
+      "bytes": 348
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_007\\request.json",
+      "sha256": "6df490e657513b3c883b35d43560c8ae6ffa9aec724c22a77814dfb8b1497587",
+      "bytes": 2078
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_007\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_007\\stdout.txt",
+      "sha256": "c6ade843ed2f2626de568db87d2a9f32020e66fef90eb38970390771bc4c2a3a",
+      "bytes": 348
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_008\\request.json",
+      "sha256": "00bce5736e7e836d2230c7faf8c0841d022b6f9530e11cfbf35aa7c32f02a49f",
+      "bytes": 1793
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_008\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_008\\stdout.txt",
+      "sha256": "5cf5fe9a7880b0a225ce900c7ca52894bf18a8e6829d72fc45486a8be30707a8",
+      "bytes": 345
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_009\\request.json",
+      "sha256": "729cc04addd120b42f1d6a449b5486e8256dd7d755a597b4841b2069783474f2",
+      "bytes": 1749
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_009\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen\\call_009\\stdout.txt",
+      "sha256": "0044208c356fca7d5e5cccaf036ccae812637caaa2e56de172c59b9607a509e9",
+      "bytes": 312
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen_MEASUREMENTS.json",
+      "sha256": "ad34e58b0dad8c15db876352e26dc14109b64ece3b68cc4e6821f7459b8b096a",
+      "bytes": 10696
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\frozen_VERIFY_INPUT.json",
+      "sha256": "c45e97ec5c44c1f12ff6dc15e3c585928a8097e2c5775040d6629f49197d8183",
+      "bytes": 16443
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "sha256": "4957788f4bf55e2fec9f64e0eb05d0ee3348e0576cdd5f2363912c73459a55bc",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_020\\request.json",
+      "sha256": "04f3b4fefc83b9dd7096eba587b0e77ecd69f6df83dd418dacddd9524624ae1b",
+      "bytes": 1804
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_020\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_020\\stdout.txt",
+      "sha256": "1f926d67b6a9c0c5207faba61fa793da9741a2328ed5c6b1acdd9dfbb9d4986a",
+      "bytes": 1154
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "sha256": "4957788f4bf55e2fec9f64e0eb05d0ee3348e0576cdd5f2363912c73459a55bc",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_021\\request.json",
+      "sha256": "0a79205c169f856bc78265c733c08802b7d4460bc4ff801999d7a9979a489716",
+      "bytes": 1765
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_021\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_021\\stdout.txt",
+      "sha256": "3d9f1e4e99dc6e87e2320ebe4233458877a1c9bc60acedf9a4675c1f86bd2e07",
+      "bytes": 1133
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+      "sha256": "178f218435034a1521c0f3660ff95799eb0a60dc1df27573d2a3eee34d03896e",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_022\\request.json",
+      "sha256": "74f8863299bde64c9be1a46837272cdf52f985a08c537289d98b55141df17d0f",
+      "bytes": 1778
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_022\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_022\\stdout.txt",
+      "sha256": "d912d877063077f0762779748721decc9ce729c3988b90b50d1136a16ec5eb0d",
+      "bytes": 1141
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "sha256": "bff873811ab5921c610656709dde2a64110173b9a440b680fc6f8ca5c06341de",
+      "bytes": 1230
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_023\\request.json",
+      "sha256": "5407d69e29d9836ab4d17ce0821b3ce1d87ac0ff1e7d66800f7d16dfe966ba0e",
+      "bytes": 2279
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_023\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_023\\stdout.txt",
+      "sha256": "f6bc756321e1210c15ca592bf6824b1e6e4ee54c2628d76e27b3fd00d062f159",
+      "bytes": 1296
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_024\\request.json",
+      "sha256": "26682b3226786a59ccdc5684fc50242c7524604e8c4fad5e96db6e58a922563d",
+      "bytes": 2095
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_024\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_024\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c",
+      "bytes": 888
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_025\\request.json",
+      "sha256": "b8bb930819e4d0e2684339c21427ddcaaec791234786f8005fb93f838bcf7a5d",
+      "bytes": 2095
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_025\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_025\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c",
+      "bytes": 888
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "sha256": "bff873811ab5921c610656709dde2a64110173b9a440b680fc6f8ca5c06341de",
+      "bytes": 1230
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_026\\request.json",
+      "sha256": "d2c95c4c5ec12713642030837c20e2eb0ec7e6b26bfbdd5e505c68ec0255365c",
+      "bytes": 2265
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_026\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_026\\stdout.txt",
+      "sha256": "40a9c83cb2768a1e5cc8b2246b9320c148985608a12cc59443b6773d85dae5e2",
+      "bytes": 1290
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+      "sha256": "f6599b378645542bdb4dbda21aed2b30011607059e79c01b249f982f6ef2565a",
+      "bytes": 1230
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_027\\request.json",
+      "sha256": "c73f7beb5286b3876600cba3fbaa7dacb10835596cd7799511b96f8a0cd62fb7",
+      "bytes": 2265
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_027\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_027\\stdout.txt",
+      "sha256": "874209b39fbffdc2474a3a87c5a5833714e1ec3cb8b62627dc043ce6f559cb1a",
+      "bytes": 1291
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_028\\request.json",
+      "sha256": "17c2282e3b5de9b856467d30204f1a634c883b0897465fdfe1fa2ffa42e107d4",
+      "bytes": 1809
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_028\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_028\\stdout.txt",
+      "sha256": "e7ab8038cde15d409bce856f7f4d04aff6a7be016429c0af879c736a25690af6",
+      "bytes": 689
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+      "sha256": "46431fb634631ce28b43c7f3ece7d5ec3963f833753a1cba33cc5e3a0814823b",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_029\\request.json",
+      "sha256": "ec8bc5d2d4b906fe3c4cb42526cbfdb268ed15e5306193fd5187c285d783a023",
+      "bytes": 1765
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_029\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing\\call_029\\stdout.txt",
+      "sha256": "b6d98a698cb03b435ebbde2d1849d6ddb21ccf4c2ebfcafd2bf1073ffd1772fc",
+      "bytes": 1134
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing_MEASUREMENTS.json",
+      "sha256": "06d526abfdebcdb7efd8cc6c23632910fc8c79b26cbdb6a6422e968866c2376d",
+      "bytes": 37437
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\reconstructing_VERIFY_INPUT.json",
+      "sha256": "543ec7f53d40e40d1929b2786ccfcbd69326ceb35b16305f4b6825f4a3d835d8",
+      "bytes": 16603
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_010\\request.json",
+      "sha256": "ec2c75f9fc8130df09767673d1e792204438ff006fd36941c8d10755e5437089",
+      "bytes": 1790
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_010\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_010\\stdout.txt",
+      "sha256": "6686521232ffb1a1deabb357815729ce2174401c0e4c18353f71cb7241ff48c7",
+      "bytes": 101
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_011\\request.json",
+      "sha256": "1c362a35ec5bf54e6e12514443167410950d3adfe3255a30f4250371a562ce84",
+      "bytes": 1751
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_011\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_011\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81",
+      "bytes": 86
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_012\\request.json",
+      "sha256": "0c71a951edb7a7a31602e523814ac2b2a88ba4b372fee30ad52db27f83191dfb",
+      "bytes": 1764
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_012\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_012\\stdout.txt",
+      "sha256": "7821447b6ffade8eb11806f6ed3b32312db9fb952f3d78ae8adcebc79f477676",
+      "bytes": 91
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_013\\request.json",
+      "sha256": "3cfec747e49e7e0d7c6744eff67b238c6babd7cc17bc29e5b43d3ee514050c90",
+      "bytes": 2265
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_013\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_013\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81",
+      "bytes": 86
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_014\\request.json",
+      "sha256": "22ab2b655783b9d7971a34712d1679b481edec2131a84db2978e9575f9c82fda",
+      "bytes": 2081
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_014\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_014\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_015\\request.json",
+      "sha256": "59a64b74fdf61c72c86ffe8738f020c068660515551763fa982a3d8c19844724",
+      "bytes": 2081
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_015\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_015\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_016\\request.json",
+      "sha256": "1f033df645f4560b1b2352db6dcff967ddf33299a9e29c3f148b4971a86cdb23",
+      "bytes": 2080
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_016\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_016\\stdout.txt",
+      "sha256": "02bf570d08df72642f8341477ea0023e5ac061ade1d9f80ab0888b76dace5659",
+      "bytes": 81
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_017\\request.json",
+      "sha256": "460586602a8f0c813f2dd492348b51cbd157268027065187bddcb6ed62d27ada",
+      "bytes": 2080
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_017\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_017\\stdout.txt",
+      "sha256": "02bf570d08df72642f8341477ea0023e5ac061ade1d9f80ab0888b76dace5659",
+      "bytes": 81
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_018\\request.json",
+      "sha256": "0e86f2121299ade5298c0acffd74ba85f5217ed33acf49be80d767539952e1bf",
+      "bytes": 1795
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_018\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_018\\stdout.txt",
+      "sha256": "c81f2fa633c7ff19971752fe9c4b7e168f2a97468d89cdf4210b40244531803f",
+      "bytes": 71
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_019\\request.json",
+      "sha256": "351b69d37aaca4b12f54c71ce2fb2b2b2fcf97eb9f2e22a410a55da5fa7bd233",
+      "bytes": 1751
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_019\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous\\call_019\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81",
+      "bytes": 86
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous_MEASUREMENTS.json",
+      "sha256": "56438a00289687d6498356f2fb658c852c94c212f5efba5d396d8d561205ecec",
+      "bytes": 10079
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_001\\vacuous_VERIFY_INPUT.json",
+      "sha256": "93f4af9003f47f1f79e344ed457273cde877c35b309e9c539c2fb66957e1172c",
+      "bytes": 16463
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\EXECUTOR_JOURNAL.json",
+      "sha256": "41cd7d31028810b12ced722bf66697d2adbdeb586e9c2f5c5079093ae751ffb9",
+      "bytes": 73095
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\FRAME_WITNESSES.json",
+      "sha256": "c53ae41c072e120b1fe0619ba437f162cb5186bd1e0a36799a4b2daee4da7bd2",
+      "bytes": 4279
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_000\\request.json",
+      "sha256": "39978a55fd6f60e11b00bc67f5102f025ca9368be248960826b171a0729aa51b",
+      "bytes": 1788
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_000\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_000\\stdout.txt",
+      "sha256": "c5e448187a429155ca36c593717984056881eb84ce602d04bcba1cb0376a72e0",
+      "bytes": 333
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_001\\request.json",
+      "sha256": "b4163cefe369b2364b774b7d16239936544897c672594c7a2f32ac51c917f5a3",
+      "bytes": 1749
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_001\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_001\\stdout.txt",
+      "sha256": "0044208c356fca7d5e5cccaf036ccae812637caaa2e56de172c59b9607a509e9",
+      "bytes": 312
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_002\\request.json",
+      "sha256": "29a2bd7384fa3c799a35092ad249e43316e75f1a94a0f1fa8e10f3967c6f40bd",
+      "bytes": 1762
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_002\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_002\\stdout.txt",
+      "sha256": "a35bf61fda2ee3de6274090d038ef4ea3cd795627466387dec953d1442cd7984",
+      "bytes": 319
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_003\\request.json",
+      "sha256": "a82d72c0b99dd1998b64178d9915412bb067540c9e6195605a6fdbae00059bb0",
+      "bytes": 2263
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_003\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_003\\stdout.txt",
+      "sha256": "c6ade843ed2f2626de568db87d2a9f32020e66fef90eb38970390771bc4c2a3a",
+      "bytes": 348
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_004\\request.json",
+      "sha256": "bb4c2a3522d27d84c5388766e81617d7e9211ca0d6f5e7fb9419fd81a71fa731",
+      "bytes": 2079
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_004\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_004\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_005\\request.json",
+      "sha256": "ab91452ce5c76dd6310314c0f9f1456101fb2f79da8d607d751bcde7c5b6f669",
+      "bytes": 2079
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_005\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_005\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_006\\request.json",
+      "sha256": "7d4e681a3d7f196525bdd53d082cb06fcae166c2a159a300f9c9e605d3c3d686",
+      "bytes": 2078
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_006\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_006\\stdout.txt",
+      "sha256": "c6ade843ed2f2626de568db87d2a9f32020e66fef90eb38970390771bc4c2a3a",
+      "bytes": 348
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_007\\request.json",
+      "sha256": "7b7351638b29abcea4be4c8879dc8830f2e191602605df36bfe4a40157228f2a",
+      "bytes": 2078
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_007\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_007\\stdout.txt",
+      "sha256": "c6ade843ed2f2626de568db87d2a9f32020e66fef90eb38970390771bc4c2a3a",
+      "bytes": 348
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_008\\request.json",
+      "sha256": "d1c9bf48a8288ce6ed79cec23b20cf150560ca79148780a0c8967ce0fc83dbff",
+      "bytes": 1793
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_008\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_008\\stdout.txt",
+      "sha256": "5cf5fe9a7880b0a225ce900c7ca52894bf18a8e6829d72fc45486a8be30707a8",
+      "bytes": 345
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_009\\request.json",
+      "sha256": "971565e8d719d1b4ca45f203ca3a45e247d25ad82db109c98911089fa3d06132",
+      "bytes": 1749
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_009\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen\\call_009\\stdout.txt",
+      "sha256": "0044208c356fca7d5e5cccaf036ccae812637caaa2e56de172c59b9607a509e9",
+      "bytes": 312
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_EXECUTOR_JOURNAL.json",
+      "sha256": "d0b89cc603be88691492a628edb58414d8cc17d6690184f6c9a0732c10911d50",
+      "bytes": 16595
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+      "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8",
+      "bytes": 10442
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_VERIFY_INPUT.json",
+      "sha256": "a6bdbeb8f8ae710017e3b9505038ea049cea106c536baa06ac14476570a7f03d",
+      "bytes": 16443
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\local_verify\\reconstructing_0_VerificationIntake.json",
+      "sha256": "e279ddd39fb81665ce3704ed0728cc73f09b43c629c2163c24dad588fa802ed4",
+      "bytes": 17988
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\local_verify\\reconstructing_1_VerificationAdmitted.json",
+      "sha256": "b30de70ce627b3b43b597e74476ebf98cffd32c8cfe2f99deea8eac5acbc4dd5",
+      "bytes": 63937
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\local_verify\\reconstructing_2_VerificationTrial.json",
+      "sha256": "27f92de819811c47343e25e457cdeef6192c1c8d9934a5ecd254e1250505e91c",
+      "bytes": 251417
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\local_verify\\reconstructing_3_VerificationResult.json",
+      "sha256": "36b268801aa05c60c4f30e95422b311a24888af2409b1f4bb446e05db858ad62",
+      "bytes": 329979
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\local_verify\\SUMMARY.json",
+      "sha256": "5a57de3873bc813b170b716ca08ccf869fe50e7e8a8d17e28834de1dfdbdfb74",
+      "bytes": 853
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "sha256": "4957788f4bf55e2fec9f64e0eb05d0ee3348e0576cdd5f2363912c73459a55bc",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\request.json",
+      "sha256": "d0c68e7e325efde8a233d2c5c78e04449181a84997637ffe054b51b62fff89f0",
+      "bytes": 1804
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\stdout.txt",
+      "sha256": "de3c309c73d1e6a7e256b4a34e0bdd7a017b884a071b83b63884357b7a75be00",
+      "bytes": 1154
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "sha256": "4957788f4bf55e2fec9f64e0eb05d0ee3348e0576cdd5f2363912c73459a55bc",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\request.json",
+      "sha256": "3af765cafe396c551c4862bb6ad4de141fb43c3a6530ac3afad12be5e198067a",
+      "bytes": 1765
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\stdout.txt",
+      "sha256": "585c0d9db11d1235ccc688eb5fa88d908052ed79c49137a116726bd4590b15ec",
+      "bytes": 1133
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+      "sha256": "178f218435034a1521c0f3660ff95799eb0a60dc1df27573d2a3eee34d03896e",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\request.json",
+      "sha256": "4ccb4b61e14c22ee3eef629646f5e6635fa16efff6197e9770c0ad00e8897505",
+      "bytes": 1778
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\stdout.txt",
+      "sha256": "670b8c2ab7b76509a89c9b5aa81e4d5c81680b740085c874f710b2db615b08d0",
+      "bytes": 1141
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "sha256": "bff873811ab5921c610656709dde2a64110173b9a440b680fc6f8ca5c06341de",
+      "bytes": 1230
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\request.json",
+      "sha256": "fb55d9d2dd0ba52515f6d7c98166b01d599426e7841c3d5de2d695172bfab5d3",
+      "bytes": 2279
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\stdout.txt",
+      "sha256": "e4f4dd36cc51e68b4ae1c4ee3520ab8c5dd1c5a358e9babe6319ace65a802d30",
+      "bytes": 1296
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_024\\request.json",
+      "sha256": "d5fc7171bd7ad4e2bc4ee79b8261ec4503c941fbcbdeb71a319a54f2308f1dbd",
+      "bytes": 2095
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_024\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_024\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c",
+      "bytes": 888
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_025\\request.json",
+      "sha256": "f4a84b00d4422ca8a615bb35e3afb8e9178cfa01e9758d6bde754840fa3b6daa",
+      "bytes": 2095
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_025\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_025\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c",
+      "bytes": 888
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "sha256": "bff873811ab5921c610656709dde2a64110173b9a440b680fc6f8ca5c06341de",
+      "bytes": 1230
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\request.json",
+      "sha256": "b7977b644354f76453cd6390837a78fa281d059a8443b410b52aee778a57983a",
+      "bytes": 2265
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\stdout.txt",
+      "sha256": "371c5242caf9a27feb621bc5677b0cba32a74f8923581ad88657817c65930ca4",
+      "bytes": 1290
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+      "sha256": "f6599b378645542bdb4dbda21aed2b30011607059e79c01b249f982f6ef2565a",
+      "bytes": 1230
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\request.json",
+      "sha256": "06e5f22a927e4c04a1d1ae78a229141c79a7453cffc9a9f3b28112061d11bfbb",
+      "bytes": 2265
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\stdout.txt",
+      "sha256": "3218250ff00227154191f4efb0071bee7232ea20c0abaa24931abb15f15a9869",
+      "bytes": 1291
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_028\\request.json",
+      "sha256": "e2b77ba813b8b1a859ba988792c8552c29f06231df38cc8400d447fc4485fbd9",
+      "bytes": 1809
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_028\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_028\\stdout.txt",
+      "sha256": "e7ab8038cde15d409bce856f7f4d04aff6a7be016429c0af879c736a25690af6",
+      "bytes": 689
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+      "sha256": "46431fb634631ce28b43c7f3ece7d5ec3963f833753a1cba33cc5e3a0814823b",
+      "bytes": 1061
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\request.json",
+      "sha256": "351664e6494473c3952ec0c6ed84d796ca6ca48c774e870bb2ed88526d26d938",
+      "bytes": 1765
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\stdout.txt",
+      "sha256": "d6fd3576bb13e1dc46171eada96cbfd3e8443af48142f14bdd18243112aaf37a",
+      "bytes": 1134
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing_EXECUTOR_JOURNAL.json",
+      "sha256": "37f211e8dc4badb9b3cb47f9073030b1fd1e4e0e244bbc4306f795295e1f9379",
+      "bytes": 41861
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing_MEASUREMENTS.json",
+      "sha256": "4b62fae5911609fb3ec9f5df810efaa9b1808ca40d4cde9b5d44a5378c17eab3",
+      "bytes": 37452
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing_VERIFY_INPUT.json",
+      "sha256": "1527e80e8d69c13630e98c11f63209de6d72c1d7526d40f299fb48ffde5e14a3",
+      "bytes": 16603
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_010\\request.json",
+      "sha256": "0c2a404a3e4569efc1041aa19e8195fbb29ab1af80a177665e9d051238c2494c",
+      "bytes": 1790
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_010\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_010\\stdout.txt",
+      "sha256": "6686521232ffb1a1deabb357815729ce2174401c0e4c18353f71cb7241ff48c7",
+      "bytes": 101
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_011\\request.json",
+      "sha256": "3046a3766b7af39cb70cdaec219b193a8542bbf01c4c2bb147186158a7180565",
+      "bytes": 1751
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_011\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_011\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81",
+      "bytes": 86
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_012\\request.json",
+      "sha256": "6aecd517cc7eb0705e2070dd45f749bf87b13fdfe8d7d1c97e071c900671e4ce",
+      "bytes": 1764
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_012\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_012\\stdout.txt",
+      "sha256": "7821447b6ffade8eb11806f6ed3b32312db9fb952f3d78ae8adcebc79f477676",
+      "bytes": 91
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_013\\request.json",
+      "sha256": "d05bd8b2d604a982cb881d9494578a19ac244ade1be5dc656e70ff9dc1acb2f3",
+      "bytes": 2265
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_013\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_013\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81",
+      "bytes": 86
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_014\\request.json",
+      "sha256": "e3153fc7ebc3a320d54d5f0a255b389aff84988f7be0fb80dccd1987b2142e1f",
+      "bytes": 2081
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_014\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_014\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_015\\request.json",
+      "sha256": "e10fad1155b2404cbc432284a5b8f1f6d076e4daf6a409ea3b8f80df8d87025e",
+      "bytes": 2081
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_015\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_015\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8",
+      "bytes": 48
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_016\\request.json",
+      "sha256": "e98ddf003169d3a73b36a86bd1219e7f62367fb60d46e3b280fb2e84d1a9d7e8",
+      "bytes": 2080
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_016\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_016\\stdout.txt",
+      "sha256": "02bf570d08df72642f8341477ea0023e5ac061ade1d9f80ab0888b76dace5659",
+      "bytes": 81
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_017\\request.json",
+      "sha256": "c28993619ac124c9ce1d946b475b5afb347023fc5b48d81fcde40e3a2b96da72",
+      "bytes": 2080
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_017\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_017\\stdout.txt",
+      "sha256": "02bf570d08df72642f8341477ea0023e5ac061ade1d9f80ab0888b76dace5659",
+      "bytes": 81
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_018\\request.json",
+      "sha256": "c2ecde663af238529ea3edf1cbaff328ae763775d1017c8daa8fb09515c479ca",
+      "bytes": 1795
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_018\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_018\\stdout.txt",
+      "sha256": "c81f2fa633c7ff19971752fe9c4b7e168f2a97468d89cdf4210b40244531803f",
+      "bytes": 71
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_019\\request.json",
+      "sha256": "3f950f276307ff97481bb43a4574ffc2709fdd824aa1c9b40878e90a9ce1d0a0",
+      "bytes": 1751
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_019\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_019\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81",
+      "bytes": 86
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_EXECUTOR_JOURNAL.json",
+      "sha256": "3bb984d318b79dc812a07c4dbd27c3304a4b01752955bb118cab2a7ce63d13da",
+      "bytes": 14649
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+      "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+      "bytes": 10087
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_VERIFY_INPUT.json",
+      "sha256": "2039858bb426f9e63ce9d02b48237dbeb2ab74c3852a0d5b816a211cf4c1a74f",
+      "bytes": 16463
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\TRIAL_FIELD.json",
+      "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd",
+      "bytes": 11876
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\VACUOUS_COMPARATOR_RESULT.json",
+      "sha256": "81c1d81ef736180880a0aefae89314252f2af44b1132c39c2d6e4f73551289af",
+      "bytes": 4069
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\build_challenge.stderr",
+      "sha256": "c8240c113746ab49e7e5a0342075c6e5feaf5bdb29409db839efddfaa4d17e49",
+      "bytes": 121
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\build_challenge.stdout",
+      "sha256": "b6c9cca7f507a14249eacbc985dbbc480230c579c2f01f6eb923ff3281fd0741",
+      "bytes": 216
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\build_solution.stderr",
+      "sha256": "81c9e677ee43040fe6a3c95490b31067b876611caafcdd3d5c8177d23fe9a523",
+      "bytes": 120
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\build_solution.stdout",
+      "sha256": "762fcd489b44f325f5a386557e6b2d2da16c384a4dda09402b9f79e0aef169b9",
+      "bytes": 251
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge\\Challenge.lean",
+      "sha256": "5c7d7e582d0eaaa97cd6a2035017aec49710bda640f6393802409694802f94b8",
+      "bytes": 172
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge\\Definitions.lean",
+      "sha256": "2198b671e38cdf8c105269ce2b86c0829e677c30675b2a20e5daa06f5675caae",
+      "bytes": 834
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge\\lake-manifest.json",
+      "sha256": "cd26a585860189a51d70721cb5fbbd7227c1a88e57188db2af4560431a1e9746",
+      "bytes": 149
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge\\lakefile.toml",
+      "sha256": "c77682152fdce1cae1019b1c6eb06ffc02b8b39e9211224edace33adbd769c2f",
+      "bytes": 117
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge\\lean-toolchain",
+      "sha256": "098e66771dc0db1bb11f2ee26d94fdfd4385f6955e3e3f44431aa87a97c1cd96",
+      "bytes": 26
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge.export",
+      "sha256": "5ee5bc35c35e76ec32f9fcca81f3c3d4ca43de61029e4aaae0c46096bac6204c",
+      "bytes": 1035096
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.json",
+      "sha256": "cb9bc2deb3a08404433c59f19ba21504c7073ef088747af623380f307ef1f9b8",
+      "bytes": 707
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.stderr",
+      "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+      "bytes": 56
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.stdout",
+      "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd",
+      "bytes": 256
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\EXECUTOR_JOURNAL.json",
+      "sha256": "7a1b44bc7d5693e9d80b2a2e281cc667c9ec093184c18f8dce92deb8b3822b4e",
+      "bytes": 7392
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\export_challenge.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\export_solution.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\Definitions.lean",
+      "sha256": "2198b671e38cdf8c105269ce2b86c0829e677c30675b2a20e5daa06f5675caae",
+      "bytes": 834
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\lake-manifest.json",
+      "sha256": "b272863a82aca0869dfc2ed07cb781b7dbff7fe313ec22510e684d9dd0506ac7",
+      "bytes": 148
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\lakefile.toml",
+      "sha256": "9af4f6b334bb782e43d5aa2f4a0921283bb0e1b540e39ee883f4ce3f0cecbdeb",
+      "bytes": 111
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\lean-toolchain",
+      "sha256": "098e66771dc0db1bb11f2ee26d94fdfd4385f6955e3e3f44431aa87a97c1cd96",
+      "bytes": 26
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\Main.lean",
+      "sha256": "8e71d2db9069f88e14ea2bd4cbc006df0fa2e6156505838edd9c44ad26bb56bb",
+      "bytes": 580
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution.export",
+      "sha256": "acbbf48ac2d35aa9db5276213944432382b7049db34123b7ef58b14f38e03b82",
+      "bytes": 1039287
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\VACUOUS_NATIVE_VERIFICATION.json",
+      "sha256": "a71a42af39695bfce1387fecf34aadcc4c5c0e99c20dff62e2e7cabff6ed3307",
+      "bytes": 49098
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\VACUOUS_VERIFICATION_RESULT.json",
+      "sha256": "a6b6e373f89ec2e7be490a2ef422b1f4f6b085d26c92f0ad6f2292854b9a0edd",
+      "bytes": 186058
+    }
+  ],
+  "native_witnesses": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\dd919222192e5823cdecef324f350b20c29f2a6579bd8faab51992c65d30cd89.json",
+      "sha256": "4263f1df3fe7c95be6014d47b532ce4df2c004250cae7b15e2d296cb8bce68ae"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\96a9a4a38aef27140ae461a480474adec8a3e7713e7229f1219f344b5abb2f33.json",
+      "sha256": "7ccb0285d6dfc6bf2c3d7fb43ebc908ad7c0a6608c7912ce4211c0c54071fa65"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\a3d901524f740ac47d6cd476812ea3f1c609362cb7854cc3015ec90a36ac46c9.json",
+      "sha256": "e78d0b2d29e71fdead6c0c759a64f075541d2218845711149bd0da834dc1f529"
+    }
+  ],
+  "parent_latest_record": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\LATEST_EXPERIMENT.json",
+    "sha256": "b6bb4dd49c322d71ea5ef76c3302fe0a05e014b48655708910ff754837b0f309"
+  },
+  "omitted_regenerable_paths": [
+    ".lake",
+    "__pycache__"
+  ]
+}

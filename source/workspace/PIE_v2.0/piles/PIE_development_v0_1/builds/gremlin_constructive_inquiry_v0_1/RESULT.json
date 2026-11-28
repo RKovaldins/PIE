@@ -1,0 +1,228 @@
+{
+  "schema": "gremlin-constructive-update-result-v0.1",
+  "passed": true,
+  "created_at": "2026-11-26T14:57:56.800102+00:00",
+  "parent": {
+    "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/human_conjugate_continuation_v0_1/RESULT.json",
+    "sha256": "6b16a3c64fb3dbaa4e7e77c8ba8c7bd7b7ba6df4deeebed95340453d0d90cfd7"
+  },
+  "connections": [
+    {
+      "id": "GI01",
+      "relation": "The actual existing gremlin runs a deterministic measured-response recovery loop with generation refused before dispatch.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LIVE_CONTROLS.json",
+        "sha256": "934462cb30ca4328e7d7ed16b221f049910b44019784720fef9555820bc6c657"
+      },
+      "pointer": "/checks",
+      "boundary": "Actual endpoint refusal and unchanged worker-job count; separate source/controlled trap evidence supports the runtime guard."
+    },
+    {
+      "id": "GI02",
+      "relation": "The same present readings can require different next actions when retained temporal distinctions are consequential; prequential outcomes select a richer observation family.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/MEASURED_CONTROLS.json",
+        "sha256": "237ef2d51637cfbb88b74d41e068243e1347f902f0461344d2705aedcfd41d25"
+      },
+      "pointer": "/checks",
+      "boundary": "Controlled numerical fixture; no claim that the short live run has already selected richer families."
+    },
+    {
+      "id": "GI03",
+      "relation": "Externally interrupted action comparisons remain retained without being assigned to the actuator's transition fit.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LIVE_CONTROLS.json",
+        "sha256": "934462cb30ca4328e7d7ed16b221f049910b44019784720fef9555820bc6c657"
+      },
+      "pointer": "/checks",
+      "boundary": "Observed ingress and retained outcomes; not isolated causal identification of every physical influence."
+    },
+    {
+      "id": "GI04",
+      "relation": "The new recovery construction is integrated into actual field/habitat dynamics rather than confined to the polynomial demonstration.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/HABITAT_COPY_CONTROLS.json",
+        "sha256": "764570f11dcc9bdfcc5e58d91c0e4e24abed7424827613d10d2086bcd5be5304"
+      },
+      "pointer": "/checks",
+      "boundary": "Actual simulator in an isolated saved-body copy; live evidence is separately recorded."
+    },
+    {
+      "id": "GI05",
+      "relation": "Actual process restart preserves identity, accepted measurements, old recovery history, distinction error histories, interrupted comparisons and the model-generation prohibition.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/RESTART_CONTROLS.json",
+        "sha256": "a3ec6a72a14e5bcd1b50ba70436c12223dbe295923ba3ff40810fc758736acd1"
+      },
+      "pointer": "/checks",
+      "boundary": "Actual stop/start and stored checkpoint comparison, not only object serialization."
+    },
+    {
+      "id": "GI06",
+      "relation": "Cognition extraction and Masullo quotient/jet requirements supply separately typed source ancestry for the live deterministic learner.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/ANCESTRY.json",
+        "sha256": "e0e2db65974ad1dce03a591b2ffe3e566adf2984937b47762cbee2492e628160"
+      },
+      "pointer": "/transferred_operations",
+      "boundary": "Finite tested engineering transfer; variable/carrier differences and general nonlinear realization remain open."
+    }
+  ],
+  "checks": 36,
+  "check_groups": {
+    "MEASURED_CONTROLS.json": 8,
+    "HABITAT_COPY_CONTROLS.json": 7,
+    "LIVE_CONTROLS.json": 10,
+    "RESTART_CONTROLS.json": 11
+  },
+  "live_target": {
+    "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LOADED_TARGET.json",
+    "sha256": "108176264b4826b249fe21f6a145d05384b26dae952b37a631e6bfb7e85a98ad"
+  },
+  "identity": "ffced37b790d493290b5fadcd6b7625f",
+  "generation": 19,
+  "LLM_disabled": true,
+  "core_changed": false,
+  "installed_backend_changed": false,
+  "implementation": "ConstructiveRecovery schema3; per-actuator measured value/jet/interaction models, prequential distinction selection, bounded supported continuation and actual consequential returns.",
+  "live_distinction_revisions_during_bound_test": 0,
+  "scope": "Actual owned numerical gremlin/habitat loop. Richer distinctions are selected only when measured comparisons support them; no general natural-language cognition claim.",
+  "specification": {
+    "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/TECHNICAL_SPECIFICATION.md",
+    "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b"
+  },
+  "source_bindings": [
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/ANCESTRY.json",
+      "sha256": "e0e2db65974ad1dce03a591b2ffe3e566adf2984937b47762cbee2492e628160"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/check_dashboard.py",
+      "sha256": "111a7c7b7b821fcb8d49049359e79897f30480d0a8fe4cd7e9d7bdf09a6f398c"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/dashboard_script.js",
+      "sha256": "6da24bf59bce9b85e53a3a9b336dd87d1ed18bc9a8a94f4d0b4853133745ff97"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/finalize.py",
+      "sha256": "982d703913052c7f48f49cefc51ad6ae39a5cd4e1dbfe2739ae9dd0fc7f2f9f2"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/freeze_parent.py",
+      "sha256": "fd53b0063eb00fec3dcc434c7540e6eb97fc2053946e222ccec2d9087023a2f9"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/HABITAT_COPY_CONTROLS.json",
+      "sha256": "764570f11dcc9bdfcc5e58d91c0e4e24abed7424827613d10d2086bcd5be5304"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/habitat_copy_controls.py",
+      "sha256": "5d3578794a9717db23ed0d98abfe99295b701eaeccdddfe82943f9952a436167"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LIVE_AFTER.json",
+      "sha256": "31e45b40611ba1b0ff60f3d929a48dfc048d8783c95f18588a3159641228029f"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LIVE_BEFORE.json",
+      "sha256": "3f695edafe7cf995ede11f932cb326cea9bac690ebd6f8d9d24f01244dcf10ad"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LIVE_CONTROLS.json",
+      "sha256": "934462cb30ca4328e7d7ed16b221f049910b44019784720fef9555820bc6c657"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/live_controls.py",
+      "sha256": "b8d88579146740ec304b2a17626cd4d38af1cfafd9babf3d9f65c59e25cee942"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/LOADED_TARGET.json",
+      "sha256": "108176264b4826b249fe21f6a145d05384b26dae952b37a631e6bfb7e85a98ad"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/MEASURED_CONTROLS.json",
+      "sha256": "237ef2d51637cfbb88b74d41e068243e1347f902f0461344d2705aedcfd41d25"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/measured_controls.py",
+      "sha256": "d9489f18bec54b1834044fe068a4729b9b73fbbefb9c255ae633cb0352b29972"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/migrate.py",
+      "sha256": "ad26e8a2a2e5a5d2176a046077d2f5fd5bc2435fb43fd36e4c334e8fceba1cb3"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/MIGRATION.json",
+      "sha256": "ab95c03b9e5e21754c64ddd8454730c74621d916fe4b9e8df2db66cad0269639"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/PARENT.json",
+      "sha256": "74f5af78493772eab950fca615665c44ba0fe18dc31861bee7fdbe7a6341d4ae"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/prepare_restart.py",
+      "sha256": "809f3a83da8f2023076c1dd96953cb82b9ff7de7dd724386a04112ed4d63aed3"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/RESTART_CONTROLS.json",
+      "sha256": "a3ec6a72a14e5bcd1b50ba70436c12223dbe295923ba3ff40810fc758736acd1"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/RESTART_EXPECTED.json",
+      "sha256": "6d2f54a0211ee14aa37b096d556982011533c71a74983bf22c6dd4eb10a2e0de"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/constructive.py",
+      "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/context.py",
+      "sha256": "5cbb68f090551e8a45b3ea3a3a7300f733f1282a1db9d49f5d5854c46b161eef"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/field.py",
+      "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/packets.py",
+      "sha256": "9aedd7173d3fac1fc976e313aae4f145f2820c479b92eb2373fb9adeba44a466"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/recovery.py",
+      "sha256": "897f34ba7c093f3c762b85e470c340250b63b4fbd4150d180ead7b36a5fc3aa8"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/runtime.py",
+      "sha256": "11c0e257508825609c6e3d4725692cca97cf5e36bee0c3a0eed3f3b66d14f335"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/successor_sources/server.py",
+      "sha256": "0ed451acbc0c7de5557ad1538779dfc2b38cb1f00d21711871f67a6f9946aaf1"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/TECHNICAL_SPECIFICATION.md",
+      "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/verify_restart.py",
+      "sha256": "c4dd31e7abc5fb5a1ca9dd62139bc05324dd90025bd981fcf9ced78bc40f1189"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/LLMs and cognition/constructive_and_pathological_pathway_model_of_cognition/constructive and pathological pathway model of cognition.md",
+      "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/human_conjugate_continuation_v0_1/BROWSER_PILE.json",
+      "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/human_conjugate_continuation_v0_1/RESULT.json",
+      "sha256": "6b16a3c64fb3dbaa4e7e77c8ba8c7bd7b7ba6df4deeebed95340453d0d90cfd7"
+    },
+    {
+      "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/gremlin_constructive_inquiry_v0_1/PARENT.sqlite3",
+      "sha256": "53854e138953fa3435146ccc8a98e2ecad964cec231d00bdc1106b024e3222af"
+    }
+  ]
+}

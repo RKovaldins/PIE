@@ -1,0 +1,297 @@
+\documentclass[10pt]{article}
+
+\usepackage[a4paper,landscape,margin=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,longtable,array}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Physics R11 Explicit Operator Table}
+\rhead{\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+
+\title{Physics R11 Explicit Operator Table}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\small
+
+\begin{longtable}{@{}L{0.055\textwidth}L{0.055\textwidth}L{0.17\textwidth}L{0.16\textwidth}L{0.31\textwidth}L{0.17\textwidth}L{0.12\textwidth}@{}}
+\toprule
+rank & obs & field/readout & exact operator symbol & explicit equation & spectral peaks & status \\
+\midrule
+\endhead
+
+1
+&
+\(O_1\)
+&
+space \(x\)-support
+&
+\(\mathcal O_1\)
+&
+\[
+M_1=M_0+u^{(1)}\otimes v^{(1)}
+\]
+&
+not isolated; spatial scaffold
+&
+selected-face candidate
+\\
+
+2
+&
+\(O_2\)
+&
+space \(y\)-support
+&
+\(\mathcal O_2\)
+&
+\[
+M_2=M_1+u^{(2)}\otimes v^{(2)}
+\]
+&
+not isolated; spatial scaffold
+&
+selected-face candidate
+\\
+
+3 / \(C_3\)
+&
+\(O_3\)
+&
+space \(z\) or spatial closure
+&
+\(\mathcal O_3,\ C_3\)
+&
+\[
+C_3=\operatorname{Close}(M_1,M_2,M_3)
+\]
+&
+expected seed for \(R4\)-family compression
+&
+strong candidate
+\\
+
+4
+&
+\(O_4\)
+&
+time / foliation update
+&
+\(N_{(2,O)}\)
+&
+\[
+N_A[V]=s_A{}^aR_a{}^iV_i=0
+\]
+&
+\(R4(2,5)\) without \(O_5\);
+\(R5(2,6)\) with \(O_5\)
+&
+selected-face candidate
+\\
+
+5 / \(C_5\)
+&
+\(O_5\)
+&
+observer aperture projection
+&
+\(F_{\rm re},\ \Pi_\star\)
+&
+\[
+\Pi_\star
+=
+\arg\min_{\Pi}
+\left[
+\operatorname{Tr}(\Pi)
++\lambda|\Omega_{11}[\Pi]-1|^2
++\mu\mathcal V_{\rm illegal}
+\right]
+\]
+&
+\(R5(2,6)\)
+&
+strong candidate
+\\
+
+6
+&
+\(O_6\)
+&
+transverse EM / debt channel
+&
+\(\mathcal B,\ D_{ab},\ C_T\)
+&
+\[
+D_{ab}
+=
+\operatorname{STF}_q
+\left[
+R_a{}^iR_b{}^j
+\Sigma^{\rm aniso}_{ijkl}Q^{kl}
+\right],
+\qquad
+C_T=\frac12T^{ab}D_{ab}
+\]
+&
+\(O_6\to O_7:\ R5(2,7)\);
+\(O_6\to O_5:\ R5(2,6)\)
+&
+strong candidate
+\\
+
+7 / \(C_7\)
+&
+\(O_7\)
+&
+two-face EM / phase closure
+&
+\(\mathcal Z,\ \partial_2X,\ \operatorname{Ferment}\)
+&
+\[
+\mathcal Z^2C_T+C_L=0,
+\qquad
+\mathcal Z^2=2,
+\qquad
+\operatorname{Ferment}(X^-,X^+)\to X_{\rm rec}
+\]
+&
+\(O_6\to O_7:\ R5(2,7)\);
+wrong order \(O_7\to O_6:\ R5(4,2)\)
+&
+strong candidate
+\\
+
+8
+&
+\(O_8\)
+&
+weak / compiler interface
+&
+\(C_0[(P_0,W_0)]\)
+&
+\[
+C_0[(P_0,W_0)]
+=
+\operatorname{Seat}_0(\mathcal L,\mathcal B,\mathcal Z;42,44,48)
+\]
+&
+not isolated; compiler/weak gate remains candidate
+&
+selected-face candidate
+\\
+
+9 / \(C_9\)
+&
+\(O_9\)
+&
+strong / reservoir depth
+&
+\(\mathcal L(q_Q)\)
+&
+\[
+\mathcal L(q_Q)=\frac{11}{4+q_Q},
+\qquad
+q_Q=
+\frac{\|QXQ\|^2}
+{\|\Pi XQ+QX\Pi\|^2+\|QXQ\|^2}
+\]
+&
+\(R5(7,7)\) pre-observer;
+\(R5(2,6)\) after \(O_5\)
+&
+selected-face candidate
+\\
+
+10 / \(C_{\rm gravity}\)
+&
+\(O_{10}\)
+&
+gravity / metric leak
+&
+\(R^a{}_i,\ g_{\mu\nu},\ G_{\mu\nu}\)
+&
+\[
+R^a{}_i
+\to
+e^a{}_\mu
+\to
+g_{\mu\nu}
+\to
+\Gamma
+\to
+\operatorname{Riemann}
+\to
+G_{\mu\nu}
+\]
+&
+\(R5(7,7)\) pre-observer with distinct \(q_Q\);
+\(R5(2,6)\) after \(O_5\)
+&
+selected-face candidate
+\\
+
+11 / \(U_{11}\)
+&
+\(O_{11}\)
+&
+closure legality parent
+&
+\(U_{11},\ \operatorname{Close}\)
+&
+\[
+U_{11}
+=
+\operatorname{Close}(M_1,\ldots,M_{10}),
+\qquad
+\Pi_\star
+=
+\arg\min_{\Pi_r,\ r\le10}
+\left[
+r+\lambda|\Omega_{\Pi_r}-1|^2
+\right]
+\]
+&
+\(R5(7,7)\) as closure parent;
+\(R5(2,6)\) after \(O_5\)
+&
+locked
+\\
+
+\bottomrule
+\end{longtable}
+
+\normalsize
+
+Read warning:
+
+\[
+\boxed{
+\text{The equation column records the current operational equation, not a final closed physical derivation.}
+}
+\]
+
+\[
+\boxed{
+\text{Non-isolated spectral peaks mean the current stress source did not isolate that operator alone.}
+}
+\]
+
+\end{document}

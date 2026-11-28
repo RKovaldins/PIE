@@ -1,0 +1,16 @@
+{
+  "schema": "cognition-certification-current-experiment-v0.1",
+  "status": "ORIGINAL_CERTIFICATION_PASSED_COLOSSEUM_OPERATIONAL_TRIALS_FAILED",
+  "current_result": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\RESULT.json",
+    "sha256": "3b402f40248a8d8ce161ff7c4524f4a078a368191563abfad81ce4db77ed8a34"
+  },
+  "report": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\REPORT.md",
+    "sha256": "df614a61a3af8206f08d230327b215d453174afa32af5498480d825a05771392"
+  },
+  "previous_experiment": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\RESULT.json",
+    "role": "Historical interpretation-gate experiment; not the requested Colosseum experiment."
+  }
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\candidate_tree\PIE_v2.0\piles\cognition_claim_certification_v0_1\colosseum\candidate_worker.py", line 83, in <module>
+    main()
+  File "C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\candidate_tree\PIE_v2.0\piles\cognition_claim_certification_v0_1\colosseum\candidate_worker.py", line 30, in main
+    from pie_runtime.thought_gremlin import quotient_domain as domain
+  File "C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\candidate_tree\PIE_v2.0\Fin\pie_runtime\__init__.py", line 3, in <module>
+    from .development_assistant import PIEDevelopmentAssistant
+  File "C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\candidate_tree\PIE_v2.0\Fin\pie_runtime\development_assistant.py", line 22, in <module>
+    from factorio_factory.dual_qwen_lineage import (
+ModuleNotFoundError: No module named 'factorio_factory'

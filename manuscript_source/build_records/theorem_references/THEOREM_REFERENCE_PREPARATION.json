@@ -1,0 +1,187 @@
+{
+  "contract_identity": "PrepareManuscript::e992707ca31008d8c2ce",
+  "request_digest": "08be20798f3748cde9e642d67da9b11c87863a5891ef9a2e2954053a2733f26a",
+  "input_paths": [],
+  "actual_results": [
+    {
+      "port": "ManuscriptInputs",
+      "manuscript_prepared": true,
+      "status": "MANUSCRIPT_INPUTS_PREPARED",
+      "input_source": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\d5f9618296dcb58eef7c814dd7ee1c9a194bfaa9e126f302d7569df4e77232ea.json",
+        "sha256": "290491619efd0cbb083270c5b7d2562db0feae5143062e416a91ef375a1b837d"
+      },
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C50",
+        "C51",
+        "C52"
+      ],
+      "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+      "residue": [
+        "Nonlinear and infinite-dimensional recovery require their functional-space, regularity and stability hypotheses.",
+        "The 3D reality / 4D observation / 5D cognition proposal requires explicit cross-domain maps preserving operations, queries and consequential distinctions.",
+        "The archived fivefold phase proposal and the separately calibrated ten-coordinate R11 package retain distinct source identities and bridge obligations.",
+        "Finite exact closure uses a finite-isolation or decrement premise; contraction supplies asymptotic convergence.",
+        "Unknown external-execution acknowledgments retain an unresolved effect boundary.",
+        "The wider native certification retains its original open dependency scope.",
+        "The strategically designed repository remains later work.",
+        "The joint analytical tool for contribution, burden and useful expansion requires domain-specific measures and remains unconstructed."
+      ],
+      "produced_artifacts": [
+        {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\d5f9618296dcb58eef7c814dd7ee1c9a194bfaa9e126f302d7569df4e77232ea.json",
+          "sha256": "290491619efd0cbb083270c5b7d2562db0feae5143062e416a91ef375a1b837d"
+        }
+      ],
+      "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+    }
+  ],
+  "executed_step_count": 1,
+  "unaffected_history_preserved": true,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\d5f9618296dcb58eef7c814dd7ee1c9a194bfaa9e126f302d7569df4e77232ea.json",
+      "sha256": "290491619efd0cbb083270c5b7d2562db0feae5143062e416a91ef375a1b837d"
+    }
+  ],
+  "observed_values": {
+    "manuscript_prepared": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+  "execution_witness": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\173efcbd39136e5e40f8c2d46c9ee48395f7b1c162e215892ea3e3e4059614cb.json",
+    "sha256": "82baff5232748b79166a279ba8a3dce5a80954a07d2da361d23be6b378c12006"
+  },
+  "output": {
+    "port": "ManuscriptInputs",
+    "manuscript_prepared": true,
+    "status": "MANUSCRIPT_INPUTS_PREPARED",
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\d5f9618296dcb58eef7c814dd7ee1c9a194bfaa9e126f302d7569df4e77232ea.json",
+      "sha256": "290491619efd0cbb083270c5b7d2562db0feae5143062e416a91ef375a1b837d"
+    },
+    "claim_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+    "residue": [
+      "Nonlinear and infinite-dimensional recovery require their functional-space, regularity and stability hypotheses.",
+      "The 3D reality / 4D observation / 5D cognition proposal requires explicit cross-domain maps preserving operations, queries and consequential distinctions.",
+      "The archived fivefold phase proposal and the separately calibrated ten-coordinate R11 package retain distinct source identities and bridge obligations.",
+      "Finite exact closure uses a finite-isolation or decrement premise; contraction supplies asymptotic convergence.",
+      "Unknown external-execution acknowledgments retain an unresolved effect boundary.",
+      "The wider native certification retains its original open dependency scope.",
+      "The strategically designed repository remains later work.",
+      "The joint analytical tool for contribution, burden and useful expansion requires domain-specific measures and remains unconstructed."
+    ],
+    "produced_artifacts": [
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\d5f9618296dcb58eef7c814dd7ee1c9a194bfaa9e126f302d7569df4e77232ea.json",
+        "sha256": "290491619efd0cbb083270c5b7d2562db0feae5143062e416a91ef375a1b837d"
+      }
+    ],
+    "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+  }
+}

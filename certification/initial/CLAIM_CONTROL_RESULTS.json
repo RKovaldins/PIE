@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "count": 6,
+  "formal_certificate": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+    "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+  },
+  "gate_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\certify_claim.py",
+    "sha256": "e13383c0bafa252eca435edd8665a7c1b84be5fb98bdc0950d12328f6b8e1400"
+  },
+  "cases": [
+    {
+      "id": "exact_written_claim",
+      "result": {
+        "status": "SCOPED_CERTIFIED",
+        "claim_label": "proof of cognition",
+        "scope_kind": "formal",
+        "scope": "Exactly the written continuation and nonunique-source statements under Definitions.lean.",
+        "formal_theorems": [
+          "proofOfCognition",
+          "sourceNeedNotBeUnique"
+        ],
+        "formal_check": {
+          "status": "accepted",
+          "exit": 0,
+          "report": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+            "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+          },
+          "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved."
+        },
+        "boundary": "The accepted written statements under the supplied definitions and actual checking environment."
+      },
+      "passed": true
+    },
+    {
+      "id": "interpreted_cognition_with_known_model_bindings",
+      "result": {
+        "status": "NEEDS_BINDINGS",
+        "required_bindings": [
+          "BIND_INTERPRETATION_RELATION",
+          "BIND_INTERPRETATION_WITNESS"
+        ],
+        "formal_check": {
+          "status": "accepted",
+          "exit": 0,
+          "report": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+            "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+          },
+          "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved."
+        },
+        "scope": "Claim admission; successful formal checking is retained as a separate result."
+      },
+      "passed": true
+    },
+    {
+      "id": "renaming_alone_changes_no_formal_verdict",
+      "result": {
+        "status": "SCOPED_CERTIFIED",
+        "claim_label": "A box of cabbages",
+        "scope_kind": "formal",
+        "scope": "Exactly the written continuation and nonunique-source statements under Definitions.lean.",
+        "formal_theorems": [
+          "proofOfCognition",
+          "sourceNeedNotBeUnique"
+        ],
+        "formal_check": {
+          "status": "accepted",
+          "exit": 0,
+          "report": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+            "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+          },
+          "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved."
+        },
+        "boundary": "The accepted written statements under the supplied definitions and actual checking environment."
+      },
+      "passed": true
+    },
+    {
+      "id": "uncertified_extra_statement",
+      "result": {
+        "status": "NEEDS_BINDINGS",
+        "required_bindings": [
+          "BIND_CHECKED_STATEMENT:uniquenessOfAllCognition"
+        ],
+        "formal_check": {
+          "status": "accepted",
+          "exit": 0,
+          "report": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+            "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+          },
+          "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved."
+        },
+        "scope": "Claim admission; successful formal checking is retained as a separate result."
+      },
+      "passed": true
+    },
+    {
+      "id": "changed_proof_export_invalidates_reuse",
+      "result": {
+        "status": "NEEDS_BINDINGS",
+        "required_bindings": [
+          "BIND_CURRENT_EXPORTED_SOLUTION"
+        ],
+        "formal_check": null,
+        "scope": "Claim admission; successful formal checking is retained as a separate result."
+      },
+      "passed": true
+    },
+    {
+      "id": "a_present_document_does_not_discharge_interpretation",
+      "result": {
+        "status": "INTERPRETATION_REVIEW_REQUIRED",
+        "formal_check": {
+          "status": "accepted",
+          "exit": 0,
+          "report": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+            "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+          },
+          "environment_difference": "Native Windows uses the documented no-sandbox option on our own inert exports. The Linux isolation step is not reproduced. The configured proof kernels, axiom whitelist and statement-comparison rules are preserved."
+        },
+        "interpretation_witness": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_SCHEMA.json",
+          "sha256": "faceefebf2830dd751ae9cbecd788a010de564c4cde42d9ad0f9f732d3541717"
+        },
+        "scope": "The supplied witness requires the verifier appropriate to its declared relation; file presence does not discharge that relation."
+      },
+      "passed": true
+    }
+  ]
+}

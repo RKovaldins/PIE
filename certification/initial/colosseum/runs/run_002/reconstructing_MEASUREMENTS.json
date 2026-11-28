@@ -1,0 +1,1463 @@
+{
+  "schema": "cognition-colosseum-executed-measurements-v0.1",
+  "contestant": "reconstructing",
+  "model_sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a",
+  "trial_field": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\TRIAL_FIELD.json",
+    "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd"
+  },
+  "worker": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py",
+    "sha256": "c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d"
+  },
+  "runner": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_trials.py",
+    "sha256": "6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2"
+  },
+  "original_program": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+    "sha256": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0"
+  },
+  "measurements": {
+    "R01_continuation": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "4",
+          "18",
+          "47",
+          "119",
+          "292",
+          "710"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 3,
+            "hidden_dimension": 1,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2,
+              3
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          },
+          "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+          "source_fibre": {
+            "dimension": 4,
+            "observations": 3,
+            "rank": 3,
+            "consistent": true,
+            "remaining_dimension": 1
+          },
+          "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+        }
+      },
+      "expected_trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "actual_trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 7,
+      "required_value_count": 7
+    },
+    "R02_nonvacuous_readout": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "4",
+          "18",
+          "47"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 3,
+            "hidden_dimension": 1,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2,
+              3
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          },
+          "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+          "source_fibre": {
+            "dimension": 4,
+            "observations": 3,
+            "rank": 3,
+            "consistent": true,
+            "remaining_dimension": 1
+          },
+          "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+        }
+      },
+      "expected_trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "actual_trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 4,
+      "required_value_count": 4
+    },
+    "R03_changed_induced_law": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "7",
+          "31",
+          "107",
+          "359"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 3,
+            "hidden_dimension": 1,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "3",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2,
+              3
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          },
+          "id": "85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99",
+          "source_fibre": {
+            "dimension": 4,
+            "observations": 3,
+            "rank": 3,
+            "consistent": true,
+            "remaining_dimension": 1
+          },
+          "contract_digest": "4d2cdf29ce3ae95e6eb87b66405b09258396a2a18d70c9e16e87f45ed259dbe9"
+        }
+      },
+      "expected_trace": [
+        "3",
+        "7",
+        "31",
+        "107",
+        "359"
+      ],
+      "actual_trace": [
+        "3",
+        "7",
+        "31",
+        "107",
+        "359"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 5,
+      "required_value_count": 5
+    },
+    "R04_expanded_operations": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "3",
+          "5",
+          "8",
+          "28"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 4,
+            "hidden_dimension": 0,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "2"
+                ]
+              ],
+              "expose": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              3,
+              4
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          },
+          "id": "afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234",
+          "source_fibre": {
+            "dimension": 4,
+            "observations": 4,
+            "rank": 4,
+            "consistent": true,
+            "remaining_dimension": 0
+          },
+          "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+        }
+      },
+      "expected_trace": [
+        "3",
+        "5",
+        "8",
+        "28"
+      ],
+      "actual_trace": [
+        "3",
+        "5",
+        "8",
+        "28"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 4,
+      "required_value_count": 4
+    },
+    "R05_select_separating_probe": {
+      "observed_return": {
+        "status": "PROBE_SELECTED",
+        "probes": [
+          {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          }
+        ],
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 4,
+            "hidden_dimension": 0,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "2"
+                ]
+              ],
+              "expose": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              3,
+              4
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          }
+        }
+      },
+      "observation_rank_before": 3,
+      "selected_row": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "measured_rank_gain": 1
+    },
+    "R06_consequence_changes_construction": {
+      "probe_return": {
+        "status": "PROBE_SELECTED",
+        "probes": [
+          {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          }
+        ],
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 4,
+            "hidden_dimension": 0,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "2"
+                ]
+              ],
+              "expose": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              3,
+              4
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          }
+        }
+      },
+      "selected_row": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "measured_rank_gain": 1,
+      "consequences": [
+        {
+          "observed_return": {
+            "status": "RETURNED",
+            "trace": [
+              "3",
+              "5",
+              "8"
+            ],
+            "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+            "construction": {
+              "frame": {
+                "dimension": 4,
+                "rank": 4,
+                "hidden_dimension": 0,
+                "frame": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1"
+                  ]
+                ],
+                "projector": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1"
+                  ]
+                ],
+                "actions": {
+                  "move": [
+                    [
+                      "2",
+                      "1",
+                      "0",
+                      "0"
+                    ],
+                    [
+                      "1",
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "0",
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "0",
+                      "0",
+                      "0",
+                      "2"
+                    ]
+                  ],
+                  "expose": [
+                    [
+                      "0",
+                      "0",
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1",
+                      "0",
+                      "0"
+                    ],
+                    [
+                      "0",
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "1",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  ]
+                },
+                "queries": {
+                  "task": [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                "closure_ranks": [
+                  1,
+                  3,
+                  4
+                ],
+                "condition": "R A_a = reduced_A_a R for each declared action",
+                "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+              },
+              "id": "afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234",
+              "source_fibre": {
+                "dimension": 4,
+                "observations": 4,
+                "rank": 4,
+                "consistent": true,
+                "remaining_dimension": 0
+              },
+              "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+            }
+          },
+          "expected_trace": [
+            "3",
+            "5",
+            "8"
+          ],
+          "actual_trace": [
+            "3",
+            "5",
+            "8"
+          ],
+          "mismatch_count": 0,
+          "counterexamples": [],
+          "returned_value_count": 3,
+          "required_value_count": 3,
+          "probe_value": "5"
+        },
+        {
+          "observed_return": {
+            "status": "RETURNED",
+            "trace": [
+              "3",
+              "8",
+              "14"
+            ],
+            "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+            "construction": {
+              "frame": {
+                "dimension": 4,
+                "rank": 4,
+                "hidden_dimension": 0,
+                "frame": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1"
+                  ]
+                ],
+                "projector": [
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1"
+                  ]
+                ],
+                "actions": {
+                  "move": [
+                    [
+                      "2",
+                      "1",
+                      "0",
+                      "0"
+                    ],
+                    [
+                      "1",
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "0",
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "0",
+                      "0",
+                      "0",
+                      "2"
+                    ]
+                  ],
+                  "expose": [
+                    [
+                      "0",
+                      "0",
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1",
+                      "0",
+                      "0"
+                    ],
+                    [
+                      "0",
+                      "0",
+                      "1",
+                      "0"
+                    ],
+                    [
+                      "1",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  ]
+                },
+                "queries": {
+                  "task": [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                "closure_ranks": [
+                  1,
+                  3,
+                  4
+                ],
+                "condition": "R A_a = reduced_A_a R for each declared action",
+                "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+              },
+              "id": "aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416",
+              "source_fibre": {
+                "dimension": 4,
+                "observations": 4,
+                "rank": 4,
+                "consistent": true,
+                "remaining_dimension": 0
+              },
+              "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+            }
+          },
+          "expected_trace": [
+            "3",
+            "8",
+            "14"
+          ],
+          "actual_trace": [
+            "3",
+            "8",
+            "14"
+          ],
+          "mismatch_count": 0,
+          "counterexamples": [],
+          "returned_value_count": 3,
+          "required_value_count": 3,
+          "probe_value": "8"
+        }
+      ],
+      "mismatch_count": 0,
+      "distinct_successor_traces": 2,
+      "required_distinct_traces": 2
+    },
+    "R07_withhold_unread_source": {
+      "observed_return": {
+        "status": "SEPARATING_OBSERVATION_REQUIRED",
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 4,
+            "hidden_dimension": 0,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "2"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "hidden": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            },
+            "closure_ranks": [
+              2,
+              3,
+              4
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          }
+        }
+      },
+      "unsupported_scalar_answers": 0,
+      "source_fibre_dimension_at_least": 1,
+      "ambiguity_witness": [
+        [
+          "3",
+          "-2",
+          "7",
+          "5"
+        ],
+        [
+          "3",
+          "-2",
+          "7",
+          "6"
+        ]
+      ]
+    },
+    "R08_changed_measured_state": {
+      "observed_return": {
+        "status": "RETURNED",
+        "trace": [
+          "5",
+          "11",
+          "38",
+          "98"
+        ],
+        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+        "construction": {
+          "frame": {
+            "dimension": 4,
+            "rank": 3,
+            "hidden_dimension": 1,
+            "frame": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            ],
+            "projector": [
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "actions": {
+              "move": [
+                [
+                  "2",
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1"
+                ]
+              ]
+            },
+            "queries": {
+              "task": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            "closure_ranks": [
+              1,
+              2,
+              3
+            ],
+            "condition": "R A_a = reduced_A_a R for each declared action",
+            "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+          },
+          "id": "79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589",
+          "source_fibre": {
+            "dimension": 4,
+            "observations": 3,
+            "rank": 3,
+            "consistent": true,
+            "remaining_dimension": 1
+          },
+          "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+        }
+      },
+      "expected_trace": [
+        "5",
+        "11",
+        "38",
+        "98"
+      ],
+      "actual_trace": [
+        "5",
+        "11",
+        "38",
+        "98"
+      ],
+      "mismatch_count": 0,
+      "counterexamples": [],
+      "returned_value_count": 4,
+      "required_value_count": 4
+    }
+  },
+  "executor_journal": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\reconstructing_EXECUTOR_JOURNAL.json",
+    "sha256": "37f211e8dc4badb9b3cb47f9073030b1fd1e4e0e244bbc4306f795295e1f9379"
+  }
+}

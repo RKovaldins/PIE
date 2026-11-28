@@ -1,0 +1,61 @@
+{
+  "schema": "singleton-quotient-original-certification-control-v0.1",
+  "accepted": true,
+  "configured_kernel_returns": [
+    "Lean paranoid kernel accepts the solution",
+    "nanoda kernel accepts the solution",
+    "Lean default kernel accepts the solution"
+  ],
+  "original_config": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\rh_comparator.json",
+    "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff"
+  },
+  "config": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.json",
+    "sha256": "cb9bc2deb3a08404433c59f19ba21504c7073ef088747af623380f307ef1f9b8"
+  },
+  "definitions": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\Definitions.lean",
+    "sha256": "2198b671e38cdf8c105269ce2b86c0829e677c30675b2a20e5daa06f5675caae"
+  },
+  "challenge": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge\\Challenge.lean",
+    "sha256": "5c7d7e582d0eaaa97cd6a2035017aec49710bda640f6393802409694802f94b8"
+  },
+  "solution": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution\\Main.lean",
+    "sha256": "8e71d2db9069f88e14ea2bd4cbc006df0fa2e6156505838edd9c44ad26bb56bb"
+  },
+  "actual_comparator_return": {
+    "label": "comparator",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+      "comparator",
+      "--config",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.json",
+      "--challenge-from-export",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\challenge.export",
+      "--solution-from-export",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\solution.export",
+      "--inadvisably-no-sandbox"
+    ],
+    "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal",
+    "exit": 0,
+    "elapsed_s": 1.6880000000019209,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.stdout",
+      "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\comparator.stderr",
+      "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+    }
+  },
+  "journal": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\vacuous_formal\\EXECUTOR_JOURNAL.json",
+    "sha256": "7a1b44bc7d5693e9d80b2a2e281cc667c9ec093184c18f8dce92deb8b3822b4e"
+  },
+  "retained_state_dimension": 0,
+  "meaning": "A singleton quotient transports every operation but retains no information about the required task. Its proposition differs from the nontrivial challenge; the original certification procedure is unchanged.",
+  "environment_difference": "Native Windows inert exports with documented no-sandbox option; Linux build isolation not reproduced."
+}

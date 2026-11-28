@@ -1,0 +1,289 @@
+{
+  "engine_identity": "pie-engine::88a88d2917875cbbb4fb4937",
+  "evidence_kind": "ACTUAL_EXECUTOR_RETURNS_NOT_STAGE_PROSE",
+  "returns": [
+    {
+      "record": "PILE_EXECUTION.json",
+      "record_sha256": "89279f11f61a6fb56647e81ab5396b790ccebd575b5f60977d816278b2f41f03",
+      "actual_work_return": {
+        "work_identity": "holonomy-manuscript-subpile",
+        "stage": "generic_engine",
+        "operation": "ConstructPile",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+          "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+        },
+        "request_digest": "cc31f3753fb56f0e948559afe1e580e441ad0b0770827fb55e29376018f75f41",
+        "contract_identity": "ConstructPile::4a8fedf585aadcf84188",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+            "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    },
+    {
+      "record": "commutator_RETURN.json",
+      "record_sha256": "ae792ca78c3a930ccf5c47d02f07bbfb3563018bfef9ed021079df4f755a259e",
+      "actual_work_return": {
+        "work_identity": "manuscript-commutator",
+        "stage": "expand",
+        "operation": "ReadoutTransport",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\6a88b95b55c19c02c29d2bef0f3b2b09f9d709c7f64eda34fd8da83bdd2361ac.json",
+          "sha256": "62d3e682d291b6448f85a009197f4eaf33a7e3d0bd12374a3a3a06536d4e3812"
+        },
+        "request_digest": "6e10155dc506a5e0a90ef7e62cc042ff2ac8f34aad7228b20217a6e4f01c727a",
+        "contract_identity": "ReadoutTransport::5a16fdf5a803cc3c42dd",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\6a88b95b55c19c02c29d2bef0f3b2b09f9d709c7f64eda34fd8da83bdd2361ac.json",
+            "sha256": "62d3e682d291b6448f85a009197f4eaf33a7e3d0bd12374a3a3a06536d4e3812"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    },
+    {
+      "record": "conjugate_RETURN.json",
+      "record_sha256": "ca22bfff6e93367fdf4d62cdc57be2b159144dc1b5d85b34d100b8feed55a578",
+      "actual_work_return": {
+        "work_identity": "manuscript-conjugate",
+        "stage": "expand",
+        "operation": "ReadoutTransport",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\a0440f253a3a239dde37748f97f892a2c903f38fee84dded4bc0dfbdf0ac064a.json",
+          "sha256": "7c31db85c74110aa96db9b25b52636983756981388c16184f4da85dc39b24bc8"
+        },
+        "request_digest": "5ce678708320badbe41c32c0b8e99a28ead62672d617cf7e8380caf78389e243",
+        "contract_identity": "ReadoutTransport::aef5e1a1bb07880692f6",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\a0440f253a3a239dde37748f97f892a2c903f38fee84dded4bc0dfbdf0ac064a.json",
+            "sha256": "7c31db85c74110aa96db9b25b52636983756981388c16184f4da85dc39b24bc8"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    },
+    {
+      "record": "pure_gauge_RETURN.json",
+      "record_sha256": "f9295b733390ab0af8ddbc7cf378d76e99263313a28e134240c2ae002d1376a2",
+      "actual_work_return": {
+        "work_identity": "manuscript-pure_gauge",
+        "stage": "expand",
+        "operation": "ReadoutTransport",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\b33646d91b99721d405979896d72069239338061ac8a34a3be54dceaacd70a40.json",
+          "sha256": "b221478cb62053270ff1ba4a25bb1c518a33b5eb9664fb7b82ac26455c62b873"
+        },
+        "request_digest": "bb33925d8aea51b1b16882b8f68fcdca04363dd9bc1836aab7d5d876d2d6c4b9",
+        "contract_identity": "ReadoutTransport::80835955c7a4abc005ca",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\b33646d91b99721d405979896d72069239338061ac8a34a3be54dceaacd70a40.json",
+            "sha256": "b221478cb62053270ff1ba4a25bb1c518a33b5eb9664fb7b82ac26455c62b873"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    },
+    {
+      "record": "prepare_RETURN.json",
+      "record_sha256": "a147ebeea1e9dbfd0796637e29c9b580d0fdf7c19647343e2e9c711ec64787f3",
+      "actual_work_return": {
+        "work_identity": "manuscript-prepare",
+        "stage": "expand",
+        "operation": "PrepareManuscript",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\33b72cf58bfc76a831860bcd454be4e03eb66ecfc44120f95373f173651c1558.json",
+          "sha256": "174428ec073c81ff5ded2fd65aab256dab21e94b6ec50825f5e8121ff619c538"
+        },
+        "request_digest": "dd30f2787414433ee75969dc7de3f8cfbd4e7d08e7754f6a2ac1c7c1bc63cb49",
+        "contract_identity": "PrepareManuscript::3f3d6ad52d5ec80bc851",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\33b72cf58bfc76a831860bcd454be4e03eb66ecfc44120f95373f173651c1558.json",
+            "sha256": "174428ec073c81ff5ded2fd65aab256dab21e94b6ec50825f5e8121ff619c538"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\90121f306f18e45ac3435dbbd5b605c8e99cdbe6c322f119f1178545775a89e5.json",
+            "sha256": "50c60ddcf573583737e3e3b6b047234412787913513f02c58943bdb1dfbd6e10"
+          }
+        ],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    },
+    {
+      "record": "initial_build/compile_RETURN.json",
+      "record_sha256": "1d60dd059c5a717028cd49c0b836c13e5042e5798a29302858fbbb00bf5c83d9",
+      "actual_work_return": {
+        "work_identity": "manuscript-compile",
+        "stage": "expand",
+        "operation": "CompileManuscript",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\84b25aa29cc336dd4ee9534868b6dd407cefa229af803a9c4d85f4d0be9fec34.json",
+          "sha256": "5f6137a7b7401097675b12b25c6c327d3bcef3b1462dac1462d516a37d4f6cf1"
+        },
+        "request_digest": "d4df12aec927162c8ca7644d1d5832ec53676abc1ad391180e00366c9603a904",
+        "contract_identity": "CompileManuscript::23575328d9a146c3b36b",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\84b25aa29cc336dd4ee9534868b6dd407cefa229af803a9c4d85f4d0be9fec34.json",
+            "sha256": "5f6137a7b7401097675b12b25c6c327d3bcef3b1462dac1462d516a37d4f6cf1"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\BUILD.json",
+            "sha256": "b31c8ccd49df21496eef976dcebc192aa3c3154bd8778cf6ee4eeeeb6eb35152"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\compile-1.log",
+            "sha256": "403adc7a60cc055e2107edbc27cf5ccd286a9ecad2d6f6bf158f3498d62c76d2"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\compile-2.log",
+            "sha256": "2024e7f8e0c0978c8ec5293ae84234e7c116ec7f040782cdda9fdf3a26e08294"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\INPUTS.json",
+            "sha256": "28a8ca8a91724bd4d74e34bb3155f1614188c4455fcee605a68f8924aaf41084"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\paper.aux",
+            "sha256": "c6b6bfb765e4653675bc266f52916f2d8262961e60ddaa2b8e0d9c8c4935d4b1"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\paper.log",
+            "sha256": "7141b989199ab7200b0d396f91e9c774b09f52b45529a7331556a811d3c96676"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\paper.out",
+            "sha256": "7c3499f20b824ad49fcaf58d1a26a9a7434019f6675997f696622e4ec3889c90"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\paper.pdf",
+            "sha256": "fd67635635c09813e61ae0c62994460bdfe37af32e54f8cc2e4accb402888b7b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\paper.tex",
+            "sha256": "6ff603138b9b43b643ce42da6d04da196c935311b4270cc9888cf776fccbc0f7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-sfj2jj8i\\paper.toc",
+            "sha256": "096c770fa38e22a4812736adc62da5fc57516ee23df520cddeeb3d621d043d09"
+          }
+        ],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    },
+    {
+      "record": "compile_RETURN.json",
+      "record_sha256": "5f7eb9fde9cfd681bdbb85cdf95f26dbd232249529926815b79f9937fca96a2f",
+      "actual_work_return": {
+        "work_identity": "manuscript-compile",
+        "stage": "expand",
+        "operation": "CompileManuscript",
+        "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+        "execution_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\35e843568e218214a3181273611d1134b01349820a7fe7a6785268ede40eeb32.json",
+          "sha256": "a702162e9525baf700379ff54b0cccf9eea9963d7478bb02763c46fb358e66ff"
+        },
+        "request_digest": "a86e338c465432def87258248a1572585c8d20137712dd794ac49a5d3624844e",
+        "contract_identity": "CompileManuscript::5ed7cffdfdbcab18eee6",
+        "result_source": {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\35e843568e218214a3181273611d1134b01349820a7fe7a6785268ede40eeb32.json",
+            "sha256": "a702162e9525baf700379ff54b0cccf9eea9963d7478bb02763c46fb358e66ff"
+          },
+          "pointer": "/actual_results"
+        },
+        "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+        "passed": true,
+        "produced_artifacts": [
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\BUILD.json",
+            "sha256": "90ad060b33662ede653ce822735b307ed3afef0c03428f06a455b0b9427af4b4"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\compile-1.log",
+            "sha256": "58596f5b027be3b0f47688b9bbe0d11f1ebb170141d41167ea0abca7faa5ce68"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\compile-2.log",
+            "sha256": "e3549baedb0d960a5ba92d794308a297516d312e4c673cdb6455b5d16dd8df2c"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\INPUTS.json",
+            "sha256": "28a8ca8a91724bd4d74e34bb3155f1614188c4455fcee605a68f8924aaf41084"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.aux",
+            "sha256": "b677af0eb03fda13251281efd1f23b4a10071f7418183830c7d7942c8ed7cf19"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.log",
+            "sha256": "8b8936d66af539b59eb201da15366f789e1cf2a88d8482d84029ebb90e7db2f0"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.out",
+            "sha256": "7c3499f20b824ad49fcaf58d1a26a9a7434019f6675997f696622e4ec3889c90"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.pdf",
+            "sha256": "ff2cd03a3415ab3884647f4b3cf79d5367aa0c9895e168ddf4e09c36fcb7ab85"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.tex",
+            "sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.toc",
+            "sha256": "526945597d5cc74ed7598d857edadc44b9c0c6495b9b69e3fc1d328e48a90e20"
+          }
+        ],
+        "status": "BOUND_ACTUAL_RETURN",
+        "stage_advanced": false
+      }
+    }
+  ]
+}

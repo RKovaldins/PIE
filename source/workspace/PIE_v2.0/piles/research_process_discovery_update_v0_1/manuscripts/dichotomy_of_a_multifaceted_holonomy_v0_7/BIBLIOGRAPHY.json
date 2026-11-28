@@ -1,0 +1,626 @@
+[
+  {
+    "key": "ambrose",
+    "author": "W. Ambrose and I. M. Singer",
+    "title": "A theorem on holonomy",
+    "venue": "Transactions of the American Mathematical Society 75, 428--443",
+    "year": "1953",
+    "url": "https://doi.org/10.1090/S0002-9947-1953-0063739-1"
+  },
+  {
+    "key": "simon",
+    "author": "B. Simon",
+    "title": "Holonomy, the quantum adiabatic theorem, and Berry's phase",
+    "venue": "Physical Review Letters 51, 2167--2170",
+    "year": "1983",
+    "url": "https://doi.org/10.1103/PhysRevLett.51.2167"
+  },
+  {
+    "key": "berry",
+    "author": "M. V. Berry",
+    "title": "Quantal phase factors accompanying adiabatic changes",
+    "venue": "Proceedings of the Royal Society A 392, 45--57",
+    "year": "1984",
+    "url": "https://doi.org/10.1098/rspa.1984.0023"
+  },
+  {
+    "key": "wilson",
+    "author": "K. G. Wilson",
+    "title": "Confinement of quarks",
+    "venue": "Physical Review D 10, 2445--2459",
+    "year": "1974",
+    "url": "https://doi.org/10.1103/PhysRevD.10.2445"
+  },
+  {
+    "key": "kalman",
+    "author": "R. E. Kalman",
+    "title": "Mathematical description of linear dynamical systems",
+    "venue": "Journal of the Society for Industrial and Applied Mathematics, Series A: Control 1, 152--192",
+    "year": "1963",
+    "url": "https://doi.org/10.1137/0301010"
+  },
+  {
+    "key": "nerode",
+    "author": "A. Nerode",
+    "title": "Linear automaton transformations",
+    "venue": "Proceedings of the American Mathematical Society 9, 541--544",
+    "year": "1958",
+    "url": "https://doi.org/10.1090/S0002-9939-1958-0135681-9"
+  },
+  {
+    "key": "ganter",
+    "author": "B. Ganter and R. Wille",
+    "title": "Formal Concept Analysis: Mathematical Foundations",
+    "venue": "Springer",
+    "year": "1999",
+    "url": "https://doi.org/10.1007/978-3-642-59830-2"
+  },
+  {
+    "key": "banach",
+    "author": "S. Banach",
+    "title": "Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales",
+    "venue": "Fundamenta Mathematicae 3, 133--181",
+    "year": "1922",
+    "url": "https://kielich.amu.edu.pl/Stefan_Banach/pdf/oeuvres2/305.pdf"
+  },
+  {
+    "key": "hatcher",
+    "author": "A. Hatcher",
+    "title": "Algebraic Topology",
+    "venue": "Cambridge University Press",
+    "year": "2002",
+    "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+  },
+  {
+    "key": "cover",
+    "author": "T. M. Cover and J. A. Thomas",
+    "title": "Elements of Information Theory, second edition",
+    "venue": "Wiley",
+    "year": "2006",
+    "url": "https://doi.org/10.1002/047174882X"
+  },
+  {
+    "key": "petz",
+    "author": "D. Petz",
+    "title": "Sufficient subalgebras and the relative entropy of states of a von Neumann algebra",
+    "venue": "Communications in Mathematical Physics 105, 123--131",
+    "year": "1986",
+    "url": "https://doi.org/10.1007/BF01212345"
+  },
+  {
+    "key": "fawzi",
+    "author": "O. Fawzi and R. Renner",
+    "title": "Quantum conditional mutual information and approximate Markov chains",
+    "venue": "Communications in Mathematical Physics 340, 575--611",
+    "year": "2015",
+    "url": "https://doi.org/10.1007/s00220-015-2466-x"
+  },
+  {
+    "key": "masullo",
+    "author": "A. M. Masullo",
+    "title": "The Music of the Primes",
+    "venue": "Draft manuscript, chapters 4--5, pp. 155--285; local 940-page source, accessed 26 November 2026",
+    "year": "2026",
+    "url": "https://math216.wordpress.com/wp-content/uploads/2026/11/the-music-of-the-primes.pdf"
+  },
+  {
+    "key": "riemann",
+    "author": "B. Riemann",
+    "title": "Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse",
+    "venue": "Doctoral dissertation, Göttingen",
+    "year": "1851",
+    "url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Grund/"
+  },
+  {
+    "key": "schwartz",
+    "author": "L. Schwartz",
+    "title": "Théorie des distributions, volumes I--II",
+    "venue": "Hermann, Paris",
+    "year": "1950--1951",
+    "url": ""
+  },
+  {
+    "key": "connes",
+    "author": "A. Connes",
+    "title": "Trace formula in noncommutative geometry and the zeros of the Riemann zeta function",
+    "venue": "Selecta Mathematica, New Series 5, 29--106",
+    "year": "1999",
+    "url": "https://arxiv.org/abs/math/9811068"
+  },
+  {
+    "key": "boole",
+    "author": "G. Boole",
+    "title": "An Investigation of the Laws of Thought",
+    "venue": "Walton and Maberly",
+    "year": "1854",
+    "url": "https://www.gutenberg.org/ebooks/15114"
+  },
+  {
+    "key": "frege",
+    "author": "G. Frege",
+    "title": "Begriffsschrift",
+    "venue": "Louis Nebert, Halle",
+    "year": "1879",
+    "url": "https://www.digitale-sammlungen.de/de/details/bsb11388662"
+  },
+  {
+    "key": "peirce",
+    "author": "C. S. Peirce",
+    "title": "How to make our ideas clear",
+    "venue": "Popular Science Monthly 12, 286--302",
+    "year": "1878",
+    "url": "https://peirce.org/writings/p119.html"
+  },
+  {
+    "key": "godel",
+    "author": "K. Gödel",
+    "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+    "venue": "Monatshefte für Mathematik und Physik 38, 173--198",
+    "year": "1931",
+    "url": "https://doi.org/10.1007/BF01700692"
+  },
+  {
+    "key": "church",
+    "author": "A. Church",
+    "title": "An unsolvable problem of elementary number theory",
+    "venue": "American Journal of Mathematics 58, 345--363",
+    "year": "1936",
+    "url": "https://doi.org/10.2307/2371045"
+  },
+  {
+    "key": "turing",
+    "author": "A. M. Turing",
+    "title": "On computable numbers, with an application to the Entscheidungsproblem",
+    "venue": "Proceedings of the London Mathematical Society, Series 2, 42, 230--265",
+    "year": "1936--1937",
+    "url": "https://doi.org/10.1112/plms/s2-42.1.230"
+  },
+  {
+    "key": "howard",
+    "author": "W. A. Howard",
+    "title": "The formulae-as-types notion of construction",
+    "venue": "In To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism, Academic Press, pp. 479--490; notes circulated 1969",
+    "year": "1980",
+    "url": "https://www.cs.cmu.edu/~crary/819-f09/Howard80.pdf"
+  },
+  {
+    "key": "vaswani",
+    "author": "A. Vaswani et al.",
+    "title": "Attention is all you need",
+    "venue": "Advances in Neural Information Processing Systems 30",
+    "year": "2017",
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "key": "maldacena",
+    "author": "J. Maldacena",
+    "title": "The large N limit of superconformal field theories and supergravity",
+    "venue": "Advances in Theoretical and Mathematical Physics 2, 231--252",
+    "year": "1998",
+    "url": "https://arxiv.org/abs/hep-th/9711200"
+  },
+  {
+    "key": "witten",
+    "author": "E. Witten",
+    "title": "Anti de Sitter space and holography",
+    "venue": "Advances in Theoretical and Mathematical Physics 2, 253--291",
+    "year": "1998",
+    "url": "https://arxiv.org/abs/hep-th/9802150"
+  },
+  {
+    "key": "gkp",
+    "author": "S. S. Gubser, I. R. Klebanov and A. M. Polyakov",
+    "title": "Gauge theory correlators from non-critical string theory",
+    "venue": "Physics Letters B 428, 105--114",
+    "year": "1998",
+    "url": "https://arxiv.org/abs/hep-th/9802109"
+  },
+  {
+    "key": "seiberg",
+    "author": "N. Seiberg",
+    "title": "Electric-magnetic duality in supersymmetric non-Abelian gauge theories",
+    "venue": "Nuclear Physics B 435, 129--146",
+    "year": "1995",
+    "url": "https://arxiv.org/abs/hep-th/9411149"
+  },
+  {
+    "key": "rt",
+    "author": "S. Ryu and T. Takayanagi",
+    "title": "Holographic derivation of entanglement entropy from AdS/CFT",
+    "venue": "Physical Review Letters 96, 181602",
+    "year": "2006",
+    "url": "https://arxiv.org/abs/hep-th/0603001"
+  },
+  {
+    "key": "qes",
+    "author": "N. Engelhardt and A. C. Wall",
+    "title": "Quantum extremal surfaces: holographic entanglement entropy beyond the classical regime",
+    "venue": "Journal of High Energy Physics 01, 073",
+    "year": "2015",
+    "url": "https://arxiv.org/abs/1408.3203"
+  },
+  {
+    "key": "jacobson",
+    "author": "T. Jacobson",
+    "title": "Thermodynamics of spacetime: the Einstein equation of state",
+    "venue": "Physical Review Letters 75, 1260--1263",
+    "year": "1995",
+    "url": "https://arxiv.org/abs/gr-qc/9504004"
+  },
+  {
+    "key": "tdual",
+    "author": "A. Giveon, M. Porrati and E. Rabinovici",
+    "title": "Target space duality in string theory",
+    "venue": "Physics Reports 244, 77--202",
+    "year": "1994",
+    "url": "https://arxiv.org/abs/hep-th/9401139"
+  },
+  {
+    "key": "symmetry",
+    "author": "D. Gaiotto, A. Kapustin, N. Seiberg and B. Willett",
+    "title": "Generalized global symmetries",
+    "venue": "Journal of High Energy Physics 02, 172",
+    "year": "2015",
+    "url": "https://arxiv.org/abs/1412.5148"
+  },
+  {
+    "key": "thooft",
+    "author": "G. 't Hooft",
+    "title": "Naturalness, chiral symmetry, and spontaneous chiral symmetry breaking",
+    "venue": "In Recent Developments in Gauge Theories, NATO Science Series B 59, pp. 135--157",
+    "year": "1980",
+    "url": "https://doi.org/10.1007/978-1-4684-7571-5_9"
+  },
+  {
+    "key": "eft",
+    "author": "C. Cheung, P. Creminelli, A. L. Fitzpatrick, J. Kaplan and L. Senatore",
+    "title": "The effective field theory of inflation",
+    "venue": "Journal of High Energy Physics 03, 014",
+    "year": "2008",
+    "url": "https://arxiv.org/abs/0709.0293"
+  },
+  {
+    "key": "fr",
+    "author": "T. P. Sotiriou and V. Faraoni",
+    "title": "f(R) theories of gravity",
+    "venue": "Reviews of Modern Physics 82, 451--497",
+    "year": "2010",
+    "url": "https://arxiv.org/abs/0805.1726"
+  },
+  {
+    "key": "lqg",
+    "author": "A. Ashtekar and J. Lewandowski",
+    "title": "Background independent quantum gravity: a status report",
+    "venue": "Classical and Quantum Gravity 21, R53--R152",
+    "year": "2004",
+    "url": "https://arxiv.org/abs/gr-qc/0404018"
+  },
+  {
+    "key": "teves",
+    "author": "J. D. Bekenstein",
+    "title": "Relativistic gravitation theory for the modified Newtonian dynamics paradigm",
+    "venue": "Physical Review D 70, 083509",
+    "year": "2004",
+    "url": "https://doi.org/10.1103/PhysRevD.70.083509"
+  },
+  {
+    "key": "sms",
+    "author": "T. Shiromizu, K. Maeda and M. Sasaki",
+    "title": "The Einstein equations on the 3-brane world",
+    "venue": "Physical Review D 62, 024012",
+    "year": "2000",
+    "url": "https://arxiv.org/abs/gr-qc/9910076"
+  },
+  {
+    "key": "rs",
+    "author": "L. Randall and R. Sundrum",
+    "title": "An alternative to compactification",
+    "venue": "Physical Review Letters 83, 4690--4693",
+    "year": "1999",
+    "url": "https://arxiv.org/abs/hep-th/9906064"
+  },
+  {
+    "key": "rgentropy",
+    "author": "H. Casini, E. Teste and G. Torroba",
+    "title": "Relative entropy and the RG flow",
+    "venue": "Journal of High Energy Physics 03, 089",
+    "year": "2017",
+    "url": "https://arxiv.org/abs/1611.00016"
+  },
+  {
+    "key": "fisher",
+    "author": "N. Lashkari and M. Van Raamsdonk",
+    "title": "Canonical energy is quantum Fisher information",
+    "venue": "Journal of High Energy Physics 04, 153",
+    "year": "2016",
+    "url": "https://arxiv.org/abs/1508.00897"
+  },
+  {
+    "key": "causalset",
+    "author": "L. Bombelli, J. Lee, D. Meyer and R. D. Sorkin",
+    "title": "Space-time as a causal set",
+    "venue": "Physical Review Letters 59, 521--524",
+    "year": "1987",
+    "url": "https://doi.org/10.1103/PhysRevLett.59.521"
+  },
+  {
+    "key": "cdt",
+    "author": "J. Ambjørn, J. Jurkiewicz and R. Loll",
+    "title": "Emergence of a 4D world from causal quantum gravity",
+    "venue": "Physical Review Letters 93, 131301",
+    "year": "2004",
+    "url": "https://arxiv.org/abs/hep-th/0404156"
+  },
+  {
+    "key": "asymptotic",
+    "author": "M. Niedermaier and M. Reuter",
+    "title": "The asymptotic safety scenario in quantum gravity",
+    "venue": "Living Reviews in Relativity 9, 5",
+    "year": "2006",
+    "url": "https://doi.org/10.12942/lrr-2006-5"
+  },
+  {
+    "key": "planck",
+    "author": "Planck Collaboration",
+    "title": "Planck 2018 results. VI. Cosmological parameters",
+    "venue": "Astronomy and Astrophysics 641, A6",
+    "year": "2020",
+    "url": "https://arxiv.org/abs/1807.06209"
+  },
+  {
+    "key": "eddington",
+    "author": "A. S. Eddington",
+    "title": "The Mathematical Theory of Relativity",
+    "venue": "Cambridge University Press",
+    "year": "1923",
+    "url": "https://assets.cambridge.org/97805210/91657/frontmatter/9780521091657_frontmatter.pdf"
+  },
+  {
+    "key": "einstein",
+    "author": "A. Einstein",
+    "title": "Die Grundlage der allgemeinen Relativitätstheorie",
+    "venue": "Annalen der Physik 354, 769--822",
+    "year": "1916",
+    "url": "https://doi.org/10.1002/andp.19163540702"
+  },
+  {
+    "key": "weinberg",
+    "author": "S. Weinberg",
+    "title": "A model of leptons",
+    "venue": "Physical Review Letters 19, 1264--1266",
+    "year": "1967",
+    "url": "https://doi.org/10.1103/PhysRevLett.19.1264"
+  },
+  {
+    "key": "pdg",
+    "author": "Particle Data Group",
+    "title": "Review of Particle Physics",
+    "venue": "Physical Review D 110, 030001",
+    "year": "2024",
+    "url": "https://pdg.lbl.gov/2024/"
+  },
+  {
+    "key": "polchinski",
+    "author": "J. Polchinski",
+    "title": "String Theory, volume I: An Introduction to the Bosonic String",
+    "venue": "Cambridge University Press",
+    "year": "1998",
+    "url": "https://assets.cambridge.org/97805216/72276/frontmatter/9780521672276_frontmatter.pdf"
+  },
+  {
+    "key": "wetterich",
+    "author": "C. Wetterich",
+    "title": "Exact evolution equation for the effective potential",
+    "venue": "Physics Letters B 301, 90--94",
+    "year": "1993",
+    "url": "https://doi.org/10.1016/0370-2693(93)90726-X"
+  },
+  {
+    "key": "banados",
+    "author": "M. Bañados and P. G. Ferreira",
+    "title": "Eddington's theory of gravity and its progeny",
+    "venue": "Physical Review Letters 105, 011101; erratum 113, 119901 (2014)",
+    "year": "2010",
+    "url": "https://doi.org/10.1103/PhysRevLett.105.011101"
+  },
+  {
+    "key": "cospans",
+    "author": "J. C. Baez and K. Courser",
+    "title": "Structured cospans",
+    "venue": "Compositionality 2, article 3",
+    "year": "2020",
+    "url": "https://arxiv.org/abs/1911.04630"
+  },
+  {
+    "key": "callen",
+    "author": "H. B. Callen",
+    "title": "Thermodynamics and an Introduction to Thermostatistics, second edition",
+    "venue": "Wiley",
+    "year": "1985",
+    "url": "https://www.wiley.com/en-gb/thermodynamics-and-an-introduction-to-thermostatistics-2nd-edition-p-9780471862567"
+  },
+  {
+    "key": "film",
+    "author": "D. Bordwell, K. Thompson and J. Smith",
+    "title": "Film Art: An Introduction, twelfth edition",
+    "venue": "McGraw-Hill",
+    "year": "2020",
+    "url": "https://www.mheducation.com/unitas/highered/changes/bordwell-film-art-12e.pdf"
+  },
+  {
+    "key": "marketing",
+    "author": "P. Kotler and K. L. Keller",
+    "title": "Marketing Management, fifteenth edition",
+    "venue": "Pearson",
+    "year": "2016",
+    "url": "https://www.pearsoned.co.in/prc/book/kevin-lane-keller-marketing-management-15e--15/9789332587403"
+  },
+  {
+    "key": "music",
+    "author": "F. Lerdahl and R. Jackendoff",
+    "title": "A Generative Theory of Tonal Music",
+    "venue": "MIT Press; original edition 1983",
+    "year": "1983",
+    "url": "https://mitpress.mit.edu/9780262621076/a-generative-theory-of-tonal-music/"
+  },
+  {
+    "key": "factorio",
+    "author": "Wube Software",
+    "title": "Factorio",
+    "venue": "Game and developer documentation; foreign-domain experimental control",
+    "year": "accessed 2026",
+    "url": "https://factorio.com/"
+  },
+  {
+    "key": "serena",
+    "author": "Serena contributors",
+    "title": "Serena: semantic retrieval and editing toolkit",
+    "venue": "Source repository and documentation; accessed 26 November 2026",
+    "year": "2026",
+    "url": "https://github.com/oraios/serena"
+  },
+  {
+    "key": "opencode",
+    "author": "OpenCode contributors / Anomaly",
+    "title": "OpenCode",
+    "venue": "Source repository; local source 2.4.1, separately installed executor 2.0.29; accessed 26 November 2026",
+    "year": "2026",
+    "url": "https://github.com/anomalyco/opencode"
+  },
+  {
+    "key": "solver",
+    "author": "S. Szeider",
+    "title": "Bridging language models and symbolic solvers via the Model Context Protocol",
+    "venue": "28th International Conference on Theory and Applications of Satisfiability Testing, LIPIcs 341, article 30",
+    "year": "2025",
+    "url": "https://doi.org/10.4230/LIPIcs.SAT.2025.30"
+  },
+  {
+    "key": "solverrepo",
+    "author": "S. Szeider and contributors",
+    "title": "MCP Solver",
+    "venue": "Source repository; accessed 26 November 2026",
+    "year": "2026",
+    "url": "https://github.com/szeider/mcp-solver"
+  },
+  {
+    "key": "mcp",
+    "author": "Model Context Protocol contributors",
+    "title": "Model Context Protocol: architecture",
+    "venue": "Specification, version 2025-06-18",
+    "year": "2025",
+    "url": "https://modelcontextprotocol.io/specification/2025-06-18/architecture"
+  },
+  {
+    "key": "orx",
+    "author": "alphaXiv / OpenResearch contributors",
+    "title": "orx-paper authoring skill",
+    "venue": "Pinned commit f6b1ff31b25e3252143f31911c34ce4135000a8e; authoring mechanics adapted by PIE",
+    "year": "accessed 2026",
+    "url": "https://github.com/alphaXiv/OpenResearch/blob/f6b1ff31b25e3252143f31911c34ce4135000a8e/agent-skills/orx-paper/SKILL.md"
+  },
+  {
+    "key": "codata",
+    "author": "NIST",
+    "title": "2022 CODATA recommended values of the fundamental physical constants",
+    "venue": "Reference dataset; accessed 26 November 2026",
+    "year": "2022",
+    "url": "https://physics.nist.gov/cuu/Constants/"
+  },
+  {
+    "key": "pie",
+    "author": "R. Kovaldins / PIE research project",
+    "title": "PIE Host Runtime, theorem spine and source-bound experimental records",
+    "venue": "Unpublished research software and source archive. Plugin package identifier 0.1.0+codex.20260928180854; source identities and later modifications recorded separately in the accompanying manifest",
+    "year": "2026",
+    "url": ""
+  },
+  {
+    "key": "parents",
+    "author": "R. Kovaldins / PIE research project",
+    "title": "The Dichotomy of a Multifaceted Holonomy, versions 0.1 and 0.2",
+    "venue": "Unpublished manuscripts, 31 October and 1 November 2026; archived unchanged with this successor",
+    "year": "2026",
+    "url": ""
+  },
+  {
+    "key": "undertaking",
+    "author": "R. Kovaldins / PIE research project",
+    "title": "Entity, purpose and role; proposed reason, meaning and intent",
+    "venue": "Source-status reconstruction supplied 26 November 2026, referring to exchanges of 24--25 November; the latter three definitions are extrapolations",
+    "year": "2026",
+    "url": ""
+  },
+  {
+    "key": "fivefold",
+    "author": "R. Kovaldins / 11D--PIE research archive",
+    "title": "Chiral fivefold / Fibonacci candidate",
+    "venue": "11D FreOS buried development data dump, section 32, with the related R11 operator-table source; archival proposal and derivation ancestry retained in the companion",
+    "year": "accessed 2026",
+    "url": ""
+  },
+  {
+    "key": "hkr",
+    "author": "R. Hermann and A. J. Krener",
+    "title": "Nonlinear controllability and observability",
+    "venue": "IEEE Transactions on Automatic Control 22(5), 728--740",
+    "year": "1977",
+    "url": "https://www.math.ucdavis.edu/~krener/1-25/10.IEEETAC77.pdf"
+  },
+  {
+    "key": "discipline",
+    "author": "R. Kovaldins",
+    "title": "LLMs and the erosion of scientific discipline",
+    "venue": "Author-supplied philosophical pressure and manuscript construction guidance; full originals retained with the companion sources",
+    "year": "2026",
+    "url": ""
+  },
+  {
+    "key": "birge1929",
+    "author": "R. T. Birge",
+    "title": "The Electronic Charge e",
+    "venue": "Nature 123, 318",
+    "year": "1929",
+    "url": "https://doi.org/10.1038/123318a0"
+  },
+  {
+    "key": "noyes1995",
+    "author": "H. Pierre Noyes",
+    "title": "Book review: Eddington's Search for a Fundamental Theory: A Key to the Universe, by C. W. Kilmister",
+    "venue": "SLAC-PUB-95-6945",
+    "year": "1995",
+    "url": "https://www.slac.stanford.edu/pubs/slacpubs/6750/slac-pub-6945.pdf"
+  },
+  {
+    "key": "milne1947",
+    "author": "E. A. Milne",
+    "title": "Fundamental Theory",
+    "venue": "Nature 159, 486--488",
+    "year": "1947",
+    "url": "https://doi.org/10.1038/159486a0"
+  },
+  {
+    "key": "azoulay2009",
+    "author": "P. Azoulay, J. S. Graff Zivin and G. Manso",
+    "title": "Incentives and Creativity: Evidence from the Academic Life Sciences",
+    "venue": "NBER Working Paper 15466, revised December 2011",
+    "year": "2009",
+    "url": "https://www.nber.org/papers/w15466"
+  },
+  {
+    "key": "boudreau2016",
+    "author": "K. J. Boudreau, E. C. Guinan, K. R. Lakhani and C. Riedl",
+    "title": "Looking Across and Looking Beyond the Knowledge Frontier: Intellectual Distance, Novelty, and Resource Allocation in Science",
+    "venue": "Management Science 62(10), 2765--2783",
+    "year": "2016",
+    "url": "https://doi.org/10.1287/mnsc.2015.2285"
+  },
+  {
+    "key": "sutherland2026",
+    "author": "A. Sutherland",
+    "title": "Verification files for the Lean proof of the Riemann Hypothesis",
+    "venue": "MIT; updated 25 November 2026, accessed 27 November 2026; public-case context only",
+    "year": "2026",
+    "url": "https://math.mit.edu/~drew/grh/"
+  }
+]

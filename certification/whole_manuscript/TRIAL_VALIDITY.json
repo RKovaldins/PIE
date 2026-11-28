@@ -1,0 +1,8 @@
+{
+  "schema": "frozen-trial-apparatus-validity-v0.1",
+  "run_directory": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\trial_runs\\run_002",
+  "actual_calls": 20,
+  "executor_errors": [],
+  "valid_for_adjudication": true,
+  "excluded_prior_run": "trial_runs/run_001: isolated dependency closure lacked the source-pinned factorio_factory import; not treated as a scientific result."
+}

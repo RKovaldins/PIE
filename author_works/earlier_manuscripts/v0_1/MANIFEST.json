@@ -1,0 +1,475 @@
+{
+  "schema": "pie-scoped-completion-manifest-v0.1",
+  "scope": "Requested research manuscript and selective holonomy/conjugacy prior-work recovery",
+  "artifacts": [
+    {
+      "path": "BUILD.json",
+      "sha256": "90ad060b33662ede653ce822735b307ed3afef0c03428f06a455b0b9427af4b4"
+    },
+    {
+      "path": "build_ledger.py",
+      "sha256": "738261b3157b8a18dd6820c937ab47357eae877e3c151dc8704620767ad5eb9f"
+    },
+    {
+      "path": "cases/commutator.json",
+      "sha256": "ef00edea69cf629caeb1dcfe94dab10811dfd3abed4bfce0dc1438118e794433"
+    },
+    {
+      "path": "cases/conjugate.json",
+      "sha256": "22983966ab466c6d35cbb5363b1a576f89cb99e91c2b391f6636ccb506b3b053"
+    },
+    {
+      "path": "cases/pure_gauge.json",
+      "sha256": "af05870d7929db7c7368597af8a304bcd4d6275faa6cf663ff3ebf69ce87c7fd"
+    },
+    {
+      "path": "CLAIM_INDEX.json",
+      "sha256": "e175d317256f9e3dd52e3b29a2e4892ad9c50b7845dfe497cd95a5d8c8f8e8eb"
+    },
+    {
+      "path": "commutator_CLOSURE.json",
+      "sha256": "e03bc3e0aa1fc1073065b2012d083db1d2f3ceb73aa53c73decdb4268096bf6d"
+    },
+    {
+      "path": "commutator_RETURN.json",
+      "sha256": "ae792ca78c3a930ccf5c47d02f07bbfb3563018bfef9ed021079df4f755a259e"
+    },
+    {
+      "path": "commutator_ROUTE.json",
+      "sha256": "8b77bce5b54f71dd37ca350cf64df9467dcd4b425fb5f3b0382940ee4cb24597"
+    },
+    {
+      "path": "commutator_WITNESS.json",
+      "sha256": "62d3e682d291b6448f85a009197f4eaf33a7e3d0bd12374a3a3a06536d4e3812"
+    },
+    {
+      "path": "compile_CLOSURE.json",
+      "sha256": "e03bc3e0aa1fc1073065b2012d083db1d2f3ceb73aa53c73decdb4268096bf6d"
+    },
+    {
+      "path": "compile_RETURN.json",
+      "sha256": "5f7eb9fde9cfd681bdbb85cdf95f26dbd232249529926815b79f9937fca96a2f"
+    },
+    {
+      "path": "compile_ROUTE.json",
+      "sha256": "286404ae2d0c7e24069dac271b86926c100ad89a40e7472e109d74dffe7e277a"
+    },
+    {
+      "path": "compile_WITNESS.json",
+      "sha256": "a702162e9525baf700379ff54b0cccf9eea9963d7478bb02763c46fb358e66ff"
+    },
+    {
+      "path": "COMPILED.json",
+      "sha256": "50653119a79d099cb9eb5b82b6bf37508b2aef1ab8ef53874814b343af8ba26d"
+    },
+    {
+      "path": "compiler.log",
+      "sha256": "8b8936d66af539b59eb201da15366f789e1cf2a88d8482d84029ebb90e7db2f0"
+    },
+    {
+      "path": "conjugate_CLOSURE.json",
+      "sha256": "e03bc3e0aa1fc1073065b2012d083db1d2f3ceb73aa53c73decdb4268096bf6d"
+    },
+    {
+      "path": "conjugate_RETURN.json",
+      "sha256": "ca22bfff6e93367fdf4d62cdc57be2b159144dc1b5d85b34d100b8feed55a578"
+    },
+    {
+      "path": "conjugate_ROUTE.json",
+      "sha256": "3574307bf970287c490fb42c2fd9c7e2a7db465b465632023b691b5d4f9f729e"
+    },
+    {
+      "path": "conjugate_WITNESS.json",
+      "sha256": "7c31db85c74110aa96db9b25b52636983756981388c16184f4da85dc39b24bc8"
+    },
+    {
+      "path": "DELIVERY.json",
+      "sha256": "b258599829bb9c04f20b7c7784776d257e54e2116a375d6f3b2ea36f6ac60183"
+    },
+    {
+      "path": "ENGINE_COMPLETION.json",
+      "sha256": "9d891d706a5ddc7f81b6ec5485f9fa8e1a893740dfe87b9be710982b3fbe0018"
+    },
+    {
+      "path": "ENGINE_START.json",
+      "sha256": "d9cf8398154f131a9daa1c65049f78249a4274964501f1f498d242c9e48d7bf5"
+    },
+    {
+      "path": "ENGINE_WORK_RECEIPTS.json",
+      "sha256": "cf4855c069c2c38951fab3bd501d034f84c993898ac2f6c4ce419957917c1042"
+    },
+    {
+      "path": "EXACT_CONTROLS.json",
+      "sha256": "6318bfbc40246b1b3d1bf61226d67bd14871c294052f0ec555a9390da7721e98"
+    },
+    {
+      "path": "finish_project.py",
+      "sha256": "53ac44905b7ece4047db1f94d4a21cc0e99b507f291a349e3ea9963e74213529"
+    },
+    {
+      "path": "FORMAL_MODEL.md",
+      "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+    },
+    {
+      "path": "initial_build/BUILD.json",
+      "sha256": "b31c8ccd49df21496eef976dcebc192aa3c3154bd8778cf6ee4eeeeb6eb35152"
+    },
+    {
+      "path": "initial_build/compile_CLOSURE.json",
+      "sha256": "e03bc3e0aa1fc1073065b2012d083db1d2f3ceb73aa53c73decdb4268096bf6d"
+    },
+    {
+      "path": "initial_build/compile_RETURN.json",
+      "sha256": "1d60dd059c5a717028cd49c0b836c13e5042e5798a29302858fbbb00bf5c83d9"
+    },
+    {
+      "path": "initial_build/compile_ROUTE.json",
+      "sha256": "1f0c0cba0f9d57fd6b2d58eaec7f76af9fc44e4e6c860f3b803699ca77782d56"
+    },
+    {
+      "path": "initial_build/compile_WITNESS.json",
+      "sha256": "5f6137a7b7401097675b12b25c6c327d3bcef3b1462dac1462d516a37d4f6cf1"
+    },
+    {
+      "path": "initial_build/COMPILED.json",
+      "sha256": "58577fc2ed6d154351eb6be9045f997c87c860b2746e38045102c3e79f7362c8"
+    },
+    {
+      "path": "initial_build/compiler.log",
+      "sha256": "7141b989199ab7200b0d396f91e9c774b09f52b45529a7331556a811d3c96676"
+    },
+    {
+      "path": "LITERATURE.json",
+      "sha256": "889bafff55c9562f6d6b71aef3d6bc36c9a7716cfe584235a47d0055ee17b2f0"
+    },
+    {
+      "path": "manuscript.pdf",
+      "sha256": "ff2cd03a3415ab3884647f4b3cf79d5367aa0c9895e168ddf4e09c36fcb7ab85"
+    },
+    {
+      "path": "manuscript.tex",
+      "sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+    },
+    {
+      "path": "MANUSCRIPT_CASE.json",
+      "sha256": "12dfe0046f25c169cfbb49136f604113d7a78f65229a5a60f6cff67aa7b4cfd3"
+    },
+    {
+      "path": "NATIVE_CONTROL_RESULTS.json",
+      "sha256": "fe23c0932cf2aa5e588934820fe9dd1e83700a7f870748771158da966ea57ec7"
+    },
+    {
+      "path": "native_stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "PILE_EXECUTION.json",
+      "sha256": "89279f11f61a6fb56647e81ab5396b790ccebd575b5f60977d816278b2f41f03"
+    },
+    {
+      "path": "PILE_REQUEST.json",
+      "sha256": "43963ac24a9ada186e0777cb0e4a217054c5e5fb5547590c7aae930175039806"
+    },
+    {
+      "path": "PILE_SPEC.json",
+      "sha256": "9eff8a45e73c6581c6979bddde5985c130f274b1d735e7e8cbb63b82b668501a"
+    },
+    {
+      "path": "PLAN.json",
+      "sha256": "411bb59ca79bcc8bfbded772780e1ef9bda578abd415075b1925c1741f0bbdff"
+    },
+    {
+      "path": "prepare_CLOSURE.json",
+      "sha256": "e03bc3e0aa1fc1073065b2012d083db1d2f3ceb73aa53c73decdb4268096bf6d"
+    },
+    {
+      "path": "prepare_RETURN.json",
+      "sha256": "a147ebeea1e9dbfd0796637e29c9b580d0fdf7c19647343e2e9c711ec64787f3"
+    },
+    {
+      "path": "prepare_ROUTE.json",
+      "sha256": "c1204646d95e6ad708f636b74fa74c379e76b2cffbea57e30d10bc4e7a3b4765"
+    },
+    {
+      "path": "prepare_sources.py",
+      "sha256": "1a8a0abd7ddd635cdfd616e53526d64d07e73e6c965c9a4308dd4bd865277fdb"
+    },
+    {
+      "path": "prepare_WITNESS.json",
+      "sha256": "174428ec073c81ff5ded2fd65aab256dab21e94b6ec50825f5e8121ff619c538"
+    },
+    {
+      "path": "PREPARED.json",
+      "sha256": "a1281b87560b1dbc5b66c1a930f6e9b27b37afe59db629d03eca7c1c1f0e2591"
+    },
+    {
+      "path": "PRIOR_WORK.md",
+      "sha256": "bcd70060ac3f3dd100ced262cd277fcafde7869bf231a83d4573fceb8b7d33d2"
+    },
+    {
+      "path": "pure_gauge_CLOSURE.json",
+      "sha256": "e03bc3e0aa1fc1073065b2012d083db1d2f3ceb73aa53c73decdb4268096bf6d"
+    },
+    {
+      "path": "pure_gauge_RETURN.json",
+      "sha256": "f9295b733390ab0af8ddbc7cf378d76e99263313a28e134240c2ae002d1376a2"
+    },
+    {
+      "path": "pure_gauge_ROUTE.json",
+      "sha256": "4add96c0e3184bd4d7e508f83702cdd05ea94b42483951abd547d54ed332d04a"
+    },
+    {
+      "path": "pure_gauge_WITNESS.json",
+      "sha256": "b221478cb62053270ff1ba4a25bb1c518a33b5eb9664fb7b82ac26455c62b873"
+    },
+    {
+      "path": "render_and_inspect.py",
+      "sha256": "4597ebce76b333bccf8d051d548f66396103bd1cd91d0c4dd2d3593f469e8cad"
+    },
+    {
+      "path": "RENDER_CHECK.json",
+      "sha256": "6f4a48839efcab8f71a7abc28fc7832e7a19ad7fb89dd60c17b94859dd68757a"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "97483d0a3dafc0eb14eed2f4938e0d06d600fb5b97829315cec133c303deefcc"
+    },
+    {
+      "path": "run_native.py",
+      "sha256": "d9f8f0946bddcd7bd962af59f055959db6f552be925921c7d299d4b9264e961c"
+    },
+    {
+      "path": "seal_packet.py",
+      "sha256": "428dc73e6e1924914d3ccd8ddfe83fc3fecc3c2fcc9cef1f23bc2307c614bfa4"
+    },
+    {
+      "path": "SOURCE_BINDINGS.json",
+      "sha256": "2a99023eeb98d5c97e059a3a832f9cfc62eed62af8d7e5734618f184ccfc1f63"
+    },
+    {
+      "path": "sources/action.json",
+      "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+    },
+    {
+      "path": "sources/conjugate.json",
+      "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+    },
+    {
+      "path": "sources/discovery_report.md",
+      "sha256": "e38d9844117d4c2c46c2fbd997404d466cfbfb1776338b77c86bedb99b3b1b15"
+    },
+    {
+      "path": "sources/discovery_witness.json",
+      "sha256": "501bf59dd95c3d7c3461ba11e0ace634991244f69a1919ceba324640fd9dd5c8"
+    },
+    {
+      "path": "sources/factorization.json",
+      "sha256": "36fb11e715d99a67d09834d111c20b181bc3a7b52b62a199eca74821e65509ac"
+    },
+    {
+      "path": "sources/formal_model.md",
+      "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+    },
+    {
+      "path": "sources/gauge.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+    },
+    {
+      "path": "sources/grammar.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+    },
+    {
+      "path": "sources/holonomy.md",
+      "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0"
+    },
+    {
+      "path": "sources/LICENSE.openresearch",
+      "sha256": "c84f7f49136436f347d86e71adb0a6bc132f0b5a3817d84bf572edee71bf33e7"
+    },
+    {
+      "path": "sources/null_erased.json",
+      "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea"
+    },
+    {
+      "path": "sources/null_report.md",
+      "sha256": "82ffc45ebd1aecdd76e5667f16804757378c4c2b447635594e289c6b39bce2bb"
+    },
+    {
+      "path": "sources/null_retained.json",
+      "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c"
+    },
+    {
+      "path": "sources/observer_report.md",
+      "sha256": "7c1a0dc3548f5c838839d23b9ba4337a6249704711ffdf75107ef79bc7dadf9d"
+    },
+    {
+      "path": "sources/omega.json",
+      "sha256": "c68619e7eaa5e301e1cce6ed3170df9176dc30272510c4d394faeb49a7451892"
+    },
+    {
+      "path": "sources/orx.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    },
+    {
+      "path": "sources/parent_pile.json",
+      "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    },
+    {
+      "path": "sources/producer_report.md",
+      "sha256": "1d034a3471b44e0f04163a0327cff42c592256fc2ca71acdb861e5ba8f05cfac"
+    },
+    {
+      "path": "sources/proof.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    },
+    {
+      "path": "sources/pullback.md",
+      "sha256": "9f3d03314c748161166aee26f73fdedb65cb9758f36e7730f9edc1f4a8bcd9d5"
+    },
+    {
+      "path": "sources/selection_report.md",
+      "sha256": "f92208fc2e22acda257b2efcd1f075d0629d52c6a0f5a01d55d7a11cf2b492a0"
+    },
+    {
+      "path": "sources/shell_witness.json",
+      "sha256": "51094a04bee0aeb3b6416b3a762dbd17452c03e478d59100d1ea993c2aa2844a"
+    },
+    {
+      "path": "sources/thesis.md",
+      "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+    },
+    {
+      "path": "USER_THESIS.md",
+      "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "e2383adb48c4f2463cb56572c83508df72b7d531528484b91461f893ea75ee74"
+    },
+    {
+      "path": "verify_manuscript.py",
+      "sha256": "33d5fc8ab1823a55e96b66c7acec372ae18a6aeb6649ab499beabf9f97932371"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "parent_pile",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\expansions\\em_gravity_collision_v0_3\\PILE_SPEC_v0_3.json",
+      "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    },
+    {
+      "role": "holonomy",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+      "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0"
+    },
+    {
+      "role": "gauge",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+    },
+    {
+      "role": "grammar",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+    },
+    {
+      "role": "conjugate",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\conjugate_operational_lanes_core_update_package_v0_1\\conjugate_operational_lanes_core_update_package_v0_1.json",
+      "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+    },
+    {
+      "role": "proof",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\PROOF_CLOSURE_THEOREM.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    },
+    {
+      "role": "orx",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\ORX_PAPER.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    },
+    {
+      "role": "action",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\response_selection\\ACTION_AND_CONSTRAINTS.json",
+      "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+    },
+    {
+      "role": "discovery_report",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\research_discovery_v0_1\\REPORT.md",
+      "sha256": "e38d9844117d4c2c46c2fbd997404d466cfbfb1776338b77c86bedb99b3b1b15"
+    },
+    {
+      "role": "discovery_witness",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\research_discovery_v0_1\\NATIVE_EXECUTION_WITNESS.json",
+      "sha256": "501bf59dd95c3d7c3461ba11e0ace634991244f69a1919ceba324640fd9dd5c8"
+    },
+    {
+      "role": "producer_report",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\response_producer_v0_1\\REPORT.md",
+      "sha256": "1d034a3471b44e0f04163a0327cff42c592256fc2ca71acdb861e5ba8f05cfac"
+    },
+    {
+      "role": "selection_report",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\response_selection_v0_1\\REPORT.md",
+      "sha256": "f92208fc2e22acda257b2efcd1f075d0629d52c6a0f5a01d55d7a11cf2b492a0"
+    },
+    {
+      "role": "observer_report",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\observer_mechanisms_v0_1\\REPORT.md",
+      "sha256": "7c1a0dc3548f5c838839d23b9ba4337a6249704711ffdf75107ef79bc7dadf9d"
+    },
+    {
+      "role": "null_report",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\null_discovery_skill_v0_1\\REPORT.md",
+      "sha256": "82ffc45ebd1aecdd76e5667f16804757378c4c2b447635594e289c6b39bce2bb"
+    },
+    {
+      "role": "null_erased",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\NULL_ERASED.json",
+      "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea"
+    },
+    {
+      "role": "null_retained",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\NULL_RETAINED.json",
+      "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c"
+    },
+    {
+      "role": "shell_witness",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\observer_mechanisms_v0_1\\CODEX_SHELL_LOSSLESS_WITNESS.json",
+      "sha256": "51094a04bee0aeb3b6416b3a762dbd17452c03e478d59100d1ea993c2aa2844a"
+    },
+    {
+      "role": "factorization",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\natural_constants\\registry\\backward_factorization_v0_1.json",
+      "sha256": "36fb11e715d99a67d09834d111c20b181bc3a7b52b62a199eca74821e65509ac"
+    },
+    {
+      "role": "omega",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_omega_residue_seat_v0_1\\epoch_6_omega_residue_seat_v0_1.json",
+      "sha256": "c68619e7eaa5e301e1cce6ed3170df9176dc30272510c4d394faeb49a7451892"
+    },
+    {
+      "role": "pullback",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_finestructure_doodle_pullback_v0_1\\EPOCH_6_FINESTRUCTURE_DOODLE_PULLBACK_v0_1.md",
+      "sha256": "9f3d03314c748161166aee26f73fdedb65cb9758f36e7730f9edc1f4a8bcd9d5"
+    },
+    {
+      "role": "thesis",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\USER_THESIS.md",
+      "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+    },
+    {
+      "role": "formal_model",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\FORMAL_MODEL.md",
+      "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+    }
+  ],
+  "parents": [
+    {
+      "path": "../../updates/manuscript_path_v0_1/MANIFEST.json",
+      "sha256": "73e22bd14b15e320fce2863cda6c333a87d5d4fd65aa7bce246c3a936077ee85"
+    }
+  ],
+  "excluded": "Rendered page/contact PNGs are reproducible QA products; RENDER_CHECK.json records their reviewed result.",
+  "core_promoted": false,
+  "scientific_claims": "Roles and open relations retained in MANUSCRIPT_CASE.json; compilation is not theorem seating."
+}

@@ -1,0 +1,227 @@
+{
+  "schema": "cognition-experiment-final-source-manifest-v0.1",
+  "status": "COMPLETE_WITH_INTERPRETATION_BINDINGS_OPEN",
+  "sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\ARTIFACT_INVENTORY.json",
+      "sha256": "e1ffd3f75a960e41fee0a3d8f580e56aa63ef9e9f10035118748ff152e72beff"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\bootstrap_verification_sources.py",
+      "sha256": "f4dc5216e0a4ade88db370becfdd605b595958f75b6f2ce5589727e0b3f602cc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\build_model.py",
+      "sha256": "967ba63aefcda6f7ba5ab3f3a6130f654e569bf312099232cb7c6e929d39610e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\BUILD_RECEIPT.json",
+      "sha256": "7acbfa3682631036ed9b9a433e783f691bbc8a591575ac6eee20f5faa8481e34"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\certify_claim.py",
+      "sha256": "e13383c0bafa252eca435edd8665a7c1b84be5fb98bdc0950d12328f6b8e1400"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_CONTROL_RESULTS.json",
+      "sha256": "a52b4a94509dc9b3cf7f96e4149e763eb2b0a062c09ec7478af8db82181e8093"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CLAIM_SCHEMA.json",
+      "sha256": "faceefebf2830dd751ae9cbecd788a010de564c4cde42d9ad0f9f732d3541717"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM.json",
+      "sha256": "87b8ac5bd44fe132bae0c7cae56a9d93eaaec666d192fd27a086f3f51ac47c16"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM_RESULT.json",
+      "sha256": "b0e6d803b69f7185165ad53f9345db60439f06b3d121ff3597d680ae0637ab88"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\ENGINE_FINAL.json",
+      "sha256": "d8e4a58dfc965a19825fd6fbb49fb5a933671cef8b9c18af7845755998a8c26e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\ENGINE_START.json",
+      "sha256": "078e4dc6ebc4d550bdb3eb246a6d149f864cd9eb3ba6d2afd92c96a67a6febc3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\EVIDENCE_BINDINGS.json",
+      "sha256": "7cb9dcd433561843e6f132bba040c08b19d111ffd89ae6fd89700229b97eb025"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Audit.lean",
+      "sha256": "00e02b174a60c30f003205af3471b16329e3b17276ad5d2629cf713cde0e536f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Challenge.lean",
+      "sha256": "3bcaa7cfee8dafe9a320514f718a86b15fc4ab69616062ec898d2d947022d1d8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Definitions.lean",
+      "sha256": "e6134d81cd91cfa0895560fa4e026385942d535b5bebf967ae2a85081e80635a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\lakefile.toml",
+      "sha256": "8ad0ff5225a708bfdf45e1ebf2c5d29759a2d229b9a5c1f5da9fc72c4be330e2"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Main.lean",
+      "sha256": "d3dedf0c2277abdab6a3acbc06552cde7519ce1d8e16f37ae74f449099b543cb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\FORMAL_CLAIM.json",
+      "sha256": "13c149d26380bb2746c5ea6815b630020f1fe02edb0e0fe358707d74645e80d0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\FORMAL_CLAIM_RESULT.json",
+      "sha256": "0c3cda24b205c1a17054211ad4654a2493485a305600792f29a4ae6a8eede5d4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\INITIAL_INTAKE_OBSTRUCTION.json",
+      "sha256": "87308001c09c01b50dd2c810eb548be9fa5e0ab1aa9554e4e0367f34f3f298a5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stderr",
+      "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\comparator.stdout",
+      "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\EXECUTOR_JOURNAL.json",
+      "sha256": "9265986f6694820e14382116a208d5dda0e04bf6f013bae3c75984ad2f2767ae"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\EXPORT_TARGETS.json",
+      "sha256": "e803a53f4340b44f79055ee155128a8004ea18a0969235bea5305d094969d8f3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+      "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\rejudge_002\\comparator.stdout",
+      "sha256": "dafc616ab8f7ec9fc629f7cdc297dab7a382cd88c8a20ae18904fca232318348"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\rejudge_002\\FORMAL_CERTIFICATION.json",
+      "sha256": "4f45e629518ab86d3e2c7e81779a41f011620bebdd6df877df1df5de93f285e8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+      "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL_DEPENDENCIES.json",
+      "sha256": "3c22826f17a03bcfdaa06c5efa000a24ac160f54c2fce17433cbe7eeb1ad07f4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\NATIVE_LINEAGE.json",
+      "sha256": "376984c0ccd5d50e67ac2a2f846e34c1695f54dca89c4d94d013fab3458c7cc7"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\NATIVE_PILE.json",
+      "sha256": "1c2e73cdac0f14dffb56c65e48cb8143bc7579ca4b123d68ff1350b28b339368"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\PILE_INTAKE.json",
+      "sha256": "f8e37f016a3d3a8528a3cddb49fd9f2c8c8479b3d42a62065079e91b0a1e1719"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\PILE_RECEIPT.json",
+      "sha256": "6d7796b3153c764f8d3236755fa5bb4d5cca3124705ccfa19560a7b166c4f97d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\PILE_SPEC.json",
+      "sha256": "e90e3116ad5e6bf26896e831983175e276ff4da8ecb5f85111aa22628ce5a56d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\PLAN.json",
+      "sha256": "a3ce76ae8756ed13cf8faa99590a178057fca75a8dd45dea8ed5a938dc889e13"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\README.md",
+      "sha256": "648a13b8d811d43272d893d60cd66a8bb15ad385ffae1cecf75c30edf14214b0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\rejudge_exports.py",
+      "sha256": "b57d86b0e57c57506d9d83c46521a8afe9e5abbca65442e35e190f6e473bebeb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REPORT.md",
+      "sha256": "64458c0c7082610f707dd94d0b59504f3138d10fe3568b7c775030ae7516f67f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REQUEST.json",
+      "sha256": "3049241abc014c439c84c4b4f2da1ab0e5d0c82bcad711f52d1eb17edabcd4c5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\RESULT.json",
+      "sha256": "17716eeff4b7945341fdb44f9f71fd7c1e923427d3f91eef69a2c8dcb7021e7e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\run_claim_controls.py",
+      "sha256": "ca4d2a03c129ebe4d65a4eb1c0a8c8283fdaae45b2f25aea791e05d03febc1f0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\run_lean_certification.py",
+      "sha256": "182da667a2ef8f838a571a14b68dd449b065ed7d971d2808f63cb500f072bcdc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\run_minimal_certification.py",
+      "sha256": "f03b7fcba1d99d865e1671d311dc7492137d7e6f85f96c5af953e7f104744710"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\run_statement_control.py",
+      "sha256": "a19ae7c0aa5eec4aa2bf20567c7f234266e251ea7e4aca9f41b7905c158d676a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\STATEMENT_CONTROL_RESULT.json",
+      "sha256": "038a6e3c2eee44027e94bc9c218db93e8272ca4caf6caa09aafa524cc23e6356"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\SOURCE_MANIFEST.json",
+      "sha256": "efd959f48d1ca83f095ec897924e8bc438dfaa042dd45d69ba7a8155ef3f1b3d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CURRENT_STATE.json",
+      "sha256": "e2b2aa111a3feefb2e10caa1d5542d189674dfaf6fb379394e7fcdf7451d490b"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\WORKFLOW_RETURN.json",
+      "sha256": "ef822a6e87c7027f6bd679cb5af21e21bd9e78b5f80b87d849a59a7e045b588b"
+    }
+  ],
+  "frozen_dependencies": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL_DEPENDENCIES.json",
+    "sha256": "3c22826f17a03bcfdaa06c5efa000a24ac160f54c2fce17433cbe7eeb1ad07f4"
+  },
+  "object_inventory": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\ARTIFACT_INVENTORY.json",
+    "sha256": "e1ffd3f75a960e41fee0a3d8f580e56aa63ef9e9f10035118748ff152e72beff"
+  },
+  "toolchain_sources": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\verification_sources\\SOURCE_MANIFEST.json",
+    "sha256": "efd959f48d1ca83f095ec897924e8bc438dfaa042dd45d69ba7a8155ef3f1b3d"
+  },
+  "core_promotion": false,
+  "workflow_closure": {
+    "status": "REOPEN_CURRENT",
+    "return": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\WORKFLOW_RETURN.json",
+      "sha256": "ef822a6e87c7027f6bd679cb5af21e21bd9e78b5f80b87d849a59a7e045b588b"
+    },
+    "current_state": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\CURRENT_STATE.json",
+      "sha256": "e2b2aa111a3feefb2e10caa1d5542d189674dfaf6fb379394e7fcdf7451d490b"
+    },
+    "reason": "BIND_EFFECTS_TO_AUTHORIZED_BOUNDARY"
+  }
+}

@@ -1,0 +1,1 @@
+{"status": "RETURNED", "trace": ["3", "4", "18", "47", "119"], "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py", "construction": {}}

@@ -1,0 +1,12 @@
+{
+  "parent_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_12_working_files\\dichotomy_of_a_multifaceted_holonomy.tex",
+    "sha256": "dd41cb4d4dafb6f7f81e44777b2e77b4d97539be6d1a6313c506fe5b0318be70"
+  },
+  "existing_claim_records_unchanged": true,
+  "claim_count": 49,
+  "source_code_changed": false,
+  "generated_listing_ast_unchanged": true,
+  "mathematical_statement_changes": "None. Existing statements and equation text retained; explanatory identities and a recorded generated-program example added.",
+  "theorem_heading_changes": "Removed source-number ancestry labels; unchanged statements and proof premises."
+}

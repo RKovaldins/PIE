@@ -1,0 +1,16 @@
+{
+  "schema": "whole-frozen-certification-current-state-v0.1",
+  "state": "STOPPED_AT_ACTUAL_VERDICT",
+  "verdict": "NOT_CERTIFIED_WITH_FORMALIZATION_GAPS",
+  "full_formalization_complete": false,
+  "result": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\RESULT.json",
+    "sha256": "cb3d3e298085a2181b7b6b1e06ef82691878d09203cfec2226bdab9bad484cd3"
+  },
+  "report": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\REPORT.md",
+    "sha256": "5fc8dedbf34e7003b619315c7f9113d6d6678ffc5b9fcbdc71cf3aba590938e3"
+  },
+  "candidate_mutations": false,
+  "automatic_continuation_authorized": false
+}

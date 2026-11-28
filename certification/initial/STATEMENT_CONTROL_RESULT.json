@@ -1,0 +1,42 @@
+{
+  "positive_certificate": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+    "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+  },
+  "modified_challenge": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\projects\\challenge\\WrongChallenge.lean",
+    "sha256": "33ab97a3f6e867f5dd4e8e1aac69e3bf7ec8e8488e9f9c6b9daf623900340691"
+  },
+  "changed_statement": "proofOfCognition : False",
+  "solution_export_unchanged": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\solution.export",
+    "sha256": "90b2efecb285a344f2ee12806db73d718d7399fdc642f14eac38a9ddb4167aab"
+  },
+  "checker_return": {
+    "label": "compare_different_statement",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+      "comparator",
+      "--config",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\statement_control\\comparator.json",
+      "--challenge-from-export",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\statement_control\\wrong_challenge.export",
+      "--solution-from-export",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\solution.export",
+      "--inadvisably-no-sandbox"
+    ],
+    "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\statement_control",
+    "exit": 1,
+    "elapsed_s": 0.312,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\statement_control\\compare_different_statement.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\statement_control\\compare_different_statement.stderr",
+      "sha256": "732c2c7fcbc5a4f790f568d1c48da733eb928304486a4d0b661279361df47446"
+    }
+  },
+  "diagnostic": "WARNING: Sandbox disabled, this run is not trustworthy.\nerror: Challenge and solution theorem statement do not match: 'proofOfCognition'\n",
+  "status": "OBSERVED_CHECKER_RETURN"
+}

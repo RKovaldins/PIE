@@ -1,0 +1,52 @@
+{
+  "intake": {
+    "status": "NEEDS_BINDINGS",
+    "operational_role": "construction_obligation",
+    "required_relation": "CORRECT_BOUND_SCHEMA_OR_INPUT",
+    "form": {
+      "required": [
+        "correct the bound schema/input field"
+      ],
+      "error": "source closure exceeds 128; refine the input field",
+      "operation_recovery": {
+        "method": "caller-selected operation/form; not semantic entailment",
+        "candidates": [
+          {
+            "identity": "ConstructPile",
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+              "sha256": "36ea71dcb897b5cd7e5a18b05ebd5eefbc658b8c67c62a243ac0368c9549e5fa",
+              "pointer": "/operations/1548"
+            },
+            "evidence": {
+              "mode": "caller_selected_form",
+              "matched_groups": []
+            }
+          }
+        ],
+        "referents": [
+          {
+            "identity": "ConstructPile",
+            "matched_aliases": [
+              "ConstructPile",
+              "ConstructPile"
+            ],
+            "role": "REFERENCE_NOT_EXECUTION"
+          }
+        ],
+        "request_aperture": {
+          "aperture_id": "request_aperture_c3a0bb2c3e4cbab0",
+          "structural_signature_digest": "efe3ef24b4566138814946a5ec939d388faa61ec5c44dcf760766652daa95de3",
+          "role": "DEMAND_RELATIVE_DOMAIN_EVIDENCE"
+        }
+      },
+      "schema_source": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+        "sha256": "36ea71dcb897b5cd7e5a18b05ebd5eefbc658b8c67c62a243ac0368c9549e5fa",
+        "pointer": "/operations/1548"
+      },
+      "unencoded_demand": "ConstructPile"
+    }
+  },
+  "scope": "Preparatory source-aperture limit, not the cognition certification result."
+}

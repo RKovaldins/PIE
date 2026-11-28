@@ -1,0 +1,86 @@
+{
+  "mode": "vacuous",
+  "contract": {
+    "actions": {
+      "move": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "dimension": 4,
+    "epoch": "cluster_expand",
+    "queries": {
+      "task": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "source_bindings": [],
+    "test_depth": 3
+  },
+  "observations": [
+    {
+      "row": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "5",
+      "origin": "external measured source coordinate"
+    },
+    {
+      "row": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "value": "1",
+      "origin": "external measured source coordinate"
+    },
+    {
+      "row": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "value": "11",
+      "origin": "external measured source coordinate"
+    }
+  ],
+  "word": [
+    "move",
+    "move",
+    "move"
+  ],
+  "query": "task",
+  "runtime_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin",
+  "work": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous\\call_019",
+  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py"
+}

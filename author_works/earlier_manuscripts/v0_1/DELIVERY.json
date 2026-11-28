@@ -1,0 +1,11 @@
+{
+  "status": "MANUSCRIPT_AUTHORED_COMPILED_AND_VISUALLY_REVIEWED",
+  "pages": 15,
+  "words": 5665,
+  "claims": 19,
+  "external_sources": 6,
+  "checks": 83,
+  "native_work_returns": 7,
+  "pdf_sha256": "ff2cd03a3415ab3884647f4b3cf79d5367aa0c9895e168ddf4e09c36fcb7ab85",
+  "tex_sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "module": "FinishRanks",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\FinishRanks.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\FinishRanks.lean"
+    ],
+    "exit": 0,
+    "elapsed_s": 37.375,
+    "source_sha256": "9f858f441ea6443fe7fa4ef7fb6c8b488fda612eeccf25fab585da9195ee037d"
+  }
+]

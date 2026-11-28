@@ -1,0 +1,38 @@
+{
+  "schema": "holonomy-v05-originating-pressure-v0.1",
+  "request": "Restore the original philosophical pressure as an explicit argument in the paper, including chatbot hiring interviews and HUMAN EVALUATE MACHINE. Include all relevant used models in the appendix; rebuild PDF. Repo later.",
+  "original_sources": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\attachments\\e7663d37-7097-4bbb-b6cf-60aa7ce25c01\\Pasted text.txt",
+      "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\attachments\\470e4d6b-84e8-465c-ba40-c8706e38dd35\\Pasted text.txt",
+      "sha256": "187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb"
+    }
+  ],
+  "status": {
+    "scientific_discipline": "authorial methodological and moral argument",
+    "interviews": "authorial normative objection and authority direction",
+    "recovered_concepts": [
+      "entity",
+      "purpose",
+      "role"
+    ],
+    "extrapolated_concepts": [
+      "reason",
+      "meaning",
+      "intent"
+    ]
+  },
+  "editorial_rule": "Retain negation when it establishes a consequential distinction; express scope through premises, domain and consequences.",
+  "preserve": [
+    "unchanged earlier manuscripts",
+    "all 42 theory-zoo heads and references",
+    "existing exact results and runtime evidence",
+    "model-specific carriers, assumptions and unbound joins"
+  ],
+  "excluded_mathematical_input": "Alpoge/Lean/Claude branch and dependent conclusions",
+  "repository": "DEFERRED",
+  "runtime_changes": false
+}

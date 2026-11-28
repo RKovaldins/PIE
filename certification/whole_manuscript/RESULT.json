@@ -1,0 +1,101 @@
+{
+  "schema": "whole-frozen-manuscript-certification-verdict-v0.1",
+  "verdict": "NOT_CERTIFIED_WITH_FORMALIZATION_GAPS",
+  "requested_full_formalization_completed": false,
+  "freeze_seal": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\FREEZE_SEAL.json",
+    "sha256": "a50e41b276dbdb796183682129c797677e6890f794133a65ef845574ac8dcf35"
+  },
+  "dependency_extension": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\DEPENDENCY_EXTENSION.json",
+    "sha256": "2876a0f5d2431da6582ea3cfc5c5d2de520886795687b5267a1cb4f0991a8ecb"
+  },
+  "preservation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\PRESERVATION_RESULT.json",
+    "sha256": "967e36d1b58ccdc670d06ef65f7359965638f1d22898af6a51a8cab3e39cbe2a"
+  },
+  "claim_records": 49,
+  "model_groups": 14,
+  "claim_kind_counts": {
+    "design_commitment": 4,
+    "formal_result": 28,
+    "hypothesis": 5,
+    "observation": 12
+  },
+  "formalization_coverage_counts": {
+    "AUTHORIAL_COMMITMENT_RETAINED": 4,
+    "HYPOTHESIS_RETAINED": 5,
+    "SOURCE_RECORDED_OBSERVATION": 12,
+    "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE": 16,
+    "TYPED_STATEMENT_PROOF_UNDISCHARGED": 1,
+    "UNFORMALIZED_MATHEMATICAL_CLAIM": 11
+  },
+  "numbered_source_environments": 17,
+  "declared_kernel_clauses": 31,
+  "discharged_kernel_clauses": 30,
+  "original_checker": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\ORIGINAL_CHECKER_RESULT.json",
+    "sha256": "c0ac8268729478555b5e2d64105f0bc8aceaf552a58d160878508cf93e9dea4d"
+  },
+  "original_declared_target_accepted": false,
+  "declared_target_rejection": "Illegal axiom detected: sorryAx, representing undischarged S16 proof translation. Rejected before independent kernel execution. This is not a mathematical refutation of S16.",
+  "discharged_face_accepted": true,
+  "discharged_face_kernel_acceptance": [
+    "Lean paranoid kernel accepts the solution",
+    "nanoda kernel accepts the solution",
+    "Lean default kernel accepts the solution"
+  ],
+  "whole_claim_coverage": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\CLAIM_COVERAGE.json",
+    "sha256": "bd5a90b6cae47ee75234520f94bdd60dfa27896b24cce96d057edd0e55c25d3a"
+  },
+  "whole_cognition_heading": "NO_FAITHFUL_CLOSED_WHOLE_PROPOSITION_BOUND",
+  "colosseum": {
+    "frozen": {
+      "role": "standalone emitted artifact",
+      "passed": 3,
+      "failed": 5,
+      "scope": "eight frozen operative trials, not all manuscript assertions",
+      "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "full_certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "unbound_trial_laws": 0,
+      "native_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\facbd32aad4bacda576efa118fb3d42e08e2dba613a58746fbe28f84ebaf01a4.json",
+        "sha256": "c188e63d145ef41e1a854fbc95573cbfdb801a777e16939916235e9620cc0473"
+      },
+      "result": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\FROZEN_VERIFICATION_RESULT.json",
+        "sha256": "15ed163dab38896f7e981afd3d6fc341c2f70d1b64bf630805ebd980b6102b38"
+      }
+    },
+    "reconstructing": {
+      "role": "already-existing frozen constructor",
+      "passed": 8,
+      "failed": 0,
+      "scope": "eight frozen operative trials, not all manuscript assertions",
+      "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+      "full_certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "unbound_trial_laws": 0,
+      "native_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\bfbfff97b938f5594683bb46d2cd0032e54ae9fc474f4a59ea0a6e80043b935e.json",
+        "sha256": "b66705735eb3aabcd2fa1932825605a9452caa23c74eae5ad71478ad4bb852d9"
+      },
+      "result": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\RECONSTRUCTING_VERIFICATION_RESULT.json",
+        "sha256": "696f5b26116028bbb9b14b76ca5078de8ecc0f1498c16d858995c2016b8e281f"
+      }
+    }
+  },
+  "contrasts_with_requested_prediction": "The full manuscript was not shown to pass RH certification, and the complete existing constructor did not fail the eight operative trials. Its standalone emitted artifact failed five.",
+  "stop_applied": true,
+  "candidate_changed": false,
+  "claims_weakened": false,
+  "trials_weakened": false,
+  "passing_control_substituted": false,
+  "automatic_repair_authorized": false,
+  "remaining_work_not_executed": [
+    "Translate the remaining mathematical claims and the open general torus proof without changing their statements.",
+    "Bind the full scientific/empirical and proposed-model target without treating hypotheses or commitments as established theorems.",
+    "Supply any broader operational trial requirements explicitly; the frozen eight-trial field is retained unchanged."
+  ]
+}

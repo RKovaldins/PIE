@@ -1,0 +1,59 @@
+{"source": {"path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\new stuff\\physics_R11_atlas_2026_05_24\\paper\\physics_r11_explicit_operator_table_source.tex", "sha256": "9686e64a166c1fa7954ad592c5dacb1986f114456a5f01a11c572b7b1165878a"}, "line_range_1_based": [75, 131]}
+
+75: 3 / \(C_3\)
+76: &
+77: \(O_3\)
+78: &
+79: space \(z\) or spatial closure
+80: &
+81: \(\mathcal O_3,\ C_3\)
+82: &
+83: \[
+84: C_3=\operatorname{Close}(M_1,M_2,M_3)
+85: \]
+86: &
+87: expected seed for \(R4\)-family compression
+88: &
+89: strong candidate
+90: \\
+91: 
+92: 4
+93: &
+94: \(O_4\)
+95: &
+96: time / foliation update
+97: &
+98: \(N_{(2,O)}\)
+99: &
+100: \[
+101: N_A[V]=s_A{}^aR_a{}^iV_i=0
+102: \]
+103: &
+104: \(R4(2,5)\) without \(O_5\);
+105: \(R5(2,6)\) with \(O_5\)
+106: &
+107: selected-face candidate
+108: \\
+109: 
+110: 5 / \(C_5\)
+111: &
+112: \(O_5\)
+113: &
+114: observer aperture projection
+115: &
+116: \(F_{\rm re},\ \Pi_\star\)
+117: &
+118: \[
+119: \Pi_\star
+120: =
+121: \arg\min_{\Pi}
+122: \left[
+123: \operatorname{Tr}(\Pi)
+124: +\lambda|\Omega_{11}[\Pi]-1|^2
+125: +\mu\mathcal V_{\rm illegal}
+126: \right]
+127: \]
+128: &
+129: \(R5(2,6)\)
+130: &
+131: strong candidate

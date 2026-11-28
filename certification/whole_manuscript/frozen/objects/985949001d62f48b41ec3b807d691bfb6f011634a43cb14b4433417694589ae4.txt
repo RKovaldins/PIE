@@ -1,0 +1,1536 @@
+# 11D/FreOS buried-context data dump
+Generated from the active archive chat state.
+Purpose: reduce context loss by preserving older/buried equations, roles, and branch statuses.
+
+================================================================================
+0. META-STATUS / HOW TO READ THIS
+================================================================================
+
+This dump is not a polished proof. It is a recovery ledger: old intuitions, equations,
+operator placements, and branch meanings that are easy to forget because later compressions
+absorbed them.
+
+Operational rule:
+    Keep equations/operators only if they reduce independent branches, force constraints,
+    preserve recoverability, or explain a repeated readout pattern.
+
+Core action sentence:
+    expand -> select -> project -> collapse/observe
+
+Core law:
+    selective inclusion / broad exclusion
+
+Core discovery:
+    the model is projecting itself.
+
+================================================================================
+1. ACTIVE HIGH-LEVEL SPINE
+================================================================================
+
+Post-Colosseum / R11 spine:
+
+    I[a;f,e]
+      -> U_11
+      -> Omega_11
+      -> F_re
+      -> Pi/Q
+      -> N_(2,O)
+      -> beta, zeta
+      -> q_Q
+      -> Lambda_eff(q_Q)
+      -> C_0[(P_0,W_0)]
+      -> S_engine[Xi,R,D_src]
+      -> Xi_phys, R, D
+      -> M_X, P_X, J_X
+      -> terminal two-face readout
+      -> O_obs
+
+Older terminal readout:
+    D_ab -> M_X -> P_X -> J_X -> O_X
+
+v0.2 terminal observer-readout patch:
+    D_ab -> (Pi_O^- D, Pi_O^+ D) -> Ferment_O -> Read_O -> O_obs
+
+State-facing:
+    O_obs = Read_O(Ferment_O(Pi_O^- X, Pi_O^+ X))
+
+Debt-facing:
+    O_obs = J_O Read_O(Ferment_O(Pi_O^- D, Pi_O^+ D))
+
+Interpretation:
+    M_X/P_X/J_X are now pre-terminal measurement geometry.
+    The final observer readout is explicitly two-face fermentation + read.
+
+================================================================================
+2. THREE META-LAWS: ALL -> TWO -> ONE
+================================================================================
+
+Law of All:
+    infinite/legal possibility space of transformed faces
+
+    L_All(X) = closure({ X_theta = Pi_theta T_theta X T_theta^{-1} Pi_theta : theta in Theta })
+
+If recursive/fractal:
+    L_All(X) = union_r T_r(L_All(X))
+
+Law of Two:
+    minimal recoverable split
+
+    partial_2 X = (X^-, X^+)
+    Ferment(X^-, X^+) = X_rec
+    coverage = 1
+    conflicts = 0
+
+Projector form:
+    Q = I - Pi
+    X = Pi X Pi + (Pi X Q + Q X Pi) + Q X Q
+    I_X = Pi X Q + Q X Pi = [Pi,[Pi,X]]
+
+Tensor form:
+    2 C_T + C_L = 0
+
+Scalar aperture form:
+    zeta^2 = 2
+
+Terminal readout form:
+    D_ab -> (Pi_O^- D, Pi_O^+ D) -> Ferment_O -> Read_O
+
+Law of One:
+    closure of lawful recovered faces into one parent object
+
+    L_1(X) = Cat(X) / ~ = Close(all legal recovered faces)
+    or
+    L_1(X) = colim(Cat(X))
+
+Compressed:
+    All expands. Two recovers. One closes.
+
+================================================================================
+3. CAT(X), DEJA-VU CAT, AND FERMENTATION
+================================================================================
+
+Cat(X):
+    closed category of legal transformed faces of X.
+
+Legal transformed face:
+    X_theta = Pi_theta X Pi_theta
+
+Different faces:
+    X_theta != X_theta'
+
+Parent closure:
+    X_theta, X_theta' in Cat(X)
+
+Lawful transport:
+    X_theta --T_{theta->theta'}--> X_theta'
+
+Anchor-ratio transport:
+    invariant:
+        R_A(X_theta') = R_A(X_theta)
+
+    equivariant:
+        R_A(X_theta') = rho(T_{theta->theta'}) R_A(X_theta)
+
+    A = (Lambda, beta, zeta)
+
+Deja-vu cat:
+    new transformed face + old parent-recognition
+
+Condition:
+    X_theta != X_theta'
+    X_theta, X_theta' in Cat(X)
+    R_A closes under T
+
+Spine placement:
+    X -> Pi/Q -> Cat(X) -> D_ab -> (Pi_O^-D, Pi_O^+D) -> Ferment_O -> Read_O -> O_obs
+
+Key distinction:
+    Cat(X): many legal transformed faces remain one parent object.
+    Ferment_O: paired two-face normals resolve into one terminal observer readout.
+
+Fermentation operator:
+    Ferment(A,B)(p) =
+        A(p)        if A known, B unknown
+        B(p)        if B known, A unknown
+        A(p)        if A=B on known overlap
+        FAIL        if A != B on known overlap
+        unknown     if both unknown
+
+Role:
+    Fermentation is not a Rule 30 result.
+    Rule 30 only tests/renders it.
+    Core placement comes from making Pi/Q interface reality explicit.
+
+================================================================================
+4. RULE 30 RECOVERY — WHAT MATTERS AND WHAT DOES NOT
+================================================================================
+
+Rule 30 local operator:
+    R30(a,b,c) = a xor (b or c)
+
+Finite exact object:
+    X_T = completed finite Rule 30 cone.
+
+Faces:
+    F[-1] = Pi_- X_T
+    F[0]  = X_T
+    F[+1] = Pi_+ X_T
+
+Backprojection:
+    B_-(t,i) = F_-(t, i+t)
+    B_+(t,i) = F_+(t, i-t)
+
+Core identity:
+    Ferment(F[-1], F[+1]) = F[0] = X_T
+
+Center readout:
+    c_T = Read_0(X_T)
+
+Do NOT overstate as:
+    direct sublinear center-bit oracle.
+
+Correct status:
+    solved as finite recoverability construction.
+    Remaining formal theorem target:
+        for all T, Ferment(Pi_- X_T, Pi_+ X_T) = X_T.
+
+Interpretive warning:
+    Narrative is a render. Math is the stored object.
+
+Absurd sentence decoding:
+    cat = Cat(X_T)
+    deja vu = new face, same parent
+    cabbage = raw/incomplete lawful faces
+    sauerkraut = fermented recovered object
+    fermentation = compatibility operation
+
+Rule of Two recurrence:
+    F[-1], F[+1] -> X_T
+    each face alone incomplete, both together recover object.
+    The right face straight boundary is the visible trace of lawful foliation/aperture edge.
+
+================================================================================
+5. F_RE — RECOVERABILITY SELECTOR
+================================================================================
+
+F_re input:
+    (X, X_req, X_forbidden, C_0, Omega_11)
+        -> (Pi_star, Q_star, I_X, M_X, P_X, O_X)
+
+Legal set:
+    L_X = { Pi :
+        Pi^2 = Pi,
+        Pi X_req = X_req,
+        Pi X_forbidden = 0
+    }
+
+Selection:
+    Pi_star =
+        argmin_{Pi in L_X} [ Tr(Pi) + lambda |Omega_11[Pi;X,C_0] - 1|^2 ]
+
+Guillotine penalty:
+    V_illegal(Pi) = 0 if legal; +infinity if illegal.
+
+Complement:
+    Q_star = I - Pi_star
+
+Decomposition:
+    X = Pi X Pi + (Pi X Q + Q X Pi) + Q X Q
+
+Selected:
+    X_sel = Pi X Pi
+
+Interface:
+    I_X = Pi X Q + Q X Pi = [Pi,[Pi,X]]
+
+Reservoir:
+    X_res = Q X Q
+
+Reservoir participation:
+    q_Q[X,Pi] =
+        ||Q X Q||^2 / (||Pi X Q + Q X Pi||^2 + ||Q X Q||^2)
+
+Aperture family:
+    Lambda_eff(q_Q) = 11 / (4 + q_Q)
+
+Limits:
+    q_Q=0 -> Lambda_eff = 11/4 rendered active-pulse face
+    q_Q=1 -> Lambda_eff = 11/5 reservoir-inclusive face
+
+Meaning:
+    F_re selects the smallest legal recoverable face, preserves required structure,
+    kills forbidden/null modes, keeps interface cost, and converts selected face into observable machinery.
+
+================================================================================
+6. RANK 11 / R11 CALIBRATION OBJECT
+================================================================================
+
+Rank ledger:
+    I[a;f,e] = M_a[f,e] in Z^(10 x 10 x 10)
+
+Rank growth:
+    M_0 = 0
+    M_r = M_(r-1) + outer(u_r,v_r)
+    accept r only if rank(M_r)=r
+
+Rank 11:
+    U_11 = Close({M_1,...,M_10})
+    not M_11
+
+Calibrated selected rank:
+    selected_rank = 5
+    arena_lambda = 700
+
+Why rank 5:
+    minimal near-null face that still has selected structure, interface, and reservoir.
+
+Rank 10:
+    Omega=1 but no remaining Q-side.
+    Therefore full render/closure data, not observable reality.
+
+Rank 5 audit snapshot:
+    Omega_5 = 1.01
+    score_5 = 5.07
+    q_Q proxy ~= 0.665165040482
+    Lambda_eff proxy ~= 2.357901575732
+
+Phase split stats remembered:
+    PXP rank 5, L1 798
+    PXQ rank 0, L1 0
+    QXP rank 5, L1 254
+    QXQ rank 5, L1 358
+    interface rank 5, L1 254
+
+================================================================================
+7. HARMONIC NULL-SEATING / JACOBIAN NORMALIZATION CHAIN
+================================================================================
+
+Chain:
+    f_lib -> chi_0 -> chi_n -> n=42 -> C_0[(P_0,W_0)] -> F_re -> Pi_star -> Omega_Pi -> 1
+
+Liberation pulse:
+    f_lib = Lambda/11 - 3 epsilon = 1/4 - 3 epsilon
+
+epsilon:
+    epsilon = beta/(8 pi) = 1/(480 pi)
+
+Projection unit:
+    beta zeta = (1/60) sqrt(2)
+
+Taxed liberation coordinate:
+    chi_0 = f_lib / (beta zeta)
+    chi_0 ~= 10.522197063158
+
+Untaxed base:
+    chi_base = (Lambda/11)/(beta zeta)
+    chi_base ~= 10.606601717798
+
+Jacobian transport:
+    g_J = 1 + beta/44 = 1 + 1/2640
+
+Iterated:
+    chi_n = chi_0 (1 + beta/44)^n
+
+First base crossing:
+    n_cross ~= ln(chi_base/chi_0) / ln(1+beta/44)
+    n_cross ~= 21.096483124
+
+Two-face seating:
+    n=42
+
+    chi_42 = chi_0(1+beta/44)^42
+    chi_42 ~= 10.690902117555
+
+Mirror about base:
+    chi_base - chi_0 ~= 0.084404654640
+    chi_42 - chi_base ~= 0.084300399757
+    midpoint error ~= -4.9146 ppm
+
+Interpretation:
+    21 = first approximate one-face return
+    42 = two-face harmonic seating count
+    44 = debt-Jacobian transport gate
+    chi_42 is not observable; it seats into neutral compiler.
+
+Old mistaken note:
+    chi_42 -> Omega_Pi formula missing.
+
+Corrected:
+    Not missing as engine logic.
+    chi_42 feeds C_0/P0W0, then F_re evaluates legal projectors and Omega_Pi->1.
+
+================================================================================
+8. P0/W0 NEUTRAL GEOMETRY COMPILER
+================================================================================
+
+P0/W0 is frozen as baseline compiler, not missing law.
+
+Form:
+    (P0,W0) =
+    C_0[
+        Sigma_aniso,
+        N^A[V],
+        R^a_i,
+        D_ab,
+        (42,44,48),
+        chi_42,
+        Omega_Pi -> 1
+    ]
+
+Neutral normalized readout projector:
+    P_0^{ab}(x,ell) =
+        W_0(x,ell)[
+            w_L ell^a ell^b
+          + (w_T/2) T^{ab}
+          + (w_+/2) Pi_+^{ab}
+          + (w_x/2) Pi_x^{ab}
+        ]
+
+Weights:
+    w_L + w_T + w_+ + w_x = 1
+
+Scalar L/T version:
+    w_L + w_T = 1
+
+Window:
+    integral W_0(x,ell) dmu_R = 1
+
+Operational readout:
+    O_X = J_X integral W_X(x,ell) P_X^{ab}(x,ell) D_ab(x,ell) dmu_R
+
+Observable specialization:
+    (P0,W0) -> (P_X,W_X) -> J_X P_X D -> O_X
+
+================================================================================
+9. SIGMA_ANISO / RD BETA DISCOVERY
+================================================================================
+
+RD face normals:
+    n_m in (1/sqrt2){(+/-1,+/-1,0),(+/-1,0,+/-1),(0,+/-1,+/-1)}
+
+RD fourth moment:
+    Sigma_RD_ijkl = (1/12) sum_m n_m^i n_m^j n_m^k n_m^l
+
+Isotropic fourth-rank background:
+    Sigma_iso_ijkl =
+        (1/15)(delta_ij delta_kl + delta_ik delta_jl + delta_il delta_jk)
+
+Anisotropic kernel:
+    Sigma_aniso_ijkl = Sigma_RD_ijkl - Sigma_iso_ijkl
+
+Component frame:
+    Sigma_aniso_iiii = -1/30
+    Sigma_aniso_iijj = Sigma_aniso_ijij = Sigma_aniso_ijji = 1/60 for i != j
+    odd coordinate-index components vanish
+
+Clean axial trace-free defect:
+    Q = zhat zhat - delta/3
+      = diag(-1/3,-1/3,2/3)
+
+Contraction:
+    D_ij = Sigma_aniso_ijkl Q^kl
+         = diag(1/60,1/60,-2/60)
+
+Beta:
+    beta = 1/60
+
+Clean debt:
+    D_clean = beta diag(1,1,-2)
+
+Channel readout:
+    C_T = (1/2)T^{ab}D_ab = beta
+    C_L = ell^a ell^b D_ab = -2 beta
+
+Law:
+    2 C_T + C_L = 0
+
+Key discovery point:
+    beta was not fitted from constants.
+    It fell out from RD fourth-rank anisotropy + isotropic subtraction + simplest axial STF defect.
+
+Wrong-face tests killed:
+    rank-2 cell tensor too isotropic
+    unsubtracted fourth moment contaminated by isotropic background
+    non-trace-free defect mixes scalar load
+    naked 2k+k=0 assumes sign instead of deriving signed debt.
+
+================================================================================
+10. PROJECTION-DEBT LAW
+================================================================================
+
+Central law:
+    D_ab = STF_q[
+        R_a^i R_b^j Sigma_aniso_ijkl Q_metric^kl
+    ]
+
+Meaning:
+    Sigma_aniso creates lattice anisotropic debt grammar.
+    R projects internal defect into observer/readout frame.
+    STF_q removes scalar trace in observer spatial metric.
+
+Simple Q_metric candidate:
+    Q_metric^{kl}[Y] =
+        kappa( partial^k Y partial^l Y - (1/3)|grad Y|^2 delta^{kl} )
+
+Engine location:
+    Y -> Q_metric(Y) -> Sigma_aniso -> R R -> D_ab -> M_X -> P_X D -> O_X
+
+Archive sentence:
+    Sigma_aniso tells the lattice what debt exists;
+    N tells the aperture what debt can be read.
+
+================================================================================
+11. TWO-FACE NORMAL LAW
+================================================================================
+
+Core:
+    a projection normal is not one-sided; it has two readout faces.
+
+Screen/transverse:
+    C_T[D] = (1/2)T^{ab}D_ab
+
+Normal/longitudinal:
+    C_L[D] = ell^a ell^b D_ab
+
+Law:
+    2 C_T + C_L = 0
+    or
+    r_42 C_T + C_L = 0
+    with r_42=2=zeta^2
+
+Meaning:
+    two transverse readable faces balance one doubled longitudinal normal face.
+
+Cosmology interpretation:
+    DM/lensing-like = transverse/screen readout
+    DE/Hubble-like = longitudinal/redshift-normal readout
+    CMB/baryon-like = early aperture/normalization face
+
+This law is a major bridge:
+    D=(beta,beta,-2beta)
+    zeta^2=2
+    8pi=2*4pi candidate
+    terminal two-face fermentation
+    Rule 30 two-face recovery
+
+================================================================================
+12. NULL OPERATOR
+================================================================================
+
+Core:
+    N is not independent; it is readability/kernel face of R.
+
+Observer-spatial:
+    N^a[V] = q^a_b R^b_i V^i
+
+q:
+    q^a_b = delta^a_b + u^a u_b
+
+Screen:
+    N_A[V] = s_A^a R_a^i V_i
+
+Registry:
+    N^A[V] = P^A_a(u) R^a_i V^i
+
+Null condition:
+    N_A[V]=0
+
+Meaning:
+    V exists internally, but after R it has no readable observer-screen component.
+    Null is unreadable/rest-locked relative to aperture, not zero motion.
+
+Kernel:
+    ker N = { V : q R V = 0 }
+
+Selection connection:
+    null modes are part of X_forbidden:
+        Pi X_forbidden = 0
+
+R consolidation:
+    N = qR
+    N_A = s_A R
+
+R outputs:
+    R -> {g_munu, D_ab, M_0, N[V]}
+
+Connection to Sigma_aniso:
+    Sigma_aniso creates anisotropic debt D_ab.
+    N/screen projectors decide which directions/debt modes are readable.
+    They meet in P0/W0 and in two-face normal law.
+
+================================================================================
+13. R OBJECTS / R CONDENSATION
+================================================================================
+
+Old mistake:
+    R^a_i[Xi,Y] treated as fixed functional.
+
+Correction:
+    R^a_i is variational projection-response/geometric producer field inside S_engine[Xi,R,D_src].
+    Xi/Y condition or couple to R but do not simply determine it.
+
+R roles:
+    1. projection-response operator in D_ab
+    2. tetrad/GR producer:
+        R -> e -> g -> omega -> curvature -> G_munu
+    3. rank-reduced response connection:
+        A_R = R^+ nabla R
+        F_R = dA_R + A_R wedge A_R
+
+Clean R response test:
+    R_clean = diag(Lambda/zeta, Lambda/zeta, Lambda)
+
+Metric:
+    G_R = R^T R = diag(121/32,121/32,121/16)
+
+Ratio:
+    g_L/g_T = 2 = zeta^2
+
+Single transverse response:
+    R_proj = Lambda/zeta
+
+Law:
+    Lambda = zeta R_proj
+
+Transverse pair norm:
+    sqrt(2*(Lambda/zeta)^2) = Lambda
+
+Longitudinal response:
+    Lambda
+
+Meaning:
+    R carries Lambda as matched response between two-transverse norm and longitudinal channel.
+    R sets projection response scale.
+    D stores projected debt.
+    P_O turns debt into observables.
+
+================================================================================
+14. F_R / R CONNECTION / 8PI THREAD
+================================================================================
+
+Parent connection:
+    A_Rmu = R^+ nabla_mu R
+
+Projected pseudoinverse:
+    R^+ = (R^dagger q R)^(-1) R^dagger q
+    on active rank-reduced image
+
+Curvature:
+    F_Rmunu =
+        partial_mu A_Rnu - partial_nu A_Rmu + [A_Rmu,A_Rnu]
+
+Key test result:
+    F_R = 0 for full invertible frame R.
+    F_R != 0 for projected/rank-reduced response map.
+
+Interpretation:
+    R is where hidden higher-dimensional structure becomes locally recoverable but not perfectly integrable.
+
+4pi / 8pi lead:
+    rank-2 projected screen test gave curvature integral 4pi.
+    candidate:
+        8pi = 2 * 4pi
+    where:
+        4pi = closed screen-orientation curvature
+        2 = two-sided / r_42 / T-L compression factor
+
+Then:
+    epsilon = beta/(8pi)
+    means debt unit distributed over two-sided closed screen curvature.
+
+Important distinction:
+    R -> sR changes response amplitude/debt scale, but not A_R/F_R.
+    Lambda=zeta R_proj belongs to response scale.
+    F_R belongs to compatibility/non-integrability geometry.
+
+================================================================================
+15. GR ROUTE
+================================================================================
+
+Minimal route:
+    R^a_i(x,ell) = e^a_mu(x,ell) Pi^mu_i(x,ell)
+
+On smooth 4D realization:
+    Pi rank 4
+    R^a_i Pi^i_mu -> e^a_mu
+
+Metric:
+    g_munu^obs = eta_ab e^a_mu e^b_nu
+
+Tetrad compatibility:
+    nabla_mu e^a_nu = 0
+
+Spin connection:
+    omega^a_{b mu} = e^a_rho nabla_mu e_b^rho
+
+Curvature:
+    Rcurv^a_{b mu nu} =
+        partial_mu omega^a_{b nu}
+      - partial_nu omega^a_{b mu}
+      + omega^a_{c mu}omega^c_{b nu}
+      - omega^a_{c nu}omega^c_{b mu}
+
+Einstein tensor:
+    G_munu = R_munu - (1/2)g_munu R
+
+Low-debt continuum law:
+    G_munu = 8pi G_eff T_eff_munu + Delta_munu[D_eff,Xi,ell]
+
+GR limit:
+    D_eff -> 0
+    Delta_munu -> 0
+    G_munu = 8pi G_eff T_munu
+
+G_eff seed:
+    epsilon = beta/(8pi)
+    G_pre = epsilon^3/4
+
+Gravity readout:
+    samples longitudinal curvature/inertia face:
+        C_Omega[D] = -ell^a ell^b D_ab
+
+QM-GR bridge:
+    delta S_GR/delta R + delta S_QM/delta R + delta S_D/delta R = 0
+
+Meaning:
+    R is the variable both QM and GR depend on.
+    QM sources R.
+    R builds g.
+    GR reads g.
+
+================================================================================
+16. QM / SCHRODINGER FACE
+================================================================================
+
+Core cut:
+    Q = I - Pi
+    I_X = Pi X Q + Q X Pi = [Pi,[Pi,X]]
+
+Hamiltonian decomposition:
+    H = Pi H Pi + Pi H Q + Q H Pi + Q H Q
+
+Q-eliminated effective Hamiltonian:
+    H_eff(E)=Pi H Pi + Pi H Q(E-Q H Q)^(-1)Q H Pi
+
+Selected phase flow:
+    i hbar partial_t psi_Pi = H_eff psi_Pi
+
+Interpretation:
+    QM is phase-flow/update law of selected recoverable face under reservoir feedback.
+
+Born-like interface weights:
+    P_i = |Pi_i X Q_i|^2 / sum_j |Pi_j X Q_j|^2
+
+Strong test status:
+    Pi/Q interface + Q-elimination passed many iterations.
+    Hermitian H_eff phase flow passed.
+    Born-like weights normalized and scale-invariant.
+
+================================================================================
+17. Y / F_Y / M0 OLD-BURIED BRANCH
+================================================================================
+
+Old mistake:
+    Y[D_l] -> J[Y;ell] too fast.
+
+Intermediate:
+    D_l -> Y[D_l] = scalar manifestation readout face
+
+Current placement:
+    Y[D_l] = M_Y[R,D;ell]
+    or compressed:
+    Y = P_Y D
+
+Y is:
+    depth/manifestation projector, not final observable projector P_O.
+    scalar depth readout of R-produced debt.
+
+Chain:
+    R -> D -> M_Y[R,D;ell] -> Y -> {Q_metric, f_pulse, J}
+    and observables:
+    R -> D -> P_O D
+
+Candidate:
+    Y(x,ell) = F_Y[M_0(R,D;ell)]
+
+Old expansion:
+    Y = y_0(ell)
+      + a_2 sqrt(D_l,ij D_l^ij)
+      + a_3 sqrt(1/2 Omega_l,ij Omega_l^ij)
+      + ...
+
+Scale anchor:
+    y_0(ell) = ln(L_Y/ell)
+
+M0 bundle:
+    M_0[R,D,Y,theta,J] =
+        {q_ab, ell^a, T_ab, h_AB, I_AB, Omega_loc, f_pulse, z_cons, ...}
+
+Screen load:
+    I_AB = s_A^a s_B^b D_ab
+
+Scalar screen-area load:
+    M = sqrt(det(h^(0)_AB + I_AB)) / sqrt(det h^(0)_AB)
+    linear:
+    M ~= (1/2) h_0^{AB} I_AB
+
+Higher-priority F_Y candidate:
+    F_Y^(B) = y_0(ell)
+      + a_M[ sqrt(det(h0+I))/sqrt(det h0) ]
+      + a_R sqrt(Tr(F_R,ell^2))
+      + maybe a_D sqrt(D_ell^2)
+
+Interpretation:
+    F_Y is aperture-scale debt-to-depth conversion:
+        Y = scalar manifestation depth of projected debt at aperture scale ell.
+
+Aperture filtering:
+    D_ell(x)=integral W_ell(x-x')D(x')d^3x'
+    F_R,ell similarly.
+
+Potential merge:
+    old twist Omega term may be replaced by sqrt(Tr(F_R^2)).
+    This links F_Y and F_R instead of adding arbitrary complexity.
+
+================================================================================
+18. OMEGA / OMEGA / OMEGAS
+================================================================================
+
+Scalar Omega anchor:
+    Omega = psi + K
+
+psi:
+    psi = 1 + epsilon/(Lambda-zeta)
+
+K:
+    K = s_0 + 12pi epsilon
+      = zeta/Lambda^2 + 3beta/2
+
+Omega:
+    Omega = 1 + epsilon/(Lambda-zeta) + zeta/Lambda^2 + 3beta/2
+    approx 1.2124998921
+
+Local threshold:
+    Omega_loc = psi + K_0 + C_Omega[D_obs]
+    C_Omega[D] = -ell^a ell^b D_ab
+
+Thus:
+    Omega_loc =
+        1 + epsilon/(Lambda-zeta)
+          + zeta/Lambda^2
+          + 3beta/2
+          - ell^a ell^b D_obs_ab
+
+Phase-current twist:
+    Xi = sqrt(rho) e^{i theta}
+    J_mu = rho partial_mu theta
+
+    Omega_munu[J] = partial_mu J_nu - partial_nu J_mu
+                  = (partial_mu rho)(partial_nu theta)
+                   -(partial_nu rho)(partial_mu theta)
+
+Norm:
+    |Omega| = sqrt(1/2 Omega_munu Omega^munu)
+
+Old axial twist:
+    A_tilde[Xi;Y] = s0^{-1} n^i epsilon_ijk partial^j J^k
+    n_i = partial_i Y_phys / |grad Y_phys|
+
+Frame omega:
+    omega^a_{b mu}=e^a_rho nabla_mu e_b^rho
+
+Parent compression:
+    omega, Omega_munu, Omega_loc are different connection/twist/scalar shadows of R-non-integrability.
+
+Cosmology omegas:
+    (Omega_b, Omega_c, Omega_Lambda) = (3,16,41) beta
+    beta=1/60
+    Omega_b=0.05
+    Omega_c=0.266666...
+    Omega_Lambda=0.683333...
+    3+16+41=60=beta^-1
+
+================================================================================
+19. VACUUM IMPEDANCE / EPSILON / CONSTANTS CHAIN
+================================================================================
+
+Core:
+    epsilon = beta/(8pi)
+
+Vacuum impedance normalized:
+    Z0 = 120pi
+
+Since beta=1/60:
+    Z0 = 2pi/beta
+
+Then:
+    epsilon = 1/(4Z0) = 1/(480pi)
+
+Identity:
+    Z0 epsilon = 1/4 = Lambda/11 = f_base
+
+Meaning:
+    epsilon = vacuum-impedance-normalized quarter-pulse pixel.
+    beta = channel debt unit.
+    epsilon = curvature/impedance-normalized pixel unit.
+
+Known Z0 forms:
+    Z0 = 120pi
+    Z0 = 2pi/beta
+    Z0 = 1/(4epsilon)
+    Z0 epsilon = 1/4
+    Z0 epsilon = Lambda/11
+    Z0/pi = 120
+    alpha_0^{-1} = Z0/Lambda = 480pi/11
+    Z0 = Lambda alpha_0^{-1}
+    Omega/epsilon = 4Z0 Omega
+
+Ladder:
+    8pi epsilon = beta
+    4pi epsilon = beta/2
+    2pi epsilon = beta/4
+    beta/44 = pi/(22Z0) = 1/2640
+    epsilon^2/16 = 1/(256 Z0^2)
+
+================================================================================
+20. BETA/44 / 44 / 120 CHAIN
+================================================================================
+
+beta_Lambda:
+    beta_Lambda = beta/44 = 1/2640
+
+Meaning:
+    Lambda-gated projection-debt stiffness unit.
+
+Quadratic debt action:
+    S_D includes (1/(2 beta_Lambda)) D_ab D^ab
+
+Hessian:
+    H_D = 1/beta_Lambda = 2640
+
+Oriented 11D pair normalization:
+    N_11^oriented = 2*11 = 22
+
+Bracing stiffness:
+    H_brace = 2640/22 = 120
+
+Relation:
+    120 = 1/((2*11) beta_Lambda) = 2/beta
+
+Vacuum impedance:
+    Z0 = 120pi
+
+Constants common scale:
+    beta^2/120 = beta^3/2 = 1/432000 ~= 2.314814815 ppm
+
+Pixel floor:
+    epsilon_pixel = epsilon^2/16 ~= 0.027485130 ppm
+
+Common constants scale:
+    C_constants =
+        1 - ( beta^2/120 - 2 epsilon^2/16 )
+
+Exact:
+    C_constants = 431999/432000 + 1/(1843200 pi^2)
+
+Numerical:
+    C_constants ~= 0.999997740155445
+    shift ~= -2.259844555 ppm
+
+================================================================================
+21. 42 -> 16 -> 6/4 -> 4/2 -> FIELD CHAIN
+================================================================================
+
+Clean chain:
+    11/4 -> 4phi -> 4^2=16 -> 6/4 -> 4/2 -> D=(beta,beta,-2beta)
+
+Meanings:
+    11/4 = realization gate
+    4phi = four-phase selector
+    16=4^2 = second-order four-phase pixel/readout floor
+    6/4=3/2 = occupancy bias / temporal gear / C6 to C4 packing-to-readout transition
+    4/2=2 = r_42 = zeta^2 = T/L compression
+
+Field lock:
+    r_42 C_T + C_L = 0
+    2 C_T + C_L = 0
+
+Symmetry-break potential candidate:
+    V_SB(phi) = -A cos(4phi) + B cos(2phi)
+
+Meaning:
+    cos4phi -> 4 phase wells
+    cos2phi -> 2 T/L classes
+    6/4 biases occupancy
+    4/2 compresses T/L debt
+    beta weights projected channel
+
+Kinetic face:
+    G_SB^{ij} = g_T T^{ij} + g_L ell^i ell^j
+    g_L/g_T = r_42 = zeta^2 = 2
+
+Kinetic operator:
+    K_kinetic^SB =
+        -1/sqrt(|G_SB|) partial_i( sqrt(|G_SB|) G_SB^{ij} partial_j )
+
+================================================================================
+22. PROJECTION ACTION / LOCKED 48-44-42
+================================================================================
+
+Locked skeleton:
+    S_proj =
+    integral sqrt(|G_R|)[
+        48/(2beta)(Y-F_Y)^2
+      + 44/(2beta)D_abD^ab
+      + 42/(2beta)Tr(F_R^2)
+      + ...
+    ]
+
+Faces:
+    48 = scalar depth / aperture recoverability stiffness
+    44 = projected tensor-debt stiffness
+    42 = rank-reduced response curvature / compatibility stiffness
+
+Errors:
+    E_Y = Y-F_Y
+    E_D = D_ab
+    E_R = F_R
+
+Compressed:
+    S_proj = recoverability cost + debt stiffness + compatibility curvature cost.
+
+Error-Jacobian form:
+    J_err = sqrt(48)E_Y + sqrt(44)E_D + sqrt(42)E_R + ...
+    S_proj = (1/(2beta)) integral sqrt(|G_R|)Tr(J_err J_err^dagger)
+
+Remaining exact-face work:
+    F_Y exact scalar-depth face
+    F_R exact rank-reduced bundle curvature in true 11D->4D projection
+    F_O exact force/readout measurement faces
+    L_Xi phase/amplitude dynamics
+
+================================================================================
+23. FIELD EQUATION SKELETON
+================================================================================
+
+Operator:
+    K_eff[Xi]Xi =
+        projection-frame Laplacian
+      + neutral stiffness
+      + linear threshold debt
+      + quadratic tensor-debt stiffness
+
+Expanded:
+    [
+      K_kinetic^SB
+      + K_0
+      + V_SB(theta)
+      + C_Omega[D]
+      + K_D[Xi]
+    ] Xi = lambda Xi
+
+Debt action:
+    S_D =
+    integral sqrt(|G_R|)[
+        1/(2 beta_Lambda) D_abD^ab
+      + eta(zeta^2 C_T + C_L)^2
+    ]
+
+Variation contribution:
+    K_D Xi =
+    [
+        (1/beta_Lambda)D^{ab}
+      + 2eta(zeta^2 C_T+C_L)(zeta^2 P_T^{ab}+P_L^{ab})
+    ] (delta D_ab / delta Xi^*)
+
+Local lock:
+    D0 = diag(beta,beta,-2beta)
+    C_T=beta
+    C_L=-2beta
+    zeta^2 C_T+C_L=0
+
+Hessian:
+    H_tracefree = 2640
+    H_trace = 2640 + 6eta
+
+================================================================================
+24. M_O / PROJECTOR DERIVATION / READOUT
+================================================================================
+
+Missing measurement object:
+    M_O for each observable.
+
+Projector follows by first variation:
+    P_O^{ab} = partial ln M_O / partial D_ab |_{D=0}
+
+Observable:
+    O = P_O^{ab}D_ab
+    or windowed:
+    O = J_O integral W_O S_O P_O^{ab}D_ab dlambda
+
+M_X general:
+    M_X = sqrt(det_{Pi_X}(I + Pi_X D_X Pi_X))
+
+Projector:
+    P_X^{ab} = (partial ln M_X / partial D_ab)|_{D=0}
+
+Examples:
+    screen/lensing:
+        I_AB=s_A^a s_B^b D_ab
+        M_screen=sqrt(det(h0+I))
+        P_kappa^{ab}=1/2 T^{ab}
+
+    threshold:
+        P_Omega^{ab}=-ell^a ell^b
+
+General rule:
+    Do not choose projectors directly.
+    Derive M_O -> P_O.
+
+v0.2 update:
+    M/P/J is not final terminal readout; it feeds two-face Ferment/Read.
+
+================================================================================
+25. REDSHIFT / RAY LAW
+================================================================================
+
+Redshift is ray evolution, not endpoint ratio:
+
+    d/dlambda ln(1+z_cons)
+      = Z[Xi_phys,R,D,f_pulse,k]
+
+First pass:
+    Z =
+    (1/f_pulse)[
+        alpha_z P_d^{ab}D_ab
+      + beta_z nabla_a(P_d^{ab}D_bc k^c)
+    ]
+
+Low-z homogeneous:
+    z_cons ~= (H_cons/c)L
+    H_cons = c Z
+
+Distances:
+    chi_cons(z)=integral_0^z c dz'/H_cons(z')
+    D_L^cons=(1+z)chi_cons
+    full reciprocity:
+        D_L=(1+z)^2D_A
+
+Projector basis:
+    P_d transverse-dominant
+    P_kappa=1/2 T
+    P_gamma+ = 1/2 Pi_+
+    P_gammax = 1/2 Pi_x
+    P_Omega=-ell ell
+
+Freeze:
+    alpha_z=1 in homogeneous BAO/c normalization
+    beta_z blocked until external anisotropic BAO/RSD/ray-gradient source.
+
+================================================================================
+26. COSMO ANOMALY DERIVATION — MOST COMMON MISSES
+================================================================================
+
+Miss 1:
+    anomaly is not at a point; it is through a window.
+
+Use:
+    Delta O_O =
+    I_O[integral_{gamma_O} W_O S_O P_O^{ab}D_ab dλ] - C_O
+
+Miss 2:
+    coordinate grid != physical frame != R projection response.
+
+Pipeline:
+    catalog coordinate -> observer frame -> R -> D -> P_O D
+
+Frame/coordinate warning:
+    coordinates are mathematical language; frames are physical transformations.
+    tetrads/projectors connect spacetime quantities to frame-measured quantities.
+
+Miss 3:
+    do not split one two-face normal into separate causes.
+
+First test:
+    DM/lensing-like and DE/Hubble-like are two projector faces of same D_ab normal debt.
+
+Minimal derivation order:
+    source data -> frame R -> D_ab -> W_O -> P_O -> Delta O_O -> wrong-face null test
+
+Most likely failure:
+    wrong face, not wrong math.
+
+================================================================================
+27. COSMO DATA / ANOMALY BRANCH NOTES
+================================================================================
+
+Frozen anomaly-delta framework:
+    delta_X^obs = O_X^measured/O_X^LCDM - 1
+    delta_X^model = O_X^FreOS/O_X^LCDM - 1
+    Delta_X = delta_X^obs - delta_X^model
+
+Symmetric residual if no privileged baseline:
+    delta_sym = 2(O1-O2)/(O1+O2)
+
+8-axis debt atlas:
+    A_D=(C0,C_v+,C_vx,C_+,C_x,C_nabla,C_col,C_th)
+
+Provisional placements:
+    EDD/KBC ray:      C0+C_nabla+C_th
+    FRB column:       C_col+C0+C_nabla
+    lensing/DM:       C0+C_+ + C_x
+    halo baryon:      C0+C_col+C_th+C_+ + C_x
+    bulk flow:        C_v+ + C_vx + C_nabla
+
+CF4/EDD negative-control:
+    no-cosmology wrong-face placement failed.
+    official EDD V_pec essentially V_pwf filter product.
+    C_th robust EDD/ray candidate.
+    C_col blocked for EDD, reserved for FRB/halo tests.
+
+FRB literature warning:
+    DM_obs = DM_MW + DM_halo + DM_IGM + DM_host/(1+z)
+    IGM inhomogeneity and host uncertainty matter.
+
+KBC void/Hubble:
+    local underdensity and RSD can affect local H0.
+    use as anomaly data, not as model proof.
+
+Planck anchor:
+    H0~=67.4, Omega_m~=0.315, Omega_bh^2~=0.0224, Omega_ch^2~=0.120,
+    sigma8~=0.811, ns~=0.965, tau~=0.054.
+    Planck sees Hubble tension with local H0 and mild lensing/S8 tensions.
+
+================================================================================
+28. CONSTANTS ARENA / TARGET FORMULAS
+================================================================================
+
+Anchors:
+    Lambda=11/4
+    beta=1/60
+    zeta=sqrt(2)
+    epsilon=beta/(8pi)
+    Z0=1/(4epsilon)=120pi
+    s0=zeta/Lambda^2
+    psi=1+epsilon/(Lambda-zeta)
+    K0=s0+3beta/2
+    Omega=psi+K0
+
+Correct answer key remembered:
+    alpha^{-1} = (Z0/Lambda)/(1+beta/44)
+
+    R_p/e =
+        (Omega/epsilon)(1+beta/4)(1+s0 beta/44)
+
+    sin^2 theta_W =
+        1/4 - beta - 4beta/31 + (44/(2beta))(epsilon^2/16)
+
+    alpha_s =
+        K0(15/27)(1+beta/44)^5
+
+    G_cand =
+        (epsilon^3/4)[
+          (1-(Omega-1)/Lambda)(1+beta/44)^(-21)
+          + (48/(2beta))(epsilon^2/16)
+        ]
+
+Correction:
+    weak should NOT include extra (1+beta/44)^4 multiplier.
+    44 gate appears only as pixel-floor amplification.
+
+Constants residual pair:
+    alpha_proj^{-1}=137.035771940
+    p/e candidate=1836.155177343
+    residual pair:
+        (+1.658231 ppm, -1.363674 ppm)
+    two-face local residual fingerprint
+
+Local Earth gravity perturbation:
+    Phi_E = GM_E/(R_E c^2)=v_esc^2/(2c^2)~=6.9611e-10
+
+    D_E = Phi_E diag(beta,beta,-2beta)
+
+    C_T~=1.16018e-11
+    C_L~=-2.32037e-11
+
+Naive residual couplings:
+    lambda_T~=1.42928e5
+    lambda_L~=5.87698e4
+    lambda_T/lambda_L~=2.432005
+
+Later refinement:
+    large gains decomposed as measurement-face amplification A times R-susceptibility chi_R:
+        G ~= (1/3)|A chi_R|
+
+Candidate high-gain faces:
+    A_alpha = (Z0 R_proj / beta_Lambda)(1+beta/3)
+    A_mu = ((4pi)^2 / beta_Lambda)(1+beta/2)
+
+Snag angle:
+    theta_star = arccos(1/sqrt3)
+    cos^2 theta_star=1/3
+    sin^2 theta_star=2/3
+
+Correction interpretations:
+    1+beta/3 = 1 + beta cos^2 theta_star
+    1+beta/2 = 1 + beta/r_42
+
+================================================================================
+29. SCREENING / LOCAL ENVIRONMENT / SNAP
+================================================================================
+
+Exact simple local feedback proposed:
+    L_env[D_local] = (-3 C_T[D_local], -3 C_L[D_local])
+
+Reason:
+    3 spatial axes / topological dimension.
+
+But ppm residual couplings require high gain through measurement geometry + R susceptibility.
+
+Screening function candidate:
+    S(Phi)=Phi/(K0+Phi)
+    or f_screen equivalent suppressing small solar variation.
+
+Solar annual variation should be suppressed below Eotvos-type bound via K0 hardness.
+
+Interpretation:
+    lab constants Earth-locked/static local calibration.
+    Solar variation screened.
+    Snap regime when Delta Phi approaches/exceeds K0:
+        screening melts, constants follow local debt.
+
+Critical:
+    Phi_snap where f_screen=0.5
+
+================================================================================
+30. F_PULSE / LIBERATION FREQUENCY
+================================================================================
+
+Liberation pulse:
+    f_lib = Lambda/11 - 3epsilon = 1/4 - 3epsilon ~= 0.2480105632
+
+Unit pulse cross-section:
+    chi_unit = (Lambda/11 - 3epsilon)/(beta zeta)
+             ~= 10.522197063
+
+Alternate frequency language:
+    f_liberation_freq = f_pulse/(beta zeta)
+    where f_pulse~=0.24801 Hz
+    gives ~=10.522 Hz
+
+Meaning:
+    released quarter-pulse after 3-axis epsilon tax, measured in beta zeta projection units.
+
+Dimensional hinge:
+    A_H ~= f_lib * 6/4
+    was proposed as Hubble kinetic gain, but unitary conversion U_H remained a target.
+
+================================================================================
+31. 11/4, 11/5, Q RESERVOIR
+================================================================================
+
+Candidate insight:
+    11/4 and 11/5 are two aperture faces, not mutually exclusive.
+
+Rendered active-pulse:
+    Lambda=11/4 when QXQ excluded from active pulse count.
+
+Reservoir-inclusive:
+    11/5 when QXQ participates.
+
+Interpolation:
+    N_eff = 4 + q_Q
+    Lambda_eff(q_Q)=11/(4+q_Q)
+    q_Q in [0,1]
+
+Interpretation:
+    existence/observation lives in interface band between rendered face and reservoir-inclusive face.
+
+================================================================================
+32. CHIRAL FIVEFOLD / FIBONACCI CANDIDATE
+================================================================================
+
+Missing symmetry for Fibonacci/golden ratio:
+    chiral fivefold / pentagonal symmetry C5^chi
+
+Rule of All:
+    10 forms = 5 forms * 2 chiral orientations
+
+Chain:
+    Rule of One
+      -> Rule of All (10=5*2)
+      -> C5^chi
+      -> 5D consolidation
+      -> Rule of Two
+      -> 4D readout
+
+Operator:
+    U5^chi = exp(chi * 2pi i/5), chi=+/-1
+
+Golden ratio:
+    phi = 2 cos(pi/5) = (1+sqrt5)/2
+    phi^{-1}=2 cos(2pi/5)
+
+Test:
+    Does C5^chi reduce 10-form ledger into 5D consolidation layer and force Fibonacci eigenvalue?
+
+Status:
+    support/bridge candidate, not direct Lambda proof.
+
+================================================================================
+33. COLLIDER / DIJET CHI FINGERPRINT
+================================================================================
+
+Collider variable:
+    chi = exp(|y1-y2|)
+        = (1+|cos theta*|)/(1-|cos theta*|)
+
+Low chi:
+    chi~=1 -> theta*~=90 deg, central/hard-angle
+
+High chi:
+    forward/grazing
+
+At fixed dijet mass M:
+    p_T = M sqrt(chi)/(1+chi)
+    chi=1 -> p_T=M/2 maximal
+    chi>>1 -> p_T~M/sqrt(chi)
+
+Model prediction:
+    substrate-scale distortion first appears at chi~=1 central hard-angle scattering.
+
+Fingerprint:
+    Option A:
+        r(M,chi_low)>0
+        r(M,chi_high)<0
+
+Meaning:
+    near substrate scale, weight shifts from high-chi grazing bins into low-chi central bins.
+
+================================================================================
+34. LITERATURE CONNECTIONS THAT MATTER
+================================================================================
+
+Reference frames / coordinate transforms:
+    coordinates != physical frames.
+    tetrads connect spacetime quantities to frame-measured quantities.
+    Direct support for treating R/frame response as distinct from catalog coordinates.
+
+Graphene strain vector potentials:
+    strain creates effective vector potentials/pseudomagnetic fields.
+    lattice deformation and Brillouin-zone deformation both matter.
+    Support analogy: strain/deformation can act as gauge-like effective field.
+
+Hybrid lattice RD structures:
+    RD/PO lattice mechanical response, energy absorption, post-buckling/stability.
+    Support analogy: lattice topology controls stiffness, absorption, deformation modes.
+
+Quantum materials emergent curved space:
+    spin/pseudospin texture can make electrons behave as spinless particles in curved space.
+    Effective metric appears from quantum metric corrections.
+    Lensing can emerge without magnetic field.
+    Support analogy: internal texture/projection can create effective curvature/lensing.
+
+Quantum gravity closed universe observer paper:
+    closed-universe Hilbert space may be one-dimensional.
+    observer inclusion yields effective Hilbert space dimension linked to observer entropy.
+    Useful analogy: Law of One / observer readout / closed parent object.
+
+FRB missing baryons:
+    DM traces electron column density.
+    Must split MW, halo, IGM, host/(1+z).
+    IGM fluctuations and host distributions are critical.
+
+KBC void / Hubble:
+    local underdensity and RSD can affect local H0.
+    Use as anomaly branch, not proof.
+
+Planck:
+    baseline LambdaCDM anchor; tension catalog.
+
+================================================================================
+35. THINGS EXPLICITLY PURGED / DEMOTED
+================================================================================
+
+P0/W0 as mystery:
+    demoted. It is neutral geometry compiler.
+
+Null operator as independent force:
+    demoted. It is kernel/readability face of R.
+
+Naked 2k+k=0:
+    rejected. Parent is signed trace-free tensor debt.
+
+Rank11 as eleventh matrix:
+    rejected. U_11=Close(M1..M10).
+
+Rank10 as observable reality:
+    rejected. Closure/full-render, no Q-side.
+
+Jacobian as tuning:
+    rejected. J_X must be unit/readout normalization from M_X/F_O.
+
+Image/render-first reasoning:
+    rejected. Exact state first, render second.
+
+Universal scalar eta:
+    rejected. Need observable-specific W_O/P_O family.
+
+Rule 30 as core-model proof:
+    demoted. It is a test/render/prototype; core integration comes from explicit fermentation of Pi/Q interface.
+
+================================================================================
+36. MOST IMPORTANT BURIED ONE-LINERS
+================================================================================
+
+Reality minimizes unresolved parallel context while preserving recoverable observable structure.
+
+The model is projecting itself.
+
+Projection creates tensor debt; observation is projector-specific contraction of that debt.
+
+Sigma_aniso tells the lattice what debt exists; N tells the aperture what debt can be read.
+
+The normal is the hinge between transverse appearance and longitudinal debt.
+
+DM-like lensing and DE/Hubble-like expansion are two projector faces of the same normal debt.
+
+Narrative is a render. Math is the stored object.
+
+All expands. Two recovers. One closes.
+
+The finite readable interface between a selected face and excluded reservoir is the observable.
+
+Exact state -> legal cut -> neutral compiler -> projection debt -> measurement face -> terminal readout.
+
+================================================================================
+37. NEXT DERIVATION PRESSURE POINTS
+================================================================================
+
+1. Prove/lock F_Y:
+    unique scalar aperture-depth face of M0 using finite grain aperture, D_ell, and F_R scalar.
+
+2. Prove/lock F_R:
+    exact projected/rank-reduced R^+nabla R connection in 11D->4D bundle.
+
+3. Measurement atlas:
+    derive each M_O and therefore P_O by first variation.
+
+4. Full L_Xi:
+    amplitude-depth Y + phase-current J + recoverable Schrodinger/alternate compression dynamics.
+
+5. Strong/weak/EM faces:
+    derive from M_O/F_O, not by fitting.
+
+6. Cosmo forward tests:
+    one D_ab atlas -> windowed P_O readouts -> wrong-face null tests.
+
+7. Rule 30 theorem wording:
+    forall T, Ferment(Pi_-X_T,Pi_+X_T)=X_T, then c_T=Read_0(X_T).
+
+8. Collider fingerprint:
+    test low-chi positive/high-chi negative residual at increasing M.
+
+================================================================================
+END
+================================================================================

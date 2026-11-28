@@ -1,0 +1,34 @@
+{
+  "schema": "pie-manuscript-build-v0.1",
+  "input_source": {
+    "path": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backend/manuscript-inputs/d5f9618296dcb58eef7c814dd7ee1c9a194bfaa9e126f302d7569df4e77232ea.json",
+    "sha256": "290491619efd0cbb083270c5b7d2562db0feae5143062e416a91ef375a1b837d"
+  },
+  "draft_source": {
+    "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/publication/dichotomy_of_a_multifaceted_holonomy_v0_14/manuscript_source/dichotomy_of_a_multifaceted_holonomy.tex",
+    "sha256": "f091892113c5feaa8dfb70a4e4ad3f848121653e9b3ec40a9999cd018ace7fbf"
+  },
+  "pdf_compiled": true,
+  "compiler": {
+    "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.EXE",
+    "version": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)\n\u00a9 1982 D. E. Knuth, \u00a9 1996-2025 H\u00e0n Th\u1ebf Th\u00e0nh\nTeX is a trademark of the American Mathematical Society.\nusing bzip2 version 1.0.8, 13-Jul-2019\ncompiled with curl version 8.4.0; using libcurl/8.4.0 Schannel\ncompiled with expat version 2.5; using expat_2.5.0\ncompiled with jpeg version 9.5\ncompiled with liblzma version 50040002; using 50040002\ncompiled with libpng version 1.6.44; using 1.6.44\ncompiled with libressl version LibreSSL 3.8.1; using LibreSSL 3.8.1\ncompiled with MiKTeX Application Framework version 4.8; using 4.8\ncompiled with MiKTeX Core version 4.24; using 4.24\ncompiled with MiKTeX Archive Extractor version 4.1; using 4.1\ncompiled with MiKTeX Package Manager version 4.10; using 4.10\ncompiled with uriparser version 0.9.7\ncompiled with xpdf version 4.04\ncompiled with zlib version 1.2.13; using 1.2.13\n",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.EXE",
+      "--disable-installer",
+      "-no-shell-escape",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "paper.tex"
+    ],
+    "runs": [
+      {
+        "returncode": 0
+      },
+      {
+        "returncode": 0
+      }
+    ]
+  },
+  "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+  "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+}

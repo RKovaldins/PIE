@@ -1,0 +1,40 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:54:4: error: Type mismatch: After simplification, term
+  h
+ has type
+  dist (f^[n] x) (f^[n] (ContractingWith.fixedPoint f hf)) ≤ ↑c ^ n * dist x (ContractingWith.fixedPoint f hf)
+but is expected to have type
+  dist (f^[n] x) (ContractingWith.fixedPoint f hf) ≤ ↑c ^ n * dist x (ContractingWith.fixedPoint f hf)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:79:14: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:81:8: error: Type mismatch: After simplification, term
+  Submodule.add_mem (taskFrame Q A) ihr ihs
+ has type
+  @Membership.mem (Module.Dual K V) (Submodule K (Module.Dual K V)) SetLike.instMembership (taskFrame Q A)
+    (r ∘ₗ A a + s ∘ₗ A a)
+but is expected to have type
+  @Membership.mem (V →ₗ[K] K) (Submodule K (Module.Dual K V)) SetLike.instMembership (taskFrame Q A) ((r + s) ∘ₗ A a)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:83:8: error: Type mismatch: After simplification, term
+  Submodule.smul_mem (taskFrame Q A) c ih
+ has type
+  @Membership.mem (Module.Dual K V) (Submodule K (Module.Dual K V)) SetLike.instMembership (taskFrame Q A)
+    (c • r ∘ₗ A a)
+but is expected to have type
+  @Membership.mem (V →ₗ[K] K) (Submodule K (Module.Dual K V)) SetLike.instMembership (taskFrame Q A) ((c • r) ∘ₗ A a)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:118:47: error: unsolved goals
+case right
+a b : ℚ
+⊢ True ∧ True ∧ True
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal\Proved.lean:123:43: error: failed to synthesize
+  Decidable DoorParityClaim
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

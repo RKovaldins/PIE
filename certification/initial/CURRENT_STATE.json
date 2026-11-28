@@ -1,0 +1,47 @@
+{
+  "schema": "cognition-experiment-current-state-v0.1",
+  "phase": "EXPERIMENT_EXECUTION_COMPLETE",
+  "domain_status": "COMPLETE_WITH_INTERPRETATION_BINDINGS_OPEN",
+  "engine_identity": "pie-engine::ee78c3cc8981dff47c8d20bf",
+  "engine_status": "AWAITING_RETURN",
+  "engine_current_stage": null,
+  "transaction_identity": "pie-tx::6d9cc32ee2a3de50d7812e5b",
+  "workflow_return": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\WORKFLOW_RETURN.json",
+    "sha256": "ef822a6e87c7027f6bd679cb5af21e21bd9e78b5f80b87d849a59a7e045b588b"
+  },
+  "workflow_outcome": "REOPEN_CURRENT",
+  "workflow_boundary": "BIND_EFFECTS_TO_AUTHORIZED_BOUNDARY",
+  "workflow_reason": "The generic route admitted implementation files outside this isolated experiment. Its cell does not yet bind the experiment output directory. The complete observed results and real changed files were returned without concealing those effects.",
+  "automatic_retry_authorized": false,
+  "result": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\RESULT.json",
+    "sha256": "17716eeff4b7945341fdb44f9f71fd7c1e923427d3f91eef69a2c8dcb7021e7e"
+  },
+  "report": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\REPORT.md",
+    "sha256": "64458c0c7082610f707dd94d0b59504f3138d10fe3568b7c775030ae7516f67f"
+  },
+  "model": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "formal_certificate": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\lean_runs\\minimal_001\\FORMAL_CERTIFICATION.json",
+    "sha256": "bc006a3b29e566739ad02803a457ef5aca71a8099557a6cea4461b2ff4278d2e"
+  },
+  "interpreted_claim": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\COGNITION_CLAIM_RESULT.json",
+    "sha256": "b0e6d803b69f7185165ad53f9345db60439f06b3d121ff3597d680ae0637ab88"
+  },
+  "remaining_interpretation_bindings": [
+    "BIND_INTERPRETATION_RELATION",
+    "BIND_INTERPRETATION_WITNESS"
+  ],
+  "source_manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\SOURCE_MANIFEST.json",
+  "experiment_execution_sessions_complete": true,
+  "parent_manuscript_changed": false,
+  "pie_core_changed": false,
+  "promotion_requested": false,
+  "next_boundary": "Stop. Preserve formal certification, explicit interpretation demands and separate orchestration effect-binding residue. No proof rerun or carried child execution."
+}

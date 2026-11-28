@@ -1,0 +1,1311 @@
+{
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "pile_id": "research_process_discovery_update_v0_1",
+  "unknown": "Construct the joined research/update pile: the common doodle/Omega/EM-gravity readout and its productive transport remainder.",
+  "historical_parent_epoch": {
+    "pile_parent_source": "parent_revision_2",
+    "relation": "Same evolving universe/core/plugin work, expanded by actual doodle replay and this conditional joint collision."
+  },
+  "construction_triad": {
+    "actor": "User-directed research with PIE source recovery and actual executors",
+    "action": "Construct this pile for a plugin update first, then a new theory from the same pile and implementation consequences.",
+    "actionable_surface": "Entire inherited discovery pile plus doodle/Omega mass-readout collision, normalization discrimination and callable research receipt requirements."
+  },
+  "residents": [
+    {
+      "id": "K_formal_open_boundary",
+      "relation": "SUFFICIENT_RECOVERABILITY_WITH_OPEN_ANCESTRY",
+      "scope": "Construction and unresolved ancestry",
+      "independence_family": "formal_open_boundary",
+      "aptitudo": [
+        "task",
+        "known_ancestry"
+      ],
+      "valentia": [
+        "bounded_closure",
+        "typed_residue"
+      ],
+      "obligations": [
+        "Do not require exhaustive ancestry or self-proof before construction."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_separated_reference",
+      "relation": "PARTITIONED_EVALUATION_WITHOUT_SELF_PROMOTION",
+      "scope": "Proposal, evaluator and reference roles",
+      "independence_family": "reference_authority",
+      "aptitudo": [
+        "candidate",
+        "reference",
+        "evaluation"
+      ],
+      "valentia": [
+        "scoped_witness",
+        "unsettled_claims"
+      ],
+      "obligations": [
+        "A repair cannot certify its own admission; keep reference and evaluated position distinct."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_phys_scaffold",
+      "relation": "R_PHYS_AFTER_T_PHYS_AFTER_E_PHYS",
+      "scope": "Five realization roles; original shell domain",
+      "independence_family": "physical_realization",
+      "aptitudo": [
+        "encoder",
+        "executed_transfer",
+        "readout",
+        "residue",
+        "independent_data"
+      ],
+      "valentia": [
+        "realization_scaffold",
+        "shell_realization_owed"
+      ],
+      "obligations": [
+        "Preserve model/physical separation and all five currently owed shell roles."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_em_gravity_scaling",
+      "relation": "COUPLED_FORCE_RATIO_SCALING",
+      "scope": "Proton-proton force ratio and recorded PIE candidate",
+      "independence_family": "force_ratio",
+      "aptitudo": [
+        "alpha",
+        "m_Pl",
+        "m_p",
+        "candidate_readout"
+      ],
+      "valentia": [
+        "ratio",
+        "factorization",
+        "residual"
+      ],
+      "obligations": [
+        "Retain F_EM/F_G=alpha*(m_Pl/m_p)^2; candidate numerical face stays recorded-not-graded."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_qcd_chronology",
+      "relation": "TWO_ENDED_ATTACHMENT_WITH_ORDERED_INTERPRETATION",
+      "scope": "QCD proton end, conditional axion end and construction chronology",
+      "independence_family": "qcd_and_event",
+      "aptitudo": [
+        "blind_result",
+        "post_result_QCD",
+        "ALP_or_QCD_branch"
+      ],
+      "valentia": [
+        "conditional_bridge",
+        "event_history"
+      ],
+      "obligations": [
+        "Keep source, observation and certificate distinct; preserve post-result QCD chronology and conditional axion end."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_collision_transport",
+      "relation": "ABSTRACT_OCCUPANCY_IS_NOT_DOMAIN_TRANSPORT",
+      "scope": "K_phys and EM-gravity comparison",
+      "independence_family": "cross_domain_transport",
+      "aptitudo": [
+        "occupancy_charts",
+        "parameter_sectors"
+      ],
+      "valentia": [
+        "incident_hyperedges",
+        "transport_demand"
+      ],
+      "obligations": [
+        "Carry the reported matched-Hessian result and effect-boundary miss; occupancy does not instantiate shell transport."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_rank_cut",
+      "relation": "CONJUGATE_RANK_FACTORIZATION",
+      "scope": "n=11, k=5/6 tensor-square carrier",
+      "independence_family": "rank_factorization",
+      "aptitudo": [
+        "n",
+        "k"
+      ],
+      "valentia": [
+        "S",
+        "I",
+        "R",
+        "D",
+        "F"
+      ],
+      "obligations": [
+        "Preserve S+I+R=121, conjugate swap and 11^2+60^2=61^2 as internal algebra."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_coordinate_readouts",
+      "relation": "GENERATOR_DERIVED_COORDINATES_NOT_VALUE_ANCHORS",
+      "scope": "beta, Lambda lanes and zeta",
+      "independence_family": "derived_coordinates",
+      "aptitudo": [
+        "rank_cut",
+        "balance"
+      ],
+      "valentia": [
+        "beta",
+        "Lambda_A",
+        "Lambda_B",
+        "zeta"
+      ],
+      "obligations": [
+        "Keep superseded anchors superseded; zeta's absence from constant routes remains explicit."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_normalization_split",
+      "relation": "DISTINCT_NORMALIZATIONS_WITH_CONJUGATE_ORIENTATIONS",
+      "scope": "Omega/rho integer family and separate C_constants",
+      "independence_family": "normalization",
+      "aptitudo": [
+        "I",
+        "Lambda",
+        "beta",
+        "epsilon"
+      ],
+      "valentia": [
+        "Omega",
+        "rho",
+        "g_J",
+        "C_constants"
+      ],
+      "obligations": [
+        "Do not identify Omega with C_constants; carry empirical-to-integer ancestry and optimized-not-forced C_constants."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_constant_branches",
+      "relation": "TYPED_BRANCHES_WITH_UNFINISHED_MORPHISMS",
+      "scope": "Exact, calibrated, incomplete and non-executable constant routes",
+      "independence_family": "constant_routes",
+      "aptitudo": [
+        "derived_coordinates",
+        "normalizations"
+      ],
+      "valentia": [
+        "constant_readouts",
+        "route_residue"
+      ],
+      "obligations": [
+        "Separate Z0, calibrated alpha/mass ratio, incomplete weak/strong routes, Lambda alternatives and non-executable standalone G."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_abstraction",
+      "relation": "TARGET_INDEXED_DESCENDANT_SORT_RECOVERY",
+      "scope": "Abstract_Y(H)=Recover_Y(Sort_2(D_Y(H)))",
+      "independence_family": "abstraction",
+      "aptitudo": [
+        "history",
+        "target",
+        "descendants"
+      ],
+      "valentia": [
+        "owner_classes",
+        "unresolved_alternatives"
+      ],
+      "obligations": [
+        "Generalize the fixed Epoch 5 case through declared interfaces; do not substitute summarization or guessed owners."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_inversion",
+      "relation": "INVARIANT_INDEXED_REVERSAL_FAMILY",
+      "scope": "Inward, positive and temporal faces",
+      "independence_family": "reversal",
+      "aptitudo": [
+        "invariant",
+        "family",
+        "bridge",
+        "history"
+      ],
+      "valentia": [
+        "reversed_face",
+        "blocked_relation",
+        "residue"
+      ],
+      "obligations": [
+        "Expose all three faces; temporal recovery retains family/bridge match, no candidate retuning and causal order."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_law_break",
+      "relation": "CANDIDATE_RELATIVE_VARIATION_DELETION_AND_RECOVERY",
+      "scope": "Law face, resisting boundary and joint-change distinction",
+      "independence_family": "law_break",
+      "aptitudo": [
+        "candidate_law",
+        "admitted_variations",
+        "history"
+      ],
+      "valentia": [
+        "break_witness",
+        "resisting_boundary",
+        "recovery"
+      ],
+      "obligations": [
+        "Distinguish ordinary one-axis perturbation from joint dimensional/closure break; retain unsearched parent residue."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_research_formalism",
+      "relation": "RESEARCH_PROCESS_AS_SUBJECT_AND_OPERATOR_FORMALISM",
+      "scope": "User hypothesis spanning the constituent constructions",
+      "independence_family": "research_synthesis",
+      "aptitudo": [
+        "pressured_constructions",
+        "operators",
+        "cross_connections"
+      ],
+      "valentia": [
+        "research_mechanism_candidate",
+        "new_relations"
+      ],
+      "obligations": [
+        "Treat research itself as the proposed common subject; do not explain the broader description away as self-reference or require universal proof."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_delivery",
+      "relation": "PLUGIN_UPDATE_THEN_THEORY_FROM_SAME_PILE",
+      "scope": "Requested successor outputs",
+      "independence_family": "delivery",
+      "aptitudo": [
+        "pile",
+        "existing_mechanisms",
+        "actual_returns"
+      ],
+      "valentia": [
+        "callable_update",
+        "later_theory"
+      ],
+      "obligations": [
+        "First construct the callable joins, then develop theory from this pile and implementation consequences; preserve candidate status."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_parent_hole",
+      "relation": "DOWNSTREAM_CONSTRAINED_PARENT_RECOVERY",
+      "scope": "C11 requirements and attempted upstream constructions",
+      "independence_family": "K_parent_hole",
+      "aptitudo": [
+        "extraction_tuple",
+        "required_roles"
+      ],
+      "valentia": [
+        "parent_candidates",
+        "unresolved_content"
+      ],
+      "obligations": [
+        "Req(C11) is not a derived decomposition; I/U11/Omega11 is an attempted filling."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_Xi_variation",
+      "relation": "MASTER_FIELD_AND_VARIATIONAL_ARCHITECTURAL_REWRITE",
+      "scope": "K/Xi/J route to independent Xi,R stationarity",
+      "independence_family": "K_Xi_variation",
+      "aptitudo": [
+        "Xi",
+        "R",
+        "action"
+      ],
+      "valentia": [
+        "Xi_phys",
+        "response",
+        "debt"
+      ],
+      "obligations": [
+        "Retain Xi and the rewrite; a readout splice does not replace the selector; R is no longer merely fixed by Xi,Y."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_response_producer",
+      "relation": "MIXED_INDEX_PRODUCER_WITH_GEOMETRIC_DESCENDANTS",
+      "scope": "R^a_i to geometry and tensor debt",
+      "independence_family": "K_response_producer",
+      "aptitudo": [
+        "R^a_i",
+        "Sigma_aniso",
+        "Q_metric"
+      ],
+      "valentia": [
+        "metric",
+        "curvature",
+        "D_ab"
+      ],
+      "obligations": [
+        "Known operator identity/structural descent; do not collapse producer, curvature scalar, and R_bridge."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_same_work_spine",
+      "relation": "UNIVERSE_CORE_PLUGIN_GRAMMAR_CONTINUITY",
+      "scope": "Origin, compiler, action, readout and failure reintegration",
+      "independence_family": "K_same_work_spine",
+      "aptitudo": [
+        "Null_0",
+        "I",
+        "cut",
+        "compiler",
+        "failure"
+      ],
+      "valentia": [
+        "physical_fields",
+        "readouts",
+        "construction_witness",
+        "next_pressure"
+      ],
+      "obligations": [
+        "Recover the same work's evolving grammar; do not detach the archive or assume identical meanings from repeated symbols."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_doodle_carrier",
+      "relation": "FIXED_SUPPORT_MOVING_SPLIT_INTERFACE_COMPENSATION",
+      "scope": "Doodles, persistent remainder and recovered runtime continuity",
+      "independence_family": "K_doodle_carrier",
+      "aptitudo": [
+        "shared_support",
+        "lawful_cut",
+        "perturbation"
+      ],
+      "valentia": [
+        "reorganization",
+        "retained_residue"
+      ],
+      "obligations": [
+        "Maintain the same support; carry the noncancelling remainder and the constructed origin of the grammar."
+      ],
+      "source_ids": [
+        "doodle_synthesis",
+        "source_catalog"
+      ]
+    },
+    {
+      "id": "K_omega_admissibility",
+      "relation": "FINE_STRUCTURE_CLOSURE_RESTRICTS_GENERATING_ROUTES",
+      "scope": "Intended K_phys=Omega, distinct from later dimensional and shell uses",
+      "independence_family": "K_omega_admissibility",
+      "aptitudo": [
+        "beta",
+        "Omega",
+        "residue",
+        "typed_route"
+      ],
+      "valentia": [
+        "alpha",
+        "admissibility_conditions"
+      ],
+      "obligations": [
+        "Preserve 11/(4 alpha)=Omega*2pi/beta, the whole/residue identity and source-domain conditions; scalar equality alone is insufficient."
+      ],
+      "source_ids": [
+        "joint_synthesis",
+        "doodle_synthesis"
+      ]
+    },
+    {
+      "id": "K_joint_mass_transport",
+      "relation": "COMMON_FINE_STRUCTURE_FORCE_HIERARCHY_FACE",
+      "scope": "Conditional mass-scale compatibility of both generating routes",
+      "independence_family": "K_joint_mass_transport",
+      "aptitudo": [
+        "beta",
+        "Omega",
+        "I_X",
+        "Planck_proton_readout"
+      ],
+      "valentia": [
+        "joint_relation",
+        "mass_transport_demand",
+        "nonzero_residual"
+      ],
+      "obligations": [
+        "Carry 8pi Omega F_candidate=11beta(m_Pl/m_p)^2; inverse required values are constraints, not independent predictions."
+      ],
+      "source_ids": [
+        "joint_math",
+        "joint_synthesis",
+        "source_catalog"
+      ]
+    },
+    {
+      "id": "K_joint_normalization",
+      "relation": "INDIVIDUAL_CHANNEL_IMPROVEMENT_NOT_JOINT_CLOSURE",
+      "scope": "Archived C_constants orientations and explicit electron/Planck bridge",
+      "independence_family": "K_joint_normalization",
+      "aptitudo": [
+        "alpha",
+        "proton_electron_ratio",
+        "C_constants",
+        "external_bridge_q"
+      ],
+      "valentia": [
+        "F_raw_over_C",
+        "bridge_transport_obligation"
+      ],
+      "obligations": [
+        "At fixed q, F_norm=F_raw/C; preserve the measured worsening against the carried hierarchy candidate; no retuning or Omega/C merger."
+      ],
+      "source_ids": [
+        "joint_math",
+        "joint_code",
+        "source_catalog"
+      ]
+    },
+    {
+      "id": "K_collision_receipt",
+      "relation": "SHARED_CONSEQUENCE_REMAINDER_DRIVES_NEXT_CONSTRUCTION",
+      "scope": "Worked abstraction/inversion/law-breaking composition for plugin update",
+      "independence_family": "K_collision_receipt",
+      "aptitudo": [
+        "source_bound_routes",
+        "common_face",
+        "variations"
+      ],
+      "valentia": [
+        "inverse_constraints",
+        "witnesses",
+        "typed_residue"
+      ],
+      "obligations": [
+        "Join routes and actual consequences in one receipt; preserve authority, provenance and open ancestry while the research changes its own construction."
+      ],
+      "source_ids": [
+        "joint_synthesis",
+        "joint_math",
+        "doodle_synthesis"
+      ]
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "E_open_separated_closure",
+      "members": [
+        "K_formal_open_boundary",
+        "K_separated_reference",
+        "K_delivery"
+      ],
+      "joint_obligations": [
+        "Allow sufficient local construction while preserving unproved ancestry and separated evaluation."
+      ]
+    },
+    {
+      "id": "E_force_ratio_bridge",
+      "members": [
+        "K_phys_scaffold",
+        "K_em_gravity_scaling",
+        "K_qcd_chronology"
+      ],
+      "joint_obligations": [
+        "Carry the force-ratio/QCD mass bridge without converting abstract roles into shell realization."
+      ]
+    },
+    {
+      "id": "E_qcd_two_ended_bridge",
+      "members": [
+        "K_em_gravity_scaling",
+        "K_qcd_chronology",
+        "K_constant_branches"
+      ],
+      "joint_obligations": [
+        "Retain the proton end and conditional axion end; do not require the ungraded numerical face for the standard factorization."
+      ]
+    },
+    {
+      "id": "E_construction_event",
+      "members": [
+        "K_qcd_chronology",
+        "K_separated_reference",
+        "K_research_formalism"
+      ],
+      "joint_obligations": [
+        "Preserve discovery chronology, post-result interpretation and source/observation/certificate distinction."
+      ]
+    },
+    {
+      "id": "E_collision_transport",
+      "members": [
+        "K_phys_scaffold",
+        "K_collision_transport",
+        "K_em_gravity_scaling",
+        "K_inversion"
+      ],
+      "joint_obligations": [
+        "Test whether an existing realization transports lawfully; retain exact family/bridge and effect-boundary gaps."
+      ]
+    },
+    {
+      "id": "E_rank_coordinate_cascade",
+      "members": [
+        "K_rank_cut",
+        "K_coordinate_readouts",
+        "K_normalization_split"
+      ],
+      "joint_obligations": [
+        "Recover coordinates from the rank cut and retain the separate normalization constructions."
+      ]
+    },
+    {
+      "id": "E_constant_scaling_attachment",
+      "members": [
+        "K_normalization_split",
+        "K_constant_branches",
+        "K_em_gravity_scaling"
+      ],
+      "joint_obligations": [
+        "Carry executable status, normalization orientation, empirical anchors and missing morphisms per branch."
+      ]
+    },
+    {
+      "id": "E_discovery_cycle",
+      "members": [
+        "K_abstraction",
+        "K_inversion",
+        "K_law_break",
+        "K_research_formalism"
+      ],
+      "joint_obligations": [
+        "Recover candidate owner J, reverse through admitted faces, discriminate by variation/deletion and retain multivalued or blocked results."
+      ]
+    },
+    {
+      "id": "E_discovery_evaluation",
+      "members": [
+        "K_law_break",
+        "K_separated_reference",
+        "K_formal_open_boundary"
+      ],
+      "joint_obligations": [
+        "A proposal does not admit itself; actual discriminating results may close locally with typed residue."
+      ]
+    },
+    {
+      "id": "E_research_collision",
+      "members": [
+        "K_research_formalism",
+        "K_phys_scaffold",
+        "K_constant_branches",
+        "K_collision_transport"
+      ],
+      "joint_obligations": [
+        "Investigate the user-proposed research-process common structure without fixing input count or demanding universal completeness."
+      ]
+    },
+    {
+      "id": "E_callable_delivery",
+      "members": [
+        "K_delivery",
+        "K_abstraction",
+        "K_inversion",
+        "K_law_break"
+      ],
+      "joint_obligations": [
+        "Join existing declarations and implementations in a callable composition with actual-return provenance; reference-only selectors do not count as execution."
+      ]
+    },
+    {
+      "id": "E_update_theory_feedback",
+      "members": [
+        "K_delivery",
+        "K_research_formalism",
+        "K_formal_open_boundary"
+      ],
+      "joint_obligations": [
+        "Keep the implementation and later theory attached to the same source pile; let actual consequences reopen incident relations."
+      ]
+    },
+    {
+      "id": "E_parent_demand",
+      "members": [
+        "K_parent_hole",
+        "K_abstraction",
+        "K_inversion",
+        "K_law_break"
+      ],
+      "joint_obligations": [
+        "Recover parent candidates from their required descendants; discriminate attempted fillings without inventing internal contents."
+      ]
+    },
+    {
+      "id": "E_variational_spine",
+      "members": [
+        "K_parent_hole",
+        "K_Xi_variation",
+        "K_response_producer"
+      ],
+      "joint_obligations": [
+        "Preserve the corrected action/producer/debt route, not a flattened union of incompatible historical stages."
+      ]
+    },
+    {
+      "id": "E_producer_realization",
+      "members": [
+        "K_response_producer",
+        "K_phys_scaffold",
+        "K_constant_branches"
+      ],
+      "joint_obligations": [
+        "Locate structural response-to-geometry and constant readout connections with separate concrete realization obligations."
+      ]
+    },
+    {
+      "id": "E_same_core_research",
+      "members": [
+        "K_same_work_spine",
+        "K_research_formalism",
+        "K_delivery"
+      ],
+      "joint_obligations": [
+        "Recover the universe construction and research formalism within the same core/plugin lineage before the callable update."
+      ]
+    },
+    {
+      "id": "E_failure_reintegration",
+      "members": [
+        "K_same_work_spine",
+        "K_formal_open_boundary",
+        "K_separated_reference"
+      ],
+      "joint_obligations": [
+        "Transport actual typed failure into construction and bound witness while retaining residue and reference separation."
+      ]
+    },
+    {
+      "id": "E_doodle_core_continuity",
+      "members": [
+        "K_doodle_carrier",
+        "K_same_work_spine",
+        "K_formal_open_boundary"
+      ],
+      "joint_obligations": [
+        "Recover the same support/split/carry construction and persistent residue across historical grammar and current plugin."
+      ]
+    },
+    {
+      "id": "E_omega_grammar_return",
+      "members": [
+        "K_doodle_carrier",
+        "K_omega_admissibility",
+        "K_rank_cut",
+        "K_inversion"
+      ],
+      "joint_obligations": [
+        "Fine-structure closure returns constraints to its generating grammar without rewriting its origin."
+      ]
+    },
+    {
+      "id": "E_joint_physical_readout",
+      "members": [
+        "K_omega_admissibility",
+        "K_joint_mass_transport",
+        "K_em_gravity_scaling",
+        "K_qcd_chronology",
+        "K_response_producer"
+      ],
+      "joint_obligations": [
+        "Supply the common mass/readout transport, including any action/producer realization, without substituting numerical agreement for the missing morphism."
+      ]
+    },
+    {
+      "id": "E_normalization_discrimination",
+      "members": [
+        "K_joint_normalization",
+        "K_joint_mass_transport",
+        "K_normalization_split",
+        "K_law_break"
+      ],
+      "joint_obligations": [
+        "Existing normalization has a calculable joint effect; carry its mismatch and demand transport rather than repair the comparator."
+      ]
+    },
+    {
+      "id": "E_research_construction_collision",
+      "members": [
+        "K_collision_receipt",
+        "K_abstraction",
+        "K_inversion",
+        "K_law_break",
+        "K_research_formalism",
+        "K_delivery"
+      ],
+      "joint_obligations": [
+        "Make this collision a concrete callable research case: descendants constrain a missing relation, variations discriminate it, remainder drives construction."
+      ]
+    }
+  ],
+  "constituents": [
+    {
+      "id": "C_user",
+      "label": "C_user",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "USER_DIRECTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_research_formalism",
+        "K_delivery"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_goedel",
+      "label": "C_goedel",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "EXPLICIT_REPOSITORY_ATTRIBUTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_formal_open_boundary"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_tarski",
+      "label": "C_tarski",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "REPOSITORY_MECHANISM_WITH_USER_ATTRIBUTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_separated_reference"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_kphys",
+      "label": "C_kphys",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "SOURCE_RECORDED_OPEN_REALIZATION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_phys_scaffold"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_em",
+      "label": "C_em",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "EXISTING_CONSTRUCTION_AND_HISTORICAL_RECEIPT",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_em_gravity_scaling",
+        "K_qcd_chronology"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_collision",
+      "label": "C_collision",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "SOURCE_CHARTS_AND_USER_REPORTED_EXECUTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_collision_transport"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_rank",
+      "label": "C_rank",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "INTERNAL_ALGEBRA",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_rank_cut"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_coords",
+      "label": "C_coords",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "DERIVED_READOUTS",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_coordinate_readouts"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_norm",
+      "label": "C_norm",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "ALGEBRA_PLUS_OPTIMIZED_CANDIDATE",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_normalization_split"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_routes",
+      "label": "C_routes",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "MIXED_TYPED_BRANCHES",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_constant_branches"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_abstract",
+      "label": "C_abstract",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "DECLARED_LAW_AND_CASE_IMPLEMENTATION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_abstraction"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_reverse",
+      "label": "C_reverse",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "DECLARED_FAMILY_AND_GUARDED_TEMPORAL_METHOD",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_inversion"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_break",
+      "label": "C_break",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "DECLARED_LAWS_AND_BOUNDED_CASES",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_law_break",
+        "K_research_formalism",
+        "K_delivery"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_parent_hole",
+      "label": "C_parent_hole",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "ARCHIVE_WITH_USER_CORRECTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_parent_hole"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_variational_rewrite",
+      "label": "C_variational_rewrite",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "ARCHIVE_WITH_USER_CORRECTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_Xi_variation"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_response_producer",
+      "label": "C_response_producer",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "ARCHIVE_WITH_USER_CORRECTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_response_producer"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_universe_core_continuity",
+      "label": "C_universe_core_continuity",
+      "reference": {
+        "source_ids": [
+          "parent_revision_2"
+        ]
+      },
+      "provenance_class": "ARCHIVE_WITH_USER_CORRECTION",
+      "source_contribution": "INHERITED",
+      "user_cross_connection": "USER",
+      "pie_inference": "PROPOSED_ATTACHMENT",
+      "attribution_boundary": "INHERITED",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_same_work_spine"
+      ],
+      "maps_to_hyperedges": []
+    },
+    {
+      "id": "C_K_doodle_carrier",
+      "label": "K_doodle_carrier",
+      "reference": {
+        "source_ids": [
+          "doodle_synthesis",
+          "source_catalog"
+        ]
+      },
+      "provenance_class": "SOURCE_BOUND_SYNTHESIS_WITH_CONDITIONAL_EXECUTABLE_ALGEBRA",
+      "source_contribution": "FIXED_SUPPORT_MOVING_SPLIT_INTERFACE_COMPENSATION",
+      "user_cross_connection": "Doodle/Omega construction collides with EM-gravity; persistent remainder is productive.",
+      "pie_inference": "New relation derived here; empirical and missing-transport status retained.",
+      "attribution_boundary": "CONDITIONAL_RESULT_NOT_INDEPENDENT_PHYSICAL_CERTIFICATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_doodle_carrier"
+      ],
+      "maps_to_hyperedges": [
+        "E_doodle_core_continuity",
+        "E_omega_grammar_return"
+      ]
+    },
+    {
+      "id": "C_K_omega_admissibility",
+      "label": "K_omega_admissibility",
+      "reference": {
+        "source_ids": [
+          "joint_synthesis",
+          "doodle_synthesis"
+        ]
+      },
+      "provenance_class": "SOURCE_BOUND_SYNTHESIS_WITH_CONDITIONAL_EXECUTABLE_ALGEBRA",
+      "source_contribution": "FINE_STRUCTURE_CLOSURE_RESTRICTS_GENERATING_ROUTES",
+      "user_cross_connection": "Doodle/Omega construction collides with EM-gravity; persistent remainder is productive.",
+      "pie_inference": "New relation derived here; empirical and missing-transport status retained.",
+      "attribution_boundary": "CONDITIONAL_RESULT_NOT_INDEPENDENT_PHYSICAL_CERTIFICATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_omega_admissibility"
+      ],
+      "maps_to_hyperedges": [
+        "E_omega_grammar_return",
+        "E_joint_physical_readout"
+      ]
+    },
+    {
+      "id": "C_K_joint_mass_transport",
+      "label": "K_joint_mass_transport",
+      "reference": {
+        "source_ids": [
+          "joint_math",
+          "joint_synthesis",
+          "source_catalog"
+        ]
+      },
+      "provenance_class": "SOURCE_BOUND_SYNTHESIS_WITH_CONDITIONAL_EXECUTABLE_ALGEBRA",
+      "source_contribution": "COMMON_FINE_STRUCTURE_FORCE_HIERARCHY_FACE",
+      "user_cross_connection": "Doodle/Omega construction collides with EM-gravity; persistent remainder is productive.",
+      "pie_inference": "New relation derived here; empirical and missing-transport status retained.",
+      "attribution_boundary": "CONDITIONAL_RESULT_NOT_INDEPENDENT_PHYSICAL_CERTIFICATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_joint_mass_transport"
+      ],
+      "maps_to_hyperedges": [
+        "E_joint_physical_readout",
+        "E_normalization_discrimination"
+      ]
+    },
+    {
+      "id": "C_K_joint_normalization",
+      "label": "K_joint_normalization",
+      "reference": {
+        "source_ids": [
+          "joint_math",
+          "joint_code",
+          "source_catalog"
+        ]
+      },
+      "provenance_class": "SOURCE_BOUND_SYNTHESIS_WITH_CONDITIONAL_EXECUTABLE_ALGEBRA",
+      "source_contribution": "INDIVIDUAL_CHANNEL_IMPROVEMENT_NOT_JOINT_CLOSURE",
+      "user_cross_connection": "Doodle/Omega construction collides with EM-gravity; persistent remainder is productive.",
+      "pie_inference": "New relation derived here; empirical and missing-transport status retained.",
+      "attribution_boundary": "CONDITIONAL_RESULT_NOT_INDEPENDENT_PHYSICAL_CERTIFICATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_joint_normalization"
+      ],
+      "maps_to_hyperedges": [
+        "E_normalization_discrimination"
+      ]
+    },
+    {
+      "id": "C_K_collision_receipt",
+      "label": "K_collision_receipt",
+      "reference": {
+        "source_ids": [
+          "joint_synthesis",
+          "joint_math",
+          "doodle_synthesis"
+        ]
+      },
+      "provenance_class": "SOURCE_BOUND_SYNTHESIS_WITH_CONDITIONAL_EXECUTABLE_ALGEBRA",
+      "source_contribution": "SHARED_CONSEQUENCE_REMAINDER_DRIVES_NEXT_CONSTRUCTION",
+      "user_cross_connection": "Doodle/Omega construction collides with EM-gravity; persistent remainder is productive.",
+      "pie_inference": "New relation derived here; empirical and missing-transport status retained.",
+      "attribution_boundary": "CONDITIONAL_RESULT_NOT_INDEPENDENT_PHYSICAL_CERTIFICATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "maps_to_residents": [
+        "K_collision_receipt"
+      ],
+      "maps_to_hyperedges": [
+        "E_research_construction_collision"
+      ]
+    }
+  ],
+  "candidates": [],
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "candidate_contract": {
+    "required_parts": [
+      "construction_procedure",
+      "dynamics",
+      "readout_maps",
+      "residue"
+    ]
+  },
+  "initial_residue": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25"
+  ],
+  "request_boundary": {
+    "first_output": "PLUGIN_UPDATE",
+    "subsequent_output": "NEW_THEORY_FROM_SAME_PILE",
+    "universal_completeness_proof_required": false,
+    "fixed_input_count": false,
+    "description_not_replaced_by_self_reference": true,
+    "archive_is_same_core_plugin_work": true,
+    "C11_tuple_is_requirements_not_decomposition": true,
+    "all_prior_residents_and_hyperedges_retained": true,
+    "upstream_absence_from_terminal_formula_is_not_independence": true
+  },
+  "revision": "v0_3",
+  "residue_catalog_source_id": "open_relations"
+}

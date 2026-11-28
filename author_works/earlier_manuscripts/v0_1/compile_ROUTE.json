@@ -1,0 +1,254 @@
+{
+  "current_scope": {
+    "label": "multifaceted_holonomy_manuscript_20261031",
+    "authority": "CALLER_DECLARED_HOST_SCOPE",
+    "active_cell_identity": "pie-cell::44570109265bd7fb2600e8a3"
+  },
+  "active_obstruction": {
+    "selected": "FORCED_WITHIN_DECLARED_FIBER",
+    "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+  },
+  "routed_action": {
+    "action_class": "runtime_contract_recovery",
+    "routed_surface": "KnownContract",
+    "primitive": "CompileManuscript::5ed7cffdfdbcab18eee6",
+    "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+    "forcing_recovery": {
+      "schema": "pie-forcing-recovery-v0.1",
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+      "survivors": [
+        "CompileManuscript::5ed7cffdfdbcab18eee6"
+      ],
+      "excluded": [],
+      "residue": [],
+      "coverage": {
+        "complete": true,
+        "boundary": "only the explicitly requested source-declared composition; not all owner laws",
+        "source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+          "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+          "pointer": "/operations/1541"
+        }
+      },
+      "qwen_faces_generated": false,
+      "proof_receipt_opened": false,
+      "execution_certified": false,
+      "survivor_classes": [
+        [
+          "CompileManuscript::5ed7cffdfdbcab18eee6"
+        ]
+      ],
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "necessity_scope": "only the explicitly requested source-declared composition; not all owner laws",
+      "domain_memory_head": "20d8bbfb83fdd8733dc31f447214bf0d4ce809dc81445d2638bcfd71e68ec680"
+    },
+    "contract_location": {
+      "sources": [],
+      "authority": "LOCATION_NOT_APPLICABILITY",
+      "cached_candidates": []
+    },
+    "composition": {
+      "identity": "CompileManuscript::5ed7cffdfdbcab18eee6",
+      "steps": [
+        {
+          "identity": "CompileManuscript.execute::bf2f4c47885369de8ab3",
+          "symbol": "compile_manuscript",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\manuscript.py",
+            "sha256": "ee4fc4ef1c4b6a84cbb5df25d192a40320c2bd959d3c52744a532e721ab35215"
+          },
+          "input_port": "ManuscriptRequest",
+          "output_port": "ManuscriptBuild"
+        }
+      ],
+      "interfaces": [],
+      "authority": "CURRENT_CHECKED_CONTRACT_NOT_EXECUTION"
+    },
+    "lemma_cache": {
+      "verdict": "FORCING_CACHE_COLD",
+      "qwen_faces_generated": false,
+      "execution_certified": false,
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION"
+    },
+    "construction_gap": null,
+    "construction_check": {
+      "construction_state": "COMPILED_AWAITING_ACTUAL_RETURN",
+      "ratio_closure": "CONSTRUCTION_OPEN_CARRIED",
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER"
+    },
+    "construction_return": null,
+    "actual_consequence": null,
+    "derivation": null
+  },
+  "intake": {
+    "status": "COMPILED",
+    "schema_id": "pie.intake.compilemanuscript",
+    "schema_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+      "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+      "pointer": "/operations/1541"
+    },
+    "pressure_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\pressures\\164ca91a5102d914b7cbb8d9e3f691a08584685ad9b65c18418ead33b96a3964.json",
+      "sha256": "b02bb12479f1af6ffeab4a72b3b8519db66f59e17dc879c3ddf8b2f1fd3eea29"
+    },
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\c58aa9e9e308eee60be853da3ed117e661afac093d178bda4b05bfeae70cfa78.json",
+      "sha256": "c90f34a50da046537dfec6b453861991d2d3788d68c66a10f1c258e798675515"
+    },
+    "obligation_digest": "a86e338c465432def87258248a1572585c8d20137712dd794ac49a5d3624844e",
+    "translation": {
+      "contract_id": "PIE.UNIVERSAL_TRANSLATION.v0_1",
+      "verdict": "TRANSLATED_EXACT",
+      "receipt_sha256": "f4da0f5dbc4a4e92c57c875fee280ca98656683c597f24007147ec8e0fe80c37"
+    },
+    "unencoded_demand": "CompileManuscript",
+    "prose_entailment_claimed": false,
+    "operation_recovery": {
+      "method": "caller-selected operation/form; not semantic entailment",
+      "candidates": [
+        {
+          "identity": "CompileManuscript",
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+            "pointer": "/operations/1541"
+          },
+          "evidence": {
+            "mode": "caller_selected_form",
+            "matched_groups": []
+          }
+        }
+      ],
+      "referents": [
+        {
+          "identity": "CompileManuscript",
+          "matched_aliases": [
+            "CompileManuscript",
+            "CompileManuscript"
+          ],
+          "role": "REFERENCE_NOT_EXECUTION"
+        }
+      ],
+      "request_aperture": {
+        "aperture_id": "request_aperture_8b9f12e964fd5fa1",
+        "structural_signature_digest": "efe3ef24b4566138814946a5ec939d388faa61ec5c44dcf760766652daa95de3",
+        "role": "DEMAND_RELATIVE_DOMAIN_EVIDENCE"
+      }
+    }
+  },
+  "construction_continuation": null,
+  "next_action": {
+    "tool": "pie_execute_contract",
+    "arguments": {
+      "question": "CompileManuscript",
+      "scope": "multifaceted_holonomy_manuscript_20261031",
+      "context": {
+        "intake": {
+          "schema_id": "pie.intake.compilemanuscript",
+          "values": {
+            "input_source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscript-inputs\\90121f306f18e45ac3435dbbd5b605c8e99cdbe6c322f119f1178545775a89e5.json",
+              "sha256": "50c60ddcf573583737e3e3b6b047234412787913513f02c58943bdb1dfbd6e10"
+            },
+            "draft_source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\manuscript.tex",
+              "sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+            }
+          }
+        },
+        "engine_work": {
+          "engine_identity": "pie-engine::88a88d2917875cbbb4fb4937",
+          "stage": "expand",
+          "work_identity": "manuscript-compile",
+          "operation": "CompileManuscript"
+        }
+      }
+    },
+    "requires": "context.execution_authorized=true for this current action"
+  },
+  "admitted_files": [],
+  "declared_output_files": [],
+  "effect_residue": [],
+  "work_cone": {
+    "schema": "pie-work-cone-v0.1",
+    "cell_identity": "pie-cell::44570109265bd7fb2600e8a3",
+    "scope": "multifaceted_holonomy_manuscript_20261031",
+    "source_aperture_id": "request_aperture_8b9f12e964fd5fa1",
+    "serena": {
+      "endpoint": "http://127.0.0.1:9121/mcp",
+      "project": "PIE_v1.0",
+      "connection": "EXISTING_SHARED_SINGLETON",
+      "targets": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\manuscript.py",
+            "sha256": "ee4fc4ef1c4b6a84cbb5df25d192a40320c2bd959d3c52744a532e721ab35215"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "compile_manuscript",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/manuscript.py",
+              "name_path_pattern": "compile_manuscript",
+              "include_body": false
+            }
+          }
+        }
+      ]
+    },
+    "executor": {
+      "admitted_files": [],
+      "declared_output_files": []
+    },
+    "qwen": {
+      "component_identities": [
+        "CompileManuscript::5ed7cffdfdbcab18eee6"
+      ],
+      "role": "ADMITTED_COMPONENT_COORDINATES_NOT_EXECUTION_AUTHORITY"
+    },
+    "verification": {
+      "affected_interfaces": []
+    },
+    "residue": [],
+    "authority": "RETRIEVAL_PROJECTION_NOT_EXECUTION_OR_EDIT_ADMISSION"
+  },
+  "affected_interfaces": [],
+  "stopping_condition": {
+    "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+    "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+    "enforced": false
+  },
+  "carried_residue": {
+    "items": [],
+    "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+    "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+    "lemma_cache_verdict": "FORCING_CACHE_COLD"
+  },
+  "source_retrieval": {
+    "status": "CONE_BOUND",
+    "cone_identity": "303cebaaee96a1668c60acdb3677587aead5f1cf6dc01f5c1e6524d1fb695ac9",
+    "next_action": {
+      "tool": "pie_source_query",
+      "arguments": {
+        "cone_identity": "303cebaaee96a1668c60acdb3677587aead5f1cf6dc01f5c1e6524d1fb695ac9"
+      }
+    },
+    "query_inputs": {
+      "mode": [
+        "text",
+        "symbol",
+        "overview"
+      ],
+      "query": "literal text or symbol name"
+    },
+    "scope": "READ_ONLY_RETRIEVAL_NOT_EDIT_OR_EXECUTION_AUTHORITY",
+    "open_gaps": [
+      "LSP_INITIAL_INDEX_NOT_CONE_SCOPED",
+      "LSP_FRESHNESS_POLL_NOT_CONE_SCOPED"
+    ]
+  }
+}

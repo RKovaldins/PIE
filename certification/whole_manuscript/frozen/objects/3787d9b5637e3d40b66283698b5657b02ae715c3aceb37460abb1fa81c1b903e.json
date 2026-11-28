@@ -1,0 +1,126 @@
+[
+  {
+    "before": "version 0.12",
+    "after": "version 0.13"
+  },
+  {
+    "before": "\\usepackage{xcolor,graphicx}",
+    "after": "\\usepackage{xcolor,graphicx}\n\\usepackage{listings}\n\\lstdefinestyle{piepython}{language=Python,basicstyle=\\ttfamily\\footnotesize,\ncolumns=fullflexible,keepspaces=true,showstringspaces=false,\nbreaklines=true,breakatwhitespace=false,numbers=left,numberstyle=\\tiny,\nnumbersep=7pt,xleftmargin=1.7em,frame=single,framerule=.25pt,\ncaptionpos=t,aboveskip=9pt,belowskip=10pt,tabsize=4}\n\\renewcommand{\\lstlistingname}{Code}"
+  },
+  {
+    "before": "The original theorem numbers identify the sources; the statements below supply their operative hypotheses.",
+    "after": "Each claim below states the evidence and composition its recovery requires."
+  },
+  {
+    "before": "Necessary trace sufficiency; source Theorem 1",
+    "after": "Necessary trace sufficiency"
+  },
+  {
+    "before": "Conditional reconstruction fixed point; source Theorem 2",
+    "after": "Conditional reconstruction fixed point"
+  },
+  {
+    "before": "Cross-aperture witness; source Theorem 5",
+    "after": "Cross-aperture witness"
+  },
+  {
+    "before": "Hereditary realization; source Theorem 7",
+    "after": "Hereditary realization"
+  },
+  {
+    "before": "The spectral part (source Theorem 3) uses a local model",
+    "after": "A local spectral diagnostic uses the model"
+  },
+  {
+    "before": "The fixed ancestral-recovery protocol of source Theorem 4 requires",
+    "after": "An ancestral-recovery protocol requires"
+  },
+  {
+    "before": "Source Theorem 6 has the conditional form",
+    "after": "Executable realization has the conditional form"
+  },
+  {
+    "before": "Source Theorem 8 retains two coordinates:",
+    "after": "Operative lineage identity retains two coordinates:"
+  },
+  {
+    "before": "This is the closure content of source Theorem 9. ",
+    "after": ""
+  },
+  {
+    "before": "Source Theorem 10 treats the law as another construction:",
+    "after": "The generative law can itself be treated as a construction:"
+  },
+  {
+    "before": "are the obligations composed by source Theorem 11.",
+    "after": "are the combined obligations for reconstructing the law."
+  },
+  {
+    "before": "The spectral diagnostic of Theorem 3 is one available branch",
+    "after": "The spectral diagnostic is one available branch"
+  },
+  {
+    "before": "Source Theorem 14 frames adversarial maintenance through",
+    "after": "Adversarial maintenance proceeds through"
+  },
+  {
+    "before": "Source Theorem 12 also records a small normalization residue:",
+    "after": "A small normalization residue is"
+  },
+  {
+    "before": "source Theorem 14 retains its finite-isolation qualification",
+    "after": "the interrogation result retains its finite-isolation qualification"
+  },
+  {
+    "before": "\\subsection{The archived chiral construction}",
+    "after": "\\subsection{A chiral fivefold construction}"
+  },
+  {
+    "before": "the separately calibrated R11 package",
+    "after": "the calibrated ten-coordinate construction with a rank-five cut"
+  },
+  {
+    "before": "\\section{The original numerical construction as an interrogable candidate}",
+    "after": "\\section{Interrogating numerical constructions}"
+  },
+  {
+    "before": "The original holonomy work supplied a finite rank construction and numerical physical candidates. The algebra, the choices on which it rests and its proposed physical readings occupy different positions in the inquiry.",
+    "after": "A finite rank construction can generate numerical physical candidates. Its algebra, the choices on which it rests and its proposed physical readings occupy different positions in the inquiry."
+  },
+  {
+    "before": "M13 comprises several separately bound models. The archived chiral character",
+    "after": "M13 comprises several separately bound models. The chiral character"
+  },
+  {
+    "before": "the calibrated ten-coordinate R11 rank-five cut",
+    "after": "the calibrated rank-five cut on a ten-coordinate carrier"
+  },
+  {
+    "before": "The actual one-channel \\texttt{Field.rates} implementation has state",
+    "after": "One channel of the coupled field has state"
+  },
+  {
+    "before": "Here $u_0=Q_0$, $\\gamma=Q_P$ and $\\alpha=\\mathrm{ALPHA}$ retain their source definitions. The clocks are $\\tau=1/10$, $\\tau_{\\rm trace}=1$, $\\tau'=100$, and $\\tau_p=3$; the recorded learning factor is one.",
+    "after": "Here $u_0=Q_0$, $\\gamma=Q_P$ and $\\alpha=\\mathrm{ALPHA}$ retain their source definitions. The clocks are $\\tau=1/10$, $\\tau_{\\rm trace}=1$, $\\tau'=100$, and $\\tau_p=3$; the recorded learning factor is one.\n\nThe rate routine is vectorized over the channels. In the code, \\texttt{za}, \\texttt{zu}, \\texttt{conn} and \\texttt{pressure} correspond to $z_a,z_u,c,p$; \\texttt{np} denotes NumPy. Restriction to one channel gives the system above. Its coefficient definitions are:\n\\lstinputlisting[style=piepython,firstline=31,lastline=33,caption={Coefficients of the field equation.},label={code:fieldcoefficients}]{field_source.py}\n\\lstinputlisting[style=piepython,firstline=58,lastline=65,caption={The implemented rate map for the coupled field.},label={code:fieldrates}]{field_source.py}\nThe parameter values substituted above are \\texttt{tau=.1}, \\texttt{trace\\_tau=1}, \\texttt{tau\\_prime=100}, \\texttt{pressure\\_tau=3}, \\texttt{learning=1}, \\texttt{leak=.001} and \\texttt{omega=2}. The retained phase supplies $\\theta$. The code specifies the state derivative that enters the output-jet calculation; the following rank comparison interrogates what that derivative makes observable.\n\n"
+  },
+  {
+    "before": "\\subsection{Three protocol generations and executable authority}",
+    "after": "\\subsection{Constructing the executable result}\nThe sufficient frame is constructed through the same closure that establishes its mathematical role. Begin with the query rows and repeatedly adjoin their images under the admitted actions. The constructor uses exact rational matrices; \\texttt{basis} returns the nonzero rows of reduced row-echelon form, \\texttt{matrix} parses rational entries, and \\texttt{rows} serializes them as exact strings.\n\\lstinputlisting[style=piepython,firstline=42,lastline=73,caption={Exact rational construction of the action-closed task frame.},label={code:frame}]{task_frame_source.py}\nAt each iteration the old row space is contained in the expanded one. Equality of rank therefore supplies the stopping test. In dimension $n$, strict growth can occur at most $n$ times. With the returned row matrix $R$, the variable \\texttt{inverse} is the right inverse $R^+=R^T(RR^T)^{-1}$; the constructed matrices obey\n\\[\n\\overline A_a=RA_aR^+,\\qquad RA_a=\\overline A_aR,\n\\qquad P=R^+R,\\qquad P^2=P.\n\\]\nThe query maps recover the admitted readouts from $Rx$. These identities give the program its algebraic obligation. The declared coefficient metric determines the orthogonal projector used here.\n\nThe evidence must also support the coordinates required by that frame. The constructor queries the retained affine fibre for every row of $R$:\n\\lstinputlisting[style=piepython,firstline=75,lastline=83,caption={Recovering frame coordinates from the evidence fibre.},label={code:coordinates}]{task_frame_source.py}\nAn unsupported row returns the separating-observation requirement. Once the coordinates are supported, the next routine constructs the program text, its initial state, reduced actions and query maps:\n\\lstinputlisting[style=piepython,firstline=57,lastline=81,caption={The constructor emits an executable quotient program.},label={code:emit}]{quotient_constructor_source.py}\nThe emitted \\texttt{apply} and \\texttt{read} functions realize the reduced dynamics and readout. The observation record can still leave source coordinates unresolved. What the constructor must recover is the state on which every admitted continuation of the task depends.\n\n\\subsection{Three protocol generations and executable authority}"
+  },
+  {
+    "before": "\\subsection{Durability of effects and restart}",
+    "after": "\\subsection{Selecting and dispatching an admitted operation}\nThe constructor supplies the currently available operations. The controller admits them against the task's grant and ranks the surviving choices using their declared gain, retained consequences and a small field-pressure contribution:\n\\lstinputlisting[style=piepython,firstline=173,lastline=191,caption={Consequence-sensitive selection among admitted operations.},label={code:selection}]{primary_controller_source.py}\nThe hash places a candidate in a field channel; it supplies a repeatable association for the pressure term. The coefficient \\texttt{.01} and the score are engineering choices for selection. Admission and the algebraic closure retain their own conditions. Changing the ranking can change the order of investigation while preserving the set of admitted operations.\n\nThe dispatch branch of \\texttt{step} records the selected operation before invoking OpenCode:\n\\lstinputlisting[style=piepython,firstline=268,lastline=284,caption={Persisted dispatch through OpenCode.},label={code:dispatch}]{primary_controller_source.py}\nHere \\texttt{client.write}, \\texttt{client.read} and \\texttt{client.launch} bind the selected construction to the file and shell operations already described. The pending operation retains its action, identity and executor acknowledgment so its return can be incorporated into that same construction.\n\n\\subsection{Durability of effects and restart}"
+  },
+  {
+    "before": "\\section{Experiments and the evidence they supply}",
+    "after": "The received return enters the retained model through the following method:\n\\lstinputlisting[style=piepython,firstline=207,lastline=236,caption={Persisting a return, incorporating it and retaining its consequences.},label={code:finish}]{primary_controller_source.py}\nThe first save records the received effect. The domain's \\texttt{absorb} operation then changes the task's distinctions; the second save records that change and the consequence used by later selections. In the quotient domain, a failed validation contributes its counterexample as a new observation:\n\\lstinputlisting[style=piepython,firstline=157,lastline=161,caption={The refutation branch of the quotient-domain update.},label={code:refutation}]{quotient_constructor_source.py}\nThat observation changes the fibre from which the next program is constructed. A changed law can require a new induced action on the existing frame; a newly exposed direction can require a larger frame. These are executable consequences of the distinction established in the task-frame analysis.\n\n\\section{Experiments and the evidence they supply}"
+  },
+  {
+    "before": "Their measured ranks were two, two and three.",
+    "after": "Their measured ranks were two, two and three.\n\nThe final constructor output is itself a program. In the expanded case its retained state and action are\n\\[\nz_0=(3,-2,7)^T,\\qquad\n\\overline A=\\begin{pmatrix}2&1&0\\\\1&0&1\\\\0&0&1\\end{pmatrix},\n\\qquad \\overline q=(1,0,0).\n\\]\nThe following listing is the generated module from this run. The \\texttt{DATA} literal is line-wrapped for print; its syntax tree and values are preserved.\n\\lstinputlisting[style=piepython,caption={The quotient program constructed in the expanded-frame experiment.},label={code:generated}]{generated_quotient_display.py}\nCalling \\texttt{read('task')}, then \\texttt{apply('move')} and \\texttt{read('task')} twice gives $3,4,18$. The state has three coordinates although the source carrier has four. The fourth direction remains unresolved in the retained fibre and is absent from the program's admitted query family.\n\n"
+  },
+  {
+    "before": "\\subsection{Why the loop matters}",
+    "after": "Research that constructs its own means of investigation develops the mathematical result and its executable form together. The closure condition determines the representation the program must retain. The constructor realizes that representation; the executor supplies consequences; a counterexample changes what the next construction requires. Each passage is available for interrogation in both its equations and its code.\n\nThis gives the software a position within the result. Its data structures specify the retained carrier and evidence; its routines specify the admitted transformations and incorporation rules; its execution supplies a new condition on the continuing construction. A revised program can therefore be a further mathematical construction, while its value and burden remain relative to the undertaking.\n\n\\subsection{Why the loop matters}"
+  }
+]

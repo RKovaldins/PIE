@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": {
+    "coding_services_preserved": true,
+    "eight_actual_tools": true,
+    "current_forms_recoverable": true,
+    "actual_wider_feedback_reached": true,
+    "durable_capture_contains_actual_feedback": true,
+    "missing_authority_refused": true,
+    "browser_gremlin_merge_v0_1_workspace_sources_preserved": true,
+    "deterministic_primary_controller_v0_1_workspace_sources_preserved": true,
+    "original_OpenCode_sources_preserved": true
+  },
+  "tools": [
+    "gremlin_state",
+    "gremlin_capture",
+    "gremlin_read_capture",
+    "gremlin_perturb",
+    "gremlin_coding_state",
+    "gremlin_coding_start",
+    "gremlin_coding_perturb",
+    "gremlin_coding_contracts"
+  ],
+  "capture": {
+    "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/workspaces/relational_construction_v0_5/captures/4b01320b518d4251b2322b371bec8108.json",
+    "sha256": "051ab9d98ffa77ea9179d5b986053a2731330af42dd1e60e812dfe476f26b406"
+  },
+  "active": "3747217af74440c280f340e34e1b282a"
+}

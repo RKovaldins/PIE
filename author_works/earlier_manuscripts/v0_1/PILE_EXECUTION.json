@@ -1,0 +1,738 @@
+{
+  "current_scope": {
+    "label": "multifaceted_holonomy_manuscript_20261031",
+    "authority": "CALLER_DECLARED_HOST_SCOPE",
+    "active_cell_identity": "pie-cell::44570109265bd7fb2600e8a3"
+  },
+  "active_obstruction": {
+    "selected": "FORCED_WITHIN_DECLARED_FIBER",
+    "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+  },
+  "routed_action": {
+    "action_class": "runtime_contract_recovery",
+    "routed_surface": "KnownContract",
+    "primitive": "ConstructPile::4a8fedf585aadcf84188",
+    "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+    "forcing_recovery": {
+      "schema": "pie-forcing-recovery-v0.1",
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+      "survivors": [
+        "ConstructPile::4a8fedf585aadcf84188"
+      ],
+      "excluded": [],
+      "residue": [],
+      "coverage": {
+        "complete": true,
+        "boundary": "only the explicitly requested source-declared composition; not all owner laws",
+        "source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+          "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+          "pointer": "/operations/1516"
+        }
+      },
+      "qwen_faces_generated": false,
+      "proof_receipt_opened": false,
+      "execution_certified": false,
+      "survivor_classes": [
+        [
+          "ConstructPile::4a8fedf585aadcf84188"
+        ]
+      ],
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "necessity_scope": "only the explicitly requested source-declared composition; not all owner laws",
+      "domain_memory_head": "8315224cf0b1ac1480af290558b25bd4a83a090bc49cf128cae8ae01883f0a8c"
+    },
+    "contract_location": {
+      "sources": [],
+      "authority": "LOCATION_NOT_APPLICABILITY",
+      "cached_candidates": []
+    },
+    "composition": {
+      "identity": "ConstructPile::4a8fedf585aadcf84188",
+      "steps": [
+        {
+          "identity": "ConstructPile.factory::5c3631e92de51cb4d0d1",
+          "symbol": "construct_pile",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+            "sha256": "febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460"
+          },
+          "input_port": "PileConstituents",
+          "output_port": "ConstructedPile"
+        }
+      ],
+      "interfaces": [],
+      "authority": "CURRENT_CHECKED_CONTRACT_NOT_EXECUTION"
+    },
+    "lemma_cache": {
+      "verdict": "FORCING_CACHE_COLD",
+      "qwen_faces_generated": false,
+      "execution_certified": false,
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION"
+    },
+    "construction_gap": null,
+    "construction_check": {
+      "construction_state": "COMPILED_AWAITING_ACTUAL_RETURN",
+      "ratio_closure": "CONSTRUCTION_OPEN_CARRIED",
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER"
+    },
+    "construction_return": {
+      "witness": {
+        "witness_id": "witness::ConstructPile::4a8fedf585aadcf84188::ConstructPile::4a8fedf585aadcf84188",
+        "route_id": "ConstructPile::4a8fedf585aadcf84188",
+        "action_class": "operator_refinement",
+        "realization_state": "BOUND_OPERATIONAL_WITNESS",
+        "trajectory": [
+          "ConstructPile.factory::5c3631e92de51cb4d0d1"
+        ],
+        "bound_to": "ConstructPile::4a8fedf585aadcf84188",
+        "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+        "preserves_parent": true,
+        "receipt_id": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888",
+        "provenance": [
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+            "pointer": "/operations/1516"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\4c915d21a5a63a4a3c7d9d975c5c5a85ea4d8ed14cf836087197dfb503f4e0c1.json",
+            "sha256": "54255b4ab382d039df9e322c3ae1ea2b038942a2dc5bbadbae12f52869440035"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\tools\\run_pie_universal_translation_v0_1.py",
+            "sha256": "469d13f455bbb52867fba51c7e462562ffacf48a300faad672ec0a38060d5e0e"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\tools\\run_constraint_pile_factory_v0_1.py",
+            "sha256": "aa0d6d39c60c69a3f51aa37659b3882a658c823dbb0815d284800b7c6861670d"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\primitive_family_construction.py",
+            "sha256": "0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+            "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+            "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
+            "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+            "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+            "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+            "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+            "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+            "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
+            "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
+            "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+            "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+          },
+          {
+            "source_id": "discovery_parent_v3",
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\expansions\\em_gravity_collision_v0_3\\PILE_SPEC_v0_3.json",
+            "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+          },
+          {
+            "source_id": "conjugate_package",
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\conjugate_operational_lanes_core_update_package_v0_1\\conjugate_operational_lanes_core_update_package_v0_1.json",
+            "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+            "sha256": "febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\tools\\construct_forced_generator_g_v0_1.py",
+            "sha256": "8cc72eb7cd0f60235820a99023e37de451ae8ab7a1155074e1aae9f18e5ddd63"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+            "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+          }
+        ]
+      },
+      "carried_residue": [],
+      "closure": "CONSTRUCTION_WITNESS_BOUND"
+    },
+    "actual_consequence": {
+      "contract_identity": "ConstructPile::4a8fedf585aadcf84188",
+      "executed_step_count": 1,
+      "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+      "produced_artifacts": [],
+      "observed_values": {
+        "pile_constructed": true
+      },
+      "passed": true,
+      "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "execution_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+        "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+      },
+      "output": {
+        "port": "ConstructedPile",
+        "pile_constructed": true,
+        "pile": {
+          "pile_id": "multifaceted_holonomy_manuscript_v0_1",
+          "unknown": "How can local acts of description, conjugate constructions and path-dependent research returns be formulated together, while preserving the actual PIE constructions and distinctions?",
+          "historical_parent_epoch": {
+            "pile_parent_source": "discovery_parent_v3",
+            "relation": "Additive manuscript child of the existing research-process discovery pile, preserving actual ancestry."
+          },
+          "construction_triad": {
+            "actor": "User-directed Codex authoring through installed PIE",
+            "action": "Recover, synthesize, author and compile the requested manuscript",
+            "actionable_surface": "Existing discovery research plus holonomy and conjugacy literature"
+          },
+          "residents": [
+            {
+              "id": "R_description",
+              "relation": "OBJECT_REFERENCE_APERTURE",
+              "scope": "Local descriptive distinction",
+              "independence_family": "description",
+              "aptitudo": [
+                "object",
+                "reference",
+                "aperture"
+              ],
+              "valentia": [
+                "readout",
+                "unread_distinctions"
+              ],
+              "obligations": [
+                "Do not impose binary ontology or fixed grammar."
+              ],
+              "source_ids": [
+                "discovery_parent_v3"
+              ]
+            },
+            {
+              "id": "R_transport",
+              "relation": "PATH_ORDER_AND_RETAINED_RETURN",
+              "scope": "Transport and null recovery",
+              "independence_family": "transport",
+              "aptitudo": [
+                "source",
+                "lawful_maps",
+                "retained_carrier"
+              ],
+              "valentia": [
+                "return",
+                "residue"
+              ],
+              "obligations": [
+                "Distinguish invertible holonomy from lossy return."
+              ],
+              "source_ids": [
+                "discovery_parent_v3"
+              ]
+            },
+            {
+              "id": "R_conjugate",
+              "relation": "SHARED_INTERFACE_DISTINCT_MECHANISMS",
+              "scope": "Internal conjugate rank and lane construction",
+              "independence_family": "conjugate",
+              "aptitudo": [
+                "rank_5",
+                "rank_6",
+                "interface"
+              ],
+              "valentia": [
+                "conjugate_matrix",
+                "different_lane_mechanisms"
+              ],
+              "obligations": [
+                "Matrix similarity does not prove cyclic and acyclic lanes dynamically conjugate."
+              ],
+              "source_ids": [
+                "conjugate_package"
+              ]
+            },
+            {
+              "id": "R_manuscript",
+              "relation": "SOURCE_CLAIM_PROOF_AND_BUILD",
+              "scope": "Actual manuscript realization",
+              "independence_family": "authoring",
+              "aptitudo": [
+                "sources",
+                "claim_ledger",
+                "TeX"
+              ],
+              "valentia": [
+                "PDF",
+                "open_research"
+              ],
+              "obligations": [
+                "Separate observation, formal result, hypothesis and design commitment."
+              ],
+              "source_ids": [
+                "discovery_parent_v3"
+              ]
+            }
+          ],
+          "hyperedges": [
+            {
+              "id": "E_description_transport",
+              "members": [
+                "R_description",
+                "R_transport"
+              ],
+              "joint_obligations": [
+                "Preserve what each aperture can distinguish across the path."
+              ]
+            },
+            {
+              "id": "E_conjugate_transport",
+              "members": [
+                "R_conjugate",
+                "R_transport"
+              ],
+              "joint_obligations": [
+                "Bind the actual intertwining map before asserting conjugacy."
+              ]
+            },
+            {
+              "id": "E_research_manuscript",
+              "members": [
+                "R_manuscript",
+                "R_description",
+                "R_transport",
+                "R_conjugate"
+              ],
+              "joint_obligations": [
+                "Write a substantive source-bound manuscript with compiled PDF, prior work and carried open relations."
+              ]
+            }
+          ],
+          "constituents": [
+            {
+              "id": "C_discovery",
+              "label": "Existing research process discovery construction",
+              "provenance_class": "project_research",
+              "reference": "discovery_parent_v3",
+              "source_contribution": "Inherited formal-boundary, physical-cascade and research-operation demands.",
+              "user_cross_connection": "Use this same pile as manuscript parent.",
+              "pie_inference": "Manuscript is an additive research product.",
+              "attribution_boundary": "Inherited project constraints are not external scientific validation.",
+              "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+              "maps_to_residents": [
+                "R_description",
+                "R_transport",
+                "R_manuscript"
+              ],
+              "maps_to_hyperedges": [
+                "E_research_manuscript"
+              ]
+            },
+            {
+              "id": "C_conjugate",
+              "label": "Conjugate operational lanes package",
+              "provenance_class": "project_source",
+              "reference": "conjugate_package",
+              "source_contribution": "5/6 rank exchange, shared interface, distinct cyclic and DAG mechanisms.",
+              "user_cross_connection": "Recover prior work on conjugate systems.",
+              "pie_inference": "Distinguish algebraic similarity from dynamical conjugacy.",
+              "attribution_boundary": "Source is a candidate package with its own audit boundary.",
+              "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+              "maps_to_residents": [
+                "R_conjugate"
+              ],
+              "maps_to_hyperedges": [
+                "E_conjugate_transport"
+              ]
+            }
+          ],
+          "schema": "pie_v2_constraint_pile_spec_v0_1",
+          "execution_order": [
+            "intake",
+            "admit",
+            "attach",
+            "intersect",
+            "classify_fiber",
+            "recover_minimal_basis",
+            "compile",
+            "execute",
+            "bind",
+            "perturb",
+            "carry"
+          ],
+          "candidate_contract": {
+            "required_parts": [
+              "construction_procedure",
+              "dynamics",
+              "readout_maps",
+              "residue"
+            ]
+          }
+        },
+        "source_snapshot": {
+          "sources": [
+            {
+              "source_id": "discovery_parent_v3",
+              "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\expansions\\em_gravity_collision_v0_3\\PILE_SPEC_v0_3.json",
+              "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+            },
+            {
+              "source_id": "conjugate_package",
+              "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\conjugate_operational_lanes_core_update_package_v0_1\\conjugate_operational_lanes_core_update_package_v0_1.json",
+              "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+            }
+          ]
+        },
+        "factory_receipt": {
+          "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+          "generated_at": "2026-10-31T15:37:19.181353+00:00",
+          "pile_id": "multifaceted_holonomy_manuscript_v0_1",
+          "historical_parent_epoch": {
+            "pile_parent_source": "discovery_parent_v3",
+            "relation": "Additive manuscript child of the existing research-process discovery pile, preserving actual ancestry."
+          },
+          "structural_family_source": null,
+          "unknown": "How can local acts of description, conjugate constructions and path-dependent research returns be formulated together, while preserving the actual PIE constructions and distinctions?",
+          "source_integrity": {
+            "status": "VALID",
+            "failures": []
+          },
+          "specification": {
+            "status": "VALID",
+            "failures": []
+          },
+          "execution_order": [
+            "intake",
+            "admit",
+            "attach",
+            "intersect",
+            "classify_fiber",
+            "recover_minimal_basis",
+            "compile",
+            "execute",
+            "bind",
+            "perturb",
+            "carry"
+          ],
+          "candidate_fiber": {
+            "state": "UNINSTANTIATED_CANDIDATE_FIBER",
+            "evaluated_count": 0,
+            "survivors": [],
+            "open_by_candidate": {},
+            "rejected": [],
+            "minimal_sufficient_pile": null
+          },
+          "constituent_intake": {
+            "state": "CONSTITUENT_EXACT_COVER_ADMITTED",
+            "count": 2,
+            "ids": [
+              "C_discovery",
+              "C_conjugate"
+            ],
+            "direct_compile_forbidden": true,
+            "resident_support_complete": true
+          },
+          "valere": [
+            {
+              "resident_id": "R_description",
+              "structural_state": "LOAD_BEARING_PRESSURE",
+              "unique_obligations_removed_by_ablation": [
+                "Do not impose binary ontology or fixed grammar."
+              ],
+              "shared_obligations_touched": [],
+              "hyperedges_broken_by_ablation": [
+                "E_description_transport",
+                "E_research_manuscript"
+              ],
+              "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+            },
+            {
+              "resident_id": "R_transport",
+              "structural_state": "LOAD_BEARING_PRESSURE",
+              "unique_obligations_removed_by_ablation": [
+                "Distinguish invertible holonomy from lossy return."
+              ],
+              "shared_obligations_touched": [],
+              "hyperedges_broken_by_ablation": [
+                "E_conjugate_transport",
+                "E_description_transport",
+                "E_research_manuscript"
+              ],
+              "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+            },
+            {
+              "resident_id": "R_conjugate",
+              "structural_state": "LOAD_BEARING_PRESSURE",
+              "unique_obligations_removed_by_ablation": [
+                "Matrix similarity does not prove cyclic and acyclic lanes dynamically conjugate."
+              ],
+              "shared_obligations_touched": [],
+              "hyperedges_broken_by_ablation": [
+                "E_conjugate_transport",
+                "E_research_manuscript"
+              ],
+              "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+            },
+            {
+              "resident_id": "R_manuscript",
+              "structural_state": "LOAD_BEARING_PRESSURE",
+              "unique_obligations_removed_by_ablation": [
+                "Separate observation, formal result, hypothesis and design commitment."
+              ],
+              "shared_obligations_touched": [],
+              "hyperedges_broken_by_ablation": [
+                "E_research_manuscript"
+              ],
+              "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+            }
+          ],
+          "joint_edges": [
+            {
+              "id": "E_description_transport",
+              "members": [
+                "R_description",
+                "R_transport"
+              ],
+              "joint_obligations": [
+                "Preserve what each aperture can distinguish across the path."
+              ]
+            },
+            {
+              "id": "E_conjugate_transport",
+              "members": [
+                "R_conjugate",
+                "R_transport"
+              ],
+              "joint_obligations": [
+                "Bind the actual intertwining map before asserting conjugacy."
+              ]
+            },
+            {
+              "id": "E_research_manuscript",
+              "members": [
+                "R_manuscript",
+                "R_description",
+                "R_transport",
+                "R_conjugate"
+              ],
+              "joint_obligations": [
+                "Write a substantive source-bound manuscript with compiled PDF, prior work and carried open relations."
+              ]
+            }
+          ],
+          "residue": [
+            "candidate realizations not yet supplied"
+          ],
+          "next_pressure": "generate candidate with dynamics, readout maps, construction procedure, and residue; then execute and perturb it",
+          "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN"
+        },
+        "structural_family_construction": null,
+        "produced_artifacts": [],
+        "certificate_scope": "CONSTRUCTED_SOURCE_BOUND_PILE_NOT_REALIZATION_OR_PROMOTION"
+      }
+    },
+    "derivation": null
+  },
+  "intake": {
+    "status": "COMPILED",
+    "schema_id": "pie.intake.construct_pile",
+    "schema_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+      "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+      "pointer": "/operations/1516"
+    },
+    "pressure_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\pressures\\6c5f67b0dd745431f09ab5d9a0e7452ce720c230b089b2278b51e3dddc738b15.json",
+      "sha256": "6aaf22a190c157262e204fd5d5a13fc88c082a7e9ea388e5cfbeb404d0a34c34"
+    },
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\4c915d21a5a63a4a3c7d9d975c5c5a85ea4d8ed14cf836087197dfb503f4e0c1.json",
+      "sha256": "54255b4ab382d039df9e322c3ae1ea2b038942a2dc5bbadbae12f52869440035"
+    },
+    "obligation_digest": "cc31f3753fb56f0e948559afe1e580e441ad0b0770827fb55e29376018f75f41",
+    "translation": {
+      "contract_id": "PIE.UNIVERSAL_TRANSLATION.v0_1",
+      "verdict": "TRANSLATED_EXACT",
+      "receipt_sha256": "d16b3362eb31da9acae1cf1bc8cd020ff99d804e386a812ef5d3f52c0d803791"
+    },
+    "unencoded_demand": "ConstructPile",
+    "prose_entailment_claimed": false,
+    "operation_recovery": {
+      "method": "caller-selected operation/form; not semantic entailment",
+      "candidates": [
+        {
+          "identity": "ConstructPile",
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "ccd8f8c464fdcc9e1cdac858eae2ddafa7d555955d5d79cb1fa608f82a1fbb12",
+            "pointer": "/operations/1516"
+          },
+          "evidence": {
+            "mode": "caller_selected_form",
+            "matched_groups": []
+          }
+        }
+      ],
+      "referents": [
+        {
+          "identity": "ConstructPile",
+          "matched_aliases": [
+            "ConstructPile",
+            "ConstructPile"
+          ],
+          "role": "REFERENCE_NOT_EXECUTION"
+        }
+      ],
+      "request_aperture": {
+        "aperture_id": "request_aperture_c3a0bb2c3e4cbab0",
+        "structural_signature_digest": "efe3ef24b4566138814946a5ec939d388faa61ec5c44dcf760766652daa95de3",
+        "role": "DEMAND_RELATIVE_DOMAIN_EVIDENCE"
+      }
+    }
+  },
+  "construction_continuation": null,
+  "next_action": null,
+  "admitted_files": [],
+  "declared_output_files": [],
+  "effect_residue": [],
+  "work_cone": {
+    "schema": "pie-work-cone-v0.1",
+    "cell_identity": "pie-cell::44570109265bd7fb2600e8a3",
+    "scope": "multifaceted_holonomy_manuscript_20261031",
+    "source_aperture_id": "request_aperture_c3a0bb2c3e4cbab0",
+    "serena": {
+      "endpoint": "http://127.0.0.1:9121/mcp",
+      "project": "PIE_v1.0",
+      "connection": "EXISTING_SHARED_SINGLETON",
+      "targets": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+            "sha256": "febfa7af8e58da51bdf2273244997e6072e2789478937084d87481b4ed625460"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "construct_pile",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+              "name_path_pattern": "construct_pile",
+              "include_body": false
+            }
+          }
+        }
+      ]
+    },
+    "executor": {
+      "admitted_files": [],
+      "declared_output_files": []
+    },
+    "qwen": {
+      "component_identities": [
+        "ConstructPile::4a8fedf585aadcf84188"
+      ],
+      "role": "ADMITTED_COMPONENT_COORDINATES_NOT_EXECUTION_AUTHORITY"
+    },
+    "verification": {
+      "affected_interfaces": []
+    },
+    "residue": [],
+    "authority": "RETRIEVAL_PROJECTION_NOT_EXECUTION_OR_EDIT_ADMISSION"
+  },
+  "affected_interfaces": [],
+  "stopping_condition": {
+    "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+    "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+    "enforced": false
+  },
+  "carried_residue": {
+    "items": [],
+    "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+    "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+    "lemma_cache_verdict": "FORCING_CACHE_COLD"
+  },
+  "source_retrieval": {
+    "status": "CONE_BOUND",
+    "cone_identity": "1fac367b92b478f7112cda37c569734d180c83d655f22d7d774279632915451c",
+    "next_action": {
+      "tool": "pie_source_query",
+      "arguments": {
+        "cone_identity": "1fac367b92b478f7112cda37c569734d180c83d655f22d7d774279632915451c"
+      }
+    },
+    "query_inputs": {
+      "mode": [
+        "text",
+        "symbol",
+        "overview"
+      ],
+      "query": "literal text or symbol name"
+    },
+    "scope": "READ_ONLY_RETRIEVAL_NOT_EDIT_OR_EXECUTION_AUTHORITY",
+    "open_gaps": [
+      "LSP_INITIAL_INDEX_NOT_CONE_SCOPED",
+      "LSP_FRESHNESS_POLL_NOT_CONE_SCOPED"
+    ]
+  },
+  "engine_work_return": {
+    "work_identity": "holonomy-manuscript-subpile",
+    "stage": "generic_engine",
+    "operation": "ConstructPile",
+    "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+    "execution_witness": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+      "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+    },
+    "request_digest": "cc31f3753fb56f0e948559afe1e580e441ad0b0770827fb55e29376018f75f41",
+    "contract_identity": "ConstructPile::4a8fedf585aadcf84188",
+    "result_source": {
+      "source": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+        "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+      },
+      "pointer": "/actual_results"
+    },
+    "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+    "passed": true,
+    "produced_artifacts": [],
+    "status": "BOUND_ACTUAL_RETURN",
+    "stage_advanced": false
+  }
+}

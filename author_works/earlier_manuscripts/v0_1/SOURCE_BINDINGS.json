@@ -1,0 +1,222 @@
+{
+  "parent_pile": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\expansions\\em_gravity_collision_v0_3\\PILE_SPEC_v0_3.json",
+      "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\parent_pile.json",
+      "sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    }
+  },
+  "holonomy": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+      "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\holonomy.md",
+      "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0"
+    }
+  },
+  "gauge": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\gauge.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+    }
+  },
+  "grammar": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+    }
+  },
+  "conjugate": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\conjugate_operational_lanes_core_update_package_v0_1\\conjugate_operational_lanes_core_update_package_v0_1.json",
+      "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\conjugate.json",
+      "sha256": "948e13a09eb1144e2f745bcdc40979939d0c6d61449f7ff89a83ba0c37702c35"
+    }
+  },
+  "proof": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\PROOF_CLOSURE_THEOREM.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\proof.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    }
+  },
+  "orx": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\ORX_PAPER.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\orx.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    }
+  },
+  "action": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\response_selection\\ACTION_AND_CONSTRAINTS.json",
+      "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\action.json",
+      "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+    }
+  },
+  "discovery_report": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\research_discovery_v0_1\\REPORT.md",
+      "sha256": "e38d9844117d4c2c46c2fbd997404d466cfbfb1776338b77c86bedb99b3b1b15"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\discovery_report.md",
+      "sha256": "e38d9844117d4c2c46c2fbd997404d466cfbfb1776338b77c86bedb99b3b1b15"
+    }
+  },
+  "discovery_witness": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\research_discovery_v0_1\\NATIVE_EXECUTION_WITNESS.json",
+      "sha256": "501bf59dd95c3d7c3461ba11e0ace634991244f69a1919ceba324640fd9dd5c8"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\discovery_witness.json",
+      "sha256": "501bf59dd95c3d7c3461ba11e0ace634991244f69a1919ceba324640fd9dd5c8"
+    }
+  },
+  "producer_report": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\response_producer_v0_1\\REPORT.md",
+      "sha256": "1d034a3471b44e0f04163a0327cff42c592256fc2ca71acdb861e5ba8f05cfac"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\producer_report.md",
+      "sha256": "1d034a3471b44e0f04163a0327cff42c592256fc2ca71acdb861e5ba8f05cfac"
+    }
+  },
+  "selection_report": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\response_selection_v0_1\\REPORT.md",
+      "sha256": "f92208fc2e22acda257b2efcd1f075d0629d52c6a0f5a01d55d7a11cf2b492a0"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\selection_report.md",
+      "sha256": "f92208fc2e22acda257b2efcd1f075d0629d52c6a0f5a01d55d7a11cf2b492a0"
+    }
+  },
+  "observer_report": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\observer_mechanisms_v0_1\\REPORT.md",
+      "sha256": "7c1a0dc3548f5c838839d23b9ba4337a6249704711ffdf75107ef79bc7dadf9d"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\observer_report.md",
+      "sha256": "7c1a0dc3548f5c838839d23b9ba4337a6249704711ffdf75107ef79bc7dadf9d"
+    }
+  },
+  "null_report": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\null_discovery_skill_v0_1\\REPORT.md",
+      "sha256": "82ffc45ebd1aecdd76e5667f16804757378c4c2b447635594e289c6b39bce2bb"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\null_report.md",
+      "sha256": "82ffc45ebd1aecdd76e5667f16804757378c4c2b447635594e289c6b39bce2bb"
+    }
+  },
+  "null_erased": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\NULL_ERASED.json",
+      "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\null_erased.json",
+      "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea"
+    }
+  },
+  "null_retained": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\manuscript\\NULL_RETAINED.json",
+      "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\null_retained.json",
+      "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c"
+    }
+  },
+  "shell_witness": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\observer_mechanisms_v0_1\\CODEX_SHELL_LOSSLESS_WITNESS.json",
+      "sha256": "51094a04bee0aeb3b6416b3a762dbd17452c03e478d59100d1ea993c2aa2844a"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\shell_witness.json",
+      "sha256": "51094a04bee0aeb3b6416b3a762dbd17452c03e478d59100d1ea993c2aa2844a"
+    }
+  },
+  "factorization": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\natural_constants\\registry\\backward_factorization_v0_1.json",
+      "sha256": "36fb11e715d99a67d09834d111c20b181bc3a7b52b62a199eca74821e65509ac"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\factorization.json",
+      "sha256": "36fb11e715d99a67d09834d111c20b181bc3a7b52b62a199eca74821e65509ac"
+    }
+  },
+  "omega": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_omega_residue_seat_v0_1\\epoch_6_omega_residue_seat_v0_1.json",
+      "sha256": "c68619e7eaa5e301e1cce6ed3170df9176dc30272510c4d394faeb49a7451892"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\omega.json",
+      "sha256": "c68619e7eaa5e301e1cce6ed3170df9176dc30272510c4d394faeb49a7451892"
+    }
+  },
+  "pullback": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_finestructure_doodle_pullback_v0_1\\EPOCH_6_FINESTRUCTURE_DOODLE_PULLBACK_v0_1.md",
+      "sha256": "9f3d03314c748161166aee26f73fdedb65cb9758f36e7730f9edc1f4a8bcd9d5"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\pullback.md",
+      "sha256": "9f3d03314c748161166aee26f73fdedb65cb9758f36e7730f9edc1f4a8bcd9d5"
+    }
+  },
+  "thesis": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\USER_THESIS.md",
+      "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\thesis.md",
+      "sha256": "5b96df4bdd004d5d57198c0c77e13e68e1f4319f76d4ee312fb2d83a3dc72ead"
+    }
+  },
+  "formal_model": {
+    "original": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\FORMAL_MODEL.md",
+      "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+    },
+    "snapshot": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\formal_model.md",
+      "sha256": "9db196d3284b01cf8636ad882d8cce1f7ccab8d42c24da599d932d82b5198e84"
+    }
+  }
+}

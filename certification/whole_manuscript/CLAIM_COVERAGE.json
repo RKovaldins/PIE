@@ -1,0 +1,2010 @@
+{
+  "schema": "whole-frozen-manuscript-claim-coverage-v0.1",
+  "frozen_model_source": {
+    "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a",
+    "bytes": 336827,
+    "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a.json",
+    "roles": [
+      "prior_candidate_or_trial_apparatus"
+    ],
+    "matches_prior_binding": true
+  },
+  "manuscript_statement_inventory": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\STATEMENT_INVENTORY.json",
+    "sha256": "1f09f10f9769248d28a02699b45a0e66bea6648a6b7f7fb7290039fa7b4ef680"
+  },
+  "kernel_target_manifest": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\KERNEL_TARGETS.json",
+    "sha256": "1a3f08190289e65d5710169ba54e218e6935f65e0aae57ebd1f1d6a463fef0f0"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "kind": "hypothesis",
+      "statement": "Scientific description is organized by task-relative distinctions, and generative explanation should retain consequential relations rather than only invariant values.",
+      "assumptions": [],
+      "boundary": "Organizing methodological thesis, not a theorem that all reality is binary or conscious.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          },
+          "role": "originating_thesis"
+        }
+      ],
+      "formalization_status": "HYPOTHESIS_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Retained as the manuscript's hypothesis; not promoted into a true premise to make certification pass.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C02",
+      "kind": "formal_result",
+      "statement": "Invariant-preserving finite holonomy can alter configuration; compatible pure coordinate transports telescope to identity.",
+      "assumptions": [
+        "Specified finite carriers, maps and parameter choices."
+      ],
+      "boundary": "No arbitrary physical interpretation or universal recovery inferred.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          },
+          "role": "parent_derivation_and_exact_controls"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S06",
+        "S07a",
+        "S07b"
+      ],
+      "coverage_note": "General path/presentation and finite loop clauses translated.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C03",
+      "kind": "formal_result",
+      "statement": "A query factors through an aperture exactly when it is constant on every aperture fibre.",
+      "assumptions": [
+        "Specified finite carriers, maps and parameter choices."
+      ],
+      "boundary": "No arbitrary physical interpretation or universal recovery inferred.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          },
+          "role": "parent_derivation_and_exact_controls"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S03"
+      ],
+      "coverage_note": "General nonempty-fibre criterion translated.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C04",
+      "kind": "formal_result",
+      "statement": "The projector block decomposition retains within-face, crossing and complementary terms.",
+      "assumptions": [
+        "Specified finite carriers, maps and parameter choices."
+      ],
+      "boundary": "No arbitrary physical interpretation or universal recovery inferred.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          },
+          "role": "parent_derivation_and_exact_controls"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "blocks",
+        "commutator"
+      ],
+      "coverage_note": "Both full block decomposition and double commutator translated.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C05",
+      "kind": "formal_result",
+      "statement": "Opposite producer signs can share a positive pullback metric while a retained determinant separates the declared signatures.",
+      "assumptions": [
+        "Specified finite carriers, maps and parameter choices."
+      ],
+      "boundary": "No arbitrary physical interpretation or universal recovery inferred.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          },
+          "role": "parent_derivation_and_exact_controls"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Signed metric/determinant example is frozen; no full kernel translation of its real parameter assumptions.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C06",
+      "kind": "formal_result",
+      "statement": "The conjugate rank faces and numerical closure cascade are exact conditional algebraic constructions, not measured derivations of constants.",
+      "assumptions": [
+        "Specified finite carriers, maps and parameter choices."
+      ],
+      "boundary": "No arbitrary physical interpretation or universal recovery inferred.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          },
+          "role": "parent_derivation_and_exact_controls"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_2\\manuscript.tex",
+            "sha256": "ed1ee458e3d164935bc128545f692b9fcb11ffe97766ca36fddc9f06bc983c6e"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "rankfaces"
+      ],
+      "coverage_note": "Finite conjugacy and selected scalar identities translated; the complete numerical/physical cascade is not certified by that face.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T1",
+      "kind": "formal_result",
+      "statement": "Conditional restatement of canonical Theorem 1 with explicit recovery, complete-basin or stable-noise hypotheses.",
+      "assumptions": [
+        "The self-contained premises of the corresponding proposition in this paper."
+      ],
+      "boundary": "No universal reconstructibility, existence, finite convergence or sentience claim.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_NECESSITY_OF_SUFFICIENT_RECOVERY_WITHIN_PARTITIONED_DESCENDANTS_OF_DESCENDANTS_v0_1.md",
+            "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f"
+          },
+          "role": "canonical_theorem_source"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_NECESSITY_OF_SUFFICIENT_RECOVERY_WITHIN_PARTITIONED_DESCENDANTS_OF_DESCENDANTS_v0_1.md",
+            "sha256": "544ad22de1fe9c86233b981bbdc6e2fe23c7cdc1743cba450c4dc19d6a53105f"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S08"
+      ],
+      "coverage_note": "Necessary trace condition translated. Internal availability of composition machinery needs its execution semantics.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T2",
+      "kind": "formal_result",
+      "statement": "Conditional restatement of canonical Theorem 2 with explicit recovery, complete-basin or stable-noise hypotheses.",
+      "assumptions": [
+        "The self-contained premises of the corresponding proposition in this paper."
+      ],
+      "boundary": "No universal reconstructibility, existence, finite convergence or sentience claim.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_CONDITIONAL_FIXED_POINT_UNIQUENESS_OF_A_FULLY_DESCRIBABLE_UNIVERSE_v0_1.md",
+            "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767"
+          },
+          "role": "canonical_theorem_source"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_CONDITIONAL_FIXED_POINT_UNIQUENESS_OF_A_FULLY_DESCRIBABLE_UNIVERSE_v0_1.md",
+            "sha256": "05154ed6dfce25591b815896ad526e180ad9dbf2eac1b24684ea38beb444e767"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S09"
+      ],
+      "coverage_note": "Complete-metric contraction, uniqueness and geometric bound translated. Identification with an intended source retains its separate hypotheses.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T3",
+      "kind": "formal_result",
+      "statement": "Conditional restatement of canonical Theorem 3 with explicit recovery, complete-basin or stable-noise hypotheses.",
+      "assumptions": [
+        "The self-contained premises of the corresponding proposition in this paper."
+      ],
+      "boundary": "No universal reconstructibility, existence, finite convergence or sentience claim.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_TAIL_END_SPECTRAL_SIGNATURE_OF_INTERNAL_RECOVERY_v0_1.md",
+            "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b"
+          },
+          "role": "canonical_theorem_source"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_TAIL_END_SPECTRAL_SIGNATURE_OF_INTERNAL_RECOVERY_v0_1.md",
+            "sha256": "1f2fb114c3b82d17a4fbc296d133ff7e83eae81ffd731409606f7ab038d30e7b"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Stable stochastic covariance and estimating-equation models remain unformalized in Lean.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T4",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 4.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+            "sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_MAIN_SEAT_NOTICE_v0_1.md",
+            "sha256": "f30dbe30f9e5c174894fdb6901fbed080d866e5162a05383fdd346fb11071e6a"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+            "sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+            "sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_MAIN_SEAT_NOTICE_v0_1.md",
+            "sha256": "f30dbe30f9e5c174894fdb6901fbed080d866e5162a05383fdd346fb11071e6a"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+            "sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S03",
+        "S08",
+        "downstream"
+      ],
+      "coverage_note": "Fibre, necessary-trace and downstream loss clauses translated. Older theorem ancestry is preserved without claiming its whole source proved.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T5",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 5.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+            "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+            "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Cross-aperture witness is a typed definition. Existence and adequacy of a particular joint/intervention route remain domain-dependent.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T6",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 6.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+            "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+            "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Faithful recovery/compiler realization is conditional in the text; its complete implementation semantics are not kernel-bound.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T7",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 7.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+            "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+            "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S13"
+      ],
+      "coverage_note": "Finite hereditary equivalence induction translated under the stated generation premise.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T8",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 8.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+            "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+            "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Operative class and historical lineage are separate declared coordinates; provenance semantics are retained as source data.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T9",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 9.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+            "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+            "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Full-state fixed-point equivalence and its future dynamics remain unformalized.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T10",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 10.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+            "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+            "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S14"
+      ],
+      "coverage_note": "Sound well-founded inference translated. Full sorting/recovery/compiler and generative-law transports remain separate open bindings.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T11",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 11.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+            "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+            "sha256": "ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+            "sha256": "4dd0ff514612f415643f96f86b876100c8f5ac9bd5e2c8669e064bfa536049f1"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+            "sha256": "ff95da1c0cc82dbb64beda4cfd6978d76c25b2c1edfb17eb7f25eb6cfebeac9e"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "The stipulated Universe type and physical identification are not equated. No whole-universe theorem is synthesized.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T12",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 12.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+            "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+            "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "downstream"
+      ],
+      "coverage_note": "General downstream-information obstruction translated; the source theorem remains separately retained.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T13",
+      "kind": "formal_result",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 13.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+            "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+            "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d"
+          }
+        ]
+      },
+      "formalization_status": "TYPED_STATEMENT_PROOF_UNDISCHARGED",
+      "kernel_clause_ids": [
+        "S16"
+      ],
+      "coverage_note": "Full arbitrary-dimensional torus counting statement typed; proof translation retains an explicit untrusted hole.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "T14",
+      "kind": "hypothesis",
+      "statement": "Conditional integration and explicit qualification of theorem-spine item 14.",
+      "assumptions": [
+        "Named source assumptions; finite-isolation condition added where finite exactness is asserted."
+      ],
+      "boundary": "Source ancestry preserved; this authoring adapter does not seat a theorem. T14 finite exactness requires the additional stated condition.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+            "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237"
+          },
+          "role": "theorem_source_or_mandatory_correction"
+        }
+      ],
+      "formalization_status": "HYPOTHESIS_RETAINED",
+      "kernel_clause_ids": [
+        "S15"
+      ],
+      "coverage_note": "Retained as the manuscript's hypothesis; not promoted into a true premise to make certification pass.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C07",
+      "kind": "formal_result",
+      "statement": "The least action-closed linear task frame is the span of query rows transported through every admitted action word.",
+      "assumptions": [
+        "Finite exact algebra and declared operation family."
+      ],
+      "boundary": "Not an identification of actual LLMs, brains and infinite-dimensional number-theoretic constructions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          },
+          "role": "independent_finite_trials"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "S12a",
+        "S12b",
+        "S12c",
+        "S12d"
+      ],
+      "coverage_note": "Least closed space, finite stabilization, unique induced maps and operative kernel clauses translated.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C08",
+      "kind": "formal_result",
+      "statement": "An unchanged sufficient frame does not guarantee an unchanged induced action map.",
+      "assumptions": [
+        "Finite exact algebra and declared operation family."
+      ],
+      "boundary": "Not an identification of actual LLMs, brains and infinite-dimensional number-theoretic constructions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          },
+          "role": "independent_finite_trials"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Actual changed-law counterexamples are retained and replayed. This observation is not replaced by a fabricated universal theorem.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C09",
+      "kind": "formal_result",
+      "statement": "Finite jets recover a quotient task while source coordinates remain nonunique; a new operation can invalidate that quotient.",
+      "assumptions": [
+        "Finite exact algebra and declared operation family."
+      ],
+      "boundary": "Not an identification of actual LLMs, brains and infinite-dimensional number-theoretic constructions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          },
+          "role": "independent_finite_trials"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "polynomial",
+        "S17"
+      ],
+      "coverage_note": "Exact polynomial family, quotient/derivative readouts and staged ranks translated; full general analytic lifting is outside this finite face.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C10",
+      "kind": "formal_result",
+      "statement": "The nonlinear Hessian transport includes a gradient-weighted second derivative of the chart.",
+      "assumptions": [
+        "Finite exact algebra and declared operation family."
+      ],
+      "boundary": "Not an identification of actual LLMs, brains and infinite-dimensional number-theoretic constructions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          },
+          "role": "independent_finite_trials"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Full nonlinear Hessian chain rule and its precise differentiability/domain conditions have not been translated to Lean.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C11",
+      "kind": "formal_result",
+      "statement": "The compatible cognition and fixed-weight attention blocks share some typed linear faces but differ under moving extraction and normalization.",
+      "assumptions": [
+        "Finite exact algebra and declared operation family."
+      ],
+      "boundary": "Not an identification of actual LLMs, brains and infinite-dimensional number-theoretic constructions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          },
+          "role": "independent_finite_trials"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "shear",
+        "moving",
+        "normalization"
+      ],
+      "coverage_note": "Selected algebraic transport, moving-extraction and normalization clauses translated. Full attention/cognition dynamics remain distinct.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C12",
+      "kind": "observation",
+      "statement": "Masullo chapters 4 and 5 supply source-defined quotient, periodization, isotypic, topology, jet and eigendistribution constructions.",
+      "assumptions": [
+        "Use each definition only on its declared functional spaces."
+      ],
+      "boundary": "No RH or GRH proof assessment; finite jet prototype is separately constructed. The full original PDF remains bound in SOURCE_MANIFEST.json.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_3\\sources\\masullo_chapters_4_5.txt",
+            "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38"
+          },
+          "role": "bounded_extraction_with_original_pdf_digest_and_page_locators"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C13",
+      "kind": "observation",
+      "statement": "All 42 recoverable heads and 861 unordered contacts were recorded; sixteen active and sixteen wider finite groups were executed.",
+      "assumptions": [],
+      "boundary": "Inventory and finite faces do not establish whole-theory equivalence; unbound is not zero.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\SOURCE_INVENTORY.json",
+            "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+          },
+          "role": "inventory"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_COLLISION.json",
+            "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce"
+          },
+          "role": "wider_tests"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\CLUSTER_TRIALS_BOUND.json",
+            "sha256": "69a00599d33888b85ac2c9583fb514578a4849bbdcc4a2f5abc3c25dd7cec9b7"
+          },
+          "role": "independent_cluster_tests"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C14",
+      "kind": "observation",
+      "statement": "Actual OpenCode execution refuted two retained parents, changed task frames 2,2,3 and preserved a remaining source direction.",
+      "assumptions": [
+        "Owned, granted rational-linear coding task."
+      ],
+      "boundary": "22 recorded operations, not unrestricted autonomous software development.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\LIVE_CLUSTER.json",
+            "sha256": "3eeaa54874962dfeecf9e3bf06b02a0fa48c6c875eaa2d7d96e2901fdc9dbfa2"
+          },
+          "role": "actual_executor_returns"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C15",
+      "kind": "observation",
+      "statement": "The wider survivor was executed with a lossy operation and unsupported hidden query retained.",
+      "assumptions": [
+        "Typed task and grant."
+      ],
+      "boundary": "Eight recorded operations, not a general physical-theory simulator.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\LIVE_WIDE_FEEDBACK.json",
+            "sha256": "bd85c5af44ef81b9f88231bbbb93e31d57b83a90b417d76e40c3bba1cb39f4f4"
+          },
+          "role": "actual_executor_returns"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C16",
+      "kind": "observation",
+      "statement": "A received return was durably recovered without redispatch or executor polling.",
+      "assumptions": [
+        "Durable return already received and stored."
+      ],
+      "boundary": "No exactly-once guarantee for every unacknowledged network cut.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\RECEIVED_RETURN_RECOVERY.json",
+            "sha256": "1077f265cb8a5d3e390b9951b567b170767139a9188d27266ceb01a98db5e142"
+          },
+          "role": "interruption_recovery_witness"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C17",
+      "kind": "observation",
+      "statement": "Typed incompatibilities yield binding prescriptions, and legacy constructors and eight workspace tools remain available.",
+      "assumptions": [],
+      "boundary": "Finite compatibility checks, not exhaustive fault absence.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\TYPED_PROTOCOL_CONTROLS.json",
+            "sha256": "16e22a59e5d1eee9a080f663139f07d9802987c15c507c5e8b10fad1f6c10850"
+          },
+          "role": "binding_controls"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\POST_WIDE_COMPATIBILITY.json",
+            "sha256": "62ca0a8bd17ea5228865c50915f5a24789d7884f724d634de89a947d26464504"
+          },
+          "role": "legacy_controls"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WORKSPACE_CONTROLS.json",
+            "sha256": "fa5230b28f2f5bebd6ea3e0bfc1fdb40a34d24063f8167e4798c4d5adcd9a203"
+          },
+          "role": "workspace_controls"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C18",
+      "kind": "observation",
+      "statement": "Native verification passed twelve supplied predicates while leaving the broader certification open.",
+      "assumptions": [],
+      "boundary": "SCOPED_CERTIFICATION_OPEN; no governing core promotion.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\FINAL_NATIVE_VERIFICATION.json",
+            "sha256": "c7169d8ccbb26c0ded3e170c75e17208b2fddf1e6d62e0518b67cd0ad10f793a"
+          },
+          "role": "actual_native_verification"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C19",
+      "kind": "observation",
+      "statement": "The measured gremlin supports history-sensitive feature selection and actual deterministic coding returns without an LLM generation endpoint in that loop.",
+      "assumptions": [
+        "Engineered candidate feature families and bounded evaluator."
+      ],
+      "boundary": "No general intelligence, human-learning trial or newly derived sub-quark physics asserted.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\gremlin_constructive_inquiry_v0_1\\RESULT.json",
+            "sha256": "956b93cac96fab1a751c032e2149023f664f8ad3c69b4162aa9bd4568722448a"
+          },
+          "role": "measured_model_results"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\FINAL_HEALTH.json",
+            "sha256": "b25b12a6636c80f3b06c69c2a4455b72e3842065b87b04f04ecc0b1e6414dd7e"
+          },
+          "role": "recorded_live_identity"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\TECHNICAL_SPEC.md",
+            "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497"
+          },
+          "role": "executed_implementation_specification"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C20",
+      "kind": "design_commitment",
+      "statement": "The future research repository will expose reproducible constructions and consequential failures as routes to improving the system.",
+      "assumptions": [],
+      "boundary": "Future work only; no repository was created or published by this manuscript build.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_3\\README_AUTHORING.txt",
+            "sha256": "c34927bb11c4e4e7cf44172ea62fe598c71da06bab090ac875f1df595f73bd9d"
+          },
+          "role": "current_scope_boundary"
+        }
+      ],
+      "formalization_status": "AUTHORIAL_COMMITMENT_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Normative position or intended design retained as authored; not treated as a mathematically proved fact.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C21",
+      "kind": "observation",
+      "statement": "The supplied reconstruction marks entity, purpose and role as recovered and the other three definitions as extrapolated.",
+      "assumptions": [],
+      "boundary": "Historical status is attributed to the supplied reconstruction.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_PRESSURE.json",
+            "sha256": "2017acfb4ffd2bd619925dc153821b90acf0448fd6960a01162bb0c40d2266b2"
+          },
+          "role": "user_supplied_source_status"
+        }
+      ],
+      "manuscript_disposition": "SUPPORTING_SOURCE_ANCESTRY_ONLY",
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C22",
+      "kind": "hypothesis",
+      "statement": "Reason, meaning and intent are proposed relations within an undertaking, compatible with typed constraints, provenance and prospective modus operandi.",
+      "assumptions": [
+        "Declared undertaking, role and purpose bindings."
+      ],
+      "boundary": "A grammar alignment is separately recorded from a previously seated identity.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_PRESSURE.json",
+            "sha256": "2017acfb4ffd2bd619925dc153821b90acf0448fd6960a01162bb0c40d2266b2"
+          },
+          "role": "proposed_definitions"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "role": "existing_grammar"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt",
+            "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+          },
+          "role": "existing_task_role_family_channel_law"
+        }
+      ],
+      "manuscript_disposition": "SUPPORTING_SOURCE_ANCESTRY_ONLY",
+      "formalization_status": "HYPOTHESIS_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Retained as the manuscript's hypothesis; not promoted into a true premise to make certification pass.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C23",
+      "kind": "formal_result",
+      "statement": "The degree-four family has fixed jets and quotient answer, derivative answer 22+8a+4b, and observation ranks 3,4,5 under the stated single-task-query protocol.",
+      "assumptions": [
+        "Degree at most four, exact rational coefficients, specified remainder query and derivative."
+      ],
+      "boundary": "Changing the observation protocol changes intermediate rank increments.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "role": "executed_exact_polynomial_controls"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          }
+        ]
+      },
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "polynomial",
+        "S17"
+      ],
+      "coverage_note": "Exact degree-four family and printed rank progressions translated, preserving the single-task-query protocol.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C24",
+      "kind": "formal_result",
+      "statement": "Differentiation and the directed shift have maximal one-readout orbit rank five; symmetric C5 adjacency has maximum three, and two channels or retained orientation restore five.",
+      "assumptions": [
+        "Specified five-dimensional representations and output maps."
+      ],
+      "boundary": "Minimal polynomials and spectra distinguish the dynamics.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "role": "executed_operator_and_observability_controls"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_fivefold.txt",
+            "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079"
+          },
+          "role": "archived_chiral_phase_ancestry"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_fivefold.txt",
+            "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "Full directed/symmetric-cycle spectral and maximum-observation-rank comparison remains unformalized.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C25",
+      "kind": "formal_result",
+      "statement": "At the specified one-channel field point, frozen drive gives observation rank four while timed drive gives rank five with determinant 29*gamma^4*u0^2/28800.",
+      "assumptions": [
+        "Positive u0 and gamma, default clocks/leak/learning, phase pi/2, output u."
+      ],
+      "boundary": "Local finite-jet distinguishability under known time/drive.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\NEURAL_OBSERVATION_PROBE.json",
+            "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5"
+          },
+          "role": "exact_local_field_observation_witness"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+            "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+          },
+          "role": "actual_Field_rates_source"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\NEURAL_OBSERVATION_PROBE.json",
+            "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+            "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+          }
+        ]
+      },
+      "formalization_status": "UNFORMALIZED_MATHEMATICAL_CLAIM",
+      "kernel_clause_ids": [],
+      "coverage_note": "The complete timed/frozen Lie-output-jet derivation remains unformalized in Lean; its source and exact computation records are frozen.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C26",
+      "kind": "hypothesis",
+      "statement": "Reality, observation and cognition may correspond to the successive 3,4,5 information frames in the supplied constructive proposal.",
+      "assumptions": [
+        "Cross-domain carrier, query, operation and transport maps must be constructed."
+      ],
+      "boundary": "Exact information ranks are established; physical coordinate and cognition correspondences remain research relations.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_PRESSURE.json",
+            "sha256": "2017acfb4ffd2bd619925dc153821b90acf0448fd6960a01162bb0c40d2266b2"
+          },
+          "role": "user_hypothesis"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\11D_FreOS_buried_development_data_dump.txt",
+            "sha256": "985949001d62f48b41ec3b807d691bfb6f011634a43cb14b4433417694589ae4"
+          },
+          "role": "historical_fivefold_proposal"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\new stuff\\physics_R11_atlas_2026_05_24\\paper\\physics_r11_explicit_operator_table_source.tex",
+            "sha256": "9686e64a166c1fa7954ad592c5dacb1986f114456a5f01a11c572b7b1165878a"
+          },
+          "role": "historical_R11_role_proposal"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "role": "exact_information_rank_chain"
+        }
+      ],
+      "manuscript_location": "Section 18: A proposed physical and cognitive correspondence",
+      "formalization_status": "HYPOTHESIS_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Retained as the manuscript's hypothesis; not promoted into a true premise to make certification pass.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C27",
+      "kind": "design_commitment",
+      "statement": "The philosophical argument questions the latitude afforded to human speculation alongside admiration for machine generation; validity, contribution, burden and sufficiency are evaluated under a declared undertaking.",
+      "assumptions": [
+        "Scientific credit and completion are normative questions; the checked property and explanatory claims are distinguished."
+      ],
+      "boundary": "The motivating case does not establish a universal requirement of explanatory closure before publication or a measured human-machine institutional comparison.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\attachments\\e7663d37-7097-4bbb-b6cf-60aa7ce25c01\\Pasted text.txt",
+            "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e"
+          },
+          "role": "originating_author_argument"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\attachments\\470e4d6b-84e8-465c-ba40-c8706e38dd35\\Pasted text.txt",
+            "sha256": "187a124f8ac7c3710464db6955edf1a20c7c13abafddf4c9b1ab6af9a816b6bb"
+          },
+          "role": "composition_direction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\REVISION_PRESSURE.json",
+            "sha256": "90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2"
+          },
+          "role": "current_author_correction"
+        }
+      ],
+      "formalization_status": "AUTHORIAL_COMMITMENT_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Normative position or intended design retained as authored; not treated as a mathematically proved fact.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C28",
+      "kind": "design_commitment",
+      "statement": "Human evaluates machine: the author condemns delegating evaluative authority over job applicants to chatbot interviews.",
+      "assumptions": [
+        "Purpose, evidence, role, judgment and accountability belong to the declared undertaking."
+      ],
+      "boundary": "Normative criticism; the factorization condition states an evidential obligation, not a measured outcome of a hiring trial.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\.codex\\attachments\\e7663d37-7097-4bbb-b6cf-60aa7ce25c01\\Pasted text.txt",
+            "sha256": "6f62b6d77f9540b69f8a9d23cd52fd664026a0acc67247669c15170b0a83db4e"
+          },
+          "role": "explicit_interview_objection"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_5\\REVISION_PRESSURE.json",
+            "sha256": "4dbb92d1ed78587d5ecf4a8baecf99d550da7dce314ef7b99c9f262033474481"
+          },
+          "role": "current_direction"
+        }
+      ],
+      "formalization_status": "AUTHORIAL_COMMITMENT_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Normative position or intended design retained as authored; not treated as a mathematically proved fact.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C29",
+      "kind": "observation",
+      "statement": "Fourteen source-bound model groups used in the active and wider comparisons are retained with equations, status, original paths and portable snapshots.",
+      "assumptions": [
+        "Inventory follows active construction sources and the manuscript instances."
+      ],
+      "boundary": "Inventory completeness within the declared comparison, not a claim of full equivalence of all theories.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_6\\MODEL_INVENTORY.json",
+            "sha256": "0bd23dedcf6795c87c6516d4dcf30e894c5606e857628885a84d6dd6d63ba1f6"
+          },
+          "role": "complete_declared_inventory"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\SOURCE_INVENTORY.json",
+            "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+          },
+          "role": "active_and_wider_comparison_coverage"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C30",
+      "kind": "hypothesis",
+      "statement": "The semantic relational repair proposes dynamically operative admissibility and transport maps coupled to computational and retained host state.",
+      "assumptions": [
+        "The concrete semantic carrier and computational bindings must be constructed."
+      ],
+      "boundary": "Original LLM baseline remains separate; exact moving-aperture witnesses do not identify a causal mechanism of observed LLM failures.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_semantic_relational_transport_repair.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "role": "candidate_repair"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_and_infrastructure_model.md",
+            "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3"
+          },
+          "role": "unchanged_baseline"
+        }
+      ],
+      "formalization_status": "HYPOTHESIS_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Retained as the manuscript's hypothesis; not promoted into a true premise to make certification pass.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C31",
+      "kind": "observation",
+      "statement": "The formal Ratio Construendi construction is recovered with typed state and admission, joint constraints, mathematical and operative survivor families, deletion measurements, sufficient-basis objective, compilation/execution/state binding, operational form and perturbation recursion.",
+      "assumptions": [],
+      "boundary": "Construction obligations, individual deletion results, a globally smallest basis and actual executed realization remain distinct; no universal total constructor or new cost model is claimed.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\REVISION_PRESSURE.json",
+            "sha256": "90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2"
+          },
+          "role": "author_direction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\BIBLIOGRAPHY.json",
+            "sha256": "b089374437e57d20953ecd3eb96d92dae6cf63ba15ffe70c839e0f557397152e"
+          },
+          "role": "declared_primary_references"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "role": "normative_construction_grammar"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE.txt",
+            "sha256": "9d90bd713bc3925734b280e8aa56f27c0844e395e77e5c2138beec231480c868"
+          },
+          "role": "formal_ratio_construendi_owner"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          "role": "finite_route_selection_realization"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C32",
+      "kind": "design_commitment",
+      "statement": "Expansion and incompleteness are assessed by contribution and burden under an undertaking; publication can enable continuing inquiry.",
+      "assumptions": [],
+      "boundary": "The reuse-cost inequality assumes comparable costs, fixed tasks and available reuse.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\REVISION_PRESSURE.json",
+            "sha256": "90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2"
+          },
+          "role": "author_direction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\BIBLIOGRAPHY.json",
+            "sha256": "b089374437e57d20953ecd3eb96d92dae6cf63ba15ffe70c839e0f557397152e"
+          },
+          "role": "declared_primary_references"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "role": "normative_construction_grammar"
+        }
+      ],
+      "formalization_status": "AUTHORIAL_COMMITMENT_RETAINED",
+      "kernel_clause_ids": [],
+      "coverage_note": "Normative position or intended design retained as authored; not treated as a mathematically proved fact.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C33",
+      "kind": "observation",
+      "statement": "Historical and empirical sources support particular premises about Eddington reception, research incentives, novel-proposal evaluation and the reported scope of machine verification.",
+      "assumptions": [],
+      "boundary": "These premises do not themselves establish differential institutional treatment of matched human and machine constructions.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\REVISION_PRESSURE.json",
+            "sha256": "90fa211127563e4405ac3b3b7f5bbba3c81bdcab258f70cba8454a26c10aa5d2"
+          },
+          "role": "author_direction"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_7\\BIBLIOGRAPHY.json",
+            "sha256": "b089374437e57d20953ecd3eb96d92dae6cf63ba15ffe70c839e0f557397152e"
+          },
+          "role": "declared_primary_references"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "role": "normative_construction_grammar"
+        }
+      ],
+      "formalization_status": "SOURCE_RECORDED_OBSERVATION",
+      "kernel_clause_ids": [],
+      "coverage_note": "Preserve the bound receipt/source report and its actual scope. Hash identity is not substituted for a proof of an empirical phenomenon.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C34",
+      "kind": "formal_result",
+      "statement": "The existing fibre criterion makes a target relation recoverable on a surviving candidate family; admissible probes can be selected by their separation of target-distinct candidates. Under the declared binary door rules, answer parity determines objective parity while individual objectives remain ambiguous. The two safe-exit assignments distinguish four declared deterministic policies.",
+      "assumptions": [
+        "A fixed undertaking, current compatible family, deterministic admitted probe maps and actual-return bindings.",
+        "The parity model assumes opposite truth/lie roles and knowledge of the speaker's binary objective.",
+        "The intervention model holds the actor fixed and admits four deterministic safe-exit-dependent policies.",
+        "Finite target isolation requires a finite candidate family and jointly executable admitted probes separating every target-distinct pair, with a held-fixed mechanism, reset copies or faithful state transport."
+      ],
+      "boundary": "A finite mathematical example and an explicit use of existing admission, comparison, perturbation and fibre recovery. No new primitive, runtime operator, causal purpose identification or universal termination guarantee.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\PROBE_SELECTION_DERIVATION.json",
+            "sha256": "f47bca69e5c07f40c6534abc1f5eb0f34d4d23c322266e09b75aa3de7f813ede"
+          },
+          "role": "explicit_derivation_and_scope"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\PROBE_SELECTION_CONTROLS.json",
+            "sha256": "69289ff86fab5bc7fd0242af6a2d7ce1aba84faa3bdbb28e8f8fe63df6bae748"
+          },
+          "role": "finite_example_execution"
+        }
+      ],
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "doors",
+        "S03"
+      ],
+      "coverage_note": "Binary objective parity and fibre criterion translated. Full sequential probe semantics and policy-identification conditions retain their source scope.",
+      "entire_claim_certified": false
+    },
+    {
+      "id": "C35",
+      "kind": "formal_result",
+      "statement": "With fixed query rows on a common finite-dimensional carrier, inclusion of admitted finite linear action families implies inclusion of the least action-closed observation spaces. Strict inclusion supplies an old-hidden/new-visible direction and hence a consequential source distinction.",
+      "assumptions": [
+        "One finite-dimensional carrier V.",
+        "Fixed query rows Q.",
+        "Finite admitted families of linear endomorphisms A contained in A_prime.",
+        "Least observation spaces as in the parent task-frame theorem."
+      ],
+      "boundary": "Finite linear observation spaces and their declared word/query families; strict visibility is relative to these admitted operations and retained evidence.",
+      "evidence": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\dichotomy_of_a_multifaceted_holonomy.tex",
+            "sha256": "898d7b54a9045f7694b680960a47d236acf4969208069b89cd39c26b7bf5ea92"
+          },
+          "role": "least_task_frame_theorem_and_fibre_criterion"
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_11_working_files\\NARRATIVE_MECHANISM.json",
+            "sha256": "701c80896a3ca0ca1be05b3c018e35bf198d7ce863eda623f68b0bfe68900d0b"
+          },
+          "role": "explicit_conditional_derivation_and_role_map"
+        }
+      ],
+      "formalization_status": "TRANSLATED_CLAUSES_WITH_EXPLICIT_SCOPE",
+      "kernel_clause_ids": [
+        "actionexpansion"
+      ],
+      "coverage_note": "Action-word span monotonicity translated. The full strict-inclusion separating-direction clause remains unformalized.",
+      "entire_claim_certified": false
+    }
+  ],
+  "model_groups": [
+    {
+      "id": "M01",
+      "title": "Whole LLM and infrastructure",
+      "status": "representative architectural model",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_and_infrastructure_model.md",
+            "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M01_1.md",
+            "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3"
+          },
+          "relative_path": "sources/models/M01_1.md"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Semantic relational transport repair",
+      "status": "candidate repair with construction obligations",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_semantic_relational_transport_repair.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M02_1.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "relative_path": "sources/models/M02_1.md"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "Constructive and pathological cognition",
+      "status": "catalogues and consolidated algebraic generator",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\constructive_and_pathological_pathway_model_of_cognition\\constructive and pathological pathway model of cognition.md",
+            "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M03_1.md",
+            "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b"
+          },
+          "relative_path": "sources/models/M03_1.md"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Complete paired neural traces",
+      "status": "source-derived frozen-coefficient receiver",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_019\\paired_trace_feedback.py",
+            "sha256": "eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M04_1.py",
+            "sha256": "eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d"
+          },
+          "relative_path": "sources/models/M04_1.py"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Six-channel resident field",
+      "status": "implemented engineering dynamics",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+            "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M05_1.py",
+            "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+          },
+          "relative_path": "sources/models/M05_1.py"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\NEURAL_OBSERVATION_PROBE.json",
+            "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M05_2.json",
+            "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5"
+          },
+          "relative_path": "sources/models/M05_2.json"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Masullo chapters 4 and 5",
+      "status": "source-defined mathematical interfaces",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\human_conjugate_continuation_v0_1\\BROWSER_PILE.json",
+            "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M06_1.json",
+            "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242"
+          },
+          "relative_path": "sources/models/M06_1.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_3\\sources\\masullo_chapters_4_5.txt",
+            "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M06_2.txt",
+            "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38"
+          },
+          "relative_path": "sources/models/M06_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Polynomial human-coupled inquiry",
+      "status": "exact finite quotient and observation fixtures",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\human_conjugate_continuation_v0_1\\CONSTRUCTION.md",
+            "sha256": "68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M07_1.md",
+            "sha256": "68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6"
+          },
+          "relative_path": "sources/models/M07_1.md"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M07_2.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "relative_path": "sources/models/M07_2.json"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Affine evidence and task frame",
+      "status": "exact finite rational-linear comparison survivor",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_v0_3.json",
+            "sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M08_1.json",
+            "sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a"
+          },
+          "relative_path": "sources/models/M08_1.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_EXECUTABLE_VIEW.json",
+            "sha256": "bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M08_2.json",
+            "sha256": "bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc"
+          },
+          "relative_path": "sources/models/M08_2.json"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Measured constructive inquiry",
+      "status": "implemented observation-family learner",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\gremlin_constructive_inquiry_v0_1\\TECHNICAL_SPECIFICATION.md",
+            "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M09_1.md",
+            "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b"
+          },
+          "relative_path": "sources/models/M09_1.md"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\constructive.py",
+            "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M09_2.py",
+            "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+          },
+          "relative_path": "sources/models/M09_2.py"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Primary coding controller and constructors",
+      "status": "implemented admitted operation/effect loop",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\TECHNICAL_SPEC.md",
+            "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_1.md",
+            "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497"
+          },
+          "relative_path": "sources/models/M10_1.md"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\coding.py",
+            "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_2.py",
+            "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+          },
+          "relative_path": "sources/models/M10_2.py"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\coding_domain.py",
+            "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_3.py",
+            "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+          },
+          "relative_path": "sources/models/M10_3.py"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "PIE pile operators and understanding",
+      "status": "governing grammar and executable law",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt",
+            "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_1.txt",
+            "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+          },
+          "relative_path": "sources/models/M11_1.txt"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_2.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          "relative_path": "sources/models/M11_2.py"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_3.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "relative_path": "sources/models/M11_3.md"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "Finite holonomy and moving aperture",
+      "status": "exact finite transport and aperture witnesses",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\dichotomy_of_a_multifaceted_holonomy.tex",
+            "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M12_1.tex",
+            "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91"
+          },
+          "relative_path": "sources/models/M12_1.tex"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_semantic_relational_transport_repair.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M12_2.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "relative_path": "sources/models/M12_2.md"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "Fivefold R11 and numerical constructions",
+      "status": "archived and constructed faces with separate carriers",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_fivefold.txt",
+            "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_1.txt",
+            "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079"
+          },
+          "relative_path": "sources/models/M13_1.txt"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_R11_table.txt",
+            "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_2.txt",
+            "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3"
+          },
+          "relative_path": "sources/models/M13_2.txt"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_3.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "relative_path": "sources/models/M13_3.json"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "Wider comparison faces",
+      "status": "executed bounded controls and whole-theory joins",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_OPERATIONAL_FACES.json",
+            "sha256": "1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_1.json",
+            "sha256": "1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1"
+          },
+          "relative_path": "sources/models/M14_1.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_COLLISION.json",
+            "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_2.json",
+            "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce"
+          },
+          "relative_path": "sources/models/M14_2.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\SOURCE_INVENTORY.json",
+            "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_3.json",
+            "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+          },
+          "relative_path": "sources/models/M14_3.json"
+        }
+      ]
+    }
+  ],
+  "claim_kind_counts": {
+    "design_commitment": 4,
+    "formal_result": 28,
+    "hypothesis": 5,
+    "observation": 12
+  },
+  "formalization_complete": false,
+  "whole_manuscript_certificate": "NOT_ESTABLISHED",
+  "experimental_cognition_heading": {
+    "requested_label": "proof of cognition",
+    "paper_replaced_with_transport_theorem": false,
+    "new_definition_or_unique_human_cognition_assumed": false,
+    "status": "NO_FAITHFUL_CLOSED_WHOLE_PROPOSITION_BOUND",
+    "reason": "The frozen text retains conditional results, hypotheses, observations, design commitments and explicit open model joins. The label does not supply the extra target predicate or its evidential scope."
+  },
+  "stopping_policy": "Preserve the gaps and actual verdict. Do not repair the frozen candidate or weaken any claim."
+}

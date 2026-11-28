@@ -1,0 +1,57 @@
+{
+  "port": "ManuscriptBuild",
+  "pdf_compiled": true,
+  "status": "PDF_COMPILED",
+  "pdf_source": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.pdf",
+    "sha256": "ff2cd03a3415ab3884647f4b3cf79d5367aa0c9895e168ddf4e09c36fcb7ab85"
+  },
+  "build_source": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\BUILD.json",
+    "sha256": "90ad060b33662ede653ce822735b307ed3afef0c03428f06a455b0b9427af4b4"
+  },
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\BUILD.json",
+      "sha256": "90ad060b33662ede653ce822735b307ed3afef0c03428f06a455b0b9427af4b4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\compile-1.log",
+      "sha256": "58596f5b027be3b0f47688b9bbe0d11f1ebb170141d41167ea0abca7faa5ce68"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\compile-2.log",
+      "sha256": "e3549baedb0d960a5ba92d794308a297516d312e4c673cdb6455b5d16dd8df2c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\INPUTS.json",
+      "sha256": "28a8ca8a91724bd4d74e34bb3155f1614188c4455fcee605a68f8924aaf41084"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.aux",
+      "sha256": "b677af0eb03fda13251281efd1f23b4a10071f7418183830c7d7942c8ed7cf19"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.log",
+      "sha256": "8b8936d66af539b59eb201da15366f789e1cf2a88d8482d84029ebb90e7db2f0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.out",
+      "sha256": "7c3499f20b824ad49fcaf58d1a26a9a7434019f6675997f696622e4ec3889c90"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.pdf",
+      "sha256": "ff2cd03a3415ab3884647f4b3cf79d5367aa0c9895e168ddf4e09c36fcb7ab85"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.tex",
+      "sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\manuscripts\\paper-weusyuwo\\paper.toc",
+      "sha256": "526945597d5cc74ed7598d857edadc44b9c0c6495b9b69e3fc1d328e48a90e20"
+    }
+  ],
+  "proof_closure": "NOT_ASSESSED_BY_AUTHORING_ADAPTER",
+  "scope": "MANUSCRIPT_REALIZATION_NOT_THEOREM_SEATING_OR_CLAIM_SUPPORT_CERTIFICATION"
+}

@@ -1,0 +1,952 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+entering extended mode
+(paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cl
+s
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geomet
+ry.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval
+.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.
+sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.s
+ty))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geomet
+ry.cfg))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.st
+y)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.s
+ty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath
+.sty
+For additional information on amsmath, use the `?' option.
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext
+.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.
+sty))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.
+sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.
+sty))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssym
+b.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfon
+ts.sty))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.s
+ty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\bookta
+bs.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable
+.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.s
+ty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\co
+lor.cfg)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pd
+ftex.def)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathco
+lor.ltx))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphi
+cx.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphi
+cs.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.s
+ty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\gr
+aphics.cfg)))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/listings\listin
+gs.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpat
+ch.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmis
+c.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/listings\listin
+gs.cfg))
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperr
+ef.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvset
+keys.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\
+kvdefinekeys.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdf
+escape.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcm
+ds.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pd
+ftexcmds.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\inf
+warerr.sty)))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor
+.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\namere
+f.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcou
+nt.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestrin
+g\gettitlestring.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvopt
+ions.sty)))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolb
+ox.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\str
+ingenc.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc
+.def)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intca
+lc.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.
+def)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset
+.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bi
+gintcalc.sty)))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdfte
+x.def
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\
+rerunfilecheck.sty
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter
+\uniquecounter.sty)))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3bac
+kend-pdftex.def)
+No file paper.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\sup
+p-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\ep
+stopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstop
+df-sys.cfg))
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.f
+d)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.f
+d) [1{C:/Users/Administrator/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{
+C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.e
+nc}]
+
+LaTeX Warning: Reference `sec:undertaking' on page 2 undefined on input line 75
+.
+
+
+LaTeX Warning: Reference `sec:complaint' on page 2 undefined on input line 75.
+
+
+LaTeX Warning: Reference `sec:interviews' on page 2 undefined on input line 75.
+
+
+
+LaTeX Warning: Citation `ambrose' on page 2 undefined on input line 77.
+
+
+LaTeX Warning: Citation `kalman' on page 2 undefined on input line 77.
+
+
+LaTeX Warning: Citation `nerode' on page 2 undefined on input line 77.
+
+
+LaTeX Warning: Citation `petz' on page 2 undefined on input line 77.
+
+
+LaTeX Warning: Citation `ganter' on page 2 undefined on input line 77.
+
+
+LaTeX Warning: Citation `banach' on page 2 undefined on input line 77.
+
+[2{C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-m
+athsy.enc}]
+
+LaTeX Warning: Citation `nerode' on page 3 undefined on input line 129.
+
+
+LaTeX Warning: Citation `kalman' on page 3 undefined on input line 129.
+
+[3{C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-m
+athit.enc}{C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips
+/lm/lm-rm.enc}]
+
+LaTeX Warning: Citation `undertaking' on page 4 undefined on input line 141.
+
+
+LaTeX Warning: Reference `sec:definitions' on page 4 undefined on input line 14
+1.
+
+
+LaTeX Warning: Reference `def:operative' on page 4 undefined on input line 149.
+
+
+
+LaTeX Warning: Reference `sec:task' on page 4 undefined on input line 158.
+
+
+LaTeX Warning: Citation `pie' on page 4 undefined on input line 171.
+
+[4{C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-m
+athex.enc}]
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\ueuf.f
+d)
+
+LaTeX Warning: Citation `pie' on page 5 undefined on input line 207.
+
+[5]
+
+LaTeX Warning: Citation `pie' on page 6 undefined on input line 233.
+
+[6]
+
+LaTeX Warning: Citation `ratioformal' on page 7 undefined on input line 298.
+
+
+LaTeX Warning: Reference `sec:task' on page 7 undefined on input line 298.
+
+[7] [8]
+
+LaTeX Warning: Citation `pie' on page 9 undefined on input line 440.
+
+
+LaTeX Warning: Citation `ratioformal' on page 9 undefined on input line 440.
+
+
+LaTeX Warning: Citation `ambrose' on page 9 undefined on input line 452.
+
+
+LaTeX Warning: Citation `simon' on page 9 undefined on input line 452.
+
+
+LaTeX Warning: Citation `berry' on page 9 undefined on input line 452.
+
+
+LaTeX Warning: Citation `wilson' on page 9 undefined on input line 452.
+
+[9]
+
+LaTeX Warning: Citation `pie' on page 10 undefined on input line 509.
+
+[10]
+
+LaTeX Warning: Citation `banach' on page 11 undefined on input line 528.
+
+[11] [12]
+
+LaTeX Warning: Reference `eq:intertwine' on page 13 undefined on input line 606
+.
+
+
+LaTeX Warning: Citation `kalman' on page 13 undefined on input line 610.
+
+
+LaTeX Warning: Citation `nerode' on page 13 undefined on input line 610.
+
+[13] [14] [15]
+
+LaTeX Warning: Citation `godel' on page 16 undefined on input line 700.
+
+
+LaTeX Warning: Citation `church' on page 16 undefined on input line 700.
+
+
+LaTeX Warning: Citation `turing' on page 16 undefined on input line 700.
+
+[16] [17]
+
+LaTeX Warning: Reference `sec:undertaking' on page 18 undefined on input line 7
+66.
+
+
+LaTeX Warning: Citation `masullo' on page 18 undefined on input line 794.
+
+[18]
+
+LaTeX Warning: Citation `schwartz' on page 19 undefined on input line 806.
+
+
+LaTeX Warning: Citation `connes' on page 19 undefined on input line 806.
+
+[19]
+
+LaTeX Warning: Citation `riemann' on page 20 undefined on input line 883.
+
+[20]
+
+LaTeX Warning: Citation `fivefold' on page 21 undefined on input line 898.
+
+
+Underfull \hbox (badness 3746) in paragraph at lines 916--916
+[]|\T1/lmr/m/n/10 Maximum single-
+
+LaTeX Warning: Reference `prop:345' on page 21 undefined on input line 925.
+
+[21]
+
+LaTeX Warning: Reference `thm:frame' on page 22 undefined on input line 945.
+
+
+LaTeX Warning: Citation `kalman' on page 22 undefined on input line 945.
+
+
+LaTeX Warning: Citation `hkr' on page 22 undefined on input line 947.
+
+[22]
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd)
+(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlan
+g1.sty) (field_source.py) (field_source.py) [23]
+
+LaTeX Warning: Citation `vaswani' on page 24 undefined on input line 1018.
+
+
+LaTeX Warning: Reference `eq:blocks' on page 24 undefined on input line 1038.
+
+
+LaTeX Warning: Reference `eq:attndiff' on page 24 undefined on input line 1038.
+
+
+[24]
+Underfull \hbox (badness 2671) in paragraph at lines 1055--1059
+\T1/lmr/m/n/10.95 The ac-tive clus-ter also sup-plied a fi-nite lin-ear ex-am-p
+le whose vis-i-ble se-quence is
+[25]
+
+LaTeX Warning: Reference `app:coverage' on page 26 undefined on input line 1076
+.
+
+
+LaTeX Warning: Citation `kalman' on page 26 undefined on input line 1087.
+
+
+LaTeX Warning: Citation `petz' on page 26 undefined on input line 1099.
+
+
+LaTeX Warning: Citation `fawzi' on page 26 undefined on input line 1099.
+
+[26]
+
+LaTeX Warning: Citation `cover' on page 27 undefined on input line 1101.
+
+
+LaTeX Warning: Citation `petz' on page 27 undefined on input line 1101.
+
+
+LaTeX Warning: Citation `fisher' on page 27 undefined on input line 1101.
+
+
+LaTeX Warning: Citation `tdual' on page 27 undefined on input line 1109.
+
+
+LaTeX Warning: Citation `polchinski' on page 27 undefined on input line 1109.
+
+
+LaTeX Warning: Citation `fr' on page 27 undefined on input line 1113.
+
+
+LaTeX Warning: Citation `sms' on page 27 undefined on input line 1115.
+
+
+LaTeX Warning: Citation `rs' on page 27 undefined on input line 1115.
+
+
+LaTeX Warning: Citation `maldacena' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `witten' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `gkp' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `thooft' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `symmetry' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `eft' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `causalset' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `cdt' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `asymptotic' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `planck' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `lqg' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `teves' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `weinberg' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `pdg' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `rt' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `qes' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `seiberg' on page 27 undefined on input line 1117.
+
+
+LaTeX Warning: Citation `cospans' on page 27 undefined on input line 1120.
+
+[27] [28]
+
+LaTeX Warning: Citation `codata' on page 29 undefined on input line 1187.
+
+
+LaTeX Warning: Citation `pie' on page 29 undefined on input line 1202.
+
+
+LaTeX Warning: Reference `sec:undertaking' on page 29 undefined on input line 1
+208.
+
+
+LaTeX Warning: Reference `eq:ratio-basis' on page 29 undefined on input line 12
+22.
+
+
+LaTeX Warning: Reference `eq:ratio-operator' on page 29 undefined on input line
+ 1222.
+
+[29]
+
+LaTeX Warning: Citation `serena' on page 30 undefined on input line 1236.
+
+
+LaTeX Warning: Citation `solver' on page 30 undefined on input line 1236.
+
+
+LaTeX Warning: Citation `solverrepo' on page 30 undefined on input line 1236.
+
+
+LaTeX Warning: Citation `opencode' on page 30 undefined on input line 1236.
+
+
+LaTeX Warning: Citation `mcp' on page 30 undefined on input line 1236.
+
+[30]
+Underfull \hbox (badness 6995) in paragraph at lines 1260--1261
+[]|\T1/lmr/m/n/10 Measured-state pre-dic-tion, can-di-date fea-ture fam-i-lies 
+and
+
+Underfull \hbox (badness 6559) in paragraph at lines 1262--1263
+[]|\T1/lmr/m/n/10 Primary cod-ing con-troller, ac-tion se-lec-tion, durable dis
+-
+
+Underfull \hbox (badness 10000) in paragraph at lines 1271--1271
+[]|\T1/lmtt/m/n/10 context.py\T1/lmr/m/n/10 , \T1/lmtt/m/n/10 packets.py\T1/lmr
+/m/n/10 ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 1273--1273
+[]|\T1/lmtt/m/n/10 gremlin_mcp.py \T1/lmr/m/n/10 in
+
+Underfull \hbox (badness 1997) in paragraph at lines 1278--1285
+[]\T1/lmr/m/n/10.95 The prin-ci-pal source root is $\T1/lmtt/m/n/10.95 PIE _ v2
+ . 0 / Fin / pie _ runtime / thought _ gremlin$\T1/lmr/m/n/10.95 . The
+(task_frame_source.py) [31] (task_frame_source.py) [32]
+(quotient_constructor_source.py) [33] (primary_controller_source.py)
+(primary_controller_source.py) [34] (primary_controller_source.py) [35]
+(quotient_constructor_source.py) [36]
+Underfull \hbox (badness 4752) in paragraph at lines 1380--1380
+[]|\T1/lmr/m/n/10 30 op-er-a-tions; 16
+
+Underfull \hbox (badness 4752) in paragraph at lines 1381--1381
+[]|\T1/lmr/m/n/10 22 op-er-a-tions; 16
+
+Underfull \hbox (badness 4096) in paragraph at lines 1385--1385
+[]|\T1/lmr/m/n/10 12 sup-plied pred-i-
+[37]
+
+LaTeX Warning: Citation `film' on page 38 undefined on input line 1402.
+
+
+LaTeX Warning: Citation `music' on page 38 undefined on input line 1402.
+
+
+LaTeX Warning: Citation `marketing' on page 38 undefined on input line 1402.
+
+
+LaTeX Warning: Citation `callen' on page 38 undefined on input line 1402.
+
+
+LaTeX Warning: Citation `factorio' on page 38 undefined on input line 1402.
+
+(generated_quotient_display.py) [38]
+Underfull \hbox (badness 3407) in paragraph at lines 1428--1429
+[]\T1/lmr/m/n/10.95 Typed fail-ure con-trols ex-er-cised in-com-pat-i-ble al-ge
+-bra, miss-ing com-pa-ra-ble units
+
+Underfull \hbox (badness 4316) in paragraph at lines 1428--1429
+\T1/lmtt/m/n/10.95 gremlin_capture\T1/lmr/m/n/10.95 , \T1/lmtt/m/n/10.95 gremli
+n_read_capture\T1/lmr/m/n/10.95 , \T1/lmtt/m/n/10.95 gremlin_perturb\T1/lmr/m/n
+/10.95 , \T1/lmtt/m/n/10.95 gremlin_coding_state\T1/lmr/m/n/10.95 ,
+
+LaTeX Warning: Citation `ganter' on page 39 undefined on input line 1456.
+
+[39]
+
+LaTeX Warning: Citation `boole' on page 40 undefined on input line 1464.
+
+
+LaTeX Warning: Citation `frege' on page 40 undefined on input line 1464.
+
+
+LaTeX Warning: Citation `peirce' on page 40 undefined on input line 1464.
+
+
+LaTeX Warning: Citation `church' on page 40 undefined on input line 1464.
+
+
+LaTeX Warning: Citation `turing' on page 40 undefined on input line 1464.
+
+
+LaTeX Warning: Citation `howard' on page 40 undefined on input line 1464.
+
+
+LaTeX Warning: Citation `discipline' on page 40 undefined on input line 1472.
+
+
+LaTeX Warning: Citation `birge1929' on page 40 undefined on input line 1474.
+
+
+LaTeX Warning: Citation `noyes1995' on page 40 undefined on input line 1474.
+
+
+LaTeX Warning: Citation `milne1947' on page 40 undefined on input line 1474.
+
+
+LaTeX Warning: Citation `azoulay2009' on page 40 undefined on input line 1476.
+
+
+LaTeX Warning: Citation `boudreau2016' on page 40 undefined on input line 1476.
+
+
+
+LaTeX Warning: Citation `sutherland2026' on page 40 undefined on input line 147
+8.
+
+[40]
+
+LaTeX Warning: Reference `sec:undertaking' on page 41 undefined on input line 1
+486.
+
+
+LaTeX Warning: Reference `sec:undertaking' on page 41 undefined on input line 1
+490.
+
+[41] [42] [43]
+
+LaTeX Warning: Citation `parents' on page 44 undefined on input line 1556.
+
+
+LaTeX Warning: Citation `orx' on page 44 undefined on input line 1558.
+
+
+LaTeX Warning: Reference `app:theorems' on page 44 undefined on input line 1560
+.
+
+
+LaTeX Warning: Reference `app:models' on page 44 undefined on input line 1560.
+
+
+LaTeX Warning: Reference `app:reproduction' on page 44 undefined on input line 
+1560.
+
+
+Underfull \hbox (badness 6016) in paragraph at lines 1571--1571
+[]|\T1/lmr/m/n/10 Description-independent an-
+
+Underfull \hbox (badness 10000) in paragraph at lines 1576--1577
+[]|\T1/lmr/m/n/10 Closure con-di-tional on op-er-a-
+
+Underfull \hbox (badness 3439) in paragraph at lines 1580--1580
+[]|\T1/lmr/m/n/10 Dimension/interface am-pli-fi-
+ignored error: Infinite glue shrinkage found in box being split [44]
+(coverage_appendix.tex
+
+LaTeX Warning: Citation `maldacena' on page 45 undefined on input line 7.
+
+
+LaTeX Warning: Citation `witten' on page 45 undefined on input line 7.
+
+
+LaTeX Warning: Citation `gkp' on page 45 undefined on input line 7.
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 7--7
+[]|\T1/lmr/m/n/10 Dictionary and bound-ary data with spec-i-fied
+
+LaTeX Warning: Citation `thooft' on page 45 undefined on input line 8.
+
+
+LaTeX Warning: Citation `symmetry' on page 45 undefined on input line 8.
+
+
+LaTeX Warning: Citation `asymptotic' on page 45 undefined on input line 9.
+
+
+LaTeX Warning: Citation `wetterich' on page 45 undefined on input line 9.
+
+
+LaTeX Warning: Citation `causalset' on page 45 undefined on input line 10.
+
+
+LaTeX Warning: Citation `cdt' on page 45 undefined on input line 11.
+
+
+LaTeX Warning: Citation `eddington' on page 45 undefined on input line 12.
+
+
+LaTeX Warning: Citation `banados' on page 45 undefined on input line 12.
+
+
+LaTeX Warning: Citation `eft' on page 45 undefined on input line 13.
+
+
+LaTeX Warning: Citation `fr' on page 45 undefined on input line 14.
+
+
+Underfull \hbox (badness 1253) in paragraph at lines 14--14
+[]|\T1/lmr/m/n/10 Finite jets sep-a-rate co-in-ci-dent val-ues and first
+
+LaTeX Warning: Citation `factorio' on page 45 undefined on input line 15.
+
+
+Underfull \hbox (badness 2790) in paragraph at lines 15--15
+[]|\T1/lmr/m/n/10 Foreign con-trolled sys-tem with ex-plicit game-
+
+LaTeX Warning: Citation `einstein' on page 45 undefined on input line 16.
+
+
+LaTeX Warning: Citation `eddington' on page 45 undefined on input line 16.
+
+
+LaTeX Warning: Citation `symmetry' on page 45 undefined on input line 17.
+
+
+LaTeX Warning: Citation `eddington' on page 45 undefined on input line 18.
+
+
+LaTeX Warning: Citation `jacobson' on page 45 undefined on input line 18.
+
+
+LaTeX Warning: Citation `banados' on page 45 undefined on input line 18.
+
+
+LaTeX Warning: Citation `pie' on page 45 undefined on input line 18.
+
+
+LaTeX Warning: Citation `witten' on page 45 undefined on input line 19.
+
+
+LaTeX Warning: Citation `gkp' on page 45 undefined on input line 19.
+
+
+LaTeX Warning: Citation `callen' on page 45 undefined on input line 20.
+
+
+Underfull \hbox (badness 1735) in paragraph at lines 20--20
+[]|\T1/lmr/m/n/10 Equation-of-state con-trol; vari-ables and regime
+
+LaTeX Warning: Citation `jacobson' on page 45 undefined on input line 21.
+
+
+LaTeX Warning: Citation `planck' on page 45 undefined on input line 22.
+
+
+LaTeX Warning: Citation `lqg' on page 45 undefined on input line 23.
+
+
+LaTeX Warning: Citation `marketing' on page 45 undefined on input line 24.
+
+
+LaTeX Warning: Citation `kalman' on page 45 undefined on input line 25.
+
+
+LaTeX Warning: Citation `nerode' on page 45 undefined on input line 25.
+
+
+LaTeX Warning: Citation `kalman' on page 45 undefined on input line 26.
+
+
+LaTeX Warning: Citation `nerode' on page 45 undefined on input line 26.
+
+
+LaTeX Warning: Citation `film' on page 45 undefined on input line 27.
+
+
+LaTeX Warning: Citation `music' on page 45 undefined on input line 28.
+
+
+LaTeX Warning: Citation `pie' on page 45 undefined on input line 29.
+
+
+LaTeX Warning: Citation `parents' on page 45 undefined on input line 29.
+
+
+LaTeX Warning: Citation `petz' on page 45 undefined on input line 30.
+
+
+LaTeX Warning: Citation `fawzi' on page 45 undefined on input line 30.
+
+
+LaTeX Warning: Citation `fisher' on page 45 undefined on input line 31.
+
+
+LaTeX Warning: Citation `cover' on page 45 undefined on input line 31.
+
+
+LaTeX Warning: Citation `lqg' on page 45 undefined on input line 32.
+
+
+LaTeX Warning: Citation `polchinski' on page 45 undefined on input line 32.
+
+
+LaTeX Warning: Citation `asymptotic' on page 45 undefined on input line 32.
+
+
+LaTeX Warning: Citation `causalset' on page 45 undefined on input line 32.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--33
+[]|\T1/lmr/m/n/10 Local rec-on-ciler stress
+
+LaTeX Warning: Citation `fr' on page 45 undefined on input line 33.
+
+
+LaTeX Warning: Citation `teves' on page 45 undefined on input line 33.
+
+
+LaTeX Warning: Citation `pie' on page 45 undefined on input line 33.
+
+
+LaTeX Warning: Citation `rgentropy' on page 45 undefined on input line 34.
+
+
+LaTeX Warning: Citation `wetterich' on page 45 undefined on input line 34.
+
+
+LaTeX Warning: Citation `petz' on page 45 undefined on input line 34.
+
+
+LaTeX Warning: Citation `pie' on page 45 undefined on input line 35.
+
+
+LaTeX Warning: Citation `rt' on page 45 undefined on input line 36.
+
+
+LaTeX Warning: Citation `qes' on page 45 undefined on input line 36.
+
+
+LaTeX Warning: Citation `pie' on page 45 undefined on input line 37.
+
+
+LaTeX Warning: Citation `seiberg' on page 45 undefined on input line 38.
+
+
+LaTeX Warning: Citation `seiberg' on page 45 undefined on input line 39.
+
+
+LaTeX Warning: Citation `weinberg' on page 45 undefined on input line 40.
+
+
+LaTeX Warning: Citation `pdg' on page 45 undefined on input line 40.
+
+
+LaTeX Warning: Citation `polchinski' on page 45 undefined on input line 41.
+
+
+LaTeX Warning: Citation `tdual' on page 45 undefined on input line 41.
+
+
+LaTeX Warning: Citation `cospans' on page 45 undefined on input line 42.
+
+
+LaTeX Warning: Citation `kalman' on page 45 undefined on input line 43.
+
+
+LaTeX Warning: Citation `nerode' on page 45 undefined on input line 43.
+
+
+Underfull \hbox (badness 2846) in paragraph at lines 43--43
+[]|\T1/lmr/m/n/10 Observability and min-i-mal re-al-iza-tion are an-
+
+LaTeX Warning: Citation `tdual' on page 45 undefined on input line 44.
+
+
+LaTeX Warning: Citation `polchinski' on page 45 undefined on input line 44.
+
+
+LaTeX Warning: Citation `tdual' on page 45 undefined on input line 45.
+
+
+LaTeX Warning: Citation `polchinski' on page 45 undefined on input line 45.
+
+
+LaTeX Warning: Citation `teves' on page 45 undefined on input line 46.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 47--47
+[]|\T1/lmr/m/n/10 Topology in-vari-ant
+
+LaTeX Warning: Citation `hatcher' on page 45 undefined on input line 47.
+
+
+LaTeX Warning: Citation `pie' on page 45 undefined on input line 47.
+
+
+Underfull \hbox (badness 1009) in paragraph at lines 47--47
+[]|\T1/lmr/m/n/10 Selected topo-log-i-cal in-vari-ants; clas-si-fi-ca-tion re-
+
+LaTeX Warning: Citation `sms' on page 45 undefined on input line 48.
+
+
+LaTeX Warning: Citation `rs' on page 45 undefined on input line 48.
+
+ignored error: Infinite glue shrinkage found in box being split [45]
+ignored error: Infinite glue shrinkage found in box being split [46])
+Underfull \hbox (badness 2050) in paragraph at lines 1600--1600
+[]|$\T1/lmtt/m/n/10 SOURCE _ INVENTORY . json$\T1/lmr/m/n/10 , $\T1/lmtt/m/n/10
+ EXCLUSIONS .
+
+Underfull \hbox (badness 10000) in paragraph at lines 1601--1601
+[]|$\T1/lmtt/m/n/10 LIVE _ CLUSTER . json$\T1/lmr/m/n/10 , $\T1/lmtt/m/n/10 LIV
+E _ WIDE _
+
+Underfull \hbox (badness 10000) in paragraph at lines 1607--1607
+[]|$\T1/lmtt/m/n/10 IMPLEMENTATION _ EFFECTS . json$\T1/lmr/m/n/10 ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 1607--1607
+\T1/lmtt/m/n/10 FINAL _ BUILD _ WITNESS . json$\T1/lmr/m/n/10 ,
+[47]
+Underfull \hbox (badness 2111) in paragraph at lines 1640--1641
+[]|\T1/lmr/m/n/10 Two in-de-pen-dently con-structed mech-a-nism
+
+Underfull \hbox (badness 1803) in paragraph at lines 1641--1641
+[]|\T1/lmr/m/n/10 Neural ac-tiv-ity and com-plete paired
+
+Underfull \hbox (badness 2393) in paragraph at lines 1645--1646
+[]|\T1/lmr/m/n/10 Exact fi-nite lin-ear re-cov-ery and induced-
+
+Underfull \hbox (badness 10000) in paragraph at lines 1649--1650
+[]|\T1/lmr/m/n/10 Exact trans-port wit-nesses and re-
+
+Underfull \hbox (badness 1314) in paragraph at lines 1650--1651
+[]|\T1/lmr/m/n/10 Distinct archived and con-structed car-ri-ers,
+ignored error: Infinite glue shrinkage found in box being split [48] [49]
+[50] [51] [52]
+
+LaTeX Warning: Reference `app:theorems' on page 53 undefined on input line 1925
+.
+
+[53] (certification_appendix.tex
+
+LaTeX Warning: Citation `sutherland2026' on page 54 undefined on input line 3.
+
+[54] [55] [56] [57]) (references.tex
+Underfull \hbox (badness 1107) in paragraph at lines 27--28
+[]\T1/lmr/m/n/10 A. M. Ma-sullo. \T1/lmr/m/it/10 The Mu-sic of the Primes\T1/lm
+r/m/n/10 . Draft manuscript, chap-ters 4--5, pp. 155--285
+[58] [59]
+Underfull \hbox (badness 10000) in paragraph at lines 111--112
+[]\T1/lmr/m/n/10 H. B. Callen. \T1/lmr/m/it/10 Ther-mo-dy-nam-ics and an In-tro
+-duc-tion to Ther-mo-
+
+Underfull \hbox (badness 10000) in paragraph at lines 111--112
+\T1/lmr/m/it/10 statis-tics, sec-ond edi-tion\T1/lmr/m/n/10 . Wi-ley (1985). []
+$https : / / www . wiley . com / en-[]gb /
+[60]
+Underfull \hbox (badness 10000) in paragraph at lines 131--132
+[]\T1/lmr/m/n/10 alphaXiv / Open-Re-search con-trib-u-tors. \T1/lmr/m/it/10 orx
+-paper au-thor-ing skill\T1/lmr/m/n/10 . Pinned com-mit
+
+Underfull \hbox (badness 10000) in paragraph at lines 131--132
+[]$\T1/lmr/m/n/10 https : / / github . com / alphaXiv / OpenResearch / blob / f
+6b1^^[31b25e3252143f31911c34ce4135000a8e /
+[61]) [62] (paper.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `paper.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)<C:/Users/Administrator/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/eufm10.pfb><C:/Use
+rs/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb
+><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
+bx12.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/lm/lmex10.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/ty
+pe1/public/lm/lmmi10.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/lm/lmmi5.pfb><C:/Users/Administrator/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/Administrator/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Users/Administrator/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/Administrator/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmib10.pfb><C:/Users/Adminis
+trator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/
+Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:
+/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.p
+fb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/
+lmr7.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/lm/lmr8.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/lm/lmr9.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/font
+s/type1/public/lm/lmri10.pfb><C:/Users/Administrator/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/Administrator/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/public/lm/lmsy6.pfb><C:/Users/Administrator/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/Administrator/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/Administrat
+or/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/Adm
+inistrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/U
+sers/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.pf
+b><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
+mtti10.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/pu
+blic/amsfonts/symbols/msbm10.pfb>
+Output written on paper.pdf (62 pages, 804299 bytes).
+Transcript written on paper.log.
+
+pdflatex: security risk: running with elevated privileges
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

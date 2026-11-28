@@ -1,0 +1,161 @@
+{
+  "schema": "frozen-dependency-extension-v0.1",
+  "parent_manifest": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\MANIFEST.json",
+    "sha256": "9fcdac8a8bbbfde042ddc8c4d819441f1e4ca144b6c4979537aec98705aed1cd"
+  },
+  "reason": "Exact dynamic import already declared by the frozen recovery kernel.",
+  "sources": [
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+      "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\causal.py",
+      "sha256": "542659b2e954713f2771ab0f15cccabbc7655814bb4d1f9771e349d17b2ca279",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\542659b2e954713f2771ab0f15cccabbc7655814bb4d1f9771e349d17b2ca279.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\causal.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\construction_reference.py",
+      "sha256": "8c08c4c1ea961a44254d657020120aabe12284c1c32d37c9dee2c9d76ccecf07",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8c08c4c1ea961a44254d657020120aabe12284c1c32d37c9dee2c9d76ccecf07.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\construction_reference.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\curvature_energy.py",
+      "sha256": "c45e6fc8a75a20279bab0e78ce5424a168d07d83ed3bdf90d1e82321c63b339d",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c45e6fc8a75a20279bab0e78ce5424a168d07d83ed3bdf90d1e82321c63b339d.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\curvature_energy.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\dual_qwen_lineage.py",
+      "sha256": "8da30289a1997ed8007e909bd3f940bc48f7699caa39b54c6b1f875234cd1f09",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8da30289a1997ed8007e909bd3f940bc48f7699caa39b54c6b1f875234cd1f09.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\dual_qwen_lineage.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\factorio_cortex.py",
+      "sha256": "2a5506d7397b810d2f3e92aed80954766ab689b0394a0bdbbf9c15ba25174825",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\2a5506d7397b810d2f3e92aed80954766ab689b0394a0bdbbf9c15ba25174825.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\factorio_cortex.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\factorio_field.py",
+      "sha256": "7a48a227320fad0f6bcfea1aee111e323b592b8ffe41e8c601c105e25f0359a1",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7a48a227320fad0f6bcfea1aee111e323b592b8ffe41e8c601c105e25f0359a1.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\factorio_field.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\factory.py",
+      "sha256": "c2b0346528d2e270fef707be605cc1bd5348e65aaea4ab8de928483bbe79bd2b",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\c2b0346528d2e270fef707be605cc1bd5348e65aaea4ab8de928483bbe79bd2b.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\factory.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\growth.py",
+      "sha256": "3d993b8855e412760a21390528f09c6b110a4f8a09f174b05ebe8901f9c4ea62",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\3d993b8855e412760a21390528f09c6b110a4f8a09f174b05ebe8901f9c4ea62.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\growth.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\guard_array.py",
+      "sha256": "50ad9f4d28c4f96c0b726c4541798561769f901724132a7928f00f495a1a50c4",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\50ad9f4d28c4f96c0b726c4541798561769f901724132a7928f00f495a1a50c4.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\guard_array.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\guard_memory.py",
+      "sha256": "67a52fc870cf1e1de996fbf5407ca3eae0d1d03061aea9139dce64c8d757e8cb",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\67a52fc870cf1e1de996fbf5407ca3eae0d1d03061aea9139dce64c8d757e8cb.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\guard_memory.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\qwen_guard.py",
+      "sha256": "e6078e547e0404f92787ab24bbeb5b3eaaf9bd77e2c82d9cca483f25fb623909",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\e6078e547e0404f92787ab24bbeb5b3eaaf9bd77e2c82d9cca483f25fb623909.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\qwen_guard.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\reasoning.py",
+      "sha256": "9f2de78718a88341103c936d445318cf1f72d4a04a5c57e804fc5d232f0cee6e",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\9f2de78718a88341103c936d445318cf1f72d4a04a5c57e804fc5d232f0cee6e.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\reasoning.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\recipe_flow.py",
+      "sha256": "96cf567e8903eddfd77354b70c17a5e4101cd9effd2f935a3a4fd8f51dc1b5d0",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\96cf567e8903eddfd77354b70c17a5e4101cd9effd2f935a3a4fd8f51dc1b5d0.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\recipe_flow.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\recoverable_proposer.py",
+      "sha256": "89fed0e05ab441458c9fe33df225da8ed86e99b81ebe4c82eb3602d61318c27f",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\89fed0e05ab441458c9fe33df225da8ed86e99b81ebe4c82eb3602d61318c27f.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\recoverable_proposer.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\recovery.py",
+      "sha256": "745ea29ddc801dacdd9242e35773e2d7dd3f12796638137877cbe141155260ff",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\745ea29ddc801dacdd9242e35773e2d7dd3f12796638137877cbe141155260ff.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\recovery.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\resident_array.py",
+      "sha256": "7961176f15ca37e76ca2d67e2b5ac04d8d20c3a5b405f6615ed8d3019b096fd8",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\7961176f15ca37e76ca2d67e2b5ac04d8d20c3a5b405f6615ed8d3019b096fd8.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\resident_array.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\run_factory.py",
+      "sha256": "713368616981416eeaeba384c9d20073a8a51b977c1d6dc1cd638244c4d12545",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\713368616981416eeaeba384c9d20073a8a51b977c1d6dc1cd638244c4d12545.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\run_factory.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\semantic_packet.py",
+      "sha256": "51167cc56d5f0785a521d7a9496d66a2d1de3601cdbd658139169840091fdce8",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\51167cc56d5f0785a521d7a9496d66a2d1de3601cdbd658139169840091fdce8.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\semantic_packet.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\static_operator_algebra.py",
+      "sha256": "caa61534f8c060beafe104854afd8d114e5932cba2320cc6d263b00c62f42171",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\caa61534f8c060beafe104854afd8d114e5932cba2320cc6d263b00c62f42171.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\static_operator_algebra.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\static_representation.py",
+      "sha256": "737ad9ae5fa887204cdcc5f9fb6e76e6d89bdf792d940f7c64790c357602a8b2",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\737ad9ae5fa887204cdcc5f9fb6e76e6d89bdf792d940f7c64790c357602a8b2.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\static_representation.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\train_factorio_cortex.py",
+      "sha256": "8dec5d20a8ee416b42b2f60dafcaa765161e22cb5d50530be9728ed4dcaa5cd1",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\8dec5d20a8ee416b42b2f60dafcaa765161e22cb5d50530be9728ed4dcaa5cd1.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\train_factorio_cortex.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\train_recoverable_continuation.py",
+      "sha256": "4a92c38ba569f16cf5755cad6b8c36bbef7db1d52a0bb30291949e4aea38c1d3",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\4a92c38ba569f16cf5755cad6b8c36bbef7db1d52a0bb30291949e4aea38c1d3.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\train_recoverable_continuation.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\world_model_output.py",
+      "sha256": "72708621250bc7ed2f3efd6b8c0bf0dfb881325f420593269098c6cf8182317c",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\72708621250bc7ed2f3efd6b8c0bf0dfb881325f420593269098c6cf8182317c.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\world_model_output.py"
+    },
+    {
+      "original_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\factorio_factory\\__init__.py",
+      "sha256": "d6fa3b523ce1da2f7c0e22e6f474cb91c74aa4b9a43081b238c854a73cae8ae3",
+      "snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\objects\\d6fa3b523ce1da2f7c0e22e6f474cb91c74aa4b9a43081b238c854a73cae8ae3.py",
+      "relocated_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\candidate_tree\\PIE_v2.0\\Fin\\factorio_factory\\__init__.py"
+    }
+  ],
+  "candidate_code_changed": false
+}

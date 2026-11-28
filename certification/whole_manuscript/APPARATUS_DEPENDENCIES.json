@@ -1,0 +1,74 @@
+{
+  "schema": "frozen-verification-apparatus-dependencies-v0.1",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "mathlib_lake_manifest": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\.formal\\mathlib-v4.36.0\\lake-manifest.json",
+    "sha256": "fcb3a74a4f0e68eec917e592843986fa7a0140798ea7638f12ea9a424a8b5cdc"
+  },
+  "mathlib_toolchain": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\.formal\\mathlib-v4.36.0\\lean-toolchain",
+    "sha256": "098e66771dc0db1bb11f2ee26d94fdfd4385f6955e3e3f44431aa87a97c1cd96"
+  },
+  "compiler_and_kernels": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+      "sha256": "fd15d19aedd70272e2b405bd4f26ce936a9198b9748996dd0bcddcdde0423218"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanexport.exe",
+      "sha256": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanchecker.exe",
+      "sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\leanchecker-paranoid.exe",
+      "sha256": "982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\nanoda_bin.exe",
+      "sha256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+    }
+  ],
+  "python": "3.12.14",
+  "frozen_candidate_changes": false,
+  "apparatus_sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\bootstrap_mathlib.py",
+      "sha256": "2c51b0b7b53f2febff8b1f904747862f0b9915ab5616e759739386f3620a9298"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\build_coverage.py",
+      "sha256": "cd1a5c3517595b5e77c5acf1a3103e1dfb452cc05671c9597a7c8139855f4eb6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\build_kernel_challenge.py",
+      "sha256": "15613ac4a4971984b88b442a38cb440c53b7bfd86d49a1db1710bf493ce5e964"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\compile_formal.py",
+      "sha256": "c5899b6caf34561e171a0b8c0b406823ae9f6cfc55b7baf22f393a4d1611e35c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\freeze.py",
+      "sha256": "01d826d66f6a51b70cce2f2ad783447ee4fd8fedabc005f29afef9ec36137627"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\generate_rank_proof.py",
+      "sha256": "e93d84512f6ee2a6f6702fcd3ad001fd0397ed7fd271ff87faa0a8b9ad9b1447"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\run_frozen_trials.py",
+      "sha256": "4c5fe1e9c55ca77f3b0f4629e762225ad7a1060cde5fa91528d7acbb1553580c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\run_original_checker.py",
+      "sha256": "d17d1e0d03dd7d360501a4ce78c68e7270089583e7a194c24e37350da92073a7"
+    }
+  ]
+}

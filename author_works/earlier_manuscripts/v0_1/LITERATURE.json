@@ -1,0 +1,84 @@
+{
+  "retrieved": "2026-10-31",
+  "search_scope": "Primary papers on geometric holonomy and author-hosted definitions of dynamical conjugacy. Selective antecedent search, not a claim to exhaustive review.",
+  "sources": [
+    {
+      "id": "AmbroseSinger1953",
+      "authors": "W. Ambrose and I. M. Singer",
+      "title": "A theorem on holonomy",
+      "year": 1953,
+      "venue": "Transactions of the American Mathematical Society 75(3), 428–443",
+      "doi": "10.1090/S0002-9947-1953-0063739-1",
+      "url": "https://www.ams.org/journals/tran/1953-075-03/S0002-9947-1953-0063739-1/S0002-9947-1953-0063739-1.pdf",
+      "access": "Primary publisher PDF indexed text inspected; direct open returned HTTP 403.",
+      "locator": "Introduction; Theorem 2, section 2",
+      "contribution": "Relates curvature of a connection to its holonomy. Supplies an established geometric meaning for closed transport. It does not identify a generic research return with a smooth connection.",
+      "relation_to_manuscript": "Classical antecedent, not a novelty claim or proof of the proposed cognitive interpretation."
+    },
+    {
+      "id": "Simon1983",
+      "authors": "Barry Simon",
+      "title": "Holonomy, the Quantum Adiabatic Theorem, and Berry's Phase",
+      "year": 1983,
+      "venue": "Physical Review Letters 51, 2167–2170",
+      "doi": "10.1103/PhysRevLett.51.2167",
+      "url": "https://doi.org/10.1103/PhysRevLett.51.2167",
+      "access": "Publisher abstract and bibliographic record read; full text not accessed.",
+      "locator": "Abstract",
+      "contribution": "Identifies the geometric phase in an adiabatic quantum problem with holonomy of a Hermitian line bundle. The bundle and connection are substantive structures, not synonyms for any returning process.",
+      "relation_to_manuscript": "Physical precedent for a closed parameter path retaining geometric information."
+    },
+    {
+      "id": "Berry1984",
+      "authors": "M. V. Berry",
+      "title": "Quantal phase factors accompanying adiabatic changes",
+      "year": 1984,
+      "venue": "Proceedings of the Royal Society of London A 392, 45–57",
+      "doi": "10.1098/rspa.1984.0023",
+      "url": "https://doi.org/10.1098/rspa.1984.0023",
+      "author_record": "https://michaelberryphysics.wordpress.com/publications/",
+      "access": "Publisher abstract and author bibliography read; university mirror PDF available, not redistributed.",
+      "locator": "Abstract; author bibliography entry 120",
+      "contribution": "Derives an additional geometric phase for a slowly transported quantum eigenstate around a parameter circuit. This is a specific physical realization of path-dependent return, rather than a claim that every path has nonzero holonomy.",
+      "relation_to_manuscript": "Prior physical construction, with its own adiabatic and spectral hypotheses."
+    },
+    {
+      "id": "Wilson1974",
+      "authors": "Kenneth G. Wilson",
+      "title": "Confinement of quarks",
+      "year": 1974,
+      "venue": "Physical Review D 10, 2445–2459",
+      "doi": "10.1103/PhysRevD.10.2445",
+      "url": "https://doi.org/10.1103/PhysRevD.10.2445",
+      "fulltext": "https://hep.physics.uoc.gr/Erasmus-IP-2013/files/lectures/Rabinovici/Wilson.pdf",
+      "access": "Publisher abstract and university mirror article text read.",
+      "locator": "Sections II–III",
+      "contribution": "Constructs gauge theory on a lattice with group-valued links and gauge-invariant loop observables. It motivates retaining ordered transport rather than comparing endpoint labels alone.",
+      "relation_to_manuscript": "Discrete physical precedent, not support for the PIE constant candidate."
+    },
+    {
+      "id": "BruinNotes",
+      "authors": "Henk Bruin",
+      "title": "Topological Dynamics, Chapter 2",
+      "year": null,
+      "venue": "Author-hosted University of Vienna notes",
+      "url": "https://www.mat.univie.ac.at/~bruin/TopoDyn.pdf",
+      "access": "Primary author-hosted notes read.",
+      "locator": "Definition 2.5 and Lemma 2.6, printed page 22",
+      "contribution": "Defines topological conjugacy by an invertible continuous coordinate map intertwining two dynamics, and semiconjugacy by a potentially many-to-one factor map. This separates dynamical equivalence from matching spectra or terminology.",
+      "relation_to_manuscript": "Definition used to distinguish the project's rank conjugation from full lane equivalence."
+    },
+    {
+      "id": "DeLaOssa2010",
+      "authors": "Xenia de la Ossa",
+      "title": "Calabi–Yau Manifolds and Mirror Symmetry",
+      "year": 2010,
+      "venue": "Oxford Mathematical Institute lecture notes, Hilary Term",
+      "url": "https://people.maths.ox.ac.uk/delaossa/LecturesQuad.pdf",
+      "access": "Author-hosted lecture notes read.",
+      "locator": "PDF pages 42–45 (zero-based 41–44); slides 81–87",
+      "contribution": "Defines holonomy using parallel transport around closed loops and describes its relation to curvature. Provides explicit reference-fiber language for comparing returns.",
+      "relation_to_manuscript": "Expository primary teaching source; no Calabi–Yau claim is made for PIE."
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "schema": "pie-neuroscience-coupled-activity-plasticity-v0.1",
+  "scope": "One local source-equation activity-trace-plasticity loop and stability counterexample; fixed recurrent W/J and plastic feed-forward S remain distinct.",
+  "published_kernel": {
+    "source": "Gale et al. 2022 Section 3.1, p. 10; parameters from Table 2, p. 11.",
+    "fourier_form": "W_hat(k)=r1*exp(-k^2*r1^2/2)-R1*r2*exp(-k^2*r2^2)",
+    "parameters": {
+      "R1": 1.08,
+      "r1_mm": 0.129,
+      "r2_mm": 0.136
+    },
+    "role": "Fixed homogeneous recurrent post-to-post kernel; it is not the plastic S state.",
+    "measure": "Eq. 2.3 integrates W(x,x')Q(u(x',t)) over Lebesgue dx' on R; the homogeneous analysis uses W(x-x') and Fourier k.",
+    "numerical_scan": {
+      "k_range_inverse_mm": [
+        0.0,
+        100.0
+      ],
+      "points": 200001,
+      "max_W_hat": 0.033211492553488584,
+      "k_at_max_W_hat": 9.553,
+      "max_abs_W_hat": 0.033211492553488584,
+      "k_at_max_abs_W_hat": 9.553,
+      "purpose": "Direct evaluation of the published example, not parameter fitting."
+    },
+    "boundary": "This is an analytic Fourier-space example actually supplied by the primary paper. It does not determine anatomical positions or a finite quadrature for the source learner."
+  },
+  "actual_causal_path": {
+    "activity": "Eq. 2.3 evolves postsynaptic membrane potential u under fixed recurrent W and feed-forward drive d_S(x,t)=integral S(x,y,T)A(y,t)dy.",
+    "rate": "Eq. 2.2 gives U=Q(u); the plasticity law consumes U, not membrane potential u directly.",
+    "lag": "Eqs. 2.4-2.7 consume the lag functional P=integral <U(x,T+s)H(s)A(y,s)> ds. Equal instantaneous U*A is not sufficient.",
+    "plasticity": "tau' d_T S=P-lambda*S+kappa*eta changes feed-forward S only; W is assumed constant throughout development.",
+    "return_to_activity": "With fixed presynaptic baseline A0 and delta_A=0, delta_d_S=A0*delta_S, which returns plasticity changes to Eq. 2.3.",
+    "chain": "delta_u -> delta_U=Q'(u0)delta_u -> published lag/trace mode delta_z -> delta_P -> delta_S -> A0*delta_S -> delta_u"
+  },
+  "minimal_trace_mode_linearization": {
+    "status": "DERIVED_LOCAL_MODE_WITH_UNBOUND_SOURCE_DERIVATIVES",
+    "state": [
+      "delta_u",
+      "delta_z",
+      "delta_S"
+    ],
+    "equations": [
+      "delta_u_dot=-a*delta_u+b*delta_S",
+      "delta_z_dot=c*delta_u-d*delta_z",
+      "delta_S_dot=e*delta_z-g*delta_S"
+    ],
+    "matrix": "[[-a,0,b],[c,-d,0],[0,e,-g]]",
+    "parameter_binding": {
+      "a": "(1-Q'(u0)*W_hat(k))/tau for the selected homogeneous Fourier mode",
+      "b": "selected-mode derivative of integral S*A with respect to S; includes baseline A0 and spatial measure",
+      "c": "Q'(u0) times the bound derivative of the selected exponential lag-trace mode under A0",
+      "d": "1/t_p for one exponential trace mode",
+      "e": "rho/tau' times the trace-to-correlation coefficient, where rho=dT/dt is unbound",
+      "g": "rho*lambda/tau'"
+    },
+    "trace_boundary": "Gale's two-sided CDP/STDP H has two exponential lobes. A full realization may require paired pre/post traces; delta_z is one selected signed trace eigenmode, not an arbitrary instantaneous Hebb replacement.",
+    "clock_boundary": "Fast t, lag s, and slow T remain distinct. Gale prints T=epsilon*t on p. 4 and t=epsilon*T on p. 5, so rho=dT/dt is retained symbolically."
+  },
+  "block_stability": {
+    "characteristic_polynomial": "(r+a)(r+d)(r+g)-L, with L=b*c*e",
+    "coefficients": "r^3+A1*r^2+A2*r+A3; A1=a+d+g, A2=ad+ag+dg, A3=adg-L",
+    "routh_hurwitz": "A1>0, A2>0, A3>0, and A1*A2>A3",
+    "positive_loop": "When a,d,g>0 and L>=0, stability reduces to L<adg; L=adg is marginal and L>adg is unstable.",
+    "signed_loop": "For signed H, the complete interval is adg-A1*A2 < L < adg.",
+    "answer": "Separate stable activity, trace decay, and S decay are not sufficient: the closed loop can be unstable when its product gain leaves the Routh-Hurwitz interval.",
+    "normalized_controls_not_source_fitted": {
+      "stable": {
+        "loop_gain": 0.5,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "STABLE",
+          "spectral_abscissa": -0.2062994740159003,
+          "eigenvalues": [
+            {
+              "real": -1.3968502629920505,
+              "imag": 0.6873648184993013
+            },
+            {
+              "real": -1.3968502629920505,
+              "imag": -0.6873648184993013
+            },
+            {
+              "real": -0.2062994740159003,
+              "imag": 0.0
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          3.0000000000000013,
+          3.000000000000002,
+          0.5000000000000004
+        ],
+        "coefficient_error": 2.220446049250313e-15,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": 0.5,
+          "stable": true,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      },
+      "marginal": {
+        "loop_gain": 1.0,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "MARGINAL",
+          "spectral_abscissa": -6.57443754375879e-17,
+          "eigenvalues": [
+            {
+              "real": -1.5000000000000004,
+              "imag": 0.866025403784439
+            },
+            {
+              "real": -1.5000000000000004,
+              "imag": -0.866025403784439
+            },
+            {
+              "real": -6.57443754375879e-17,
+              "imag": 0.0
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          3.000000000000001,
+          3.0000000000000018,
+          1.972331263127638e-16
+        ],
+        "coefficient_error": 1.7763568394002505e-15,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": 0.0,
+          "stable": false,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      },
+      "positive_loop_unstable": {
+        "loop_gain": 1.5,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.5,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "UNSTABLE",
+          "spectral_abscissa": 0.14471424255333196,
+          "eigenvalues": [
+            {
+              "real": -1.5723571212766663,
+              "imag": 0.991351614125047
+            },
+            {
+              "real": -1.5723571212766663,
+              "imag": -0.991351614125047
+            },
+            {
+              "real": 0.14471424255333196,
+              "imag": 0.0
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          3.0000000000000004,
+          3.0000000000000004,
+          -0.5000000000000004
+        ],
+        "coefficient_error": 4.440892098500626e-16,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": -0.5,
+          "stable": false,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      },
+      "negative_loop_unstable": {
+        "loop_gain": -9.0,
+        "matrix": [
+          [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -9.0,
+            -1.0
+          ]
+        ],
+        "classification": {
+          "label": "UNSTABLE",
+          "spectral_abscissa": 0.04004191152595171,
+          "eigenvalues": [
+            {
+              "real": -3.0800838230519028,
+              "imag": 0.0
+            },
+            {
+              "real": 0.04004191152595171,
+              "imag": 1.801405432764003
+            },
+            {
+              "real": 0.04004191152595171,
+              "imag": -1.801405432764003
+            }
+          ]
+        },
+        "characteristic_coefficients": [
+          1.0,
+          2.9999999999999996,
+          2.9999999999999982,
+          9.999999999999984
+        ],
+        "coefficient_error": 1.5987211554602254e-14,
+        "routh_hurwitz": {
+          "A1": 3.0,
+          "A2": 3.0,
+          "A3": 10.0,
+          "stable": false,
+          "loop_gain_interval_for_stability_when_a_d_g_positive": {
+            "lower_open": -8.0,
+            "upper_open": 1.0
+          }
+        }
+      }
+    },
+    "frozen_drive_control": {
+      "operation": "Set b=0, equivalently hold the S-dependent drive perturbation fixed at zero for the activity response.",
+      "classification": {
+        "label": "STABLE",
+        "spectral_abscissa": -1.0,
+        "eigenvalues": [
+          {
+            "real": -1.0,
+            "imag": 0.0
+          },
+          {
+            "real": -1.0,
+            "imag": 0.0
+          },
+          {
+            "real": -1.0,
+            "imag": 0.0
+          }
+        ]
+      },
+      "boundary": "Freezing S itself makes it a held parameter rather than an asymptotically decaying state; the conditional activity/trace subsystem remains the relevant stability readout."
+    }
+  },
+  "published_parameter_readout": {
+    "Table_2": {
+      "tau_seconds": 0.1,
+      "tau_prime_seconds_as_printed": 100.0,
+      "t_p_seconds": 1.0,
+      "lambda": 0.001,
+      "u0_mV": -58.0,
+      "Qmax_per_second": 1.0,
+      "beta_per_mV": 0.26,
+      "theta_mV": -45.0
+    },
+    "baseline_Q_u0": 0.032926394798136256,
+    "baseline_Q_prime_u0": 0.008278984304170714,
+    "minimum_local_alpha_over_scanned_published_kernel": 0.9997250425744316,
+    "minimum_activity_decay_rate_per_second": 9.997250425744316,
+    "trace_decay_rate_per_second": 1.0,
+    "plastic_decay_rate_per_rho": 1e-05,
+    "positive_loop_threshold_adg_per_rho": 9.997250425744316e-05,
+    "unresolved": [
+      "rho=dT/dt because the primary source prints conflicting time conventions",
+      "selected baseline presynaptic rate A0 and spatial-mode normalization entering b",
+      "linear derivative of the full lag-correlation functional entering c and e",
+      "noise conditioning for kappa*eta"
+    ]
+  },
+  "rate_potential_anchor": {
+    "source_result_passed": true,
+    "fixed_drive_law": "v=d+K*r; v+=(1-alpha)*v+alpha*(d+K*f(v)) for fixed d,K",
+    "changing_drive_law": "tau*v_dot=-v+d+K*f(v)+tau*d_dot when K is fixed",
+    "actual_learning_drive_jump": [
+      0.039748909377569586,
+      -0.033701673099349905,
+      -0.00033263999999999516
+    ],
+    "omitted_jump_error": 0.03974890937756964,
+    "kernel_null_rate_component": {
+      "direction": [
+        1.0,
+        0.0,
+        -2.0
+      ],
+      "same_potential_output_difference": -0.015000000000000013,
+      "consequence": "Potential transport is exact for the fixed-drive equation but does not close output observables that read a K-null rate component."
+    },
+    "field_connection": "For fixed W/J, plastic S changes d_S. The potential equation must carry d_dot or the discrete d_next-d jump; no W_dot term is introduced."
+  },
+  "source_learner_consumption_comparison": {
+    "gale": "Plasticity consumes postsynaptic firing rate U=Q(u), presynaptic firing rate A=Q(a), and their lagged correlation through H.",
+    "reward_sgd": "The retained source reward-SGD differentiates -sigmoid(raw_output)*reward through the original feed-forward ReLU forward pass.",
+    "oja": "The retained Oja step consumes current input and post-SGD feed-forward weights/projections; it does not consume the added recurrent activity state or Gale trace.",
+    "conclusion": "Activity-to-learning feedback exists in the published Gale model but is not present in the retained source learner. Adding it would be a separate proposed coupling, not a recovered source action."
+  },
+  "kernel_and_model_boundaries": {
+    "W_J": "fixed recurrent post-to-post operator",
+    "S": "plastic feed-forward pre-to-post operator",
+    "source_models_replaced": false,
+    "recurrent_W_made_plastic": false,
+    "instantaneous_Hebb_substituted_for_lag": false,
+    "numerical_controls_source_fitted": false
+  },
+  "field_hypothesis": {
+    "status": "ACTIVE_EXPLORATORY_HYPOTHESIS_NOT_ASSUMED_OR_VETOED",
+    "fixed_gate_substrate": false
+  },
+  "routing_residue": "PIE was READY but returned only unrelated incremental-atlas and matched-Hessian forms; no context.obligation or synthetic chart pair was invented.",
+  "serena_residue": "Known shared HTTP 9121 Markdown initialization failure retained; no new server or project switch was attempted.",
+  "assertions": {
+    "comparison_anchor_passed": true,
+    "rate_potential_anchor_passed": true,
+    "published_kernel_is_bounded_in_scan": true,
+    "published_baseline_local_activity_is_decaying": true,
+    "characteristic_polynomials_match": true,
+    "stable_control": true,
+    "marginal_control": true,
+    "positive_feedback_can_destabilize_stable_diagonals": true,
+    "signed_trace_feedback_has_lower_stability_bound": true,
+    "frozen_drive_breaks_coupled_loop": true,
+    "recurrent_kernel_remains_fixed": true,
+    "plastic_feedforward_remains_distinct": true
+  }
+}

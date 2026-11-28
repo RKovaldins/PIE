@@ -1,0 +1,9 @@
+{
+  "schema": "whole-candidate-preservation-check-v0.1",
+  "original_and_snapshot_bindings_checked": 282,
+  "changed_candidate_or_snapshot_sources": [],
+  "changed_checker_executables": [],
+  "candidate_repairs": false,
+  "claims_weakened": false,
+  "trials_weakened": false
+}

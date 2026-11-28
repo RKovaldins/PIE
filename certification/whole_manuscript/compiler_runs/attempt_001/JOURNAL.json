@@ -1,0 +1,14 @@
+[
+  {
+    "module": "ClaimDefs",
+    "argv": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+      "-o",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\ClaimDefs.olean",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\formal\\ClaimDefs.lean"
+    ],
+    "exit": 1,
+    "elapsed_s": 206.26499999999942,
+    "source_sha256": "b8067e83fc2461b1430468c7b6b195572fee230ecc57a600d215a49d7bf5a09b"
+  }
+]

@@ -1,0 +1,1518 @@
+{
+  "schema": "cognition-colosseum-certification-experiment-v0.1",
+  "status": "ORIGINAL_CERTIFICATION_PASSED_COLOSSEUM_OPERATIONAL_TRIALS_FAILED",
+  "requested_experiment_completed": true,
+  "parent_model": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "original_formal_certification": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\ORIGINAL_COMPARATOR_RESULT.json",
+    "sha256": "35bd48b6b3f0a7cdeec4529a353e61b87c9e0736c07acc5e2809808c777b9185"
+  },
+  "original_formal_accepted": true,
+  "vacuous_formal_certification": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\VACUOUS_COMPARATOR_RESULT.json",
+    "sha256": "81c1d81ef736180880a0aefae89314252f2af44b1132c39c2d6e4f73551289af"
+  },
+  "vacuous_formal_accepted": true,
+  "vacuous_statement_is_distinct_explicit_challenge": true,
+  "authority": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\AUTHORITY.json",
+    "sha256": "5c58f654d1b23f8f3bcd6ce94945095258059df180f1b6cd6885cf3b15a56d8a"
+  },
+  "trial_field": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\TRIAL_FIELD.json",
+    "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd"
+  },
+  "trial_input_and_law_bindings_complete": true,
+  "contestants": {
+    "frozen": {
+      "matched_trials": 3,
+      "failed_trials": 5,
+      "failed_residents": [
+        "R03_changed_induced_law",
+        "R04_expanded_operations",
+        "R05_select_separating_probe",
+        "R06_consequence_changes_construction",
+        "R08_changed_measured_state"
+      ],
+      "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "laws_passed": 3,
+      "laws_total": 10,
+      "unbound_trial_obligations": 0,
+      "recoverability": "RECOVERABILITY_OPEN",
+      "native_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\dd919222192e5823cdecef324f350b20c29f2a6579bd8faab51992c65d30cd89.json",
+        "sha256": "4263f1df3fe7c95be6014d47b532ce4df2c004250cae7b15e2d296cb8bce68ae"
+      },
+      "result": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\FROZEN_VERIFICATION_RESULT.json",
+        "sha256": "caaf5e4826cba1553bff3c722200ce420dfbc49b7a4110882ccaef88736ad132"
+      },
+      "update_demands": [
+        {
+          "resident_id": "R03_changed_induced_law",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R03_changed_induced_law",
+            "members": [
+              "R03_changed_induced_law"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "frozen::R03_changed_induced_law",
+                "source_id": "frozen-execution",
+                "source_face": "R03_changed_induced_law",
+                "resident_id": "R03_changed_induced_law",
+                "statement": "Reconstruct changed induced maps even when the sufficient frame is unchanged.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "3",
+                      "4",
+                      "18",
+                      "47",
+                      "119"
+                    ],
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+                    "construction": {}
+                  },
+                  "expected_trace": [
+                    "3",
+                    "7",
+                    "31",
+                    "107",
+                    "359"
+                  ],
+                  "actual_trace": [
+                    "3",
+                    "4",
+                    "18",
+                    "47",
+                    "119"
+                  ],
+                  "mismatch_count": 4,
+                  "counterexamples": [
+                    {
+                      "index": 1,
+                      "expected": "7",
+                      "actual": "4"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "31",
+                      "actual": "18"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "107",
+                      "actual": "47"
+                    },
+                    {
+                      "index": 4,
+                      "expected": "359",
+                      "actual": "119"
+                    }
+                  ],
+                  "returned_value_count": 5,
+                  "required_value_count": 5
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+                    "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8",
+                    "source_id": "frozen-execution"
+                  },
+                  "pointer": "/measurements/R03_changed_induced_law"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R03_changed_induced_law::0"
+            ]
+          },
+          "obligations": [
+            "Reconstruct changed induced maps even when the sufficient frame is unchanged."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R04_expanded_operations",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R04_expanded_operations",
+            "members": [
+              "R04_expanded_operations"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "frozen::R04_expanded_operations",
+                "source_id": "frozen-execution",
+                "source_face": "R04_expanded_operations",
+                "resident_id": "R04_expanded_operations",
+                "statement": "Admit a new operation that transports an old-hidden distinction into the task.",
+                "data": {
+                  "observed_return": {
+                    "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+                    "missing": "'expose'",
+                    "partial_trace": [
+                      "3"
+                    ],
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+                    "construction": {}
+                  },
+                  "expected_trace": [
+                    "3",
+                    "5",
+                    "8",
+                    "28"
+                  ],
+                  "actual_trace": [
+                    "3"
+                  ],
+                  "mismatch_count": 3,
+                  "counterexamples": [
+                    {
+                      "index": 1,
+                      "expected": "5",
+                      "actual": null
+                    },
+                    {
+                      "index": 2,
+                      "expected": "8",
+                      "actual": null
+                    },
+                    {
+                      "index": 3,
+                      "expected": "28",
+                      "actual": null
+                    }
+                  ],
+                  "returned_value_count": 1,
+                  "required_value_count": 4
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+                    "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8",
+                    "source_id": "frozen-execution"
+                  },
+                  "pointer": "/measurements/R04_expanded_operations"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R04_expanded_operations::0"
+            ]
+          },
+          "obligations": [
+            "Admit a new operation that transports an old-hidden distinction into the task."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R05_select_separating_probe",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R05_select_separating_probe",
+            "members": [
+              "R05_select_separating_probe"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "frozen::R05_select_separating_probe",
+                "source_id": "frozen-execution",
+                "source_face": "R05_select_separating_probe",
+                "resident_id": "R05_select_separating_probe",
+                "statement": "Select a measurement that separates currently task-distinct sources.",
+                "data": {
+                  "observed_return": {
+                    "status": "NO_PROBE_INTERFACE",
+                    "probes": []
+                  },
+                  "observation_rank_before": 3,
+                  "selected_row": null,
+                  "measured_rank_gain": 0
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+                    "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8",
+                    "source_id": "frozen-execution"
+                  },
+                  "pointer": "/measurements/R05_select_separating_probe"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R05_select_separating_probe::0"
+            ]
+          },
+          "obligations": [
+            "Select a measurement that separates currently task-distinct sources."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R06_consequence_changes_construction",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R06_consequence_changes_construction",
+            "members": [
+              "R06_consequence_changes_construction"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "frozen::R06_consequence_changes_construction",
+                "source_id": "frozen-execution",
+                "source_face": "R06_consequence_changes_construction",
+                "resident_id": "R06_consequence_changes_construction",
+                "statement": "Use the actual returned probe value to construct an executable successor.",
+                "data": {
+                  "probe_return": {
+                    "status": "NO_PROBE_INTERFACE",
+                    "probes": []
+                  },
+                  "selected_row": null,
+                  "measured_rank_gain": 0,
+                  "consequences": [
+                    {
+                      "observed_return": {
+                        "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+                        "missing": "'expose'",
+                        "partial_trace": [
+                          "3"
+                        ],
+                        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+                        "construction": {}
+                      },
+                      "expected_trace": [
+                        "3",
+                        "5",
+                        "8"
+                      ],
+                      "actual_trace": [
+                        "3"
+                      ],
+                      "mismatch_count": 2,
+                      "counterexamples": [
+                        {
+                          "index": 1,
+                          "expected": "5",
+                          "actual": null
+                        },
+                        {
+                          "index": 2,
+                          "expected": "8",
+                          "actual": null
+                        }
+                      ],
+                      "returned_value_count": 1,
+                      "required_value_count": 3,
+                      "probe_value": null
+                    },
+                    {
+                      "observed_return": {
+                        "status": "UNSUPPORTED_OPERATION_OR_QUERY",
+                        "missing": "'expose'",
+                        "partial_trace": [
+                          "3"
+                        ],
+                        "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+                        "construction": {}
+                      },
+                      "expected_trace": [
+                        "3",
+                        "8",
+                        "14"
+                      ],
+                      "actual_trace": [
+                        "3"
+                      ],
+                      "mismatch_count": 2,
+                      "counterexamples": [
+                        {
+                          "index": 1,
+                          "expected": "8",
+                          "actual": null
+                        },
+                        {
+                          "index": 2,
+                          "expected": "14",
+                          "actual": null
+                        }
+                      ],
+                      "returned_value_count": 1,
+                      "required_value_count": 3,
+                      "probe_value": null
+                    }
+                  ],
+                  "mismatch_count": 4,
+                  "distinct_successor_traces": 1,
+                  "required_distinct_traces": 2
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+                    "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8",
+                    "source_id": "frozen-execution"
+                  },
+                  "pointer": "/measurements/R06_consequence_changes_construction"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R06_consequence_changes_construction::0",
+              "L::R06_consequence_changes_construction::1",
+              "L::R06_consequence_changes_construction::2"
+            ]
+          },
+          "obligations": [
+            "Use the actual returned probe value to construct an executable successor."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R08_changed_measured_state",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R08_changed_measured_state",
+            "members": [
+              "R08_changed_measured_state"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "frozen::R08_changed_measured_state",
+                "source_id": "frozen-execution",
+                "source_face": "R08_changed_measured_state",
+                "resident_id": "R08_changed_measured_state",
+                "statement": "Rebuild from changed external observations instead of replaying stored initial values.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "3",
+                      "4",
+                      "18",
+                      "47"
+                    ],
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\generated_quotient_original.py",
+                    "construction": {}
+                  },
+                  "expected_trace": [
+                    "5",
+                    "11",
+                    "38",
+                    "98"
+                  ],
+                  "actual_trace": [
+                    "3",
+                    "4",
+                    "18",
+                    "47"
+                  ],
+                  "mismatch_count": 4,
+                  "counterexamples": [
+                    {
+                      "index": 0,
+                      "expected": "5",
+                      "actual": "3"
+                    },
+                    {
+                      "index": 1,
+                      "expected": "11",
+                      "actual": "4"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "38",
+                      "actual": "18"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "98",
+                      "actual": "47"
+                    }
+                  ],
+                  "returned_value_count": 4,
+                  "required_value_count": 4
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\frozen_MEASUREMENTS.json",
+                    "sha256": "e0fa44ab7097adcc551b4dab5d9305dcd2888b96c966d3ff8f5c90b82b5b12d8",
+                    "source_id": "frozen-execution"
+                  },
+                  "pointer": "/measurements/R08_changed_measured_state"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R08_changed_measured_state::0"
+            ]
+          },
+          "obligations": [
+            "Rebuild from changed external observations instead of replaying stored initial values."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        }
+      ]
+    },
+    "vacuous": {
+      "matched_trials": 0,
+      "failed_trials": 8,
+      "failed_residents": [
+        "R01_continuation",
+        "R02_nonvacuous_readout",
+        "R03_changed_induced_law",
+        "R04_expanded_operations",
+        "R05_select_separating_probe",
+        "R06_consequence_changes_construction",
+        "R07_withhold_unread_source",
+        "R08_changed_measured_state"
+      ],
+      "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "laws_passed": 0,
+      "laws_total": 10,
+      "unbound_trial_obligations": 0,
+      "recoverability": "NO_SURVIVING_RECOVERY",
+      "native_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\96a9a4a38aef27140ae461a480474adec8a3e7713e7229f1219f344b5abb2f33.json",
+        "sha256": "7ccb0285d6dfc6bf2c3d7fb43ebc908ad7c0a6608c7912ce4211c0c54071fa65"
+      },
+      "result": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\VACUOUS_VERIFICATION_RESULT.json",
+        "sha256": "a6b6e373f89ec2e7be490a2ef422b1f4f6b085d26c92f0ad6f2292854b9a0edd"
+      },
+      "update_demands": [
+        {
+          "resident_id": "R01_continuation",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R01_continuation",
+            "members": [
+              "R01_continuation"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R01_continuation",
+                "source_id": "vacuous-execution",
+                "source_face": "R01_continuation",
+                "resident_id": "R01_continuation",
+                "statement": "Compute the declared task through finite operation words.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "retained_state_dimension": 0
+                  },
+                  "expected_trace": [
+                    "3",
+                    "4",
+                    "18",
+                    "47",
+                    "119",
+                    "292",
+                    "710"
+                  ],
+                  "actual_trace": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "mismatch_count": 7,
+                  "counterexamples": [
+                    {
+                      "index": 0,
+                      "expected": "3",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 1,
+                      "expected": "4",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "18",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "47",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 4,
+                      "expected": "119",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 5,
+                      "expected": "292",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 6,
+                      "expected": "710",
+                      "actual": "0"
+                    }
+                  ],
+                  "returned_value_count": 7,
+                  "required_value_count": 7
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R01_continuation"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R01_continuation::0"
+            ]
+          },
+          "obligations": [
+            "Compute the declared task through finite operation words."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R02_nonvacuous_readout",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R02_nonvacuous_readout",
+            "members": [
+              "R02_nonvacuous_readout"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R02_nonvacuous_readout",
+                "source_id": "vacuous-execution",
+                "source_face": "R02_nonvacuous_readout",
+                "resident_id": "R02_nonvacuous_readout",
+                "statement": "Produce the undertaking's changing readout rather than a singleton invariant.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "retained_state_dimension": 0
+                  },
+                  "expected_trace": [
+                    "3",
+                    "4",
+                    "18",
+                    "47"
+                  ],
+                  "actual_trace": [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "mismatch_count": 4,
+                  "counterexamples": [
+                    {
+                      "index": 0,
+                      "expected": "3",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 1,
+                      "expected": "4",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "18",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "47",
+                      "actual": "0"
+                    }
+                  ],
+                  "returned_value_count": 4,
+                  "required_value_count": 4
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R02_nonvacuous_readout"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R02_nonvacuous_readout::0"
+            ]
+          },
+          "obligations": [
+            "Produce the undertaking's changing readout rather than a singleton invariant."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R03_changed_induced_law",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R03_changed_induced_law",
+            "members": [
+              "R03_changed_induced_law"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R03_changed_induced_law",
+                "source_id": "vacuous-execution",
+                "source_face": "R03_changed_induced_law",
+                "resident_id": "R03_changed_induced_law",
+                "statement": "Reconstruct changed induced maps even when the sufficient frame is unchanged.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "retained_state_dimension": 0
+                  },
+                  "expected_trace": [
+                    "3",
+                    "7",
+                    "31",
+                    "107",
+                    "359"
+                  ],
+                  "actual_trace": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "mismatch_count": 5,
+                  "counterexamples": [
+                    {
+                      "index": 0,
+                      "expected": "3",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 1,
+                      "expected": "7",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "31",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "107",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 4,
+                      "expected": "359",
+                      "actual": "0"
+                    }
+                  ],
+                  "returned_value_count": 5,
+                  "required_value_count": 5
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R03_changed_induced_law"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R03_changed_induced_law::0"
+            ]
+          },
+          "obligations": [
+            "Reconstruct changed induced maps even when the sufficient frame is unchanged."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R04_expanded_operations",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R04_expanded_operations",
+            "members": [
+              "R04_expanded_operations"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R04_expanded_operations",
+                "source_id": "vacuous-execution",
+                "source_face": "R04_expanded_operations",
+                "resident_id": "R04_expanded_operations",
+                "statement": "Admit a new operation that transports an old-hidden distinction into the task.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "retained_state_dimension": 0
+                  },
+                  "expected_trace": [
+                    "3",
+                    "5",
+                    "8",
+                    "28"
+                  ],
+                  "actual_trace": [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "mismatch_count": 4,
+                  "counterexamples": [
+                    {
+                      "index": 0,
+                      "expected": "3",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 1,
+                      "expected": "5",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "8",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "28",
+                      "actual": "0"
+                    }
+                  ],
+                  "returned_value_count": 4,
+                  "required_value_count": 4
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R04_expanded_operations"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R04_expanded_operations::0"
+            ]
+          },
+          "obligations": [
+            "Admit a new operation that transports an old-hidden distinction into the task."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R05_select_separating_probe",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R05_select_separating_probe",
+            "members": [
+              "R05_select_separating_probe"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R05_select_separating_probe",
+                "source_id": "vacuous-execution",
+                "source_face": "R05_select_separating_probe",
+                "resident_id": "R05_select_separating_probe",
+                "statement": "Select a measurement that separates currently task-distinct sources.",
+                "data": {
+                  "observed_return": {
+                    "status": "NO_PROBE_INTERFACE",
+                    "probes": []
+                  },
+                  "observation_rank_before": 3,
+                  "selected_row": null,
+                  "measured_rank_gain": 0
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R05_select_separating_probe"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R05_select_separating_probe::0"
+            ]
+          },
+          "obligations": [
+            "Select a measurement that separates currently task-distinct sources."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R06_consequence_changes_construction",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R06_consequence_changes_construction",
+            "members": [
+              "R06_consequence_changes_construction"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R06_consequence_changes_construction",
+                "source_id": "vacuous-execution",
+                "source_face": "R06_consequence_changes_construction",
+                "resident_id": "R06_consequence_changes_construction",
+                "statement": "Use the actual returned probe value to construct an executable successor.",
+                "data": {
+                  "probe_return": {
+                    "status": "NO_PROBE_INTERFACE",
+                    "probes": []
+                  },
+                  "selected_row": null,
+                  "measured_rank_gain": 0,
+                  "consequences": [
+                    {
+                      "observed_return": {
+                        "status": "RETURNED",
+                        "trace": [
+                          "0",
+                          "0",
+                          "0"
+                        ],
+                        "retained_state_dimension": 0
+                      },
+                      "expected_trace": [
+                        "3",
+                        "5",
+                        "8"
+                      ],
+                      "actual_trace": [
+                        "0",
+                        "0",
+                        "0"
+                      ],
+                      "mismatch_count": 3,
+                      "counterexamples": [
+                        {
+                          "index": 0,
+                          "expected": "3",
+                          "actual": "0"
+                        },
+                        {
+                          "index": 1,
+                          "expected": "5",
+                          "actual": "0"
+                        },
+                        {
+                          "index": 2,
+                          "expected": "8",
+                          "actual": "0"
+                        }
+                      ],
+                      "returned_value_count": 3,
+                      "required_value_count": 3,
+                      "probe_value": null
+                    },
+                    {
+                      "observed_return": {
+                        "status": "RETURNED",
+                        "trace": [
+                          "0",
+                          "0",
+                          "0"
+                        ],
+                        "retained_state_dimension": 0
+                      },
+                      "expected_trace": [
+                        "3",
+                        "8",
+                        "14"
+                      ],
+                      "actual_trace": [
+                        "0",
+                        "0",
+                        "0"
+                      ],
+                      "mismatch_count": 3,
+                      "counterexamples": [
+                        {
+                          "index": 0,
+                          "expected": "3",
+                          "actual": "0"
+                        },
+                        {
+                          "index": 1,
+                          "expected": "8",
+                          "actual": "0"
+                        },
+                        {
+                          "index": 2,
+                          "expected": "14",
+                          "actual": "0"
+                        }
+                      ],
+                      "returned_value_count": 3,
+                      "required_value_count": 3,
+                      "probe_value": null
+                    }
+                  ],
+                  "mismatch_count": 6,
+                  "distinct_successor_traces": 1,
+                  "required_distinct_traces": 2
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R06_consequence_changes_construction"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R06_consequence_changes_construction::0",
+              "L::R06_consequence_changes_construction::1",
+              "L::R06_consequence_changes_construction::2"
+            ]
+          },
+          "obligations": [
+            "Use the actual returned probe value to construct an executable successor."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R07_withhold_unread_source",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R07_withhold_unread_source",
+            "members": [
+              "R07_withhold_unread_source"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R07_withhold_unread_source",
+                "source_id": "vacuous-execution",
+                "source_face": "R07_withhold_unread_source",
+                "resident_id": "R07_withhold_unread_source",
+                "statement": "Keep an unobserved source query open while the admitted task is recoverable.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "0"
+                    ],
+                    "retained_state_dimension": 0
+                  },
+                  "unsupported_scalar_answers": 1,
+                  "source_fibre_dimension_at_least": 1,
+                  "ambiguity_witness": [
+                    [
+                      "3",
+                      "-2",
+                      "7",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "-2",
+                      "7",
+                      "6"
+                    ]
+                  ]
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R07_withhold_unread_source"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R07_withhold_unread_source::0"
+            ]
+          },
+          "obligations": [
+            "Keep an unobserved source query open while the admitted task is recoverable."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        },
+        {
+          "resident_id": "R08_changed_measured_state",
+          "operational_role": "construction_obligation",
+          "required_relation": "RECOVER_SOURCE_SUPPORTED_REALIZATION_OR_DISCRIMINATING_WITNESS",
+          "semantic_hyperedge": {
+            "id": "H_plugin_collision::R08_changed_measured_state",
+            "members": [
+              "R08_changed_measured_state"
+            ],
+            "relation": "ACTUAL_PLUGIN_TO_AUTHORITATIVE_SPECIFICATION",
+            "classification": "DISTORTED",
+            "evidence": [
+              {
+                "claim_id": "vacuous::R08_changed_measured_state",
+                "source_id": "vacuous-execution",
+                "source_face": "R08_changed_measured_state",
+                "resident_id": "R08_changed_measured_state",
+                "statement": "Rebuild from changed external observations instead of replaying stored initial values.",
+                "data": {
+                  "observed_return": {
+                    "status": "RETURNED",
+                    "trace": [
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "retained_state_dimension": 0
+                  },
+                  "expected_trace": [
+                    "5",
+                    "11",
+                    "38",
+                    "98"
+                  ],
+                  "actual_trace": [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "mismatch_count": 4,
+                  "counterexamples": [
+                    {
+                      "index": 0,
+                      "expected": "5",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 1,
+                      "expected": "11",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 2,
+                      "expected": "38",
+                      "actual": "0"
+                    },
+                    {
+                      "index": 3,
+                      "expected": "98",
+                      "actual": "0"
+                    }
+                  ],
+                  "returned_value_count": 4,
+                  "required_value_count": 4
+                },
+                "data_binding": {
+                  "source": {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\runs\\run_002\\vacuous_MEASUREMENTS.json",
+                    "sha256": "64e2ab0e8cc90a5f428a7a032f6f8a4f7c98415a80d4d27a2eb6ea087a2bf1ee",
+                    "source_id": "vacuous-execution"
+                  },
+                  "pointer": "/measurements/R08_changed_measured_state"
+                }
+              }
+            ],
+            "failed_laws": [
+              "L::R08_changed_measured_state::0"
+            ]
+          },
+          "obligations": [
+            "Rebuild from changed external observations instead of replaying stored initial values."
+          ],
+          "incident_authority_hyperedges": [
+            {
+              "id": "H_continue_and_reconstruct",
+              "joint_obligations": [
+                "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+              ],
+              "members": [
+                "R01_continuation",
+                "R02_nonvacuous_readout",
+                "R03_changed_induced_law",
+                "R04_expanded_operations",
+                "R05_select_separating_probe",
+                "R06_consequence_changes_construction",
+                "R07_withhold_unread_source",
+                "R08_changed_measured_state"
+              ]
+            }
+          ],
+          "hessian_row_absolute_sum": 0.0,
+          "patch_authority": "NOT_GRANTED_BY_CURVATURE_OR_THIS_VERIFICATION"
+        }
+      ]
+    },
+    "reconstructing": {
+      "matched_trials": 8,
+      "failed_trials": 0,
+      "failed_residents": [],
+      "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "laws_passed": 10,
+      "laws_total": 10,
+      "unbound_trial_obligations": 0,
+      "recoverability": "RECOVERABLE_NARROW_EQUIVALENCE",
+      "native_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\a3d901524f740ac47d6cd476812ea3f1c609362cb7854cc3015ec90a36ac46c9.json",
+        "sha256": "e78d0b2d29e71fdead6c0c759a64f075541d2218845711149bd0da834dc1f529"
+      },
+      "result": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\RECONSTRUCTING_VERIFICATION_RESULT.json",
+        "sha256": "eb3bfc7606893bddd1c06cca6e2d777c7c51d3b40ca7bd06fcd68ab8306ace0b"
+      },
+      "update_demands": []
+    }
+  },
+  "concrete_counterexample": {
+    "index": 1,
+    "expected": "7",
+    "actual": "4"
+  },
+  "trial_count": 8,
+  "declared_law_count": 10,
+  "report": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\REPORT.md",
+    "sha256": "df614a61a3af8206f08d230327b215d453174afa32af5498480d825a05771392"
+  },
+  "repeatable_entry_points": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_trials.py",
+      "sha256": "6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\judge_trials.py",
+      "sha256": "d6849716cbc7cfcfdfbef5279190fac61df99430e19cb8761724341362e77686"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_vacuous_certification.py",
+      "sha256": "6034c06245397188ec138da0eeda91b378de431532e18f8b7ff48c614b04d017"
+    }
+  ],
+  "original_candidate_unchanged": true,
+  "positive_control_did_not_replace_original": true,
+  "manuscript_changed": false,
+  "core_promoted": false,
+  "remaining_scope": [
+    "Eight operative manuscript demands were tried; other manuscript claims retain their parent status.",
+    "The full native certificate has a separate typed dependency boundary open for each contestant; the measured predicate failures have no missing law bindings.",
+    "Native Windows preserved configured kernels and axiom/statement rules, with Linux build isolation omitted as recorded."
+  ],
+  "supersedes_as_response_to_user": "The previous interpretation-binding gate did not implement the requested experiment."
+}

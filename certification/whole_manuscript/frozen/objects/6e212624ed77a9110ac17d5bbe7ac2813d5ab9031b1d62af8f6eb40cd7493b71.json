@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETE",
+  "manuscript": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13\\dichotomy_of_a_multifaceted_holonomy_v0_13.pdf",
+    "sha256": "f02c7537e98563f154b92d83790b09ea46228415de908d7986c261a98de3decd"
+  },
+  "pages": 58,
+  "code_listings": 10,
+  "locations": {
+    "field_equations": "Section 11.4; PDF page 23",
+    "constructor_and_controller": "Sections 15.5-15.8; PDF pages 32-36",
+    "generated_program": "Section 16.4; PDF page 38"
+  },
+  "code_controls": {
+    "passed": true,
+    "checks": 4,
+    "generated_outputs": [
+      3,
+      4,
+      18
+    ]
+  },
+  "original_mathematical_expressions_retained": true,
+  "existing_claim_records_unchanged": 49,
+  "terminology_corrections": [
+    "A chiral fivefold construction",
+    "Calibrated ten-coordinate construction with a rank-five cut",
+    "Interrogating numerical constructions",
+    "Source-theorem ancestry labels removed from the exposition; retained in Appendix A"
+  ],
+  "visual_review": {
+    "pages": [
+      23,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "all_ten_listings_rendered": true,
+    "complete_routines_kept_together": true,
+    "clipping_or_overlap_observed": false
+  },
+  "compiler_serious_flags": [],
+  "runtime_code_modified": false,
+  "parent_versions_preserved": true,
+  "deferred": "Complete publication-package reconciliation remains separate work."
+}

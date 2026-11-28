@@ -1,0 +1,417 @@
+{
+  "schema": "holonomy-model-inventory-v0.1",
+  "models": [
+    {
+      "id": "M01",
+      "title": "Whole LLM and infrastructure",
+      "status": "representative architectural model",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_and_infrastructure_model.md",
+            "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M01_1.md",
+            "sha256": "a4201c52cbdb66ac5b5905901a992ccf65201b369d46f3632c517a4c9a58d3f3"
+          },
+          "relative_path": "sources/models/M01_1.md"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Semantic relational transport repair",
+      "status": "candidate repair with construction obligations",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_semantic_relational_transport_repair.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M02_1.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "relative_path": "sources/models/M02_1.md"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "Constructive and pathological cognition",
+      "status": "catalogues and consolidated algebraic generator",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\constructive_and_pathological_pathway_model_of_cognition\\constructive and pathological pathway model of cognition.md",
+            "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M03_1.md",
+            "sha256": "c2edb282a60c13af56d2ced6bfcc2291f5315d5b57ffc5d8bc18daf0045c416b"
+          },
+          "relative_path": "sources/models/M03_1.md"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Complete paired neural traces",
+      "status": "source-derived frozen-coefficient receiver",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_brain_identity_application_v0_1\\lanes\\neuroscience\\batch_019\\paired_trace_feedback.py",
+            "sha256": "eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M04_1.py",
+            "sha256": "eb12b8e00a3c12ebaa1108efd919c03645a48832e6dc961191aa9e4fd88a743d"
+          },
+          "relative_path": "sources/models/M04_1.py"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Six-channel resident field",
+      "status": "implemented engineering dynamics",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+            "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M05_1.py",
+            "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba"
+          },
+          "relative_path": "sources/models/M05_1.py"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\NEURAL_OBSERVATION_PROBE.json",
+            "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M05_2.json",
+            "sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5"
+          },
+          "relative_path": "sources/models/M05_2.json"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Masullo chapters 4 and 5",
+      "status": "source-defined mathematical interfaces",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\human_conjugate_continuation_v0_1\\BROWSER_PILE.json",
+            "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M06_1.json",
+            "sha256": "8f0286f251f8427ff9e15c8a99377dd1c4792ce838300bef828562a214250242"
+          },
+          "relative_path": "sources/models/M06_1.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_3\\sources\\masullo_chapters_4_5.txt",
+            "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M06_2.txt",
+            "sha256": "83d2d0fcc30198269d185321b827d0403c63eab82d1851e6e4336139dbb1dc38"
+          },
+          "relative_path": "sources/models/M06_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Polynomial human-coupled inquiry",
+      "status": "exact finite quotient and observation fixtures",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\human_conjugate_continuation_v0_1\\CONSTRUCTION.md",
+            "sha256": "68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M07_1.md",
+            "sha256": "68116f0406cb8b6aa9236d231df3655186f4a3b7a3ac2d60f29d5f86998781f6"
+          },
+          "relative_path": "sources/models/M07_1.md"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M07_2.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "relative_path": "sources/models/M07_2.json"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Affine evidence and task frame",
+      "status": "exact finite rational-linear comparison survivor",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_v0_3.json",
+            "sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M08_1.json",
+            "sha256": "284f81ee09edfe44dbb8c5f8ad77d62dfc9f43998165af882374325d09ca952a"
+          },
+          "relative_path": "sources/models/M08_1.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\MODEL_EXECUTABLE_VIEW.json",
+            "sha256": "bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M08_2.json",
+            "sha256": "bc879a75f5e25f98117c20eee7612ea673df434cd33fd3ecd24800fd0c0e28fc"
+          },
+          "relative_path": "sources/models/M08_2.json"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Measured constructive inquiry",
+      "status": "implemented observation-family learner",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\gremlin_constructive_inquiry_v0_1\\TECHNICAL_SPECIFICATION.md",
+            "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M09_1.md",
+            "sha256": "12298f8fa0438c9f036137fb88bb6824d2194c25015818c63edf470d4d132b1b"
+          },
+          "relative_path": "sources/models/M09_1.md"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\constructive.py",
+            "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M09_2.py",
+            "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+          },
+          "relative_path": "sources/models/M09_2.py"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Primary coding controller and constructors",
+      "status": "implemented admitted operation/effect loop",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\TECHNICAL_SPEC.md",
+            "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_1.md",
+            "sha256": "a89c73bc30710c915274b7d2c2db4a90c779a7909a2aa086031c53ae5c31b497"
+          },
+          "relative_path": "sources/models/M10_1.md"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\coding.py",
+            "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_2.py",
+            "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+          },
+          "relative_path": "sources/models/M10_2.py"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\coding_domain.py",
+            "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M10_3.py",
+            "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+          },
+          "relative_path": "sources/models/M10_3.py"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "PIE pile operators and understanding",
+      "status": "governing grammar and executable law",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt",
+            "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_1.txt",
+            "sha256": "f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515"
+          },
+          "relative_path": "sources/models/M11_1.txt"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_2.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          "relative_path": "sources/models/M11_2.py"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M11_3.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          "relative_path": "sources/models/M11_3.md"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "Finite holonomy and moving aperture",
+      "status": "exact finite transport and aperture witnesses",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\dichotomy_of_a_multifaceted_holonomy.tex",
+            "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M12_1.tex",
+            "sha256": "c51a2a7f96059f62142cd3368b0a03fba67bcc6d1edfb654550c0a6535307b91"
+          },
+          "relative_path": "sources/models/M12_1.tex"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\LLMs and cognition\\LLM_semantic_relational_transport_repair.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M12_2.md",
+            "sha256": "9e07e4a475cf7d13aacfb987fa1eba402343adda6dd7b9a0d51051e89a2fd26e"
+          },
+          "relative_path": "sources/models/M12_2.md"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "Fivefold R11 and numerical constructions",
+      "status": "archived and constructed faces with separate carriers",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_fivefold.txt",
+            "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_1.txt",
+            "sha256": "dc123f1f729a789b65f79b9357654b91a385af3076115409c23441216ccc2079"
+          },
+          "relative_path": "sources/models/M13_1.txt"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\sources\\historical_R11_table.txt",
+            "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_2.txt",
+            "sha256": "948c19d5c1be700d16c8165a744df549995e34dfd4f078b2ccfd7bb009a593c3"
+          },
+          "relative_path": "sources/models/M13_2.txt"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_4\\REVISION_CONTROLS.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M13_3.json",
+            "sha256": "47aa49315a0a87769fefd10f65005824916ca064e4bd5d3031a2e770dc084517"
+          },
+          "relative_path": "sources/models/M13_3.json"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "Wider comparison faces",
+      "status": "executed bounded controls and whole-theory joins",
+      "sources": [
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_OPERATIONAL_FACES.json",
+            "sha256": "1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_1.json",
+            "sha256": "1ee689973ef49d1089a43d4f06801e0a874eb2653e13ab23117ab6b5122709e1"
+          },
+          "relative_path": "sources/models/M14_1.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\WIDE_COLLISION.json",
+            "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_2.json",
+            "sha256": "460fa7aa237ce848625d11a406e4bfac756a6177a35988b447a5da8305957bce"
+          },
+          "relative_path": "sources/models/M14_2.json"
+        },
+        {
+          "original": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\SOURCE_INVENTORY.json",
+            "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+          },
+          "portable": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_13_working_files\\sources\\models\\M14_3.json",
+            "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+          },
+          "relative_path": "sources/models/M14_3.json"
+        }
+      ]
+    }
+  ],
+  "count": 14,
+  "coverage": "Active comparison models, their analytic/finite instances and wider comparison faces. The independent 42-head inventory is preserved.",
+  "active_inventory": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\cluster_theory_zoo_collision_v0_1\\SOURCE_INVENTORY.json",
+    "sha256": "9a7b5c95258879d41f58aed50d1eae169aad8984122bc24da4afabfcb3abb5e4"
+  }
+}

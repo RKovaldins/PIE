@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+    "exe",
+    "cache",
+    "get",
+    "Mathlib.Tactic",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.Topology.MetricSpace.Contracting",
+    "Mathlib.Topology.Compactness.Compact",
+    "Mathlib.Analysis.Calculus.FDeriv.Mul",
+    "Mathlib.LinearAlgebra.Dimension.Finrank",
+    "Mathlib.LinearAlgebra.Dual.Defs"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\.formal\\mathlib-v4.36.0",
+  "exit": 0,
+  "source_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\MATHLIB_BOOTSTRAP.stdout",
+  "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\MATHLIB_BOOTSTRAP.stderr"
+}

@@ -1,0 +1,212 @@
+{"source": {"path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\sources\\grammar.md", "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"}, "line_range_1_based": [171, 380]}
+
+171: survives that action.
+172: 
+173: ## 4. Actor, Surface, Action: The Primitive Description of Construction
+174: 
+175: Every pile-making event requires three distinct seats:
+176: 
+177: \[
+178: \boxed{
+179: \operatorname{Descriptio}_3
+180: =
+181: (\text{Actor},\text{Actionable Surface},\text{Action}).
+182: }
+183: \]
+184: 
+185: | seat | mechanical name | content |
+186: |---|---|---|
+187: | Actor | *Valens* carrying *Aptitudo* | the constituent and the typed hooks it presents |
+188: | Actionable surface | *Fomentum* under aperture \(\mathcal A_F\) | the local environment, boundary, pressure, and readable interface on which interaction can occur |
+189: | Action | *Coagmentatio* / collision | the transformation that tests and rewrites relations among the actor and existing residents |
+190: 
+191: The three seats cannot be collapsed. Capacity is not action. Environment is not
+192: actor. Pressure-bearing surface is not the operator reading that surface.
+193: 
+194: The complete event is
+195: 
+196: \[
+197: \left(
+198: v_{n+1}^{\rm Valens},
+199: A_{n+1}^{\rm Aptitudo}
+200: \right)
+201: \xrightarrow[M_n]{@F_n^{\rm Fomentum};\,\mathcal A_{F_n}}
+202: \operatorname{Coagmenta}
+203: \left(
+204: \mathfrak P_n,v_{n+1}
+205: \right).
+206: \]
+207: 
+208: Its output is not merely a larger pile:
+209: 
+210: \[
+211: \boxed{
+212: \operatorname{Exitus}
+213: =
+214: \left(
+215: \mathfrak P_{n+1},
+216: \operatorname{Classis},
+217: \operatorname{Valentia},
+218: \operatorname{Firmitas},
+219: \operatorname{Finitas},
+220: \Xi_{n+1},
+221: \rho_{{\rm res},n+1}
+222: \right).
+223: }
+224: \]
+225: 
+226: The action produces or refines a class; the class exposes outward valence;
+227: firmitas records what it can survive; finitas records where it stops surviving;
+228: residue records what the event did not close.
+229: ## 5. The Pile as a Typed Hypergraph
+230: 
+231: A pile is not a bag and not merely a pairwise graph:
+232: 
+233: \[
+234: \boxed{
+235: \mathfrak P_t=
+236: (V_t,E_t,\mathcal O_t,F_t,M_t,\Xi_t,\rho_{{\rm res},t}).
+237: }
+238: \]
+239: 
+240: | coordinate | contents |
+241: |---|---|
+242: | \(V_t\) | typed residents: constraints, constituents, classes, or witnesses |
+243: | \(E_t\) | typed directed hyperedges among one or more residents |
+244: | \(\mathcal O_t\) | admitted operators and active aperture |
+245: | \(F_t\) | local *fomentum*: interaction conditions and pressure surface |
+246: | \(M_t\) | ordered *modus operandi* |
+247: | \(\Xi_t\) | provenance and execution receipts |
+248: | \(\rho_{{\rm res},t}\) | carried residue |
+249: 
+250: A resident is
+251: 
+252: \[
+253: v_i=
+254: \langle
+255: \operatorname{id}_i,
+256: \operatorname{sort}_i,
+257: D_i,A_i,p_i,s_i
+258: \rangle,
+259: \]
+260: 
+261: where \(D_i\) is scope, \(A_i\) is *aptitudo*, \(p_i\) is provenance, and
+262: \(s_i\) is admission state.
+263: 
+264: \[
+265: v_i\in V_t
+266: \iff
+267: \operatorname{TypeOK}(v_i)
+268: \land
+269: \operatorname{ScopeOK}(v_i,F_t)
+270: \land
+271: \operatorname{ProvenanceOK}(v_i,\Xi_t).
+272: \]
+273: 
+274: A relation may require several residents simultaneously:
+275: 
+276: \[
+277: e_j:
+278: (v_{j_1},\ldots,v_{j_m})
+279: \xRightarrow[\Xi_j,\rho_{{\rm res},j}]{\rho_{{\rm rel},j},\tau_j;\boldsymbol\nu_j}
+280: v_{j_o}.
+281: \]
+282: 
+283: Here \(\rho_{{\rm rel},j}\) is the relation family, \(\tau_j\) is its positional face, \(\boldsymbol\nu_j\) is its typed *valere* measurement, \(\Xi_j\) is its receipt, and \(\rho_{{\rm res},j}\) is what the edge failed to resolve or transport. Hyperedges are load-bearing: three
+284: constraints may close a fiber even when no pair closes it.
+285: 
+286: ## 6. Symbol Discipline Inside the Pile
+287: 
+288: The proposed force symbols \(\vDash_v\), \(\vdash_v\), \(\Vdash\),
+289: \(\Rrightarrow\), \(\Mapsto\), and \(\nsim\) cannot be treated as
+290: interchangeable.
+291: 
+292: | symbol | reserved PIE reading |
+293: |---|---|
+294: | \(A\vdash B\) | \(B\) is syntactically derivable from \(A\) under declared rules |
+295: | \(A\vDash B\) | every admitted model of \(A\) also satisfies \(B\) |
+296: | \(A\Vdash_{\boldsymbol\nu}^{\rho_{\rm rel},\tau}B\) | PIE-local witnessed relation family and positional face, measured by typed force \(\boldsymbol\nu\) |
+297: | \(A\Rrightarrow B\) | hard forced transition; no lawful alternative survives |
+298: | \(x\mapsto y\) | an operator maps \(x\) to \(y\); not entailment |
+299: | \(x\equiv_{\mathcal O,F,t}y\) | equivalence under declared operators, surface, and time |
+300: | \(x\not\equiv_{\mathcal O,F,t}y\) | a seated separator distinguishes them |
+301: | \(A\nVdash B\) | the declared PIE force relation is not witnessed |
+302: | \(x\nsim y\) | non-similarity only; never deficient consequence |
+303: | \(a\perp b\) | incompatible or orthogonal under the comparison contract |
+304: | \(c\in\mathfrak P\) | admitted pile membership |
+305: 
+306: The fully typed shorthand is
+307: 
+308: \[
+309: \boxed{
+310: (c_1,\ldots,c_m)
+311: \Vdash_{\boldsymbol\nu,\Xi,\rho_{\rm res}}^{\rho_{\rm rel},\tau}
+312: c_o.
+313: }
+314: \]
+315: 
+316: No arrow alone proves force. Its type, arity, witness, provenance, and residue
+317: must be recoverable from its receipt.
+318: 
+319: ## 7. Equivalence Is Generated, Not Assumed
+320: 
+321: Connectedness does not itself produce an equivalence class. The declared
+322: aperture-relative relation must be reflexive, symmetric, and transitive:
+323: 
+324: \[
+325: x\equiv_{\mathcal O,F,t}y
+326: \iff
+327: \forall O\in\mathcal O_{F,t},
+328: \quad O(x)=O(y).
+329: \]
+330: 
+331: \[
+332: [x]_{\equiv}=\{y\mid y\equiv_{\mathcal O,F,t}x\}.
+333: \]
+334: 
+335: It does not mean identical, equally stable, equally generated, or ancestrally
+336: interchangeable. If the aperture or operator family changes, the class may split.
+337: 
+338: ## 8. Aptitudo, Valentia, and Class Valence
+339: 
+340: Let \(A_i=\operatorname{Aptitudo}(x_i)\) be constituent \(x_i\)'s typed
+341: port space. Construction history supplies
+342: 
+343: \[
+344: B_M:
+345: \bigoplus_i A_i
+346: \longrightarrow
+347: A_{\rm bound}.
+348: \]
+349: 
+350: The outward valence of a processed class is not generally the scalar sum of
+351: constituent valences. Interactions consume, cancel, expose, saturate, or create
+352: ports:
+353: 
+354: \[
+355: \boxed{
+356: \operatorname{Valentia}([x])
+357: =
+358: \operatorname{Ext}_{F,M}
+359: \left(
+360: \operatorname{Cl}_{F,M}
+361: \left(\bigoplus_i A_i\right)
+362: \right).
+363: }
+364: \]
+365: 
+366: **Cl** performs interaction closure. **Ext** returns typed ports still available
+367: to later transitions.
+368: 
+369: If a domain supplies an exact internal-binding image and emergent-port space
+370: \(E_M\), a stronger specialization may be tested:
+371: 
+372: \[
+373: \operatorname{Valentia}([x])
+374: \cong
+375: \operatorname{coker}B_M\oplus E_M.
+376: \]
+377: 
+378: That specialization remains a candidate until the domain defines \(B_M\) and
+379: \(E_M\). The general law is:
+380: 

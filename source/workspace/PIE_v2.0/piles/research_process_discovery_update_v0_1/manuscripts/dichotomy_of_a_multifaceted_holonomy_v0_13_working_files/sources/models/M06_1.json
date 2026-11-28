@@ -1,0 +1,519 @@
+{
+  "source": {
+    "path": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backend/forcing-returns/3fe9619423a123aba6be2299f8c215c54ba54e746a079e84c2cc9da3976ba8f8.json",
+    "sha256": "f8376c6e1efca64679b09d5a6bedc10e9dfcb271f789af5a5f93225e671a226a"
+  },
+  "pointer": "/actual_results/0/pile",
+  "pile": {
+    "pile_id": "masullo_chapters_4_5_browser_model_v0_1",
+    "unknown": "Coherent operational mathematical model of every chapter 4 and 5 construction and source dependency; no GRH proof claim.",
+    "historical_parent_epoch": null,
+    "construction_triad": {
+      "action": "translate each definition, relation and source reference into typed mathematical interfaces; preserve hypotheses and unresolved references",
+      "actionable_surface": "Masullo, The Music of the Primes, chapters 4 and 5 pp.155–285",
+      "actor": "browser agent under the user's declared research demand"
+    },
+    "residents": [
+      {
+        "id": "basis",
+        "relation": "Expansion x=sum_m f_m(x)x_m; absolute basis controlled by seminorms; dual basis properties require their own hypotheses",
+        "scope": "Masullo §4.1, pp.155–161",
+        "independence_family": "basis",
+        "aptitudo": "E with a Hausdorff locally convex topology and a biorthogonal system (x_m,f_m)",
+        "valentia": "Expansion x=sum_m f_m(x)x_m; absolute basis controlled by seminorms; dual basis properties require their own hypotheses",
+        "obligations": [
+          "Define analysis/synthesis with convergence and dual-pairing contracts; do not infer nuclearity from an arbitrary basis."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "scalar_periodization",
+        "relation": "Phi_gamma f(t)=sum_k f(gamma^k t); quotient with kernel; Fourier coefficient equals Mellin evaluation divided by log(gamma)",
+        "scope": "Masullo §4.2, pp.161–174",
+        "independence_family": "scalar_periodization",
+        "aptitudo": "SE(R>0), gamma>1; compact-support domain DK only under declared lifting hypotheses",
+        "valentia": "Phi_gamma f(t)=sum_k f(gamma^k t); quotient with kernel; Fourier coefficient equals Mellin evaluation divided by log(gamma)",
+        "obligations": [
+          "Separate periodized values, kernel, section, and support-constrained lifts; retain bounded-lifting conditions."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "isotype",
+        "relation": "Character-weighted averaging produces isotypic projectors; Hilbert decomposition into isotypes",
+        "scope": "Masullo §4.3, pp.174–188",
+        "independence_family": "isotype",
+        "aptitudo": "Second-countable modulated G, compact G^1, Haar measure and continuous representation; quasi-complete LCS for Pettis averaging",
+        "valentia": "Character-weighted averaging produces isotypic projectors; Hilbert decomposition into isotypes",
+        "obligations": [
+          "Keep representation convention, Haar normalization and topology as parameters; distinguish subgroup projectors from averaging over general sets."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "mellin_mono",
+        "relation": "Mellin component indexed by omega; monogenic annihilator and exponential system on G/gamma^Z",
+        "scope": "Masullo §4.4, pp.188–197",
+        "independence_family": "mellin_mono",
+        "aptitudo": "Modulated G, section tau, character chi, gamma with |gamma|>1",
+        "valentia": "Mellin component indexed by omega; monogenic annihilator and exponential system on G/gamma^Z",
+        "obligations": [
+          "Derive spectral lattice from character equation xi(gamma)=1, rather than hard-code suspect logarithm notation."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "mono_lift",
+        "relation": "Periodization factors through quotient and supplies bases and controlled support sections; compare SE, SI, S on stated intervals",
+        "scope": "Masullo §4.5, pp.197–209",
+        "independence_family": "mono_lift",
+        "aptitudo": "SE(G), selected isotype, quotient by monogenic difference operator; stated support and decay conditions",
+        "valentia": "Periodization factors through quotient and supplies bases and controlled support sections; compare SE, SI, S on stated intervals",
+        "obligations": [
+          "Use explicit kernel, topological isomorphism and lift contracts, not raw equality of function spaces."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "poly_jets",
+        "relation": "Product Mellin multiplier; union of zero loci with multiplicity; dual evaluation/derivative coordinates, exact filtration, support lifts",
+        "scope": "Masullo §4.6, pp.209–220",
+        "independence_family": "poly_jets",
+        "aptitudo": "Finite tuple gamma_j, multiplicities, product of translation differences; theorem 4.6.1.5 has additional arithmetic hypothesis",
+        "valentia": "Product Mellin multiplier; union of zero loci with multiplicity; dual evaluation/derivative coordinates, exact filtration, support lifts",
+        "obligations": [
+          "Retain each repeated factor and jet; finite polynomial witnesses are distinct from infinite Schauder/topological theorem."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "theta_zeta",
+        "relation": "Theta image with quotient topology; Mellin transform gives injective Z representation, via equal kernels",
+        "scope": "Masullo §5.1, pp.221–230",
+        "independence_family": "theta_zeta",
+        "aptitudo": "Global Schwartz-Bruhat space or S-local space for number field F and finite S containing infinity",
+        "valentia": "Theta image with quotient topology; Mellin transform gives injective Z representation, via equal kernels",
+        "obligations": [
+          "Bind coinvariant relation, orbit sum, kernel and analytic transform separately."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "structure_I",
+        "relation": "Completeness/nuclear/Montel and topology conclusions under source hypotheses; isotypic quotient and equivariant Fourier transform",
+        "scope": "Masullo §5.2, pp.230–240",
+        "independence_family": "structure_I",
+        "aptitudo": "Global and S-local coinvariant spaces and compact norm-one isotypes",
+        "valentia": "Completeness/nuclear/Montel and topology conclusions under source hypotheses; isotypic quotient and equivariant Fourier transform",
+        "obligations": [
+          "Keep topology tags, inductive limit and isotype/fourier commuting diagrams as independent obligations."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "PV",
+        "relation": "Non-Archimedean PV is difference on trivial unit isotype and identity on nontrivial ones; archimedean derivatives/jets; tensor products and pole-removal conditions",
+        "scope": "Masullo §5.3, pp.240–265",
+        "independence_family": "PV",
+        "aptitudo": "Local Schwartz-Bruhat factors, place v, unit isotype; Archimedean distributions and extension by zero",
+        "valentia": "Non-Archimedean PV is difference on trivial unit isotype and identity on nontrivial ones; archimedean derivatives/jets; tensor products and pole-removal conditions",
+        "obligations": [
+          "Model pole cancellation and origin-supported residue using local operators and retain branch conditions."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "structure_II",
+        "relation": "Topology via vertical-line norms; polar-free case and Cech overlap via functional equation",
+        "scope": "Masullo §5.4, pp.265–277",
+        "independence_family": "structure_II",
+        "aptitudo": "Fixed S-local isotype, Mellin half-plane coordinates, functional-equation factor, Fourier transport",
+        "valentia": "Topology via vertical-line norms; polar-free case and Cech overlap via functional equation",
+        "obligations": [
+          "Keep two half-plane charts and overlap restriction, gluing defect and topological/exactness hypotheses."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      },
+      {
+        "id": "structure_III",
+        "relation": "Eigen-distributions, adjoint theta embeddings and strong generation/closure; global vs S-local claims differ",
+        "scope": "Masullo §5.5, pp.277–285",
+        "independence_family": "structure_III",
+        "aptitudo": "Continuous duals of theta quotients, quasi-character weights, strong topology",
+        "valentia": "Eigen-distributions, adjoint theta embeddings and strong generation/closure; global vs S-local claims differ",
+        "obligations": [
+          "Use transpose of quotient, annihilator and separating spectral probes; distinguish dense span, closed image and algebraic basis."
+        ],
+        "source_ids": [
+          "masullo_2026_draft"
+        ]
+      }
+    ],
+    "hyperedges": [
+      {
+        "id": "E_basis_period",
+        "members": [
+          "basis",
+          "scalar_periodization"
+        ],
+        "joint_obligations": [
+          "Biorthogonality, convergence and absolute/dual basis properties for the periodized quotient."
+        ]
+      },
+      {
+        "id": "E_period_iso",
+        "members": [
+          "scalar_periodization",
+          "isotype",
+          "mellin_mono"
+        ],
+        "joint_obligations": [
+          "Scalar Mellin periodization and compact isotypic reduction determine the character-indexed monogenic coordinates."
+        ]
+      },
+      {
+        "id": "E_mono_lift",
+        "members": [
+          "mellin_mono",
+          "mono_lift"
+        ],
+        "joint_obligations": [
+          "Kernel of periodization and quotient section, with bounded lifting/support constraints."
+        ]
+      },
+      {
+        "id": "E_poly",
+        "members": [
+          "mono_lift",
+          "poly_jets"
+        ],
+        "joint_obligations": [
+          "Product difference exact filtration; repeated roots require derivative evaluations."
+        ]
+      },
+      {
+        "id": "E_theta_mellin",
+        "members": [
+          "mellin_mono",
+          "theta_zeta"
+        ],
+        "joint_obligations": [
+          "Mellin transformation transported to theta image; equality of kernels is required before induced injection."
+        ]
+      },
+      {
+        "id": "E_iso_theta",
+        "members": [
+          "isotype",
+          "theta_zeta",
+          "structure_I"
+        ],
+        "joint_obligations": [
+          "Isotype projectors must intertwine quotient and continuous representation; Fourier action descends."
+        ]
+      },
+      {
+        "id": "E_PV_theta",
+        "members": [
+          "theta_zeta",
+          "structure_I",
+          "PV"
+        ],
+        "joint_obligations": [
+          "Principal-value action compatible with quotient and isotypes; local closed range and pole cancellation kept distinct."
+        ]
+      },
+      {
+        "id": "E_charts",
+        "members": [
+          "PV",
+          "theta_zeta",
+          "structure_I",
+          "structure_II"
+        ],
+        "joint_obligations": [
+          "Polar-free operators and topology feed functional-equation chart matching and Cech sequence."
+        ]
+      },
+      {
+        "id": "E_dual",
+        "members": [
+          "basis",
+          "structure_I",
+          "structure_II",
+          "structure_III"
+        ],
+        "joint_obligations": [
+          "Dual topological embeddings and spectral separation depend on the stated topology and analytic coordinate model."
+        ]
+      },
+      {
+        "id": "E_local_difference",
+        "members": [
+          "poly_jets",
+          "PV"
+        ],
+        "joint_obligations": [
+          "PIE comparison face only: difference operators become multipliers in spectral transport; local trivial-isotype conditions and zero multiplicities remain distinct."
+        ]
+      }
+    ],
+    "constituents": [
+      {
+        "id": "C_basis",
+        "label": "§4.1",
+        "reference": "The Music of the Primes, §4.1, pp.155–161",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Expansion x=sum_m f_m(x)x_m; absolute basis controlled by seminorms; dual basis properties require their own hypotheses",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Define analysis/synthesis with convergence and dual-pairing contracts; do not infer nuclearity from an arbitrary basis.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "basis"
+        ],
+        "maps_to_hyperedges": [
+          "E_basis_period",
+          "E_dual"
+        ]
+      },
+      {
+        "id": "C_scalar_periodization",
+        "label": "§4.2",
+        "reference": "The Music of the Primes, §4.2, pp.161–174",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Phi_gamma f(t)=sum_k f(gamma^k t); quotient with kernel; Fourier coefficient equals Mellin evaluation divided by log(gamma)",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Separate periodized values, kernel, section, and support-constrained lifts; retain bounded-lifting conditions.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "scalar_periodization"
+        ],
+        "maps_to_hyperedges": [
+          "E_basis_period",
+          "E_period_iso"
+        ]
+      },
+      {
+        "id": "C_isotype",
+        "label": "§4.3",
+        "reference": "The Music of the Primes, §4.3, pp.174–188",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Character-weighted averaging produces isotypic projectors; Hilbert decomposition into isotypes",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Keep representation convention, Haar normalization and topology as parameters; distinguish subgroup projectors from averaging over general sets.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "isotype"
+        ],
+        "maps_to_hyperedges": [
+          "E_period_iso",
+          "E_iso_theta"
+        ]
+      },
+      {
+        "id": "C_mellin_mono",
+        "label": "§4.4",
+        "reference": "The Music of the Primes, §4.4, pp.188–197",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Mellin component indexed by omega; monogenic annihilator and exponential system on G/gamma^Z",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Derive spectral lattice from character equation xi(gamma)=1, rather than hard-code suspect logarithm notation.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "mellin_mono"
+        ],
+        "maps_to_hyperedges": [
+          "E_period_iso",
+          "E_mono_lift",
+          "E_theta_mellin"
+        ]
+      },
+      {
+        "id": "C_mono_lift",
+        "label": "§4.5",
+        "reference": "The Music of the Primes, §4.5, pp.197–209",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Periodization factors through quotient and supplies bases and controlled support sections; compare SE, SI, S on stated intervals",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Use explicit kernel, topological isomorphism and lift contracts, not raw equality of function spaces.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "mono_lift"
+        ],
+        "maps_to_hyperedges": [
+          "E_mono_lift",
+          "E_poly"
+        ]
+      },
+      {
+        "id": "C_poly_jets",
+        "label": "§4.6",
+        "reference": "The Music of the Primes, §4.6, pp.209–220",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Product Mellin multiplier; union of zero loci with multiplicity; dual evaluation/derivative coordinates, exact filtration, support lifts",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Retain each repeated factor and jet; finite polynomial witnesses are distinct from infinite Schauder/topological theorem.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "poly_jets"
+        ],
+        "maps_to_hyperedges": [
+          "E_poly",
+          "E_local_difference"
+        ]
+      },
+      {
+        "id": "C_theta_zeta",
+        "label": "§5.1",
+        "reference": "The Music of the Primes, §5.1, pp.221–230",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Theta image with quotient topology; Mellin transform gives injective Z representation, via equal kernels",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Bind coinvariant relation, orbit sum, kernel and analytic transform separately.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "theta_zeta"
+        ],
+        "maps_to_hyperedges": [
+          "E_theta_mellin",
+          "E_iso_theta",
+          "E_PV_theta",
+          "E_charts"
+        ]
+      },
+      {
+        "id": "C_structure_I",
+        "label": "§5.2",
+        "reference": "The Music of the Primes, §5.2, pp.230–240",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Completeness/nuclear/Montel and topology conclusions under source hypotheses; isotypic quotient and equivariant Fourier transform",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Keep topology tags, inductive limit and isotype/fourier commuting diagrams as independent obligations.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "structure_I"
+        ],
+        "maps_to_hyperedges": [
+          "E_iso_theta",
+          "E_PV_theta",
+          "E_charts",
+          "E_dual"
+        ]
+      },
+      {
+        "id": "C_PV",
+        "label": "§5.3",
+        "reference": "The Music of the Primes, §5.3, pp.240–265",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Non-Archimedean PV is difference on trivial unit isotype and identity on nontrivial ones; archimedean derivatives/jets; tensor products and pole-removal conditions",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Model pole cancellation and origin-supported residue using local operators and retain branch conditions.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "PV"
+        ],
+        "maps_to_hyperedges": [
+          "E_PV_theta",
+          "E_charts",
+          "E_local_difference"
+        ]
+      },
+      {
+        "id": "C_structure_II",
+        "label": "§5.4",
+        "reference": "The Music of the Primes, §5.4, pp.265–277",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Topology via vertical-line norms; polar-free case and Cech overlap via functional equation",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Keep two half-plane charts and overlap restriction, gluing defect and topological/exactness hypotheses.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "structure_II"
+        ],
+        "maps_to_hyperedges": [
+          "E_charts",
+          "E_dual"
+        ]
+      },
+      {
+        "id": "C_structure_III",
+        "label": "§5.5",
+        "reference": "The Music of the Primes, §5.5, pp.277–285",
+        "provenance_class": "SOURCE_MANUSCRIPT",
+        "source_contribution": "Eigen-distributions, adjoint theta embeddings and strong generation/closure; global vs S-local claims differ",
+        "attribution_boundary": "Source mathematical claims only; no independent proof certification; authored interpretation separately below.",
+        "pie_inference": "Use transpose of quotient, annihilator and separating spectral probes; distinguish dense span, closed image and algebraic basis.",
+        "user_cross_connection": "User requests chapter-level operational model and complete reference-resolved structure.",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "maps_to_residents": [
+          "structure_III"
+        ],
+        "maps_to_hyperedges": [
+          "E_dual"
+        ]
+      }
+    ],
+    "candidate_contract": {
+      "required_parts": [
+        "construction_procedure",
+        "dynamics",
+        "readout_maps",
+        "residue"
+      ]
+    },
+    "schema": "pie_v2_constraint_pile_spec_v0_1",
+    "execution_order": [
+      "intake",
+      "admit",
+      "attach",
+      "intersect",
+      "classify_fiber",
+      "recover_minimal_basis",
+      "compile",
+      "execute",
+      "bind",
+      "perturb",
+      "carry"
+    ],
+    "structural_family_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\piles\\masullo_chapters_4_5_browser_model_v0_1\\structural_family\\2f71b19933a8bf8d536eddd498f80ab5bef8189f09dd1403cb7c3556d693c95d.json",
+      "sha256": "e7b7e1af02b936c726222caba34a374c97fdce83a777e29f766844df7dbf052b",
+      "scope": "masullo_chapters_4_5_model"
+    },
+    "primitive_family_request_record": {
+      "scope": "masullo_chapters_4_5_model",
+      "output_directory": "PIE_v2.0/piles/masullo_chapters_4_5_browser_model_v0_1/structural_family"
+    }
+  },
+  "role": "Actual browser ConstructPile output; manuscript claims and browser interpretation remain distinct."
+}

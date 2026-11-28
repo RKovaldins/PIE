@@ -1,0 +1,18 @@
+{
+  "parent": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\multifaceted_holonomy_v0_1\\manuscript.tex",
+    "sha256": "f58a1ae98eea29e56c7486b448bc935bc3a36feeb61da3e58b0b5cbb16fd6fe1"
+  },
+  "replacements": {
+    "PIEHolonomy": "section: generator, cut product and reservoir",
+    "PIEGauge": "subsection: invariant seat can change",
+    "PIEConjugate": "section: earlier conjugate construction",
+    "PIEDiscovery": "appendix: complete finite discovery construction",
+    "PIEProducer": "appendix: producer construction and finite selection",
+    "PIESelection": "appendix: producer construction and finite selection",
+    "PIENull": "appendix: all maps needed for null and shell recovery",
+    "PIEObserver": "appendix: all maps needed for null and shell recovery",
+    "PIEProof": "appendix: proof closure as explicit conditional construction",
+    "companion file prerequisites": "appendix: independent computation and inline input tables"
+  }
+}

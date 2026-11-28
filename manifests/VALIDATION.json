@@ -1,0 +1,110 @@
+{
+  "schema": "publication-packaging-validation-v0.1",
+  "author": "Ričards Kovaldins",
+  "manuscript_version": "0.14",
+  "frozen_certification_target": "0.13",
+  "pdf": {
+    "path": "dichotomy_of_a_multifaceted_holonomy_v0_14.pdf",
+    "sha256": "f8094330ee214202d58ff09681479ff0acf38bee4b13be35ae320f7af1dbd2ae"
+  },
+  "theorem_entries": 15,
+  "theorem_source_documents": 17,
+  "theorem_hash_mismatches": [],
+  "formal_replay_outputs": [
+    "reproduction_runs/20261128T111023_formal_8860"
+  ],
+  "trial_replay_outputs": [
+    "reproduction_runs/20261128T110744_trials_15324",
+    "reproduction_runs/20261128T111730_trials_18452"
+  ],
+  "expected_trial_scores": {
+    "standalone": 3,
+    "singleton": 0,
+    "complete_constructor": 8
+  },
+  "expected_formal_outcomes": [
+    "accepted",
+    "accepted",
+    "accepted",
+    "rejected_sorryAx"
+  ],
+  "candidate_repairs": false,
+  "whole_manuscript_formalization_completed": false,
+  "pdf_layout": {
+    "pages": 62,
+    "appendix_start_pages": [],
+    "warnings": [],
+    "reference_correction_pages": [
+      62
+    ]
+  },
+  "visual_inspection": {
+    "theorem_documents": 17,
+    "relative_links_checked": 101,
+    "broken_links": [],
+    "original_theorem_pdf_pages_preserved": [
+      {
+        "path": "theorems/04_Theorem_and_law_construction/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+        "original_pages": 13,
+        "pages": 14
+      },
+      {
+        "path": "theorems/04_Theorem_and_law_construction/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+        "original_pages": 17,
+        "pages": 18
+      }
+    ],
+    "author_source_bindings_verified": 177,
+    "research_documents": 40,
+    "pdf_pages": 62,
+    "bibliography_pages": [
+      62
+    ],
+    "appendix_a_pages": [
+      44
+    ],
+    "layout_warnings": [],
+    "visual_inspection": [
+      {
+        "document": "main manuscript",
+        "pages": [
+          44,
+          62
+        ],
+        "result": "References and ancestry paragraph readable; no clipped or overlapping content."
+      },
+      {
+        "document": "T11 theorem",
+        "pages": [
+          14
+        ],
+        "result": "Appended reference page readable; original pages retained."
+      }
+    ]
+  },
+  "reference_revision": {
+    "equations_preserved": true,
+    "author_bibliography_entries_corrected": 6,
+    "direct_author_source_bindings_verified": 177,
+    "bundled_research_documents": 40,
+    "theorem_documents_with_attached_references": 17,
+    "named_neural_inputs": 8
+  },
+  "existing_manuscript_body_preserved": "The reference revision attaches research citations and theorem lineage. Mathematical expressions and frozen certification inputs are preserved.",
+  "dependency_archives": {
+    "dependencies\\lean\\lean-4.36.0-windows.zip": "5af5f955df6cfe37082d71c56c7d47fe620faa9f59e14b917b43976c08dc676b",
+    "dependencies\\mathlib\\mathlib-v4.36.0-source.zip": "75db45e95cf79e175c5db6938b7b6eba9ac39418475afb2ccd07db9d61a928dd",
+    "dependencies\\python\\python312-windows-packages.zip": "d6e8cc8d10a3237d964e48ce2c66acf4ce0990b197bf8480139b16ec6cead681",
+    "dependencies\\software\\opencode-2.4.1-local-source.zip": "8dc468f96e115daa524094afb05cf5043ab5d58afeb8fe3b61ae01ea6bdf2344",
+    "dependencies\\software\\pie-plugin-reference-source.zip": "3e66a01f6bd6ddc44a26ba459ba96cf1c4d928f7d36b47884dc183b04abfe716",
+    "dependencies\\mathlib\\packages\\aesop.zip": "a0187163cb65cb9d027b1d3dc79da427e2baefc64db5293bba8e269cb61fc26a",
+    "dependencies\\mathlib\\packages\\batteries.zip": "a6140daaec8a3b05fb296016cbf1d904254e0d1dfbcc44a9a4c333513e7644b6",
+    "dependencies\\mathlib\\packages\\Cli.zip": "5d889f79fe4e4cac99ab1ea2d8177993b9e2292b266bf3b8e4adb5deb8378d4d",
+    "dependencies\\mathlib\\packages\\importGraph.zip": "daeba0302ab7990f01a20dad0b089ce2e38d281999accf2b19f8bf1bd08b7e5e",
+    "dependencies\\mathlib\\packages\\LeanSearchClient.zip": "b82e0e2435fce10348d720f9dfd01b991774b6898e2b40c0f802af3f73364bc7",
+    "dependencies\\mathlib\\packages\\plausible.zip": "6098d3ac59fc5f858d56bf4c744d8922395ea3fc58fbe31656f7c06bd69de0b6",
+    "dependencies\\mathlib\\packages\\proofwidgets.zip": "e19b623f858522ed45faf9d743c3d7a8252d653199744c32321b112db1b871ae",
+    "dependencies\\mathlib\\packages\\Qq.zip": "53b6d13fb14156c9925a5c23427840c16ef766b796e0c5de9dbbeeec00e5f573"
+  },
+  "source_map_entries": 1802
+}

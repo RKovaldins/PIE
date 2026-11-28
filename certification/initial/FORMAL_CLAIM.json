@@ -1,0 +1,17 @@
+{
+  "model_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+    "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+  },
+  "formal_theorems": [
+    "proofOfCognition",
+    "sourceNeedNotBeUnique"
+  ],
+  "label": "proof of cognition",
+  "scope_kind": "formal",
+  "target_definition": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\formal\\Definitions.lean",
+    "sha256": "e6134d81cd91cfa0895560fa4e026385942d535b5bebf967ae2a85081e80635a"
+  },
+  "scope": "Exactly the written continuation and nonunique-source statements under Definitions.lean."
+}

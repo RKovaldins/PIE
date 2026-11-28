@@ -1,0 +1,425 @@
+{
+  "schema": "pie_generic_engine_process_v0_2",
+  "engine_identity": "pie-engine::88a88d2917875cbbb4fb4937",
+  "transaction_identity": "pie-tx::62586a2c6bf3692de553f605",
+  "status": "AWAITING_RETURN",
+  "planning": {
+    "plan_identity": "pie-plan::a113e01faed8502feff9c060",
+    "projection_digest": "5b84b3ed94c2e1b1425ed159f22f1055ea021c9aa46b7f56114f87e9214fad62",
+    "H": {
+      "anchor_hashes": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+        "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+        "pile_sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+      },
+      "engine_path": [
+        "request_aperture",
+        "invariants",
+        "generic_engine",
+        "variation",
+        "field_equation",
+        "dynamics",
+        "expand",
+        "select",
+        "project",
+        "close"
+      ],
+      "comparison_interface": "chi_d",
+      "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+      "domain_id": "source_bound_research_manuscript",
+      "transaction_identity": "pie-tx::62586a2c6bf3692de553f605"
+    },
+    "Sigma_isotropic_digest": "cefd038f877f81f9931b18275f8a7e85b65e2cca39b7817bb7b270ee3fac445c",
+    "Sigma_anisotropic_digest": "35a8b81f24b85d4ab6453f997833cbc7901455093b167069b8a84b25ad0bcd3b",
+    "J_H_digest": "15cd9483038d011451cc02d903d615c25ea6a315f28ba8b2d0b52241e05ad0db"
+  },
+  "stage_order": [
+    "request_aperture",
+    "invariants",
+    "generic_engine",
+    "variation",
+    "field_equation",
+    "dynamics",
+    "expand",
+    "select",
+    "project",
+    "close"
+  ],
+  "current_stage": null,
+  "completed_stages": [
+    "request_aperture",
+    "invariants",
+    "generic_engine",
+    "variation",
+    "field_equation",
+    "dynamics",
+    "expand",
+    "select",
+    "project",
+    "close"
+  ],
+  "stage_records": {
+    "request_aperture": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "scope": {
+          "label": "multifaceted_holonomy_manuscript_20261031",
+          "authority": "CALLER_DECLARED_HOST_SCOPE",
+          "active_cell_identity": "pie-cell::9ce4aec5089bbddd7b9227a6"
+        },
+        "obstruction": {
+          "selected": "missing_witness",
+          "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+        },
+        "routed_action": {
+          "action_class": "witness_search",
+          "routed_surface": "NullAperture",
+          "primitive": "NullAperture::dispatch_request",
+          "verdict": "ACTUATION_REFUSED",
+          "certificate_scope": "PIE_TOOL_ROUTE_ONLY",
+          "forcing_recovery": null,
+          "contract_location": null,
+          "composition": null,
+          "lemma_cache": {
+            "verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY",
+            "qwen_faces_generated": false
+          },
+          "construction_gap": null,
+          "construction_check": null,
+          "construction_return": null,
+          "actual_consequence": null,
+          "derivation": null
+        },
+        "admitted_files": [
+          "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+          "Fin/spec/manuscript",
+          "PIE_v2.0/piles/research_process_discovery_update_v0_1/expansions/em_gravity_collision_v0_3/PILE_SPEC_v0_3.json",
+          "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+          "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json",
+          "operators/pie_main_operator_v1_10.py"
+        ],
+        "affected_interfaces": [
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "ANCESTRY_PARENT",
+            "target": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt"
+          },
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "ANCESTRY_PARENT",
+            "target": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json"
+          },
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt"
+          },
+          {
+            "source": "candidates/conjugate_operational_lanes_core_update_package_v0_1/conjugate_operational_lanes_core_update_package_v0_1.json",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "lane_q_observer_recovery_v0_1/runs/lane_q_inverted_primitive_generator_receipt_v0_1.json"
+          },
+          {
+            "source": "operators/pie_main_operator_v1_10.py",
+            "relation": "EXPLICIT_REFERENCE",
+            "target": "operators/pie_main_operator_v1_9.py"
+          }
+        ]
+      },
+      "residue": [
+        "witness_search_awaiting_NullAperture_run",
+        "route_verdict:ACTUATION_REFUSED",
+        "No claim of universal cognitive/physical identity is required for manuscript realization.",
+        "Manuscript still to author; paper's open research is not a construction blocker.",
+        "Dedicated generator-fixed chart and fully seat-independent project holonomy are open in the recovered source.",
+        "Open scientific relations remain explicitly carried in manuscript and ledger."
+      ]
+    },
+    "invariants": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "invariant": "Retain source-bound research, local reference roles, non-erased residue and distinct meanings of conjugacy; write manuscript without turning universal cross-identity into a prerequisite.",
+        "parent_manifest": "73e22bd14b15e320fce2863cda6c333a87d5d4fd65aa7bce246c3a936077ee85",
+        "primary_research_pile": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+      },
+      "residue": [
+        "No claim of universal cognitive/physical identity is required for manuscript realization."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "generic_engine": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "pile_constructed": true,
+        "pile_witness": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+          "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+        },
+        "actual_work_return": {
+          "work_identity": "holonomy-manuscript-subpile",
+          "stage": "generic_engine",
+          "operation": "ConstructPile",
+          "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+          "execution_witness": {
+            "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+            "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+          },
+          "request_digest": "cc31f3753fb56f0e948559afe1e580e441ad0b0770827fb55e29376018f75f41",
+          "contract_identity": "ConstructPile::4a8fedf585aadcf84188",
+          "result_source": {
+            "source": {
+              "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+              "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+            },
+            "pointer": "/actual_results"
+          },
+          "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+          "passed": true,
+          "produced_artifacts": [],
+          "status": "BOUND_ACTUAL_RETURN",
+          "stage_advanced": false
+        },
+        "contracts": [
+          "ConstructPile",
+          "PrepareManuscript",
+          "CompileManuscript"
+        ],
+        "source_prior_work": "Internal rank-5/rank-6 conjugate package recovered; first bounded holonomy search found architecture/GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md."
+      },
+      "residue": [
+        "Manuscript still to author; paper's open research is not a construction blocker."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "variation": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "distinctions_recovered": [
+          "Internal multi-faceted holonomy specification located, plus invariant-seat gauge extension.",
+          "Similarity of rank blocks differs from dynamical conjugacy of full lanes.",
+          "Local reference role distinction does not imply two-state ontology.",
+          "A generic lossy action/information return is an endomorphism; invertible closed transport has the stricter holonomy realization.",
+          "Source's zero-defect/dead language is a local interpretation, not a general mathematical consequence."
+        ],
+        "literature": [
+          "Ambrose-Singer 1953",
+          "Simon 1983",
+          "Berry 1984",
+          "Wilson 1974",
+          "Bruin Topological Dynamics, Definition 2.5"
+        ]
+      },
+      "residue": [
+        "Dedicated generator-fixed chart and fully seat-independent project holonomy are open in the recovered source."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "field_equation": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "formal_model": "FORMAL_MODEL.md",
+        "propositions": [
+          "Pathwise invariants",
+          "Conjugate closed-path products",
+          "Pure-gauge telescoping",
+          "Loss obstruction"
+        ],
+        "actual_exact_controls": {
+          "passed": true,
+          "count": 12,
+          "H": [
+            [
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "0"
+            ]
+          ],
+          "returned_state": [
+            "-3",
+            "1",
+            "-2"
+          ]
+        },
+        "source_snapshots": 22
+      },
+      "residue": [],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "dynamics": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "execution_path": [
+          "ConstructPile completed with actual witness",
+          "Three finite closed-path controls through existing ReadoutTransport",
+          "PrepareManuscript on source/evidence claim ledger",
+          "Author substantive TeX",
+          "CompileManuscript actual two-pass compiler",
+          "Render and inspect PDF"
+        ],
+        "scope": "Manuscript and finite algebra controls, no runtime code update",
+        "open_research": [
+          "Physical/cognitive transport not supplied by word analogy",
+          "General source geometry action remains open"
+        ]
+      },
+      "residue": [],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "expand": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "actual_work_returns_source": {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/ENGINE_WORK_RECEIPTS.json",
+          "sha256": "cf4855c069c2c38951fab3bd501d034f84c993898ac2f6c4ce419957917c1042"
+        },
+        "actual_return_count": 7,
+        "realization": "Native sub-pile, three exact transports, manuscript preparation, initial and corrected native PDF compilation. Actual sources retained independently of stage serialization."
+      },
+      "residue": [],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "select": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "selected_product": "The Dichotomy of a Multifaceted Holonomy, research manuscript v0.1",
+        "claim_count": 19,
+        "external_primary_sources": 6,
+        "check_source": {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/VERIFICATION.json",
+          "sha256": "e2383adb48c4f2463cb56572c83508df72b7d531528484b91461f893ea75ee74"
+        },
+        "checks_passed": 83,
+        "scientific_selection": "Propositions proved under supplied hypotheses; observational and hypothetical claims retain distinct roles."
+      },
+      "residue": [],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "project": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "pdf_source": {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/manuscript.pdf",
+          "sha256": "ff2cd03a3415ab3884647f4b3cf79d5367aa0c9895e168ddf4e09c36fcb7ab85"
+        },
+        "pages": 15,
+        "words": 5665,
+        "render_source": {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/RENDER_CHECK.json",
+          "sha256": "6f4a48839efcab8f71a7abc28fc7832e7a19ad7fb89dd60c17b94859dd68757a"
+        },
+        "visual_review": "All final pages reviewed; zero edge/overflow/reference warnings.",
+        "delivery": "Same-pile additive manuscript subtree; editable TeX, source snapshots, claim ledger and prior-work notes."
+      },
+      "residue": [],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    },
+    "close": {
+      "attempts": 1,
+      "decision": "ADVANCE",
+      "result": {
+        "passed": true,
+        "completed_request": "Author and compile manuscript in current pile; recover internal and external prior work on holonomy and conjugate systems.",
+        "report_source": {
+          "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/REPORT.md",
+          "sha256": "97483d0a3dafc0eb14eed2f4938e0d06d600fb5b97829315cec133c303deefcc"
+        },
+        "stopping_floor": "Manuscript realization and its scoped checks; no surviving scientific residue executed."
+      },
+      "residue": [
+        "Open scientific relations remain explicitly carried in manuscript and ledger."
+      ],
+      "evidence_kind": "CALLER_SUPPLIED_STAGE_RESULT_NOT_DOMAIN_EXECUTION"
+    }
+  },
+  "fixed_system_reference": {
+    "model": "ZP",
+    "mode": "FROZEN_WITHIN_TRANSACTION",
+    "anchor_hashes": {
+      "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+      "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+      "pile_sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee"
+    },
+    "projection_digest": "b4a28c269a551c987f8ded4d6b0cec37bc001c0610971105cf21dc79ad0b04be"
+  },
+  "mutable_domain_reference": {
+    "model": "ZS",
+    "mode": "MUTABLE_RECOVERABLE_DESCENDANT",
+    "domain_id": "source_bound_research_manuscript",
+    "solver_parent": "Z3",
+    "memory_head": null,
+    "grammar_ref": null
+  },
+  "comparison_interface": {
+    "name": "chi_d",
+    "structural_equality_required": false,
+    "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+    "mutation_law": "DeltaZS_in_kernel_chi_d_requires_no_core_update"
+  },
+  "carried_residue": [
+    "witness_search_awaiting_NullAperture_run",
+    "route_verdict:ACTUATION_REFUSED",
+    "No claim of universal cognitive/physical identity is required for manuscript realization.",
+    "Manuscript still to author; paper's open research is not a construction blocker.",
+    "Dedicated generator-fixed chart and fully seat-independent project holonomy are open in the recovered source.",
+    "Open scientific relations remain explicitly carried in manuscript and ledger."
+  ],
+  "lineage": {
+    "parent_transaction": "pie-tx::62586a2c6bf3692de553f605",
+    "parent_plan": "pie-plan::a113e01faed8502feff9c060",
+    "event_digests": [
+      "4f7737e362d4a81afb18458de7077bc3ea3e6d0e5f21edbc00cf722b8519ba82",
+      "8cee46a18301c50836b71b5d89f9f39afa5865e7ad9a98e08b42f0c0025c00e3",
+      "1883ce68cd1863f7937d672f8f4bf10c7ba9d36f66837a396d032a14358ea59d",
+      "14640e1916d6b6a1bbf766ab098cf117fcf599d0784ac71f401e0574f6262ac0",
+      "2526271d50744d6f2b13cd34e7634186398012d257839b8cabcf608b21a1ce01",
+      "7071c2889664a86736218dcccb0e2ddeeb52885c2986e861291022cb336890ae",
+      "3b95f887f543d63229ca24ed29c92400ed430a93c42514f22137e29d20858e74",
+      "5bfccfc2434649b7dec7a44eda15bed2e2357c5198caf1e388aa61f266278e59",
+      "3d4dfed404085d63741d6111a26e1286bb56b7eb7041fbd810983278f72a3b54"
+    ]
+  },
+  "next_operation": "call pie_return_result; do not execute a child",
+  "work_returns": {
+    "holonomy-manuscript-subpile": {
+      "work_identity": "holonomy-manuscript-subpile",
+      "stage": "generic_engine",
+      "operation": "ConstructPile",
+      "executor_kind": "SOURCE_CHECKED_RUNTIME_CONTRACT",
+      "execution_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+        "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+      },
+      "request_digest": "cc31f3753fb56f0e948559afe1e580e441ad0b0770827fb55e29376018f75f41",
+      "contract_identity": "ConstructPile::4a8fedf585aadcf84188",
+      "result_source": {
+        "source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d03c695e8b9df51133a74791ce84590fbf5e82a9c56b88cf60f4056b9ad83d80.json",
+          "sha256": "c6facfd9e5e9a53836d1593a195eb7e30f2d1dd5648a288ac151cde3a8744888"
+        },
+        "pointer": "/actual_results"
+      },
+      "evidence_kind": "ACTUAL_TOOL_RETURN_NOT_STAGE_PROSE",
+      "passed": true,
+      "produced_artifacts": []
+    }
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "schema": "tail-end-filter-demo-v0.1",
+  "cases": [
+    {
+      "name": "collapse_without_process_floor",
+      "process_cov": 0.0,
+      "final_estimate": [
+        3.1472540480903337,
+        2.7158388989872657,
+        1.6186654532659437
+      ],
+      "final_covariance_trace": 1.4999992499999656e-05,
+      "updates": [
+        {
+          "step": 1,
+          "estimate": [
+            3.1384174951297243,
+            2.734473703055023,
+            1.6218145913735122
+          ],
+          "covariance_trace": 0.0002999970000283625,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 4.46740333114115,
+          "median_distance": 0.032058376062250066
+        },
+        {
+          "step": 2,
+          "estimate": [
+            3.13121260937837,
+            2.724482568120174,
+            1.6123686608524836
+          ],
+          "covariance_trace": 0.00014999925000334067,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.03104584796583632,
+          "median_distance": 0.04203203060459579
+        },
+        {
+          "step": 3,
+          "estimate": [
+            3.1368775984069295,
+            2.7194892568868623,
+            1.6164003689551767
+          ],
+          "covariance_trace": 9.999966666759586e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.02568119445685946,
+          "median_distance": 0.04158380682258593
+        },
+        {
+          "step": 4,
+          "estimate": [
+            3.1397413708150954,
+            2.7179243392667516,
+            1.617729424001282
+          ],
+          "covariance_trace": 7.499981250036643e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.01409488358912063,
+          "median_distance": 0.039410312052068436
+        },
+        {
+          "step": 5,
+          "estimate": [
+            3.1434211480819694,
+            2.7143266454418,
+            1.6206985580566846
+          ],
+          "covariance_trace": 5.9999880000174516e-05,
+          "inlier_count": 6,
+          "outlier_count": 1,
+          "innovation_norm": 0.02970692673045394,
+          "median_distance": 0.05878918429973799
+        },
+        {
+          "step": 6,
+          "estimate": [
+            3.1437677657059035,
+            2.713959504168054,
+            1.6212501840654978
+          ],
+          "covariance_trace": 4.999991666676008e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.004486899369601749,
+          "median_distance": 0.04057202615260953
+        },
+        {
+          "step": 7,
+          "estimate": [
+            3.1453682148792645,
+            2.7129663075112327,
+            1.6228558453213318
+          ],
+          "covariance_trace": 4.285708163270712e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.01732559071507905,
+          "median_distance": 0.036174782664470606
+        },
+        {
+          "step": 8,
+          "estimate": [
+            3.146118159810284,
+            2.712941205787774,
+            1.6208075064227097
+          ],
+          "covariance_trace": 3.7499953125033015e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.017451650487545878,
+          "median_distance": 0.03910007242763017
+        },
+        {
+          "step": 9,
+          "estimate": [
+            3.144846146253659,
+            2.713837268727769,
+            1.6234707816146852
+          ],
+          "covariance_trace": 3.333329629631724e-05,
+          "inlier_count": 6,
+          "outlier_count": 1,
+          "innovation_norm": 0.02776030001380597,
+          "median_distance": 0.05035803546172769
+        },
+        {
+          "step": 10,
+          "estimate": [
+            3.1448896862840234,
+            2.7140644745883447,
+            1.622832698491228
+          ],
+          "covariance_trace": 2.999997000001363e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.006787261827146026,
+          "median_distance": 0.025075634083107715
+        },
+        {
+          "step": 11,
+          "estimate": [
+            3.1452409168967956,
+            2.712928634629912,
+            1.6214862853807102
+          ],
+          "covariance_trace": 2.727270247934785e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.01975818482690208,
+          "median_distance": 0.036922873082606084
+        },
+        {
+          "step": 12,
+          "estimate": [
+            3.144004382399486,
+            2.7130947621326986,
+            1.6226625085580075
+          ],
+          "covariance_trace": 2.499997916667266e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.02057613995250479,
+          "median_distance": 0.04038123825847868
+        },
+        {
+          "step": 13,
+          "estimate": [
+            3.1444272825270017,
+            2.712150697601492,
+            1.6223019094465312
+          ],
+          "covariance_trace": 2.3076905325447754e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.014241592990306072,
+          "median_distance": 0.05778304017545013
+        },
+        {
+          "step": 14,
+          "estimate": [
+            3.1450107273420747,
+            2.7123154556604447,
+            1.6216086138888668
+          ],
+          "covariance_trace": 2.142855612245156e-05,
+          "inlier_count": 6,
+          "outlier_count": 1,
+          "innovation_norm": 0.012893787279074826,
+          "median_distance": 0.05158347554470053
+        },
+        {
+          "step": 15,
+          "estimate": [
+            3.146389729516941,
+            2.7138916223934064,
+            1.6203275964930033
+          ],
+          "covariance_trace": 1.999998666666828e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.03682480806313989,
+          "median_distance": 0.040535985207607275
+        },
+        {
+          "step": 16,
+          "estimate": [
+            3.145912905067163,
+            2.715136972946532,
+            1.6197538989112275
+          ],
+          "covariance_trace": 1.8749988281250926e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.02322696973447925,
+          "median_distance": 0.03187793090502349
+        },
+        {
+          "step": 17,
+          "estimate": [
+            3.1458336085121137,
+            2.7148344371403774,
+            1.6195465001826699
+          ],
+          "covariance_trace": 1.7647048442907013e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.006379650771488994,
+          "median_distance": 0.03735179586689774
+        },
+        {
+          "step": 18,
+          "estimate": [
+            3.1464764846763433,
+            2.714571581614788,
+            1.619037258180039
+          ],
+          "covariance_trace": 1.6666657407407496e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.015502076445425837,
+          "median_distance": 0.04634141603492659
+        },
+        {
+          "step": 19,
+          "estimate": [
+            3.147057397443912,
+            2.7161010539906028,
+            1.618839910865489
+          ],
+          "covariance_trace": 1.5789465373961054e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.03131079064676,
+          "median_distance": 0.03473237809210056
+        },
+        {
+          "step": 20,
+          "estimate": [
+            3.1472540480903337,
+            2.7158388989872657,
+            1.6186654532659437
+          ],
+          "covariance_trace": 1.4999992499999656e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.007425154931285832,
+          "median_distance": 0.060939255683915325
+        }
+      ]
+    },
+    {
+      "name": "steady_state_with_process_floor",
+      "process_cov": 1e-05,
+      "final_estimate": [
+        3.1517036738073347,
+        2.720226748235906,
+        1.6143424285240522
+      ],
+      "final_covariance_trace": 8.104751325497627e-05,
+      "updates": [
+        {
+          "step": 1,
+          "estimate": [
+            3.138417495161108,
+            2.7344737030823674,
+            1.6218145913897302
+          ],
+          "covariance_trace": 0.000299997000031699,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 4.46740333114115,
+          "median_distance": 0.032058376062250066
+        },
+        {
+          "step": 2,
+          "estimate": [
+            3.1308695145309255,
+            2.7240067927796527,
+            1.6119188480048616
+          ],
+          "covariance_trace": 0.00015714217687469697,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.031045848007871843,
+          "median_distance": 0.04203203060459579
+        },
+        {
+          "step": 3,
+          "estimate": [
+            3.1375301844720074,
+            2.7184348073459,
+            1.6167381687382179
+          ],
+          "covariance_trace": 0.00011524900886759009,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.025852637660142737,
+          "median_distance": 0.04158380682258593
+        },
+        {
+          "step": 4,
+          "estimate": [
+            3.1410541835485564,
+            2.7167367565016147,
+            1.618362232004088
+          ],
+          "covariance_trace": 9.786591725628174e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.012983604738904081,
+          "median_distance": 0.039410312052068436
+        },
+        {
+          "step": 5,
+          "estimate": [
+            3.1461602952773937,
+            2.711715872017302,
+            1.6226096945729578
+          ],
+          "covariance_trace": 8.965372942736149e-05,
+          "inlier_count": 6,
+          "outlier_count": 1,
+          "innovation_norm": 0.02786058969119615,
+          "median_distance": 0.05878918429973799
+        },
+        {
+          "step": 6,
+          "estimate": [
+            3.145972273084869,
+            2.7118321807700365,
+            1.6230084774072595
+          ],
+          "covariance_trace": 8.553747127945341e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.0015991907152503484,
+          "median_distance": 0.04057202615260953
+        },
+        {
+          "step": 7,
+          "estimate": [
+            3.148474289547417,
+            2.710490603580176,
+            1.6256447050714145
+          ],
+          "covariance_trace": 8.341303439401729e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.013933880059676744,
+          "median_distance": 0.036174782664470606
+        },
+        {
+          "step": 8,
+          "estimate": [
+            3.1492680713397347,
+            2.7111146820299146,
+            1.6203841984386016
+          ],
+          "covariance_trace": 8.230004254238764e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.019525642831794424,
+          "median_distance": 0.03910007242763017
+        },
+        {
+          "step": 9,
+          "estimate": [
+            3.1452919349177324,
+            2.7138087658133685,
+            1.6270281796878918
+          ],
+          "covariance_trace": 8.171236790317017e-05,
+          "inlier_count": 6,
+          "outlier_count": 1,
+          "innovation_norm": 0.030098937569955426,
+          "median_distance": 0.05035803546172769
+        },
+        {
+          "step": 10,
+          "estimate": [
+            3.1452891163001895,
+            2.7144329914834633,
+            1.6243315790314456
+          ],
+          "covariance_trace": 8.140078604301991e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.010201040646593416,
+          "median_distance": 0.025075634083107715
+        },
+        {
+          "step": 11,
+          "estimate": [
+            3.146227142226228,
+            2.710949958655604,
+            1.6199152427013446
+          ],
+          "covariance_trace": 8.12352259565475e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.021058220014199006,
+          "median_distance": 0.036922873082606084
+        },
+        {
+          "step": 12,
+          "estimate": [
+            3.141946724129098,
+            2.712024403133415,
+            1.624158084502086
+          ],
+          "covariance_trace": 8.114715296906568e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.022632724984783546,
+          "median_distance": 0.04038123825847868
+        },
+        {
+          "step": 13,
+          "estimate": [
+            3.1439891977535446,
+            2.708995986693949,
+            1.622486508415726
+          ],
+          "covariance_trace": 8.110027188544946e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.014859789195390362,
+          "median_distance": 0.05778304017545013
+        },
+        {
+          "step": 14,
+          "estimate": [
+            3.1463150640621476,
+            2.710471915502853,
+            1.6198135247413783
+          ],
+          "covariance_trace": 8.107530898184874e-05,
+          "inlier_count": 6,
+          "outlier_count": 1,
+          "innovation_norm": 0.014202872803780882,
+          "median_distance": 0.05158347554470053
+        },
+        {
+          "step": 15,
+          "estimate": [
+            3.151551861968507,
+            2.7173584192275078,
+            1.6151064738804788
+          ],
+          "covariance_trace": 8.106201459067931e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.036450155510379806,
+          "median_distance": 0.040535985207607275
+        },
+        {
+          "step": 16,
+          "estimate": [
+            3.148095861042185,
+            2.721805315653072,
+            1.6140370771156343
+          ],
+          "covariance_trace": 8.105493379236526e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.021217377342652388,
+          "median_distance": 0.03187793090502349
+        },
+        {
+          "step": 17,
+          "estimate": [
+            3.1471418893476253,
+            2.7186142086194245,
+            1.6146290319384966
+          ],
+          "covariance_trace": 8.105116226275153e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.01252114477027777,
+          "median_distance": 0.03735179586689774
+        },
+        {
+          "step": 18,
+          "estimate": [
+            3.1499147150329123,
+            2.716314797247452,
+            1.6134811346991613
+          ],
+          "covariance_trace": 8.10491533351502e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.013994017570582254,
+          "median_distance": 0.04634141603492659
+        },
+        {
+          "step": 19,
+          "estimate": [
+            3.151967694870447,
+            2.7236947047087776,
+            1.6139691853274512
+          ],
+          "covariance_trace": 8.104808325290912e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.028411552301810045,
+          "median_distance": 0.03473237809210056
+        },
+        {
+          "step": 20,
+          "estimate": [
+            3.1517036738073347,
+            2.720226748235906,
+            1.6143424285240522
+          ],
+          "covariance_trace": 8.104751325497627e-05,
+          "inlier_count": 6,
+          "outlier_count": 0,
+          "innovation_norm": 0.012947820658730163,
+          "median_distance": 0.060939255683915325
+        }
+      ]
+    }
+  ],
+  "read": {
+    "collapse_without_process_floor": "covariance keeps shrinking because no persistent disturbance is admitted",
+    "steady_state_with_process_floor": "covariance approaches a nonzero floor because process disturbance is explicitly admitted"
+  }
+}

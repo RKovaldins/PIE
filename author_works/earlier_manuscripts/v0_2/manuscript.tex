@@ -1,0 +1,1153 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{RGB}{29,47,61}
+\definecolor{accent}{RGB}{43,92,104}
+\hypersetup{pdftitle={The Dichotomy of a Multifaceted Holonomy},pdfauthor={PIE research project}}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Tr}{\operatorname{tr}}
+\newcommand{\Hol}{\operatorname{Hol}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\PIE}{\textsc{pie}}
+\newcommand{\claim}[1]{\textcolor{accent}{\textsf{[#1]}}}
+\title{\textcolor{ink}{The Dichotomy of a\\Multifaceted Holonomy}\\[8pt]
+\large Local descriptive distinction, conjugate constructions,\\and recoverable research in an executable system}
+\author{PIE research project\\\small User-originated research; Codex-assisted synthesis and formalization}
+\date{1 November 2026\quad\textbullet\quad Self-contained research manuscript v0.2}
+\begin{document}
+\maketitle
+\begin{abstract}
+An act of description distinguishes something relative to a reference. The
+distinction is local: it need not divide existence into two kinds, and the
+reference need not remain fixed when the inquiry changes. This manuscript
+develops that viewpoint through an existing executable research system, PIE.
+Its earlier multi-faceted holonomy specification joins an inferred generator,
+the structured product of its cut, and an observed reservoir; a subsequent
+extension makes the choice of invariant reference seat itself explicit.
+We recover this internal lineage alongside mathematical antecedents in
+holonomy and dynamical conjugacy, and formulate a small transport model that
+separates invariant preservation, nontrivial return, coordinate change and
+irrecoverable loss. Four elementary propositions give the corresponding
+conditions. Exact finite controls and installed native executions illustrate
+them. The research record then follows the conservation/doodle grammar,
+the recovered fine-structure closure and EM--gravity construction, executable
+abstraction--inversion--law-breaking, response-producer selection and null
+recovery. The central operational result is that an unread distinction can
+remain available through a retained carrier, and that returning consequences
+can change the construction and its descriptive grammar together. The proposed
+common generative structure across cognition, physical constructions and
+automation motivates the investigation; the manuscript distinguishes that
+hypothesis from the particular algebra and executions already obtained.
+\end{abstract}
+\vspace{4pt}
+\textbf{Keywords:} descriptive reference; holonomy; conjugacy; null aperture;
+recoverability; generative construction; executable research.
+\newpage
+\begingroup\small\setlength{\parskip}{0pt}\tableofcontents\endgroup
+\newpage
+
+\section{The problem that led to the manuscript}
+
+The starting question is not whether every object is binary. It is why an
+attempt to understand anything so often proceeds by establishing a distinction:
+this relative to that, an observation relative to a reference, a change relative
+to what was retained. A description can contain arbitrarily many states and
+relations while each particular comparison still needs identifiable roles.
+The dichotomy in this manuscript's title names that local descriptive act.
+It is not a claim that every word denotes exactly two physical states.
+
+
+The second question concerns composition. What happens when the descriptions
+are followed through several transformations and brought back to a previously
+used reference? The terminal label may be familiar while the structure carried
+back is different. Conversely, conspicuously different descriptions may prove
+to be presentations of the same operational construction. Neither outcome is
+settled by appearance or by vocabulary. We need the transports, the retained
+distinctions, and the actual comparison at return.
+
+This inquiry grew out of building PIE, rather than being applied to it after
+the fact. The project accumulated physical constructions, mathematical
+constraints, failed descriptions, operator definitions and executable tools.
+The same inquiry repeatedly returned to earlier objects with a different
+capacity to read them. An archived name could disappear while its function
+survived in several descendants. A numerical coincidence could become a
+question about the generating routes that produced the numbers. A failed
+aperture could become a request to recover the carrier it had erased.
+
+PIE is the project name for the executable research system considered here.
+Its relevant operations preserve an input, a declared transformation, the
+executed consequence and a comparison with the initial demand as separate
+records. A \emph{pile} is a structured demand: capabilities, constraints,
+constituent evidence, and the relations still requiring construction.
+A \emph{seat} is an explicitly assigned operational role, not an assertion of
+physical truth. \emph{Residue} is an unresolved distinction retained with its
+scope and consequence. These terms will be realized by explicit maps and
+finite decision rules below.
+
+The recent research made those moves callable. The development objective was
+to expose mechanisms through native tool contracts, source-bound examples,
+skills and actual returned consequences. The deliverable was not a proof that
+the user's thinking, a physical theory and software execution are universally
+identical. Those are three realizations whose possible common structure
+motivates the work. The immediate payoff is the construction and use of a
+research system, including whatever is discovered while constructing it.
+
+
+The manuscript therefore has two connected subjects. One is the proposed
+description/transport framework. The other is the concrete sequence by which
+its constraints became a running research path. Their connection is visible
+only if the actual evidence is retained: what was supplied, what was inferred,
+what executed, what failed, and which distinctions remain open.
+
+\subsection{What the evidence consists of}
+This paper supplies its definitions, assumptions, proofs, finite inputs,
+decision rules and numerical conventions directly. The internal constructions
+are original project material developed in the sections and appendices below;
+they are not citations to unavailable publications. References identify public
+mathematical literature or the publicly available authoring software.
+The archived software executions are reported observations. Their relevant
+mathematical inputs and outputs are reproduced here so the argument can be
+checked without access to the project repository. Documentary source hashes
+and machine-specific receipts remain in the authors' audit record, outside
+the reader's dependency chain.
+
+There are four claim roles throughout the paper:
+\emph{observation}, \emph{formal result}, \emph{hypothesis}, and
+\emph{design commitment}. A report about an earlier execution remains a report
+unless its actual witness is also supplied. A finite algebra example remains
+finite algebra. This preserves the research's substance without requiring all
+of its scientific questions to close before it can be written down.
+
+\section{Prior work: what holonomy and conjugacy already mean}
+
+\subsection{Geometric holonomy}
+In differential geometry, a connection specifies transport, and a closed base
+path induces a transformation of the fiber over its starting point.
+Ambrose and Singer relate curvature to the holonomy structure of a connection
+\cite{AmbroseSinger1953}. De la Ossa's lecture notes give the operational
+picture in terms of parallel transport of vectors around loops
+\cite{DeLaOssa2010}. These are antecedents for a precise question: after the
+base reference returns, what transformation remains on the carried object?
+They do not make every recurring process a geometric connection.
+
+The distinction between base closure and fiber return is useful here. Closing
+a route does not require every carried component to return unchanged.
+Conversely, a closed route can have identity transport. A connection,
+admissible path and fiber must be specified before the term is used in its
+strict geometric sense. Our finite model below supplies the discrete
+counterpart: explicit invertible edge maps on a graph.
+
+\subsection{Physical realizations of path-dependent return}
+Berry derives an additional geometric phase for an adiabatically transported
+quantum eigenstate around a parameter circuit \cite{Berry1984}. Simon
+identifies this phase with holonomy in a Hermitian line bundle
+\cite{Simon1983}. These works show why returning the external parameters need
+not erase information about transport. Their spectral and adiabatic conditions
+belong to those physical constructions; they are not supplied merely by using
+the word ``return'' in a research workflow.
+
+Wilson's lattice gauge construction supplies a discrete physical precedent
+for ordered link variables and gauge-invariant loop observables
+\cite{Wilson1974}. Its relevance is methodological: the composed route
+contains information that endpoint labels alone omit. No confinement or
+geometric-phase result is being claimed for PIE's numerical constant
+candidates on this basis.
+
+\subsection{Conjugate systems and weaker relations}
+For dynamical systems $(X,F)$ and $(Y,G)$, topological conjugacy requires a
+homeomorphism $h:X\to Y$ satisfying
+\begin{equation}
+ h\circ F=G\circ h.
+ \label{eq:conjugacy}
+\end{equation}
+Bruin's notes distinguish this from a semiconjugacy, where the intertwining map
+may be many-to-one \cite{BruinNotes}. Conjugacy relates dynamics through an
+invertible presentation change; equal labels, equal dimensions or equal
+spectra do not supply that map. Similarity of matrices is a corresponding
+linear notion. An involution $J^2=\id$ is a different condition again.
+
+This distinction matters because the PIE archive uses ``conjugate'' in several
+roles: rank exchange, paired operational lanes, local orientation reversal,
+and the host plan's authority-role involution. The manuscript retains those
+roles rather than inferring that all are conjugate dynamical systems. The new
+connection proposed here is not a priority claim about holonomy or conjugacy.
+It is a recoverable way to join the project's existing descriptive and
+construction mechanisms to those established ideas.
+
+\section{The internal antecedent: generator, cut product and reservoir}
+\label{sec:internal}
+
+The earlier internal specification \emph{Multi-Faceted Holonomy} already has
+the required three-part organization (specified here in Equation~\eqref{eq:split}):
+\begin{equation}
+ X=\Pi X\Pi+I_X+QXQ,
+ \qquad Q=1-\Pi,
+ \qquad I_X=[\Pi,[\Pi,X]].
+ \label{eq:split}
+\end{equation}
+For an idempotent projector, the double commutator is the off-diagonal part
+$\Pi XQ+QX\Pi$. In the source's world-fixed chart, $QXQ$ is the observed
+reservoir, $\Pi X\Pi$ is an inferred sufficient generator, and $I_X$ is the
+structured product of the cut. The cut is inferred from their relation. It is
+not simply installed as a scalar or assigned to one of the three terms.
+
+
+The product $I_X$ may carry partitions, crossing relations, changed causal
+paths, provenance and unresolved debt. Treating it as one score would erase
+information needed to recover how the construction happened. This is already
+an operational demand in the source: a model proposal, world consequence and
+return map must remain distinguishable even when they belong to one transaction.
+
+\subsection{Action and information have different directions}
+The source explicitly pairs
+\begin{equation}
+ \begin{aligned}
+ \text{action}:&\quad \Pi X\Pi\longrightarrow I_X\longrightarrow QXQ,\\
+ \text{information}:&\quad QXQ\longrightarrow I_X\longrightarrow\Pi X\Pi.
+ \end{aligned}
+ \label{eq:directions}
+\end{equation}
+The first writes a consequence; the second returns it to the construction.
+Being able to recover a frozen proposer from a removable adapter establishes
+a return property. It does not, by itself, establish that the adapted proposer
+performs the intended world action. The two directions need their own evidence.
+
+A generic action/information composite can be noninvertible. Accordingly, its
+departure from identity is called a \emph{return defect} here. It realizes
+strict discrete holonomy only after the stronger transport structure in
+Section~\ref{sec:model} is supplied. This preserves the internal specification's
+research purpose while distinguishing its broader usage from the geometric
+definition.
+
+The earlier document associates zero, bounded recurrent, and divergent defects
+with frozen, living and runaway behavior. Those are local developmental
+interpretations, not mathematical consequences of holonomy alone. An exact
+recovery can have zero defect and still be useful; a norm-preserving nontrivial
+loop need not learn anything. The manuscript does not silently promote that
+qualitative vocabulary into a general theorem.
+
+\subsection{The invariant seat can change}
+The later \emph{Gauge of the Invariant Seat} extension makes the reference
+choice explicit (defined here by the following reference choices). It distinguishes:
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Chart & Reference held fixed & Other compared roles\\
+\midrule
+World-fixed & $QXQ$ & generator and cut product\\
+Relation-fixed & $I_X$ & acting and acted-upon terms\\
+Generator-fixed & $\Pi X\Pi$ & world and interface\\
+\bottomrule
+\end{tabular}
+\end{center}
+Its zero is a local coordinate for the comparison, not an assertion that the
+referenced object is physically absent. The relation-fixed grammar and
+world-fixed holonomy description can coexist when a declared transition
+re-references them. Their common decomposition does not force identical seat
+assignments.
+
+The extension leaves a dedicated generator-fixed realization and a fully
+seat-independent project holonomy open. Those are retained research relations.
+An abstract permission to exchange seats is not yet an implemented transport
+of every component. This is precisely why the present manuscript requires
+actual maps before subtracting returns across charts.
+
+\section{A small formal model of descriptive transport}
+\label{sec:model}
+
+\begin{definition}[Descriptive chart]
+A chart $b$ comprises an admitted carrier $V_b$, a declared reference $r_b$,
+an aperture $A_b$, and the distinctions retained by that aperture. A readout
+is written $D_b(x;r_b)$. The object/reference roles need not be interchangeable,
+nor do they limit $V_b$ to two elements.
+\end{definition}
+
+The aperture makes ``same'' task-relative:
+\begin{equation}
+ x\sim_{A_b}y\quad\Longleftrightarrow\quad A_bx=A_by.
+ \label{eq:aperture_equivalence}
+\end{equation}
+This equality is equality of the specified readout. It is not an automatic
+identity of source objects, histories or all available observations.
+
+\begin{definition}[Transport and return]
+A directed edge $e:b\to c$ carries a declared map $T_e:V_b\to V_c$. For
+$\gamma=(e_1,\ldots,e_m)$, its transport is
+\begin{equation}
+ T_\gamma=T_{e_m}\cdots T_{e_1}.
+ \label{eq:path_product}
+\end{equation}
+If the terminal and initial chart are the same, this is a return endomorphism.
+If the edge maps are invertible, with inverse transport assigned to reversed
+edges, the closed product is a discrete holonomy operator $H_\gamma$.
+\end{definition}
+
+The ordered path is part of the object being compared. Two histories can end
+at the same label and induce different operators. Conversely, changing only
+the coordinate presentation can leave every operational consequence unchanged.
+
+\begin{proposition}[An invariant need not freeze the return]
+If $p_c(T_ex)=p_b(x)$ for every edge $e:b\to c$, then a closed path satisfies
+$p_b(H_\gamma x)=p_b(x)$. This does not imply $H_\gamma=\id$.
+\end{proposition}
+\begin{proof}
+Substitute the edgewise equalities along the ordered path. The last scalar
+equals the first. A nonidentity orthogonal matrix preserves the Euclidean
+quadratic form, providing a counterexample to the stronger conclusion.
+\end{proof}
+
+
+This is the precise sense in which conservation and changed organization can
+coexist. Different calibrations may preserve different functions $p$; those
+preservations must not be collapsed into a single unspecified sameness.
+
+\begin{proposition}[Conjugate loop presentations]
+Suppose invertible maps $h_b:V_b\to V'_b$ satisfy, on every edge,
+\begin{equation}
+ T'_eh_b=h_cT_e.
+ \label{eq:edge_conjugacy}
+\end{equation}
+Then $H'_\gamma=h_bH_\gamma h_b^{-1}$ for a loop based at $b$.
+\end{proposition}
+\begin{proof}
+Write $T'_e=h_cT_eh_b^{-1}$ and expand the product. Each adjacent
+$h_b^{-1}h_b$ cancels. The closing chart equals the initial chart, leaving
+the stated similarity. In finite dimensions, trace and characteristic
+polynomial are therefore the same.
+\end{proof}
+
+
+With a noninvertible $h$, the intertwining relation can still give
+$H'_\gamma h=hH_\gamma$, but it no longer gives an inverse or full source
+recovery. That weaker statement is useful rather than defective: it states
+exactly what the selected readout retains.
+
+\begin{proposition}[Pure reference changes cancel]
+If one single-valued family of invertible chart identifications $h_b$ gives
+$T_e=h_ch_b^{-1}$ on every edge, each closed product is identity.
+\end{proposition}
+\begin{proof}
+The product telescopes to $h_bh_b^{-1}$. Thus relabelling alone cannot
+produce a nontrivial return under these hypotheses.
+\end{proof}
+
+
+\begin{proposition}[A lost distinction cannot be read downstream]
+If $Ax=Ay$ but $f(x)\ne f(y)$, no function $g$ satisfies $f=g\circ A$ on
+a domain containing both states.
+\end{proposition}
+\begin{proof}
+Such a $g$ would imply $f(x)=g(Ax)=g(Ay)=f(y)$, a contradiction.
+An additional retained channel $B$ changes the problem: if
+$\left[\begin{smallmatrix}A\\B\end{smallmatrix}\right]$ is injective on
+the admitted carrier, joint recovery may exist.
+\end{proof}
+
+
+The four propositions are elementary consequences of the supplied definitions.
+Their proofs are included so that the descriptive proposal has inspectable
+mathematical content without being mistaken for a new theorem about all
+cognition or physics.
+
+\section{Exact controls and native execution}
+\label{sec:controls}
+
+A four-edge graph gives a compact nontrivial example. Let
+\begin{equation}
+ A=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix},\qquad
+ B=\begin{pmatrix}1&0&0\\0&0&-1\\0&1&0\end{pmatrix}.
+\end{equation}
+The ordered edge maps are $A,B,A^{-1},B^{-1}$, giving
+\begin{equation}
+ H=B^{-1}A^{-1}BA=
+ \begin{pmatrix}0&0&-1\\1&0&0\\0&-1&0\end{pmatrix},\quad
+ H(1,2,3)^T=(-3,1,-2)^T.
+ \label{eq:controlH}
+\end{equation}
+The squared norm remains $14$, but the state changes. The characteristic
+polynomial is $\lambda^3-1$. These are synthetic finite algebra controls,
+not observed physical rotations.
+
+For a second presentation, take
+\begin{equation}
+ C=\begin{pmatrix}1&1&0\\0&1&0\\0&0&2\end{pmatrix}.
+\end{equation}
+Conjugating every edge by $C$ gives
+\begin{equation}
+ H'=CHC^{-1}=\begin{pmatrix}1&-1&-1/2\\1&-1&0\\0&-2&0\end{pmatrix}.
+\end{equation}
+This matrix is not orthogonal in the original Euclidean coordinates. It
+preserves the transported metric $C^{-T}C^{-1}$ instead. The reference metric
+must travel with the change of presentation; otherwise an apparent failure
+of conservation would be manufactured by an inconsistent comparison.
+
+Finally, charts with identifications $h_0=I$, $h_1=A$, $h_2=BA$, $h_3=B$,
+$h_4=I$, and edge maps $h_{i+1}h_i^{-1}$ give an identity loop. This is the
+control distinguishing transport structure from a series of coordinate changes.
+
+Twelve exact checks verify these identities, the order dependence, transported
+metric and the rank-exchange example below. The three cases were also sent through the installed \texttt{ReadoutTransport} operation. Those archived executions returned the matrices and readouts displayed above; the proofs and Appendix~\ref{app:controls} make their mathematical content independently checkable. 
+
+\section{The earlier conjugate construction}
+\label{sec:ranks}
+
+The recovered operational-lane package uses a carrier $n=11$ and ranks
+$k\in\{5,6\}$ (the finite construction given below). Its selected, interface and reservoir
+counts are
+\begin{equation}
+ S=k^2,\qquad I=2k(n-k),\qquad R=(n-k)^2,
+ \qquad S+I+R=n^2.
+\end{equation}
+Thus
+\begin{equation}
+ (S,I,R)=(25,60,36)\longleftrightarrow(36,60,25).
+ \label{eq:rankcut}
+\end{equation}
+The paired matrices are
+\begin{equation}
+ B_5=\begin{pmatrix}25&30\\30&36\end{pmatrix},\quad
+ B_6=\begin{pmatrix}36&30\\30&25\end{pmatrix},\quad
+ P=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\end{equation}
+Direct multiplication gives $PB_5P=B_6$, $P^2=I$, and both spectra are
+$\{61,0\}$. The exchanged partitions retain the same interface count.
+
+
+The project associates this finite rank construction with two operational realizations. One is cyclic,
+with minimal sufficient selection and a return through the hidden seat. The
+other is an acyclic derivation DAG, with a maximum-entropy selection
+description and proof-rank heredity. Here their shared interface means the retained off-diagonal count $I=60$; it does not assert a shared whole-system mechanism. A proof DAG cannot be declared
+dynamically conjugate to the cycle just because the rank blocks are similar.
+Equation~\eqref{eq:conjugacy} would require an additional whole-system map.
+
+That distinction is productive for the new framing. It permits a common
+conservation/comparison face without erasing how each lane constructs its
+descendants. The dichotomy is not simply the rank pair. It is the local
+relation by which either realization becomes describable and comparable,
+including the choice of reference held fixed.
+
+\section{From doodle grammar to the physical construction}
+\label{sec:cascade}
+
+The archived fine-structure pullback supplies a particularly clear example of
+why generating routes matter. The recovered intended construct comparison is
+\begin{equation}
+ K_{\mathrm{phys}}^{\mathrm{intended}}
+ =\frac{K_{\mathrm{model}}^{(\alpha)}}{Z_0^{(\beta)}}=\Omega,
+ \quad Z_0^{(\beta)}=\frac{2\pi}{\beta},
+ \quad K_{\mathrm{model}}^{(\alpha)}=\frac{11}{4\alpha_{\mathrm{fs}}},
+\end{equation}
+or
+\begin{equation}
+ \boxed{\frac{11}{4\alpha_{\mathrm{fs}}}=\Omega\frac{2\pi}{\beta}.}
+ \label{eq:pullback}
+\end{equation}
+The archive records this as a construct-level closure. Its later dimensional
+export under the same name is a different role. Recovering the name's history
+matters because the original job was to constrain transformations of the
+construction, not merely to report a downstream curvature number.
+
+
+With $\beta=1/60$, the rank-cut branch gives
+\begin{align}
+ D&=S+R=61,& F&=|S-R|=11,& F^2+I^2&=D^2,\\
+ \Lambda_A&=11/4,&\Lambda_B&=11/5,&
+ m_A&=121/\Lambda_A=44,\\
+ M&=44I=2640,&\Theta&=M+1=2641,&
+ \Omega&=\frac{2640}{2641},\quad\rho=\frac1{2641}.
+\end{align}
+The identity $1=\Omega+\rho$ keeps retained face and residue together.
+The separate optimized constants normalization
+$C_{\mathrm{constants}}$, defined in Appendix~\ref{app:discovery}, is not this $\Omega$. Combining their names would
+erase a real branch distinction in the recovered cascade.
+
+The EM--gravity branch supplies the next construction on which the original
+admissibility job can be exercised. The conventional proton--proton
+factorization and the carried project candidate are
+\begin{align}
+ \left.\frac{F_{\mathrm{EM}}}{F_G}\right|_{pp}
+ &=\alpha_{\mathrm{fs}}\left(\frac{m_{\mathrm{Pl}}}{m_p}\right)^2,\\
+ \log_{10}\left(\frac{F_{\mathrm{EM}}}{F_G}\right)_{\mathrm{candidate}}
+ &=36+\frac{11}{2|I_X|}
+ +\log_{10}\left(1+\frac{8\beta^2}{5}\right).
+ \label{eq:forcecandidate}
+\end{align}
+Here $m_{\mathrm{Pl}}=\sqrt{\hbar c/G}$ is the unreduced Planck mass,
+$m_p$ the proton mass, $\alpha_{\mathrm{fs}}=k_e e^2/(\hbar c)$ the
+fine-structure constant and $k_e$ Coulomb's constant. Dividing
+$k_e e^2/r^2$ by $Gm_p^2/r^2$ gives the first identity directly.
+The candidate's $|I_X|$ denotes the scalar interface count $I=60$ in this
+branch; it is not a norm of the operator $I_X$ in Equation~\eqref{eq:split}.
+The repeated notation is resolved by this explicit typing.
+
+The project contribution is not that writing these two expressions proves
+them equal. It is a coupled generating/readout construction against which
+internal transformations can be tested. Losing support, residue, physical
+correspondence or provenance changes the resulting admission question.
+
+This is the collision the user was seeking: a physical construction in which
+the original $K_{\mathrm{phys}}$ idea can operate. The numerical discrepancy
+is retained rather than converted into a grade of truth. The same symbol
+$K_{\mathrm{phys}}$ has also named an abstract realization scaffold elsewhere;
+the distinct roles are the dimensionless admissibility ratio, a dimensional export, and a realization scaffold; they are not interchangeable.
+
+\section{The research movement became an executable path}
+\label{sec:research}
+
+The recent \texttt{ResearchDiscovery} composition realizes a bounded version
+of
+\begin{equation}
+ \text{pressure}\longrightarrow\operatorname{Abstract}_Y
+ \longrightarrow J\longrightarrow\operatorname{Invert}_J
+ \longrightarrow\operatorname{LawBreak}(J)
+ \longrightarrow\text{candidate or residue}.
+ \label{eq:discovery}
+\end{equation}
+The four executable components recover the bound input, abstract compatible
+owner candidates, recover inverse sufficient conditions and discriminate
+them through condition deletion and a reordered control. The supplied formal
+face is a Boolean decision rule, not unstructured prose.
+
+In the actual recorded EM--gravity/$K_{\mathrm{phys}}$ execution, the selected
+candidate is \texttt{coupled\_K\_phys}. The sufficient condition set retains
+support, residue, physical/readout correspondence and provenance. Deleting
+each produces a counterexample within that finite face. Eleven transformed
+constructions retain three admissions, seven rejections and one missing
+bridge; the reordered control survives (Appendix~\ref{app:discovery}).
+
+
+The Boolean rule and candidate descriptions are source-bound inputs. The
+solver checks their consequences. The coordinating LLM selects and supplies
+the semantic face; the runtime does not claim to derive all of it from prose.
+That separation makes the automation inspectable: generation, checking,
+execution and returned consequence each leave a different descendant.
+
+The Qwen construction path has the same distinction. In the documented
+response-selection work, the two resident roles made compact finite choices:
+preserve a declared reference constraint and select an admitted source. Raw
+decodes, token evidence, checkpoint hashes and deterministic expansion were
+retained. The checked composition then actually executed. That is evidence of
+a generated selection and an executed construction, not evidence that the
+model derived the archived action from first principles.
+
+\subsection{What discovery adds to its own description}
+A research result can require a new aperture, a new transport, or a revised
+admissible grammar. The unchanged part is not necessarily the initial wording.
+It may be the object to recover, the question being preserved, or the
+consequence that a replacement construction must explain.
+
+This gives a concrete operational interpretation of the user's earlier
+insight: research can construct missing compilation rules. The system does
+not know the completed rule in advance merely because the transformations
+used to discover it have familiar names. Their composition, domain and
+required interfaces are part of what the inquiry produces.
+
+\section{Constructing and selecting a response producer}
+\label{sec:producer}
+
+The recovered archive treats $R^a{}_i$ as a response/reference producer,
+upstream of a response frame, metric and curvature descendants. It is not the
+Ricci scalar. The functional action includes an equation
+$\delta S_{\mathrm{engine}}/\delta R^a{}_i=0$; locating that equation and
+constructing a clean finite family are different accomplishments.
+
+The exercised clean producer rule can be written
+\begin{equation}
+ R=s\,\diag(\Lambda/\zeta,\Lambda/\zeta,\Lambda),\qquad s\in\{-1,+1\}.
+ \label{eq:producer}
+\end{equation}
+The bound clean restriction supplies $\zeta^2=2$. Selecting the older clean
+scale branch supplies $\Lambda=11/4$; the broader case also retains
+$\Lambda=11/5$. For the identity bridge and the declared positive spatial
+metric, the first branch gives
+\begin{equation}
+ g=R^TR=\diag(121/32,121/32,121/16),\qquad
+ \frac{g_L}{g_T}=2.
+ \label{eq:metric}
+\end{equation}
+The ratio follows from the actual constructed producer and bridge, rather
+than being copied into the result. A separate parameter variation returns
+$9/4$, showing that this readout is not hardcoded to $2$
+(Appendix~\ref{app:producer}). 
+
+Explicit restrictions select progressively smaller families
+(Appendix~\ref{app:producer}):
+\begin{center}
+\begin{tabular}{p{.68\linewidth}r}
+\toprule
+Admitted restriction & Survivors\\
+\midrule
+Clean anisotropy, two scales, both producer signs & 4\\
+Also select the clean scale branch & 2\\
+Also restrict the orientation domain & 1\\
+Exclude the required anisotropy root & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The zero-survivor case does not fabricate a fallback. The one-survivor case
+is unique within the supplied finite fiber. The action selecting the general
+field still needs numerical functionals, couplings, fields and boundary data
+pulled into the chosen family. 
+
+The result illustrates the manuscript's broader point. An initially
+uninterpreted primitive becomes useful through constrained construction and
+readout. What was previously a missing input can become a generated object.
+But additional restrictions remain visible as additional premises; they are
+not silently absorbed into the word ``theory.''
+
+\section{Null recovery: change the carrier, then continue}
+\label{sec:null}
+
+The two opposite signs in Equation~\eqref{eq:producer} give the same metric.
+In the clean branch, their determinants are
+\begin{equation}
+ \det R_{-}=-\frac{1331}{128},\qquad
+ \det R_{+}=+\frac{1331}{128}.
+\end{equation}
+Thus the metric-only aperture cannot distinguish this pair, while a retained
+source-derived determinant carrier can. The canonical null law is
+\begin{equation}
+ N_{\mathcal A}(e)=0\quad\not\Rightarrow\quad e=0
+ \quad\not\Rightarrow\quad\operatorname{Delete}(e).
+ \label{eq:null}
+\end{equation}
+It is a construction instruction: recover a useful complementary, upstream,
+higher-order or intervention route when one is available. It does not
+manufacture information from identically zero channels.
+
+For the declared signature
+\begin{equation}
+ \sigma(R)=(g_{11},g_{22},g_{33},\det R),
+\end{equation}
+the actual erased case has joint rank $3$ and reports
+\texttt{LOCALLY\_NULL\_JOINTLY\_LOST}. The retained case has rank $4$,
+reports \texttt{LOCALLY\_NULL\_RECOVERABLE}, and supplies an exact left
+inverse (Appendix~\ref{app:null}). 
+
+This recovers the supplied signature and distinguishes these clean variants.
+It does not reconstruct an arbitrary matrix $R$ from four numbers. The
+coordinating LLM selected the determinant carrier; the runtime executed the
+explicit maps. Nor does distinguishing the two signs choose a physical
+orientation. Recovery and selection answer different questions.
+
+\subsection{The shell calibration}
+The two-sector shell example makes the same issue visible without producer
+notation. Let
+\begin{equation}
+ E(x_1,x_2)=\left(\frac{x_1+x_2}{2},\frac{x_1+x_2}{2}\right),\quad
+ O(x_1,x_2)=\left(\frac{x_1-x_2}{2},\frac{-x_1+x_2}{2}\right).
+\end{equation}
+Then $E(10,10)=E(13,7)=(10,10)$, while their odd channels are $(0,0)$
+and $(3,-3)$. Also $E(x)+O(x)=x$. The joint transport is recoverable;
+the even-only projection is not. The source-state quadratic $(x_1-x_2)^2$
+distinguishes the states, whereas applying the analogous quadratic to their
+equal even outputs cannot do so. The probe is measured on the source state before the even projection; its two values are $0$ and $36$ (Appendix~\ref{app:null}). 
+
+The discovery is therefore not simply to label a zero as contextual. It is to
+use that context to recover the next construction: retain the missing channel,
+move the measurement upstream, or state the exact extra input needed. This
+is how a null result becomes productive rather than terminal.
+
+\section{What the synthesis says about research}
+
+The local distinction and the return loop now have concrete roles. A
+description selects what can be read. A construction exposes consequences.
+A return makes those consequences comparable with the question that produced
+the construction. A remainder can identify the next missing relation. The
+resulting modification may change the description as well as the object.
+
+The temptation is to demand that the fingerprints of a correct construction
+already arrive in recognizable, organized forms. The history here exhibits
+the opposite possibility. A useful object may first appear as a hole
+constrained by its descendants, an ambiguous reused name, a mismatched
+normalization, or a return carrying information the original aperture could
+not read. The organization required to describe it can be an output of the
+research. Treating that organization as a prior condition would block the
+very construction that supplies it.
+
+This does not turn arbitrary adjustment into evidence. It changes what must
+be recorded. When the scope, representation or rule changes, the old
+construction and its pressure remain recoverable, the new relation is
+explicit, and the consequences can be compared on a lawful common face.
+An unexplained adjustment stays open. A recovered bridge is not rejected
+merely because it was discovered after the first description.
+
+\subsection{Authorship and conditional necessity}
+One chooses a question, admitted operations or a target state. Conditional
+consequences may then be forced. Generalizing the scope does not erase this
+coexistence; it changes which premises are being held fixed and therefore
+which necessity statement is available. If two source constructions commute
+with a transport, a conclusion may survive the change. If they do not,
+the failed relation is part of the result.
+
+The manuscript's exact controls demonstrate this modestly: preserving a norm
+does not choose a unique return; adding an intertwining map establishes a
+specific equivalence; erasing a determinant removes a specific distinction.
+The general research viewpoint is that these are not merely cautions against
+future mistakes. They are routes for recovering mistakes already embedded
+in descriptions: a chosen convenience may have been promoted into an
+existence requirement, or an omitted carrier may have been mistaken for
+an absent object.
+
+\subsection{Three realizations, one working question}
+The user's cognitive movement between research objects, the physical
+constructions being investigated, and the scripted tools realizing those
+movements are not treated as interchangeable evidence. The common-structure
+question is whether appropriate transports can relate their generating and
+selection mechanisms. A useful plugin can be built while that question
+remains open. Each newly exercised mechanism supplies a more explicit place
+to investigate it.
+
+The phrase \emph{a description of everything} names the ambition and history
+of the project. In this manuscript its practical consequence is a source of
+worked examples and operator demands. The manuscript does not impose a
+completed universal identification as an entry gate to that work. Equally,
+native execution does not silently turn every physical candidate or semantic
+interpretation into an established law.
+
+\section{Operational realization of this manuscript}
+
+The manuscript itself follows the recovered proof-closure discipline
+(Appendix~\ref{app:closure}). The governing theorem packet keeps assumptions, claim,
+proof descendants, boundary, residue and provenance distinct. Its admitted
+soundness and recoverability requirements concern theorem seating. They
+allow an open research manuscript to retain hypotheses without presenting
+them as closed theorems. 
+
+The authoring path is
+\begin{equation}
+ \begin{aligned}
+ &\text{existing pile}\longrightarrow\text{manuscript sub-pile}\\
+ &\longrightarrow\texttt{PrepareManuscript}\longrightarrow\text{authored TeX}\\
+ &\longrightarrow\texttt{CompileManuscript}.
+ \end{aligned}
+\end{equation}
+The preparation checks the current law and evidence bindings and retains the
+claim ledger. Compilation runs the local TeX engine and returns a real PDF
+with build evidence. OpenResearch's \texttt{orx-paper} authoring mechanics
+are adapted inside this PIE-owned path; OpenResearch did not run the physical
+experiments or own the research project \cite{ORX}.
+
+The orchestration layer, ENGINE, retains the demand and the returned
+consequence at each development stage. Preparation checks byte identity and
+keeps claim roles; compilation checks that the authored document renders.
+Neither operation supplies a missing physical premise or proves a theorem
+because a PDF exists. The current revision changes presentation and exposes
+the existing inputs. Earlier scientific and software executions are not
+described as newly repeated experiments.
+
+\section{Conclusion and next usable questions}
+
+The recovered construction offers a precise reading of the proposed title.
+The dichotomy is a local act of distinction relative to a reference. The
+facets are the different structured products that act makes available or
+leaves unread. Holonomy is strict closed transport where the corresponding
+map structure exists; the more general research cycle has a return defect
+whose information and loss must be inspected on their own terms.
+
+The recent PIE work provides more than an analogy. It has actual finite
+executions for candidate discrimination, constructed producers, source-to-readout
+transport and recovery of distinctions lost by a visible aperture. The
+conjugate-rank construction gives an exact shared interface without erasing
+different operational lanes. The new controls distinguish changed return
+under conservation from pure relabelling. Together these supply a workable
+language for investigating how a construction and the means of describing it
+can develop through the same inquiry.
+
+The next useful questions are localized: construct the dedicated
+generator-fixed transport; test a proposed seat-independent return quantity;
+pull the numerical action into a richer producer family; or supply a lawful
+transport between two presently separate realizations. None requires
+discarding the current results or claiming that the remaining scientific
+questions have already been settled.
+
+\clearpage
+\appendix
+\section{A reproducible finite discovery construction}
+\label{app:discovery}
+
+\subsection{Three policies and their exact decision domain}
+Write $s,r,p,v\in\{0,1\}$ for retained support, residue, physical/readout
+correspondence and provenance. The domain is all $2^4=16$ valuations.
+The three supplied policies set the admission variable $a$ by
+\begin{equation}
+ a_{\mathrm{internal}}=s,\qquad
+ a_{\mathrm{scalar}}=p,\qquad
+ a_{\mathrm{coupled}}=s\land r\land p\land v.
+ \label{eq:policies}
+\end{equation}
+The requested property is $a\Rightarrow(s\land r\land p\land v)$.
+The first policy fails at $(s,r,p,v)=(1,0,1,1)$; the second fails at
+$(0,1,1,1)$. The coupled policy satisfies it and admits $(1,1,1,1)$.
+The latter nonempty admission is required: the reject-everything policy
+$a=0$ would otherwise satisfy the implication vacuously.
+
+For the surviving policy, search all subsets $U$ of the four conditions.
+Require that $\bigwedge U$ be satisfiable and that it imply the coupled
+admission. The unique inclusion-minimal sufficient set is all four
+conditions. Deleting any one leaves a counterexample with that condition
+false and the other three true. Reordering their conjunction leaves the
+result unchanged. Exhaustive Boolean enumeration reproduces this solver
+result; no repository-specific solver or private data are needed.
+This is the executable meaning of owner abstraction, inverse sufficient
+conditions and deletion discrimination in this example. The candidate
+policies and their interpretation are supplied premises, not inferred laws
+of physics.
+
+\subsection{The numerical construction that supplies the conditions}
+Let $u=2\pi$, $\beta=1/60$, $\Omega=2640/2641$ and $\rho=1/2641$.
+Besides that retained normalization, let $\Omega_q$ be a distinct, externally
+supplied mass-branch coordinate. The construction is
+\begin{align}
+ \alpha&=\frac{11\beta}{4u\Omega},&
+ r_{pe}&=\frac{\Omega_q}{\epsilon}
+       \left(1+\frac\beta4\right)
+       \left(1+\frac{s_0\beta}{44}\right),\\
+ m_{\mathrm{Pl}}&=\sqrt{\hbar c/G},&
+ q&=\frac{m_p/m_{\mathrm{Pl}}}{r_{pe}^{\mathrm{ref}}},\\
+ F_{\mathrm{constructed}}&=\frac{\alpha}{(r_{pe}q)^2},&
+ F_{\mathrm{reference}}&=\frac{k_e e^2}{Gm_p^2},\\
+ L_{\mathrm{candidate}}&=36+\frac{11}{2I}
+               +\log_{10}(1+8\beta^2/5),& I&=2k(11-k).
+ \label{eq:fullnumeric}
+\end{align}
+Here $r_{pe}$ is the generated proton/electron mass ratio and $q$ is the
+electron/Planck bridge formed from the supplied reference ratio. This use
+of a reference ratio is an input, not an independently derived electron
+mass. The value $\Omega_q$ is not $\Omega$.
+
+All floating inputs used in the recorded example are given here. They are
+fixed historical calculation inputs, not a claim to replace current
+recommended values; NIST supplies the conventional constants reference
+\cite{NISTConstants}.
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+Input & Value\\\midrule
+$n,k$ & $11,5$\\
+$\epsilon$ & $0.0006631455962162305$\\
+$\Omega_q$ & $1.2124998920863397$\\
+$s_0$ & $0.18700344626421092$\\
+$r_{pe}^{\mathrm{ref}}$ & $1836.152673426$\\
+$k_e$ & $8987551792.3\ \mathrm{N\,m^2\,C^{-2}}$\\
+$e$ & $1.602176634\,10^{-19}\ \mathrm C$\\
+$G$ & $6.6743\,10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$\\
+$m_p$ & $1.67262192595\,10^{-27}\ \mathrm{kg}$\\
+$\hbar$ & $1.054571817\,10^{-34}\ \mathrm{J\,s}$\\
+$c$ & $299792458\ \mathrm{m\,s^{-1}}$\\
+\bottomrule
+\end{tabular}\end{center}
+The separate normalization is
+\begin{equation}
+ C=1-\left(\frac{\beta^2}{120}-\frac{2\epsilon^2}{16}\right)
+   =0.9999977401554454\quad\hbox{for these inputs}.
+\end{equation}
+Its normalization trial multiplies both $\alpha$ and $r_{pe}$ by $C$.
+Reconstruction equalities use relative tolerance $10^{-11}$ and zero
+absolute tolerance. This tolerance compares reconstructions of the same
+calculation; physical agreement is not an admission predicate.
+
+For clarity, the twelve tests are stated explicitly. Support is the
+conjunction of $n=11$, $k\in\{5,6\}$, $S+I+R=121$, $\beta=1/I$,
+$\Omega=44I/(44I+1)$ and $u=2\pi$. Residue requires
+$\Omega+\rho=1$, $0<\Omega\leq1$, $\rho\geq0$. Physical correspondence
+requires $(11/(4\alpha))/(u/\beta)=\Omega$ and preservation of baseline
+$\alpha$ and $F_{\mathrm{constructed}}$. Provenance requires the displayed
+generated $r_{pe}$, fixed reference $\alpha_{\mathrm{reference}}$ and
+$F_{\mathrm{reference}}$, and no post-construction retuning of $q$.
+The reference fine structure is $k_e e^2/(\hbar c)$.
+A missing bridge makes the force comparison unknown, rather than false.
+Known failed tests take precedence over unknown ones when assigning rejection.
+
+\subsection{All eleven interventions and their returned groups}
+Each row starts afresh from the baseline. A $1$ is a passed group, $0$ a
+failed group and $?$ a missing comparison. ``Admit'' is bounded to these
+construction checks.
+\begin{center}\small
+\begin{tabular}{p{.55\linewidth}cccc l}
+\toprule
+Intervention & $s$ & $r$ & $p$ & $v$ & Result\\\midrule
+Identity &1&1&1&1& Admit\\
+Complement $k=6$, same EM channel &1&1&1&1& Admit\\
+Coherent kg-to-g unit transport &1&1&1&1& Admit\\
+Remove orbit factor: $u=1$ &0&1&0&1& Reject\\
+Erase residue: $\rho=0$ &1&0&1&1& Reject\\
+Promote retained face: $\Omega=1,\rho=0$ &0&1&0&1& Reject\\
+Change $\beta$ alone by factor $1.01$ &0&1&0&1& Reject\\
+Replace $\Omega_q$ by $\Omega$ &1&1&0&1& Reject\\
+Apply $C$ to $\alpha,r_{pe}$ &1&1&0&0& Reject\\
+Remove bridge $q$ &1&1&?&1& Open\\
+Compensating scalar camouflage &0&0&1&0& Reject\\
+\bottomrule
+\end{tabular}\end{center}
+Unit transport replaces $(m_p,G,\hbar,k_e)$ by
+$(tm_p,G/t,t\hbar,tk_e)$ with $t=1000$; both masses then scale together.
+Scalar camouflage multiplies both $\beta$ and $\Omega$ by $1.01$, sets
+$\rho=1-\Omega$, computes the altered force, and multiplies its bridge by
+$\sqrt{F_{\mathrm{altered}}/F_{\mathrm{baseline}}}$. The two scalar
+readouts survive, but counted support, residue domain and bridge provenance
+do not. This is a constructive example of why equal outputs alone do not
+identify equal generating routes.
+
+With the displayed inputs the baseline returns
+\begin{align}
+ \log_{10}F_{\mathrm{reference}}&\simeq36.0918608988356,\\
+ L_{\mathrm{candidate}}&\simeq36.09185964355583,\\
+ \log_{10}F_{\mathrm{constructed}}-L_{\mathrm{candidate}}
+   &\simeq7.904047478746179\,10^{-7},\\
+ \log_{10}F_{\mathrm{reference}}-L_{\mathrm{candidate}}
+   &\simeq1.255279769907247\,10^{-6}.
+\end{align}
+These are different residuals against different operands. Neither is used
+as a truth grade. A common rescaling of $\beta$ and $\Omega$ can leave
+$\alpha$ fixed; reciprocal changes of $r_{pe}$ and $q$ can leave the force
+fixed. Source constraints therefore carry information those two readouts
+alone cannot recover.
+
+\section{Producer construction and finite selection, without a hidden action}
+\label{app:producer}
+The actual finite domain is
+\begin{equation}
+ \Lambda\in\{11/4,11/5\},\quad \zeta>0,\quad\zeta^2=2,
+ \quad s\in\{-1,+1\},\quad
+ R_s=s\,\diag(\Lambda/\zeta,\Lambda/\zeta,\Lambda).
+\end{equation}
+The bridge is the identity and the spatial reference metric is positive
+Euclidean. Thus $g=R_s^TR_s$, $g_L/g_T=\zeta^2$ and
+$\det R_s=s\Lambda^3/\zeta^2$. Here the same sign multiplies all three
+diagonal entries, as in the main-text producer definition.
+The restrictions $\zeta^2-2=0$ and $4\Lambda-11=0$ are explicit polynomial
+premises. They are the clean finite restriction used by the software, not
+a numerical solution of a general action field equation.
+
+After the first restriction the two scales and two signs yield four
+members. The second selects $\Lambda=11/4$ and yields two. Restricting to
+positive orientation selects $s=+1$ and yields one. To reproduce the empty
+case, instead restrict $0<\zeta\leq1$ while retaining $\zeta^2=2$:
+there is no admissible member. To reproduce the independent parameter
+control, remove the clean-anisotropy premise, take $\zeta=3/2$, and compute
+$g_L/g_T=9/4$ from the same formula. These are different domains, not a
+single domain with its rules altered invisibly.
+
+The broader proposed field has a response producer $R^a{}_i$, an internal
+index $i$, a response-frame index $a$ and a state field $\Xi$.
+It is meant to obey stationarity of an action
+$S_{\mathrm{engine}}[\Xi,R]$ with respect to both fields. The finite
+example above does not require that functional to be known. In particular,
+the relation $R^a{}_i=e^a{}_{\mu}\Pi^{\mu}{}_i$ identifies the intended
+frame/bridge roles without specifying a unique spacetime solution.
+The missing numerical functionals, couplings and boundary data remain open.
+No omitted action is being invoked as a proof of the four finite counts.
+
+\section{All maps needed for null and shell recovery}
+\label{app:null}
+Take the declared signature space $V=\mathbb R^4$, with coordinates
+$(g_{11},g_{22},g_{33},\det R)$. The transport before readout is $I_4$.
+The visible aperture and complementary retained channel are
+\begin{equation}
+ A=\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&1&0\end{pmatrix},
+ \qquad B=\begin{pmatrix}0&0&0&1\end{pmatrix}.
+\end{equation}
+For erased recovery take $B_0=(0,0,0,0)$ instead.
+Then $\rank[A;B_0]=3$, whereas $[A;B]=I_4$ has rank four and its
+left inverse is $I_4$. On the clean pair
+\begin{equation}
+ x_\pm=(121/32,121/32,121/16,\ \pm1331/128)^T,
+\end{equation}
+$Ax_+=Ax_-$ but $Bx_+\ne Bx_-$. The difference in retained determinant
+is $1331/64$. The visible metric-volume product is
+$g_{11}g_{22}g_{33}=1771561/16384$ on both states.
+These explicit matrices reproduce the reported rank and comparison
+statuses. The rank is ambient-signature rank; on the two-member family it
+expresses the loss or retention of orientation. Neither case purports to
+recover nine arbitrary matrix entries from four coordinates.
+
+For the shell example define
+\begin{equation}
+ J=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ P_+=(I+J)/2,\quad P_-=(I-J)/2.
+\end{equation}
+Then $J^2=I$, $P_+P_-=0$, and $P_++P_-=I$. The maps $E,O$ in the
+main text are precisely $P_+,P_-$. Joint recovery is addition:
+$(y_+,y_-)\mapsto y_++y_-$. A more general retained transport
+$(gP_+x,hP_-x)$, for specified nonzero scalars $g,h$, has inverse
+$y_+/g+y_-/h$ on its image. A zero even readout of a redistribution
+therefore need not erase its odd carrier. This is the complete two-sector
+algebra; no unprovided galaxy data or physical shell model is needed to
+check this calibration.
+
+\section{Proof closure as an explicit conditional construction}
+\label{app:closure}
+The project's proof discipline can be stated here without an external
+theorem packet. Fix a domain $D$, a set $K$ of admitted inference rules,
+and a packet
+\begin{equation}
+ \theta=(A,C,\mathcal P,B,\rho,\mathrm{Prov}).
+\end{equation}
+These entries mean assumptions, conclusion, proof graph, claim boundary,
+unresolved residue and provenance. The graph is finite or well-founded:
+every premise has lower rank than the conclusion it supports. A proof
+transition is sound if its premises imply its conclusion on $D$.
+Two packets are equivalent only if the admitted conclusions, interventions,
+boundaries and separator tests do not distinguish them.
+
+An essential distinction is one whose change alters a conclusion, domain,
+active obligation or equivalence class. Let $\mathcal D(\theta)$ contain
+the assumptions, inference receipts, derived claims, failures and boundaries
+made available to the recovery process. Assume a sorting map preserves
+all genuine separators, ancestry and residue. A recovery map is faithful
+on the admitted packet family if it returns each packet's correct
+equivalence class from that sorted evidence.
+
+\begin{proposition}[Conditional proof closure]
+Suppose every proof leaf is an admitted assumption or established premise,
+every edge is sound on $D$, and the graph is well-founded. Then $A$
+entails $C$ on $D$. If, additionally, essential distinctions are faithfully
+exported, sorting preserves separators, recovery is faithful, the claim
+boundary is witnessed and all active obligations are discharged, the
+packet may close on that domain. Remaining residue can be carried with
+closed status only if varying it cannot alter an admitted conclusion,
+boundary or active obligation.
+\end{proposition}
+\begin{proof}
+Well-founded induction propagates consequence from the leaves through every
+sound edge to $C$. For recoverability, suppose two admitted packets differ
+essentially but their exported, sorted evidence is identical. A recovery
+function receives the same input and returns the same class for both,
+contradicting faithfulness. Thus essential distinctions must have
+separating descendants; the stated sorting condition prevents their
+erasure. The additional closure gates inspect the boundary and unresolved
+obligations. Outcome-changing residue leaves the packet open by the
+given definition of closure; outcome-invariant residue does not change
+the established consequence. This is a conditional construction, not a
+method for deriving soundness from a packet's self-description.
+\end{proof}
+This proposition states the needed discipline directly. Byte hashes locate
+evidence; they do not establish soundness. A rendered paper can contain
+labelled hypotheses and open constructions without promoting them to
+closed theorems.
+
+\section{Independent computation from the printed controls}
+\label{app:controls}
+The following Python 3 example requires only the publicly available
+SymPy package for exact matrices. It reads no external files and contacts
+no services. The Boolean part can equally be checked by hand over sixteen
+valuations. Every matrix it uses is printed in the main text or above.
+{\scriptsize
+\begin{verbatim}
+from itertools import product, combinations
+from sympy import Matrix, eye, diag, Rational, symbols
+A = Matrix([[0,-1,0],[1,0,0],[0,0,1]])
+B = Matrix([[1,0,0],[0,0,-1],[0,1,0]])
+C = Matrix([[1,1,0],[0,1,0],[0,0,2]])
+H = B.inv()*A.inv()*B*A
+assert H == Matrix([[0,0,-1],[1,0,0],[0,-1,0]])
+x = Matrix([1,2,3])
+assert H*x == Matrix([-3,1,-2])
+assert (H*x).dot(H*x) == x.dot(x) == 14
+Hp = C*H*C.inv()
+metric = C.inv().T*C.inv()
+assert Hp.T*metric*Hp == metric
+assert Hp*C*x == C*H*x
+lam = symbols('lam')
+assert H.charpoly(lam).as_expr() == lam**3-1
+assert Hp.charpoly(lam) == H.charpoly(lam)
+h = [eye(3), A, B*A, B, eye(3)]
+T = eye(3)
+for i in range(4): T = (h[i+1]*h[i].inv())*T
+assert T == eye(3)
+assert A*B != B*A
+P = Matrix([[0,1],[1,0]])
+B5 = Matrix([[25,30],[30,36]])
+B6 = Matrix([[36,30],[30,25]])
+assert P*B5*P == B6 and P*P == eye(2)
+assert set(B5.eigenvals()) == set(B6.eigenvals()) == {0,61}
+for k in (5,6):
+    assert k*k + 2*k*(11-k) + (11-k)**2 == 121
+visible = Matrix([[1,0,0,0],[0,1,0,0],[0,0,1,0]])
+retained = Matrix([[0,0,0,1]])
+assert visible.rank() == 3
+assert visible.col_join(retained) == eye(4)
+rows = list(product((False,True),repeat=4))
+policies = [lambda z:z[0], lambda z:z[2], lambda z:all(z)]
+survive = [i for i,f in enumerate(policies)
+           if any(f(z) for z in rows)
+           and all(not f(z) or all(z) for z in rows)]
+assert survive == [2]
+for size in range(5):
+    for U in combinations(range(4),size):
+        sufficient = all(not all(z[i] for i in U) or all(z)
+                         for z in rows)
+        assert sufficient == (size == 4)
+print('Exact transport, rank and finite-policy checks passed')
+\end{verbatim}
+}
+For numerical reconstruction, substitute the printed constants into
+Equation~\eqref{eq:fullnumeric}, apply each intervention independently,
+and evaluate the twelve tests in Appendix~\ref{app:discovery}. Ordinary
+double precision reproduces the displayed rounded residuals; exact
+arithmetic gives the algebraic identities. Reproducing those consequences
+does not reproduce unreported measurements or fill the open action problem.
+
+\section{Compact notation and retained open relations}
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Symbol & Role in this manuscript\\
+\midrule
+$b,r_b,A_b$ & descriptive chart, reference and aperture\\
+$T_e,H_\gamma$ & edge transport and closed-path operator\\
+$h_b$ & an explicitly invertible change of presentation\\
+$\Pi X\Pi,I_X,QXQ$ & inferred generator, cut product and reservoir\\
+$R^a{}_i$ & response producer; distinct from curvature scalars\\
+$\Omega,\rho$ & retained normalization face and carried residue\\
+\bottomrule
+\end{tabular}
+\end{center}
+The open relations carried by the manuscript are: universal
+cognitive/physical/software cross-realization; full numerical variational
+selection of the response field; a dedicated generator-fixed realization;
+seat-independent project holonomy; and empirical status of the force-hierarchy
+candidate. The selective prior-work search establishes relevant antecedents,
+not exhaustiveness or priority.
+
+\begin{thebibliography}{99}
+\bibitem{AmbroseSinger1953} W. Ambrose and I. M. Singer.
+\emph{A theorem on holonomy}. Transactions of the American Mathematical
+Society 75(3), 428--443 (1953).
+\href{https://doi.org/10.1090/S0002-9947-1953-0063739-1}{doi:10.1090/S0002-9947-1953-0063739-1}.
+\bibitem{Simon1983} B. Simon. \emph{Holonomy, the Quantum Adiabatic Theorem,
+and Berry's Phase}. Physical Review Letters 51, 2167--2170 (1983).
+\href{https://doi.org/10.1103/PhysRevLett.51.2167}{doi:10.1103/PhysRevLett.51.2167}.
+\bibitem{Berry1984} M. V. Berry. \emph{Quantal phase factors accompanying
+adiabatic changes}. Proceedings of the Royal Society of London A 392,
+45--57 (1984). \href{https://doi.org/10.1098/rspa.1984.0023}{doi:10.1098/rspa.1984.0023}.
+\bibitem{Wilson1974} K. G. Wilson. \emph{Confinement of quarks}.
+Physical Review D 10, 2445--2459 (1974).
+\href{https://doi.org/10.1103/PhysRevD.10.2445}{doi:10.1103/PhysRevD.10.2445}.
+\bibitem{BruinNotes} H. Bruin. \emph{Topological Dynamics}, Chapter 2,
+Definition 2.5 and Lemma 2.6. Author-hosted University of Vienna notes,
+undated. \url{https://www.mat.univie.ac.at/~bruin/TopoDyn.pdf}.
+Accessed 1 November 2026.
+\bibitem{DeLaOssa2010} X. de la Ossa. \emph{Calabi--Yau Manifolds and Mirror
+Symmetry}. Oxford Mathematical Institute lecture notes, Hilary Term 2010,
+slides 81--87. \url{https://people.maths.ox.ac.uk/delaossa/LecturesQuad.pdf}.
+\bibitem{NISTConstants} National Institute of Standards and Technology.
+\emph{Fundamental Physical Constants: 2022 CODATA recommended values}.
+\url{https://physics.nist.gov/cuu/Constants/}. Accessed 1 November 2026.
+The numerical example in this paper fixes its own listed historical inputs.
+\bibitem{ORX} alphaXiv/OpenResearch. \emph{orx-paper authoring skill},
+public software source, commit
+\texttt{f6b1ff31b25e3252143f31911c34ce4135000a8e}.
+\url{https://github.com/alphaXiv/OpenResearch/blob/f6b1ff31b25e3252143f31911c34ce4135000a8e/agent-skills/orx-paper/SKILL.md}.
+Used for adapted authoring mechanics, not for the physical calculations.
+\end{thebibliography}
+\end{document}

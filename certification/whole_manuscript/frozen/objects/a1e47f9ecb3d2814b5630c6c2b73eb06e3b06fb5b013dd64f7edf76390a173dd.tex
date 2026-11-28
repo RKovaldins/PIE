@@ -1,0 +1,1955 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,longtable,array}
+\usepackage{xcolor,graphicx}
+\usepackage{listings}
+\lstdefinestyle{piepython}{language=Python,basicstyle=\ttfamily\footnotesize,
+columns=fullflexible,keepspaces=true,showstringspaces=false,
+breaklines=true,breakatwhitespace=false,numbers=left,numberstyle=\tiny,
+numbersep=7pt,xleftmargin=1.7em,frame=single,framerule=.25pt,
+captionpos=t,aboveskip=9pt,belowskip=10pt,tabsize=4}
+\renewcommand{\lstlistingname}{Code}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={The Dichotomy of a Multifaceted Holonomy},pdfauthor={Ričards Kovaldins}}
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{3pt}
+\setcounter{tocdepth}{2}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\row}{\operatorname{row}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\Id}{\mathrm{id}}
+\newcommand{\Rec}{\operatorname{Rec}}
+\newcommand{\Comp}{\operatorname{Comp}}
+\newcommand{\Prov}{\operatorname{Prov}}
+\newcommand{\Sort}{\operatorname{Sort}}
+\newcommand{\Gen}{\operatorname{Gen}}
+\newcommand{\Compile}{\operatorname{Compile}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\title{\textbf{The Dichotomy of a Multifaceted Holonomy}\\[7pt]
+\large Task-relative distinction, recoverable construction,\\
+and an executable organization of inquiry}
+\author{Ri\v{c}ards Kovaldins\\\small PIE research project}
+\date{27 November 2026\\\small Research manuscript, version 0.13}
+\newcommand{\latinmeaning}[2]{\nopagebreak[4]\noindent{\small\emph{#1}: #2\par}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A readout can survive a change of configuration; a recovered configuration can still fail to support the next operation. Beginning with finite holonomy, I formulate recovery as factorization through evidence fibres and continuation as compatibility with an admitted operation family. For finite linear systems, closing the query rows under the action maps yields the least sufficient linear task frame. The construction determines what the undertaking requires a representation to retain, while allowing the source itself to remain nonunique.
+
+Ratio construendi carries conditions and interactions into an operational form through admission, comparison, compilation, execution and retained consequences. The undertaking fixes what counts as a contribution, which structure is necessary and where the burden falls. Descendant recovery and theorem construction require sufficient traces, faithful composition and explicit proof premises. Finite jets illustrate the distinction: they determine a polynomial remainder while leaving its source ambiguous, until an additional operation makes that ambiguity consequential.
+
+PIE realizes a bounded instance of this organization through source-bound contracts, symbolic constructors, a persistent controller and actual OpenCode execution. Recorded tests exhibit changed-law refutations, expansion of a task frame, retained source ambiguity and recovery across specified interruption boundaries. The demonstrated controller loop invokes no LLM generation endpoint. Comparisons with cognition, attention, neural dynamics and wider theories retain the carriers and transport conditions on which their shared faces depend.
+
+I ask whether human speculation and machine generation receive comparable latitude and standards of evaluation. Validity, contribution and the burden of continued inquiry enter as distinct judgments. Responsibility for evaluating the instrument remains with the human; the argument includes an explicit objection to delegating hiring interviews to chatbots.
+\end{abstract}
+\noindent\textbf{Keywords:} holonomy; observability; sufficient recovery; analytic continuation; quotient dynamics; theorem construction; persistent software; PIE.
+\medskip
+\clearpage
+
+\section{The problem: preserving a consequence is not preserving its generator}
+\label{sec:intro}
+Two constructions produce the same observable quantity. Whether their agreement expresses a symmetry or conceals a loss of information, whether it holds within a shared task or arises by coincidence---these are questions the common readout, however often repeated, leaves unresolved. Each possibility calls for a different next operation. A useful theory must therefore say what was retained, what became indistinguishable, and which intervention could make the distinction consequential.
+
+Holonomy gives this separation of roles a precise form. Through a succession of transports, back to the descriptive location from which it began, a state may return changed while an invariant remains constant throughout. The same distinction appears when a metric forgets an orientation; when a quotient forgets a kernel; when system identification recovers external behaviour without unique internal coordinates; and when a summary preserves the task while losing the conditions required to \emph{continue it}.
+
+The title's \emph{dichotomy} names the cut made by a selected aperture: which differences it distinguishes and which it identifies. A multifaceted construction admits many such cuts. Their relations can disclose what no single face retains. I therefore begin with the transformations that generate and connect the faces, asking which distinctions persist through them, before granting independent objecthood to every stable description.
+
+\emph{Generation} produces a candidate; \emph{verification} checks a declared property. \emph{Interrogation} acts on the construction: it varies conditions, challenges presumed necessities, recovers dependencies and compares realizations. A certified property may complete one undertaking and leave another in need of further structure. What a construction establishes, what it enables and what its use demands must therefore be judged together. Section~\ref{sec:undertaking} develops these relations; Sections~\ref{sec:complaint} and~\ref{sec:interviews} bring them to the freedom to explore, the evaluation of generated work and the authority assigned to machines over people.
+
+The inquiry proceeds from evidence fibres to the conditions under which a recovered state can support further action. From there, descendant reconstruction, theorem ancestry and persistent execution become connected requirements. Holonomy, observability, automata, sufficient subalgebras, formal concept analysis and fixed-point theory supply the mathematical antecedents \cite{ambrose,kalman,nerode,petz,ganter,banach}. The contribution developed here is their explicit organization with an interrogative runtime, whose failures and restrictions remain available to examination.
+
+I take the continuing inquiry as an object of construction. Its evidence supports some consequences; its operations determine which further distinctions can become accessible. A construction that answers the present question can therefore alter the conditions of the next:
+\[
+\begin{gathered}
+\text{What can be observed?}\\
+\downarrow\\
+\text{What can be constructed from it?}\\
+\downarrow\\
+\text{What new operations become possible?}\\
+\downarrow\\
+\text{What previously invisible distinctions now matter?}\\
+\downarrow\\
+\text{What must the system become to continue?}
+\end{gathered}
+\]
+The passages between these questions require constructions of their own. The finite results below establish particular recovery and continuation conditions; the comparisons examine how far those conditions transport. Through them, the inquiry's means of proceeding become part of what it must understand.
+
+\section{Constructions, apertures and consequential equivalence}
+\label{sec:definitions}
+\begin{definition}[Admitted construction problem]
+An admitted problem consists of a carrier $X$, a family $\mathcal A$ of operations with specified domains, a family $\mathcal Q$ of queries, and a comparison scope $\Omega$. A construction includes its state, laws, interface types and relevant provenance. A word $w=a_k\cdots a_1$ denotes an admissible sequence, with $A_w=A_{a_k}\circ\cdots\circ A_{a_1}$ and $A_\varnothing=\Id$.
+\end{definition}
+For partial operations, equivalence must preserve admissibility as well as the consequences of execution. The finite linear results below place every operation on a common finite-dimensional carrier. Software restores the domain restrictions: being able to write an expression does not by itself authorize the corresponding file operation.
+
+\begin{definition}[Aperture and evidence fibre]
+An aperture is a specified map $E:X\to Y$. Its fibre at $y$ is
+\[
+\mathcal F_E(y)=\{x:E(x)=y\}.
+\]
+Write $x\sim_E x'$ if $E(x)=E(x')$. A query $q:X\to Z$ is recoverable from $E$ if there is $\bar q:E(X)\to Z$ with $q=\bar q\circ E$.
+\end{definition}
+A scalar, a vector of observations, an intervention history, a proof ledger or a collection of source files can serve as an aperture. In each case the map and its target give the label its operative content.
+
+\begin{proposition}[Fibre criterion]\label{prop:fibre}
+A query is recoverable from $E$ if and only if it is constant on every nonempty evidence fibre.
+\end{proposition}
+\begin{proof}
+If $q=\bar qE$, equal evidence gives equal query values. Conversely define $\bar q(y)=q(x)$ for any $x$ with $E(x)=y$. Fibre constancy makes the definition independent of the representative.
+\end{proof}
+If the proposed answer changes between sources that the evidence identifies, another observation or another premise is needed. Greater fluency in describing the same evidence leaves that obstruction intact.
+
+\begin{definition}[Operative equivalence]\label{def:operative}
+For deterministic total operations, define
+\[
+x\sim_{\mathcal Q,\mathcal A}x'
+\quad\Longleftrightarrow\quad
+q(A_wx)=q(A_wx')
+\quad\text{for all admitted }w,\ q\in\mathcal Q.
+\]
+Recovery means recovery of a declared equivalence class unless a unique representative is separately established.
+\end{definition}
+The quantifier over words carries the requirement beyond the present readout. A sufficient state must support the queries after every admitted continuation, as in behavioural equivalence and observability \cite{nerode,kalman}. Narrative resemblance between two summaries therefore leaves the decisive question open: can the same work continue from them?
+
+\begin{definition}[Residue]
+Residue is an explicitly retained unresolved relation, ambiguity or unbound dependency. \emph{Quotient-internal residue} varies within an operative class. \emph{Outcome-changing residue} can change an admitted query, operation or proof conclusion. Only the former is compatible with closure of that particular operative claim.
+\end{definition}
+What counts as residue depends on the scope. A source coordinate can be immaterial to the current task and become visible under the next operation. Retaining it preserves that possibility; declaring it irrelevant without the query and intervention family would erase the distinction the construction needs to carry.
+
+\section{Contribution, necessity and the construction of an inquiry}
+\label{sec:undertaking}
+\subsection{What must be sufficient, and for whom?}
+One investigator needs a certified proposition to use as a premise. Another needs a method that will transport to a different problem; a third seeks the generator. All three may agree on every established result and still require different things from the same construction. Its extent, its unresolved coordinates and the effort of using it acquire significance through those undertakings.
+
+An undertaking binds participants, an end, interaction conditions and the consequences required of their activity. Purpose supplies the end for the sake of which an action is undertaken; role supplies a participant's relational capacity within it \cite{undertaking}. Through these relations the questions, operations and comparisons become definite. The mathematical problem of Section~\ref{sec:definitions} begins with their binding:
+\[
+\mathcal Q_{\mathcal U},\qquad
+\mathcal A_{\mathcal U},\qquad
+\Omega_{\mathcal U}.
+\]
+Several courses may serve the same end. They can require different observations, different participants and different expenditure.
+
+Definition~\ref{def:operative} consequently takes its undertaking-relative form:
+\[
+x\sim_{\mathcal U}x'
+\quad\Longleftrightarrow\quad
+q(A_wx)=q(A_wx')
+\quad
+(q\in\mathcal Q_{\mathcal U},\
+w\in\mathcal A_{\mathcal U}^{*}).
+\]
+Evidence sufficient for these consequences can leave other source coordinates open. Enlarge the operation family, and constructions previously equivalent may separate. Section~\ref{sec:task} gives the exact finite conditions under which this happens.
+
+\subsection{How structure contributes}
+Who or what acts, on which actionable surface, and through which action? These positions make a construction describable. The action may consume an interface, join constituents, expose a distinction or create an operation for later use. Its consequence belongs to the interaction; a count of the constituents alone cannot recover it.
+
+The elementary description is
+\begin{samepage}
+\[
+\operatorname{Descriptio}_3
+=(\text{Actor},\text{Actionable Surface},\text{Action}).
+\]
+\latinmeaning{Descriptio}{a construction described through three positions---the actor, the actionable surface and the action.}
+\end{samepage}
+The actor's interfaces have types: their domains and codomains determine which interactions can compose. These local capacities are \emph{aptitudo}; the interaction conditions form the \emph{fomentum}; a binding transformation is a \emph{coagmentatio}. Each term binds a role to what participates, where it participates and which transformation takes place \cite{pie}.
+
+For a realization whose local interfaces form port spaces $A_i$ admitting a direct-sum representation, let $\operatorname{Cl}_{F,M}$ form the interactions admitted by rules $F$ and history $M$. Let $\operatorname{Ext}_{F,M}$ retain the interfaces available to further transitions. When the chosen equivalence of processed constructions preserves this output, it defines their class profile, \emph{valentia}:
+\begin{samepage}
+\[
+\operatorname{Valentia}([x])
+=\operatorname{Ext}_{F,M}
+\left(\operatorname{Cl}_{F,M}
+\left(\bigoplus_i A_i\right)\right).
+\]
+\latinmeaning{Valentia}{the outward typed interaction profile that a constituent or class presents after its constituents interact, under the bound conditions and construction history.}
+\end{samepage}
+The interfaces and composition rules give this expression its realization. Rearranging the same constituents can change the resulting profile; extending it can leave today's answer intact and make tomorrow's investigation possible.
+
+Several senses in which a constituent has force or worth must therefore be kept distinct---\emph{valere}:
+\begin{samepage}
+\[
+\boldsymbol{\nu}
+=(\nu_{\mathrm{logical}},\nu_K,
+\nu_{\mathrm{causal}},\nu_{\mathrm{structural}}).
+\]
+\latinmeaning{Valere}{to have force, to be worth. Its positions are cogens---what forces; necesse---the necessary interface, what can be no other way; coactum---what is forced upon. Here logical, discriminatory, causal and structural contributions remain distinct.}
+\end{samepage}
+A constituent may be necessary to an operation while contributing nothing to discrimination among the present candidates. It may follow logically from other conditions, yet carry a structural dependency that disappears when it is removed. Causal efficacy asks a further question, requiring an intervention or causal identification assumptions and the evidence of their consequence. Logical dependence, discriminatory force, causal efficacy and structural load retain their separate judgments.
+
+For a fixed candidate carrier $D$ and the admitted constraint residents $\mathcal C(\mathfrak P)$, the candidate fibre is
+\[
+K(\mathfrak P)=
+\bigcap_{c\in\mathcal C(\mathfrak P)}\operatorname{Sat}_D(c)\subseteq D.
+\]
+When a declared measure $\mu$ gives positive finite measures to the two fibres, one discriminatory coordinate for a new condition is
+\[
+\nu_K(c\mid\mathfrak P)
+=\log\frac{\mu(K(\mathfrak P))}
+{\mu(K(\mathfrak P\cup\{c\}))}.
+\]
+Finite candidate sets admit cardinality as $\mu$. An empty survivor is classified as a conflict. The contribution of an existing resident is examined by removing it and comparing the result \cite{pie}. The measurement binds a constituent to what it changes under these conditions.
+
+\subsection{Burden, expansion and continued use}
+What forces, through which necessary interface, and upon what? \emph{Cogens}, \emph{necesse} and \emph{coactum} retain these positions. Applied force (\emph{vis}), compelling necessity (\emph{necessitas}) and burden borne (\emph{onus}) distinguish further judgments. To call an extension necessary or excessive is to make a claim about an undertaking, its required consequences and the participant who bears the burden.
+
+An expansion may establish knowledge now, spare work later, disclose an obstruction or make a previously unavailable operation possible. For fixed tasks and comparable costs, reusable construction admits the elementary comparison
+\begin{equation}\label{eq:reusecost}
+C_{\mathrm{construction}}
++\sum_{i=1}^{N}C_i^{\mathrm{reuse}}
+<
+\sum_{i=1}^{N}C_i^{\mathrm{direct}}.
+\end{equation}
+Its horizon $N$, investigators and counted resources must be supplied. A newly enabled investigation also calls for a capability comparison: an unavailable direct operation has no measured finite cost to enter on the right-hand side.
+
+Where an extension imposes no relevant additional burden under the declared conditions, its extent alone supplies no cost-based objection. Where it transfers work to another participant, that burden enters the account. Even an increase in retained uncertainty can contribute: discovering a consequential distinction may reveal what the undertaking must investigate next.
+
+A useful extent or expansion range is thus recovered from the conditions of use. It may consist of several regions rather than one interval, and can change with the task, observation procedure or available interaction. A joint analytical tool must supply the domain-specific measures and comparison rules through which structure earns its burden. The distinctions above state what that tool would have to retain.
+
+\subsection{Ratio construendi: the formal construction process}
+\label{sec:ratio}
+\paragraph{State and admission.}
+Let the construction state be a typed directed hypergraph with retained conditions and history:
+\begin{equation}\label{eq:ratio-pile}
+\mathfrak P_t
+=(V_t,E_t,\mathcal O_t,F_t,M_t,\Xi_t,\rho_{\mathrm{res},t}).
+\end{equation}
+Here $V_t$ contains residents, $E_t$ their joint relations, $\mathcal O_t$ admitted operators and apertures, $F_t$ interaction conditions, $M_t$ the ordered construction history, $\Xi_t$ provenance and actual returns, and $\rho_{\mathrm{res},t}$ unresolved relations. Constraints, constituents, classes and witnesses occupy distinct resident types \cite{pie}.
+
+A resident carries an identifier, type, domain $D_i$, local interfaces $A_i$, provenance $p_i$ and admission state $s_i$. On the candidate intake being admitted at this stage:
+\[
+\begin{aligned}
+v_i&=\langle\mathrm{id}_i,\mathrm{sort}_i,D_i,A_i,p_i,s_i\rangle,\\
+v_i\in V_t
+&\ \Longleftrightarrow\
+\operatorname{TypeOK}(v_i)\land\operatorname{ScopeOK}(v_i,F_t)\\
+&\hspace{25mm}\land\operatorname{ProvenanceOK}(v_i,\Xi_t).
+\end{aligned}
+\]
+The predicates are bound checks of the declared type, scope and evidence. A joint relation can require several residents simultaneously:
+\[
+e_j:(v_{j_1},\ldots,v_{j_m})
+\ \underset{\Xi_j,\rho_{\mathrm{res},j}}
+ {\overset{\rho_{\mathrm{rel},j},\tau_j;\boldsymbol\nu_j}{\Longrightarrow}}\
+v_{j_o}.
+\]
+The relation family $\rho_{\mathrm{rel},j}$, positional face $\tau_j$, contribution coordinates $\boldsymbol\nu_j$, evidence $\Xi_j$ and residue are retained together. Pairwise agreement alone need not supply a joint consequence.
+
+\paragraph{Interaction and its retained consequence.}
+A new resident acts through its typed interfaces on the bound interaction surface:
+\begin{samepage}
+\[
+\begin{aligned}
+&\left(v_{n+1}^{\mathrm{Valens}},A_{n+1}^{\mathrm{Aptitudo}}\right)\\
+&\qquad\xrightarrow[M_n]{@F_n^{\mathrm{Fomentum}};\,\mathcal A_{F_n}}
+\operatorname{Coagmenta}(\mathfrak P_n,v_{n+1}).
+\end{aligned}
+\]
+\latinmeaning{Valens}{the actor capable of participating in the relation.}
+\latinmeaning{Aptitudo}{the local typed ports or hooks the constituent presents.}
+\latinmeaning{Fomentum}{the substrate supplying pressure, support and interaction conditions; $\mathcal A_{F_n}$ is the aperture reading that substrate.}
+\latinmeaning{Coagmenta}{perform the binding action on that substrate, transforming relations among the new constituent and existing residents.}
+\end{samepage}
+The transformed pile and evidence accumulation are
+\begin{samepage}
+\[
+\begin{aligned}
+\mathfrak P_{n+1}
+&=\operatorname{Coagmenta}_{F_n,M_n}(\mathfrak P_n,v_{n+1}),\\
+\Xi_{n+1}
+&=\Xi_n\cup
+\left\{\langle v_{n+1},A_{n+1},F_n,M_n,
+\Delta K_n,\rho_{\mathrm{res},n}\rangle\right\}.
+\end{aligned}
+\]
+\latinmeaning{Coagmenta}{the binding transformation of the pile under the stated interaction conditions and construction history.}
+\end{samepage}
+The change $\Delta K_n$ records what happens to the candidate fibre. The ordered history $M_n$ separately preserves how the result was reached.
+
+\paragraph{Mathematical and operative survivors.}
+Let $D_t$ be the current candidate carrier and let $C_j$ enumerate the constraint residents. Each satisfaction set is a subset of $D_t$. The mathematical survivor family is
+\[
+K_{\mathrm{math}}(\mathfrak P_t)
+=\bigcap_j\operatorname{Sat}(C_j).
+\]
+Let $I_t$ be the declared invariants, $\mathcal T_t$ the admitted transformations, and $\mathcal W_t$ the supplied recovery/trajectory witnesses. The operative family $K_{\mathrm{eng}}$ contains the candidates whose invariant carry and recovery survive those transformations with those witnesses. The joint family is
+\begin{equation}\label{eq:ratio-families}
+K(\mathfrak P_t)
+=K_{\mathrm{math}}(\mathfrak P_t)
+\cap
+K_{\mathrm{eng}}(\mathfrak P_t;I_t,\mathcal T_t,\mathcal W_t).
+\end{equation}
+The five construction obligations are diagnostic fit, invariant preservation, trajectory accounting, witness realization and provenance binding \cite{ratioformal}. Their tests must supply the corresponding evidence. The kernel and intertwining conditions of Section~\ref{sec:task} give explicit operation-compatibility tests for a finite linear realization.
+
+For a bound generator $F_{\mathrm{gen}}$ and readout $R_{\mathrm{out}}$, the trajectory and its observation are
+\[
+S_n=F_{\mathrm{gen}}^{\,n}(S_0),
+\qquad
+y_n=R_{\mathrm{out}}(S_n).
+\]
+The description of $F_{\mathrm{gen}}$ and its invariants does not by itself supply the required $S_n$ or its resource account. Trajectory accounting keeps that work, with its burden, inside the comparison.
+
+For a finite declared family, the compared fibres distinguish four consequences. Equality preserves the current discrimination; a nonempty proper subset refines it; a singleton identifies a candidate at the chosen resolution; an empty intersection exposes a conflict. When the prior fibre has several members, identification is a particular refinement.
+
+\paragraph{Ablation, necessary conditions and reduction.}
+For an admitted resident $c$, a discriminatory contribution can be measured by deletion:
+\[
+\nu_K^{\mathrm{resident}}(c\mid\mathfrak P)
+=
+\log\frac{\mu(K(\mathfrak P\setminus\{c\}))}
+{\mu(K(\mathfrak P))},
+\]
+on the positive finite-measure domain. Removing a resident can also change the available operations or the stability of the construction while leaving this coordinate unchanged.
+
+A failed candidate supplies a further condition when the rejection has a binary admitted audit $A_j$:
+\[
+A_j(g)=\mathrm{REJECTED}
+\quad\Longrightarrow\quad
+K_j=\{g':A_j(g')\ne\mathrm{REJECTED}\}.
+\]
+The audit must remain applicable under the comparison. The accepted family constrains subsequent construction. The failed candidate remains in the history, with the evidence that located its failure.
+
+The family of smallest fibre-preserving bases is
+\begin{equation}\label{eq:ratio-basis}
+\mathcal B^\star(\mathfrak P)=
+\underset{\mathfrak P'\subseteq\mathfrak P}{\operatorname{Argmin}}
+\left\{|\mathfrak P'|:
+K(\mathfrak P')=K(\mathfrak P)\right\}.
+\end{equation}
+Here $|\mathfrak P'|$ counts retained constraint residents. The comparison holds the candidate carrier and operative requirements fixed, and sub-piles retain the incident typing and provenance required for admissibility. The minimum is taken over a finite admitted family when computed by exhaustive subset comparison. Several bases can attain the same minimum.
+
+An individual deletion test shows what changes when that resident is removed. Alternative sufficient subsets require a wider comparison to recover every globally smallest basis. Even then, preserving a selected fibre preserves the comparisons encoded in that fibre. Operations required by the undertaking must remain admissible, with their required consequences intact. The task-frame theorem makes this reduction exact for its finite query/action family.
+
+\paragraph{Compilation, execution and binding.}
+For a selected sufficient basis $B\in\mathcal B^\star$, realization requires the composed operation
+\[
+\widehat x=
+\operatorname{Bind}
+\left(
+\operatorname{Execute}
+\left(\operatorname{Compile}(B)\right),Z_t
+\right),
+\qquad
+Z_t=(\mathfrak P_t,M_t,\Xi_t,\rho_{\mathrm{res},t}).
+\]
+An executable form, an actual return and a witness incorporated into retained state are successive consequences of compilation, execution and binding. These maps require their declared domains and faithful interfaces. A selected route and a completed execution occupy different positions in this composition. In the finite route-selection realization, a unique admitted route is required for witness binding; a nonunique family is returned with its residue.
+
+The resulting operational form retains the distinctions needed for later interaction:
+\begin{samepage}
+\[
+\begin{aligned}
+&\operatorname{FormaOperans}(x)=\\
+&\quad\big([x]_{\equiv},\operatorname{Valentia}([x]),
+\operatorname{Firmitas}([x]),\\
+&\hspace{15mm}\operatorname{Finitas}([x]),
+M_{0:n},\Xi,\rho_{\mathrm{res}}\big).
+\end{aligned}
+\]
+\latinmeaning{Forma operans}{a bound operational form that can participate in later transitions.}
+\latinmeaning{Valentia}{the outward typed interaction profile generated by the constituents and their interactions.}
+\latinmeaning{Firmitas}{stability under load, measured by a class-breaking perturbation threshold under a declared measurement.}
+\latinmeaning{Finitas}{where the current class ceases to survive under the admitted perturbations.}
+\end{samepage}
+The equivalence used for each class-level quantity must preserve that quantity, as required by the fibre criterion. To compare classes across changed conditions, fix class labels $\kappa_F:X\to\mathcal C$ satisfying $\kappa_F(x)=\kappa_F(y)$ exactly when $x\equiv_F y$. Their common label carrier and cross-condition identification are bound before perturbation. With a declared perturbation norm and response $\delta x$ to an admitted change $\delta F$, the stability measurement is
+\begin{samepage}
+\[
+\operatorname{Firmitas}([x])
+=
+\inf_{\delta F}
+\left\{\|\delta F\|:
+\kappa_F(x)\ne\kappa_{F+\delta F}(x+\delta x)\right\}.
+\]
+\latinmeaning{Firmitas}{the infimum of measured changes in interaction conditions that break the construction's current class, with its response law and class comparison specified.}
+\end{samepage}
+The infimum may be zero or unattained; it is $+\infty$ when the admitted class-breaking set is empty. For a fixed comparison surface $F$, the class-breaking perturbations are
+\begin{samepage}
+\[
+\operatorname{Finitas}_F([x])
+=
+\{\delta:x+\delta\not\equiv_F x\}.
+\]
+\latinmeaning{Finitas}{the limit of survival of the class; this set records the perturbations that cross that limit under fixed $F$.}
+\end{samepage}
+These are conditional structural measurements. Establishing a useful expansion boundary additionally requires the contribution and burden relations of Section~3.3.
+
+\paragraph{Perturbation and developmental recursion.}
+For an admitted perturbation $\delta$, compare
+\[
+K_x^-=K_x(\mathfrak P_t),
+\qquad
+K_x^+=K_x(\operatorname{Perturb}(\mathfrak P_t,\delta)).
+\]
+The retained learning consequence is
+\begin{samepage}
+\[
+\operatorname{Discere}(\mathfrak P_t,\delta)
+=
+(K_x^-,K_x^+,\Delta K_x,\Delta\mathcal A,\rho_{\mathrm{res}}).
+\]
+\latinmeaning{Discere}{learning through perturbation: retain what changes in the candidate fibre, available operations and unresolved obligations.}
+\end{samepage}
+A perturbation earns a learning consequence through what follows from it: a changed recoverable distinction, legal operation, class boundary or residual obligation.
+
+The complete developmental operator carries the unresolved question, candidate domain, pile, history and evidence into an operational form and successor state:
+\begin{samepage}
+\begin{equation}\label{eq:ratio-operator}
+\begin{aligned}
+&\operatorname{RatioConstruendi}_{\mathrm{PIE}}:\\
+&(\rho_{\mathrm{res},t},D_t,\mathfrak P_t,M_t,\Xi_t)\\
+&\qquad\longmapsto
+(O_{t+1},\mathfrak P_{t+1},M_{t+1},\Xi_{t+1},
+\rho_{\mathrm{res},t+1}).
+\end{aligned}
+\end{equation}
+\latinmeaning{Ratio construendi}{the developmental method that constructs an operational form, retaining the conditions, history, consequences and residue through which it was made.}
+\end{samepage}
+The explicitly displayed history, evidence and residue agree with the corresponding pile coordinates. $O_{t+1}$ is the bound operational form when its realization conditions have been met. Where realization remains unresolved, the candidate state and the outstanding obligation survive; the operational output remains open.
+
+Its ordered transition scheme is
+\[
+\begin{aligned}
+\rho_{\mathrm{res},t}
+&\longrightarrow\operatorname{GenerateCondition}_{D_t}
+\longrightarrow\operatorname{Admit}
+\longrightarrow\operatorname{Attach}\\
+&\longrightarrow\operatorname{Intersect}
+\longrightarrow\operatorname{ClassifyFiber}
+\longrightarrow\operatorname{Compile}\\
+&\longrightarrow\operatorname{Execute}
+\longrightarrow\operatorname{Bind}
+\longrightarrow\operatorname{Perturb}
+\longrightarrow\rho_{\mathrm{res},t+1}.
+\end{aligned}
+\]
+The arrows name transitions of the carried state. Admission uses the type, scope and provenance conditions; attachment records the joint relation; intersection and classification use the declared survivor family; reduction preserves the required comparisons; compilation and binding require an actual operational witness; perturbation supplies the next compared consequence. Thus the source of the next condition is an unresolved relation exposed by the construction, and the resulting form can itself become a constituent in a later construction \cite{pie,ratioformal}.
+
+Valere runs through this recursion because each passage can change what the undertaking is able to do. Which relation carries force, under which conditions, and at whose burden? History, realization and reuse remain in the comparison. The analysis of a product thereby extends to the process that produces it: a resulting form can supply the means of a later construction.
+
+
+\section{Finite holonomy and the information retained by a face}
+\label{sec:holonomy}
+\subsection{Invariant preservation and nontrivial return}
+Let $V_i$ be carriers at descriptive positions and $T_{ij}:V_i\to V_j$ declared invertible transports. A closed route has return map
+\[
+H_\gamma=T_{n1}T_{n-1,n}\cdots T_{12}.
+\]
+If $p_jT_{ij}=p_i$ on every edge, then $p_1H_\gamma=p_1$. There is no implication $H_\gamma=\Id$. Smooth connection holonomy has a rich theory \cite{ambrose}; Berry phase and gauge loop observables provide physical instances with additional structures \cite{simon,berry,wilson}. The following finite example is determined by two specified three-dimensional maps.
+
+\begin{example}[An explicit noncommuting loop]\label{ex:loop}
+Set
+\[
+A=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix},
+\qquad
+B=\begin{pmatrix}1&0&0\\0&0&-1\\0&1&0\end{pmatrix}.
+\]
+Successive edges $A,B,A^{-1},B^{-1}$ give
+\[
+H=B^{-1}A^{-1}BA=
+\begin{pmatrix}0&0&-1\\1&0&0\\0&-1&0\end{pmatrix}\ne I.
+\]
+For $v=(1,2,3)^T$, $Hv=(-3,1,-2)^T$. Both squared norms are $14$, while the squared third coordinate changes from $9$ to $4$. Norm is a preserved aperture insufficient for the third-coordinate query.
+\end{example}
+The norm survives a return that changes the third-coordinate answer. A second query on the same carrier makes the hidden distinction readable.
+
+\begin{proposition}[Presentation change and pure-coordinate control]
+Under invertible $C_i:V_i\to V'_i$, edges $T'_{ij}=C_jT_{ij}C_i^{-1}$ yield $H'_\gamma=C_1H_\gamma C_1^{-1}$. If every original edge is $T_{ij}=h_jh_i^{-1}$ for a compatible family $h_i$, every closed product is identity.
+\end{proposition}
+\begin{proof}
+Adjacent factors $C_i^{-1}C_i$ cancel in the first product; adjacent factors $h_i^{-1}h_i$ cancel in the second.
+\end{proof}
+Conjugacy preserves the characteristic polynomial, while coordinate readouts require their own transport. A quadratic metric transforms as $g'=C^{-T}gC^{-1}$. Holding the numerical Euclidean metric fixed through a nonorthogonal coordinate change would compare a different quantity. Physical curvature requires the relevant connection; the independently stipulated rotations supply the finite commutator witness.
+
+\subsection{A projector generates a face}
+Let $\Pi^2=\Pi$ on $V$ and $Q=I-\Pi$. For an endomorphism $X$,
+\begin{equation}\label{eq:blocks}
+X=\Pi X\Pi+\Pi XQ+QX\Pi+QXQ
+=\Pi X\Pi+[\Pi,[\Pi,X]]+QXQ.
+\end{equation}
+Indeed the double commutator is $\Pi X+X\Pi-2\Pi X\Pi=\Pi XQ+QX\Pi$. It retains crossings between selected and complementary subspaces. The last term is the complementary internal block. Neither is reconstructed merely by naming the selected face.
+
+A projector is already an operation. Its algebraic definition requires no metric; orthogonality does. The cut, the crossing relations and the complementary structure have different roles, and a familiar classification supplies no physical projector merely by being named. Recovering its physical realization remains a further construction.
+
+\subsection{The metric loses a sign: upstream recovery}
+\label{sec:det}
+Let
+\[
+L_s=s\,\operatorname{diag}(\Lambda/\zeta,\Lambda/\zeta,\Lambda),
+\quad s=\pm1,\quad \zeta^2=2,\quad\Lambda=11/4.
+\]
+With the declared identity bridge,
+\[
+g=L_s^TL_s=\operatorname{diag}(121/32,121/32,121/16),
+\qquad \det L_s=s\,1331/128.
+\]
+The metric ratio is $g_{33}/g_{11}=2$, independent of $s$. Determinant is not recoverable from the metric on this two-member family. Retaining the upstream determinant separates the two producers.
+
+The original experiment used the signature
+$\sigma(L)=(g_{11},g_{22},g_{33},\det L)$. On its declared four-coordinate signature chart, erasing the last component reduced rank from four to three; retaining it supplied the tested left inverse. This recovers that signature and the stipulated alternatives. It does not invert $L\mapsto L^TL$ for arbitrary matrices: an orthogonal multiplier can preserve the metric, and determinant does not resolve that larger freedom.
+
+Further functions of the identical metrics leave the signs indistinguishable. The separately available upstream determinant resolves them. This experiment binds two operations: the coordinator selected the evidence route, and the runtime evaluated the supplied map. Selecting a channel and executing its observation remain distinct contributions.
+
+\section{Recovery from descendants and null apertures}
+\label{sec:recovery}
+Recovery from descendants asks what must survive export for a successor to reconstruct the required class. The question extends through realization, lineage and operative closure to recovery of the generative law itself \cite{pie}. Each claim below states the evidence and composition its recovery requires.
+
+\subsection{Necessary evidence and conditional uniqueness}
+\begin{proposition}[Necessary trace sufficiency]\label{prop:t1}
+Suppose reconstruction uses only descendant evidence $D(G)$ and aims to recover $[G]_\Omega$. Then
+$D(G)=D(G')\Longrightarrow G\sim_\Omega G'$
+is necessary. If reconstruction requires composing evidence, the relevant composition and decoder must also be internally available.
+\end{proposition}
+\begin{proof}
+A deterministic recovery map has one value on common evidence. It cannot correctly return two different target classes. Unavailable composition machinery cannot be used internally without supplying it as another input.
+\end{proof}
+The test concerns what the descendants actually export, together with the machinery through which their evidence can compose.
+
+\begin{proposition}[Conditional reconstruction fixed point]
+\label{prop:banach}
+Let $(\mathcal B,d)$ be a nonempty complete metric space of admitted reconstruction classes, and $\Phi:\mathcal B\to\mathcal B$ a contraction with constant $0\le c<1$. Then $\Phi$ has a unique fixed point $G^*$ and
+$d(\Phi^nG,G^*)\le c^n d(G,G^*)$.
+Identification with an intended source class additionally requires adequate traces, a faithful decoder and presentation-covariant reconstruction.
+\end{proposition}
+The contraction theorem supplies this conclusion on the stated complete invariant basin \cite{banach}. Exact arrival at a finite step requires more: iterating $x\mapsto x/2$ from $x=1$ approaches zero without reaching it.
+
+\subsection{Tail signatures as conditional diagnostics}
+A local spectral diagnostic uses the model
+\[
+e_{t+1}=Ae_t+\xi_t,\quad
+\mathbb E\xi_t=0,\quad
+\mathbb E(\xi_t\xi_s^T)=\delta_{ts}N,\quad \rho(A)<1,
+\]
+with noise independent of current error. When the second moments exist, the limiting covariance solves
+\[
+\Sigma=A\Sigma A^T+N
+=\sum_{j\ge0}A^jN(A^T)^j.
+\]
+In a common real orthogonal diagonalizing basis for symmetric $A,N$,
+$\sigma_i^2=\nu_i/(1-a_i^2)$.
+Slowly contracting modes amplify persistent disturbance. The covariance quantifies amplification under the specified local law and noise model. An individual noisy trajectory need not decrease monotonically.
+
+Curvature and noise also occur in an estimating-equation model whose expression is $H^{-1}NH^{-T}$. Its premises differ from those of the Lyapunov equation. The shared ingredients invite comparison; the distinct laws determine which expression applies.
+
+\subsection{Zero readout, joint recovery and participation}\label{sec:null}
+A zero readout requires distinguishing unreadability in an aperture, deletion, joint recoverability and causal participation. For linear channels $N_a$, a direction can lie in one kernel but not their intersection. The channels $(x,y)\mapsto x$ and $(x,y)\mapsto y$ are individually noninjective and jointly injective. But if every actual channel gives zero on a direction, their direct sum is zero. Concatenating zero values does not recover it.
+
+To recover beyond the joint kernel, another route must be admitted: an upstream observation, an interaction descendant, a higher-order response or an intervention. Its existence and effect require a supplied channel and an actual test.
+
+\begin{definition}[Cross-aperture witness]
+For a contribution $e$, let
+\[
+\mathbb W(e)=\big((N_i e)_i,J(e),C(e),(D_I(e))_I\big),
+\]
+where $J$ is joint evidence, $C$ compositional evidence and $D_I$ evidence under admitted interventions. Participation relative to this witness means $\mathbb W(e)\ne\mathbb W(0)$. Class recovery means
+$\mathbb W^{-1}(\mathbb W(e))=[e]_\Omega$.
+\end{definition}
+The expanded witness brings the question back to the fibre criterion. Retaining the old channels and adding another refines the fibres. A contribution invisible to the present readout/intervention family can therefore acquire a different classification under a newly admitted intervention.
+
+An ancestral-recovery protocol requires lawful export, sound blinding, independence, held-out replay, causal intervention, decoys and leakage controls. These conditions give agreement between descriptions its evidential scope: their access and common dependencies must be controlled before agreement can support the recovery claim.
+
+\section{The least state that supports the next operation}
+\label{sec:task}
+\subsection{Queries on a linear fibre}
+Let $M:V\to Y$ and $q:V\to Z$ be linear, with consistent observation $Mx=y$. Then $\mathcal F_y=x_0+\ker M$ and
+\begin{equation}\label{eq:linearquery}
+q\text{ determined on }\mathcal F_y
+\quad\Longleftrightarrow\quad \ker M\subseteq\ker q.
+\end{equation}
+In finite dimension a scalar $q$ therefore lies in $\row M$. An unsupported query has a separating $n$ with $Mn=0$, $qn\ne0$. The separating witness states exactly which unresolved direction changes the answer.
+
+Consistency comes first. Under the declared law, contradictory observations leave an empty fibre; there is then no source from which an answer has been recovered. The runtime records the inconsistency and its evidence before asking which remaining source a query could identify.
+
+\subsection{When an operation descends}
+\begin{proposition}[Continuation on an evidence quotient]\label{prop:descend}
+For linear $E,A$, a map $\bar A:E(V)\to E(V)$ satisfying $EA=\bar AE$ exists exactly when
+\begin{equation}\label{eq:kernelinvariance}
+A(\ker E)\subseteq\ker E.
+\end{equation}
+\end{proposition}
+\begin{proof}
+If $En=0$, then $EAn=\bar AEn=0$. Conversely define $\bar A(Ex)=EAx$; the kernel condition makes this independent of the representative.
+\end{proof}
+The present answer can be exact and its continuation still fail. The quotient must also respect the operation through which the next question will be asked. This compatibility joins sufficient observation to continued construction.
+
+\begin{theorem}[Least action-closed task frame]\label{thm:frame}
+Let $V$ be finite dimensional, $Q$ collect the required query rows, and $\{A_a\}$ be a finite family of linear endomorphisms. Define
+\[
+\mathcal R_0=\row Q,\qquad
+\mathcal R_{k+1}=\mathcal R_k+\sum_a\mathcal R_kA_a.
+\]
+After at most $\dim V$ strict increases the sequence stabilizes at
+\[
+\mathcal R_*=\Span\{\row(QA_w):w\text{ an admitted word}\}.
+\]
+A full-row-rank matrix $R$ spanning $\mathcal R_*$ has unique induced maps
+\begin{equation}\label{eq:intertwine}
+RA_a=\bar A_aR,\qquad Q=\bar QR.
+\end{equation}
+Its kernel is exactly the linear task-equivalence subspace. Every linear sufficient representation for the same query/action family has row space containing $\mathcal R_*$. Thus $\rank R$ is minimal among these representations.
+\end{theorem}
+\begin{proof}
+Induction identifies $\mathcal R_k$ with the span of query rows for words of length at most $k$. Nested subspaces can strictly increase dimension only finitely often. Equality at consecutive stages implies invariance under every $A_a$, so no later row is added. This invariance and inclusion of $\row Q$ give \eqref{eq:intertwine}; full row rank gives uniqueness of the coefficient matrices.
+
+Moreover $Rx=Ry$ exactly when every row in the word span annihilates $x-y$, which is operative equivalence. If another linear representation $E$ supports all queries after all words, every $QA_w$ factors through $E$, so its rows lie in $\row E$. Their span proves minimality.
+\end{proof}
+This is a task-relative observability construction with classical antecedents \cite{kalman,nerode}. Under a stipulated Euclidean coefficient metric its orthogonal projector is
+$\Pi_{\mathcal R_*}=R^T(RR^T)^{-1}R$.
+The admitted operations generate the image. A stipulated metric then determines orthogonality; a physical realization must also bind that metric to its measurements.
+
+\subsection{Two ways a retained model becomes stale}
+In the executed four-coordinate example, $Q=(1,0,0,0)$ and a swap of the first two coordinates generate a rank-two frame. Coupling the third coordinate into the observed pair forces rank three. The old quotient loses invariance: a direction it had identified now changes the required response.
+
+A different change preserves the frame. The two laws
+\[
+\bar A=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+\bar A'=\begin{pmatrix}2&1\\1&0\end{pmatrix}
+\]
+act on the same two-coordinate carrier, yet substituting the second leaves the old program unsupported. A retained frame must travel with its current induced maps. Newly visible directions require reconstruction of the carrier; a changed law on the same directions requires reconstruction of its induced operations. The runtime therefore carries these as separate transitions.
+
+\subsection{Parameter dependence can change the rank}
+The recovered projector is task- and law-dependent, but it need not form one smooth family over every operating condition. A minimal illustration is
+\[
+Q=(1,0),\qquad A_\kappa=\begin{pmatrix}0&\kappa\\0&0\end{pmatrix}.
+\]
+At $\kappa=0$, the least frame is $\Span(1,0)$; at $\kappa\ne0$, $QA_\kappa=(0,\kappa)$ forces the full two-dimensional frame. Orthogonal projector rank jumps from one to two. Since the trace of a finite-dimensional projector equals its rank, no continuous projector family can interpolate these exact sufficient subspaces across the rank-changing point.
+
+The wider countercontrol also raised rank from two to three through coupling. A parameter-dependent frame is recoverable on the admitted finite law family, although its rank need not vary smoothly. This is a substantive boundary in the comparison with a single fixed neural or physical representation.
+
+\paragraph{What an operation adds to an inquiry.}
+The least-frame theorem also states how a finite inquiry can acquire further means of observation. On the same finite-dimensional carrier, fix the query rows and enlarge the finite linear operation family:
+\[
+\mathcal A\subseteq\mathcal A'
+\quad\Longrightarrow\quad
+\mathcal R_*(Q,\mathcal A)\subseteq\mathcal R_*(Q,\mathcal A').
+\]
+Every old operation word is still admitted, so every old query row remains in the new span. Let $R$ be a full-row-rank matrix spanning the old observation space. If the inclusion is strict, finite-dimensional linear duality gives a direction erased by that frame and separated by a newly admitted row. For some required query and new operation word,
+\[
+Rn=0,\qquad qA_wn\ne0.
+\]
+Sources previously identified by the retained evidence can then give different answers after the new operation. The expanded undertaking requires an additional observation or a declared restriction on those sources. If the row spaces are equal, the same frame can remain sufficient; the current induced action maps must still be bound.
+
+This is a mechanism through which a construction changes the questions its inquiry can answer. An unresolved direction may remain harmless to the present task, become consequential through a newly available operation, and thereby require reconstruction of the evidence. The following sections examine what must survive for that reconstruction itself to continue.
+
+\section{Realization, heredity and lineage}\label{sec:lineage}
+\subsection{Realizing a recovered class}
+Let $D(G)$ denote descendants, $S$ sorting, $R_c$ recovery and $K$ compilation into an admitted execution carrier. Executable realization has the conditional form
+\[
+R_c(S(D(G)))=[G]_\Omega,\qquad
+\widehat G=K(R_c(S(D(G))))\sim_\Omega G.
+\]
+Execution semantics enter through the faithful compiler required by the second relation. Changing input types, substituting an ungranted interpreter or omitting an essential action violates that premise. The first requires sound non-erasing sorting: duplicates may be removed, but branches whose difference changes a consequence may not be merged.
+
+\begin{proposition}[Hereditary realization]
+Suppose each generation exports a sufficient packet containing the operative class, recovery/composition machinery, provenance and residue required by $\Omega$. Suppose faithful recovery and compilation hold at every generation. Then $G_n\sim_\Omega G_0$ for every finite $n$.
+\end{proposition}
+\begin{proof}
+The base is immediate. The realization condition gives $G_{n+1}\sim_\Omega G_n$; transitivity completes induction.
+\end{proof}
+The exported packet must carry the generative and recovery relations needed by the next generation. An answer alone may leave them behind. Demonstrated continuation therefore binds the serialized state to the machinery through which its successor can recover and execute the required construction.
+
+\subsection{Operative and historical identity}
+Operative lineage identity retains two coordinates:
+\[
+\mathrm{GLID}_\Omega(G_v)=([G_0]_\Omega,\mathrm{Line}(G_v)).
+\]
+One identifies the recovered class, the other its witnessed occurrence in a lineage. Equivalent functions may have different sources, grants and receipts; a file and a historical receipt may share a name while binding different bytes. Their connection requires an explicit ancestry or successor relation. Replacing the historical digest with the current one would erase the very evidence through which that relation is recovered.
+
+\subsection{Operative closure is a stated fixed point}
+Let $X=(G,\mathrm{Line},\rho,\mathcal C)$ include composition data. If $\Phi$ preserves the declared equivalence and at some finite $N$,
+$\Phi(X_N)\sim_{\Omega,\rho}X_N$,
+then all subsequent iterates remain equivalent. Stability is required of the operative class, composition, provenance and residue. A scalar novelty score can stop changing while those distinctions remain open.
+
+Closure assumes that such an $N$ is reached. A further extension can remain open after one layer has closed; the return must identify the layer whose obligations have been settled.
+
+\section{Constructing theorems using either probabilistic or deterministic automation}
+\label{sec:theorems}
+The same demand becomes sharper when the product is a theorem. An automated procedure can generate candidates, retain their derivations and recover their claim classes. Search may be probabilistic or deterministic. What must survive either route is the returned derivation, with the assumptions under which its conclusion follows.
+
+\subsection{The theorem packet}
+Represent the theorem under construction by
+\[
+\Theta=(A_\theta,C_\theta,\Pi_\theta,B_\theta,\rho_\theta,\Prov_\theta),
+\]
+The packet contains assumptions, claim, proof descendants, boundary, residue and ancestry. Its proof descendants form a finite or well-founded derivation graph under sound rules. The operational runtime can cycle; its proof still requires a well-founded account.
+
+One automated theorem-building composition is
+$\Compile\circ\Rec\circ\Sort_2\circ\Gen$.
+Generation supplies candidates. Sorting retains the distinctions on which inference depends; recovery binds the owning claim to its derivation; compilation yields the typed theorem object. Each passage requires its corresponding check. The displayed composition specifies their order.
+
+\begin{proposition}[Recoverable proof closure]\label{prop:proofclosure}
+Assume a sound well-founded inference graph; sorting that preserves all claim-relevant distinctions and ancestry; recovery of the owning theorem class; and no outcome-changing unresolved premise. Compilation can then preserve the derivation and its scope. Residue is compatible with closure only when its alternatives stay within the theorem's declared equivalence class.
+\end{proposition}
+\begin{proof}
+Induct along the inference graph. Sound premises support each inference. Non-erasing sorting preserves its premises and separators. Recovery retains the owning claim rather than substituting a theorem with a similar readout. Boundary and ancestry are transported to the conclusion. An unresolved premise changing the conclusion breaks this induction; quotient-internal alternatives do not.
+\end{proof}
+The preservation result is conditional on soundness. It carries a sound derivation through the stated operations; soundness itself belongs to its premises \cite{godel,church,turing}.
+
+\subsection{Progressive separation and finite exact isolation}
+\begin{proposition}[Compact progressive recovery]\label{prop:compact}
+Let $\mathcal K$ be a nonempty compact space of candidate classes. Let continuous maps $e_i:\mathcal K\to Y_i$ into Hausdorff spaces jointly separate points. For $\theta_*\in\mathcal K$ set
+$K_n=\{\theta:e_i(\theta)=e_i(\theta_*)\text{ for }i\le n\}$.
+Then $\bigcap_nK_n=\{\theta_*\}$, and for every neighbourhood $U$ of $\theta_*$ all sufficiently large $K_n$ lie in $U$.
+\end{proposition}
+\begin{proof}
+The sets are closed, nested, compact and contain $\theta_*$. Separation makes the intersection a singleton. If no $K_n$ lay in $U$, the nested compact nonempty sets $K_n\cap(\mathcal K\setminus U)$ would have a point outside $U$ in their intersection, a contradiction.
+\end{proof}
+For exact finite isolation, $K_n=\{\theta_*\}$ must occur at a finite stage. A finite candidate family separated by the observations, or another finite-isolation condition, supplies that stronger premise. Convergence through every neighbourhood alone leaves finite proof closure open.
+
+\subsection{Recovering the generative law}
+The generative law can itself be treated as a construction:
+\[
+\Lambda=(\Gen,\Sort_2,\Rec,\Comp,\Compile,\Prov,\mathrm{Carry}_\rho),
+\]
+\[
+\Phi_\Lambda=\Compile\circ\Comp\circ\Rec\circ\Sort_2\circ\Gen.
+\]
+If descendants and correction chains retain every essential role \emph{and its composition/order}, and their sorted traces separate admitted law classes, the fibre criterion gives
+\[
+\Rec^{(2)}\big(\Sort^{(2)}(T_\Lambda)\big)=[\Lambda]_{\mathrm{thm}}.
+\]
+The components must be recovered in their composition. Identical vocabulary can carry a different law when recovery and compilation exchange order or residue transport is lost. Dynamical uniqueness requires the additional contraction and trace assumptions.
+
+Shared scope and types, sound prior derivations, sufficient export of essential roles, recovered composition, preserved branch and order separators, and equivalence/residue-compatible update are the combined obligations for reconstructing the law. Together they permit reconstruction of the operative law class from descendants. The spectral diagnostic is one available branch in that organization; an ancestry proof need not use it.
+
+The older appendix defines a \emph{Universe on $\Omega$} through total admitted descendant closure, internal generation and preservation, and a fixed point. A construction satisfying that stipulated type can be identified as its instance. Identification with a physical system additionally calls for a measured carrier and a faithful realization map.
+
+\section{Resolution, interfaces and finite closure}\label{sec:resolution}
+\subsection{Resolution before destructive projection}
+Source Theorem 12 addresses identification of retained residue. If $E(x)=E(y)$, every $fE$ agrees on $x,y$. Greater resolution \emph{after} the quotient leaves that equality intact. Recovery calls for a refined upstream aperture.
+
+On $\R^2$ define
+\[
+E(x_1,x_2)=\left(\frac{x_1+x_2}{2},\frac{x_1+x_2}{2}\right),\quad
+O(x_1,x_2)=\left(\frac{x_1-x_2}{2},\frac{x_2-x_1}{2}\right).
+\]
+Then $E+O=I$ and $E(10,10)=E(13,7)=(10,10)$. The odd parts are $(0,0)$ and $(3,-3)$. The upstream quadratic $(x_1-x_2)^2$ gives $0,36$; applied after $E$ it gives zero for both. This is an exact order-of-operations obstruction.
+
+\subsection{Equal rank does not determine interface geometry}
+\begin{proposition}[Discrete interfaces; source Theorem 13]\label{prop:torus}
+On the unweighted nearest-neighbour torus $(\Z/L\Z)^n$, $n\ge1$ and even $L\ge4$, let $A$ be adjacency and $\Pi$ the diagonal projector onto vertices $S$. Set
+\[
+I_A=[\Pi,[\Pi,A]],\qquad \iota(S)=\tfrac12\|I_A\|_F^2.
+\]
+Then $\iota(S)$ counts undirected crossing edges. A parity cut has $\iota=nL^n$ and rank $L^n/2$. A coordinate half-slab has the same rank and $\iota=2L^{n-1}$. Their interface ratio is $nL/2$.
+\end{proposition}
+\begin{proof}
+The double commutator retains crossing adjacency entries, with each undirected edge counted twice in the squared Frobenius norm. Every edge crosses the parity cut and the graph has $nL^n$ edges. The slab has two boundary hyperplanes, each contributing $L^{n-1}$.
+\end{proof}
+A no-wrap cube of integer radius $R\ge0$, $2R+1<L$, has $(2R+1)^n$ vertices and $2n(2R+1)^{n-1}$ crossing edges. Thus
+$\mu(n,R)=2n/(2R+1)$.
+It exceeds one for $R\le n-1$ and is below one for $R\ge n$ when those radii are admitted. The formal crossing $n-\tfrac12$ lies between integer stages. Here $n$ denotes graph dimension and $R$ a graph radius; the result concerns the unweighted interface-to-volume ratio. The same rank can therefore support different interface counts, with weighted response requiring a further binding.
+
+\subsection{What counterfactual interrogation can force}
+\label{sec:interrogation}
+What should be asked next? Adversarial maintenance proceeds through an independent deterministic evaluator, with correction stronger than the injected discrepancy. To select an interrogation, the undertaking must first bind the unresolved distinction whose recovery would matter.
+
+Let $\mathcal K$ be the constructions compatible with the current evidence, and let $r:\mathcal K\to Z$ be the required relation or consequence. For a deterministic probe $u$ admitted on this family, let $E_u:\mathcal K\to Y_u$ be its predicted response map. A probe separates a consequential pair when
+\[
+r(\theta)\ne r(\theta'),\qquad
+E_u(\theta)\ne E_u(\theta').
+\]
+A probe contributes through the consequential pairs it separates, the operations it enables and the burden of its execution. These are the contribution and burden coordinates of Section~\ref{sec:undertaking}. The admitted operations supply the probes; the current construction supplies their response predictions.
+
+An actual return $y$ refines the family to
+\[
+\mathcal K'=\{\theta\in\mathcal K:E_u(\theta)=y\}.
+\]
+The fibre criterion determines closure of the target: $r$ must be constant on the surviving family. The source can retain unresolved coordinates within that closed target family. If no admitted probe separates a remaining consequential pair, the comparison exposes a missing evidence route. If the return empties the family, its premises, response law or observation binding require re-examination. Any revised conditions enter through the same admission and comparison process.
+
+\paragraph{A two-door example.}
+Suppose one speaker answers truthfully and the other always negates the true answer. Ask each, ``Do you want me to reach safety?'' Let $g_i\in\{0,1\}$ encode that objective, $\ell_i\in\{0,1\}$ the lying rule and $a_i$ the yes/no answer. Assuming each speaker knows its objective and follows its stipulated rule,
+\[
+a_i=g_i\oplus\ell_i,\qquad \ell_L\oplus\ell_R=1,
+\qquad
+\boxed{g_L\oplus g_R=a_L\oplus a_R\oplus1}.
+\]
+Here $\oplus$ is exclusive OR. Equal answers force opposing objectives; unequal answers force matching objectives. Two individual assignments survive. Their relation has nevertheless been recovered.
+
+To separate behavioural mechanisms, let $s\in\{0,1\}$ identify the safe exit and $d(s)$ the exit a speaker selects when given control. Hold the actor fixed and exchange which exit is safe. Within the four candidate policies $d(s)=s$, $1-s$, $0$ and $1$, the paired observations $(d(0),d(1))$ are respectively $(0,1)$, $(1,0)$, $(0,0)$ and $(1,1)$. The intervention distinguishes tracking safety, tracking danger and fixed-position selection. The policy is identified within this family; a claim about purpose additionally requires the relation through which an objective governs those choices.
+
+The opening assertion \emph{I only tell lies} is incompatible with either strict role and leaves no survivor. It interrogates the premises of that role model. The parity inference applies where the response rules and admitted observations have a consistent realization.
+
+Deletion, substitution, role exchange and joint intervention supply different routes to separation. Admission binds the available probes; comparison identifies their consequences; an actual return refines the family. On a finite candidate family, finitely many jointly executable admitted probes that separate every target-distinct pair suffice to isolate the required target, even while individual constructions remain ambiguous. Their execution must preserve the candidate mechanism, use reset copies or carry faithful state transport through the sequence.
+
+The closing condition determines how much this interrogation can force. The inequality $e_{t+1}\le ce_t$, $0<c<1$, gives asymptotic convergence, not finite exact zero. Finite closure follows, for example, when discrepancy is a nonnegative integer, decreases by at least one whenever positive, and zero is absorbing. Finite honesty on a world-discriminable domain requires a separating evaluator and an appropriate isolation or correction condition. The evaluator's admitted family fixes the domain of that guarantee; unresolved alternatives remain residue.
+
+\section{Analytic continuation, quotients and the limits of an analogy}
+\label{sec:continuation}
+\subsection{The construction in Masullo}
+The distinction between a recovered consequence and its source has an analytic setting in chapters 4 and 5 of Masullo's draft \cite{masullo}. The constructions include Schauder bases in locally convex spaces, periodization on multiplicative groups, isotypic averaging, monogenic/polygenic quotients and derivative evaluations with multiplicities. Adelic theta images, quotient topologies, principal-value operators and strong-dual/eigendistribution relations add the conditions under which these passages can be composed.
+
+For the appropriate source space and $\gamma>1$,
+\[
+\Phi_\gamma f(t)=\sum_{k\in\Z}f(\gamma^k t).
+\]
+The output is invariant under $t\mapsto\gamma t$. Kernel, quotient image, section and support-controlled lift are different objects, with separate convergence and topology hypotheses. Recovering a set-theoretic representative leaves bounded lifting in the locally convex topology to be established.
+
+For a continuous one-dimensional unitary character $\chi$ of a compact group $K$, the character projector has the normalized form
+\[
+P_\chi f=\int_K\overline{\chi(k)}\,\rho(k)f\,d\mu(k),
+\]
+where $\rho$ is the admitted representation and $\mu(K)=1$. Locally convex integration requires the relevant completeness and continuity assumptions. Chapter 5 relates theta images and Mellin transforms through kernels and quotient topologies. It distinguishes global/localized statements, weak/strong dual topologies and evaluation families with multiplicities. Those distinctions must survive any faithful runtime translation. Distribution theory and Connes's trace-formula programme supply relevant analytic antecedents \cite{schwartz,connes}.
+
+The objects carried into the present investigation are these source-defined quotient and recovery relations, together with the independently executed finite analogues. Their kernels specify what is left unresolved; their lifting and compatibility conditions specify what continuation requires.
+
+\subsection{An elementary periodization model}
+Let $L>0$, $f\in\mathcal S(\R)$ and
+$P_Lf(x)=\sum_{k\in\Z}f(x+kL)$.
+Rapid decay of every derivative gives locally uniform convergence of derivative sums, hence a smooth periodic output. The kernel contains $h-\tau_Lh$, $\tau_Lh(x)=h(x+L)$, by reindexing; the source is nonunique.
+
+Nevertheless choose $\chi\in C_c^\infty(\R)$ with $\sum_k\chi(x+kL)=1$, constructed by normalizing a compactly supported bump whose translates cover $\R$. For smooth periodic $g$,
+$s(g)=\chi g$ satisfies $P_Ls(g)=g$.
+The section recovers one representative for each periodic output. The support and topology requirements in Masullo's spaces remain explicit lifting hypotheses.
+
+\subsection{Finite jets: complete consequences from an indeterminate source}
+\label{sec:jets}
+Let $V=\Q[z]_{\le4}$, $m(z)=z^2(z-1)$, and
+\[
+Jf=(f(0),f'(0),f(1)).
+\]
+The undertaking requires the value at $2$ of the remainder modulo $m$. Polynomial division gives $f=mh+r$, $\deg r<3$. For $(a_0,b_0,c_0)=Jf$,
+\[
+r(z)=a_0+b_0z+(c_0-a_0-b_0)z^2,
+\qquad
+q(f):=r(2)=4c_0-3a_0-2b_0.
+\]
+Thus $\ker J\subseteq\ker q$: the supplied jets determine the task. The general family with observations $(3,2,10)$ is
+\begin{equation}\label{eq:polynomialfamily}
+f(z)=3+2z+5z^2+(a+bz)z^2(z-1),\qquad a,b\in\Q.
+\end{equation}
+Every member has $q(f)=27$, whereas its raw value is
+\[
+f(2)=27+4a+8b.
+\]
+The task is settled while two source coordinates remain free. Changing the derivative observation from $2$ to $3$ while retaining $f(0)=3$ and $f(1)=10$ changes the quotient task to $25$.
+
+Now admit differentiation $D=d/dz$. The same quotient query after the new operation is
+\begin{equation}\label{eq:derivativetask}
+q(Df)=4f'(1)-3f'(0)-2f''(0)=22+8a+4b.
+\end{equation}
+The formerly unresolved coordinates now affect a required consequence. Equivalently, $Jm=0$ but $J(Dm)$ includes $m''(0)=-2$ and $m'(1)=1$, so
+$D(\ker J)\not\subseteq\ker J$.
+The end can persist while the means of pursuing it change what the representation must retain.
+
+\begin{proposition}[Two exact information-rank progressions]
+\label{prop:345}
+In coefficient coordinates $(1,z,z^2,z^3,z^4)$, the remainder query has row $q=(1,2,4,4,4)$. Its differentiation orbit is
+\[
+\mathcal O_D=
+\begin{pmatrix}
+1&2&4&4&4\\
+0&1&4&12&16\\
+0&0&2&12&48\\
+0&0&0&6&48\\
+0&0&0&0&24
+\end{pmatrix},
+\]
+with successive ranks $1,2,3,4,5$. Starting from the available jet matrix
+\[
+J=\begin{pmatrix}
+1&0&0&0&0\\0&1&0&0&0\\1&1&1&1&1
+\end{pmatrix},
+\]
+the protocol adding $qD$ and then $qD^2$ has ranks
+\[
+\rank J=3,\quad
+\rank\begin{pmatrix}J\\qD\end{pmatrix}=4,\quad
+\rank\begin{pmatrix}J\\qD\\qD^2\end{pmatrix}=5.
+\]
+\end{proposition}
+\begin{proof}
+The $j$th column of $D$ contains $j$ in row $j-1$ for $j=1,\ldots,4$. Right multiplication gives the displayed rows. The triangular determinant of $\mathcal O_D$ is $288$. Row reduction of the second progression gives determinant $248$ for the final five-row matrix. The first three and first four rows have ranks three and four respectively.
+\end{proof}
+The present question has a complete answer with two source dimensions still open. Continuing its query through repeated differentiation eventually requires all five coordinates of this carrier. Intermediate ranks depend on the observation protocol: admitting the full next jet $JD$ at once gives $\rank\binom{J}{JD}=5$. The $3\to4\to5$ progression specifically records the staged single-task-query protocol.
+
+
+
+\subsection{Continuation and understanding}
+Classical analytic continuation joins compatible holomorphic germs, with uniqueness under appropriate connectedness hypotheses \cite{riemann}. Exact agreement on a determining set, finite noisy sampling and numerical stability are different requirements. Where continuation depends on the path, its carrier may need a covering-space treatment.
+
+For the operative comparison, the task must retain enough local relations to extend, the overlaps must be compatible, and kernels or path dependence must remain available when they obstruct uniqueness. A human interaction can add a constraint and change the next answer while leaving the hidden generator nonunique. The finite realization makes that task sufficiency and overlap compatibility directly testable.
+
+Recovering enough to act can therefore precede unique recovery of the source. But an action also changes what can next be observed. The polynomial example makes the transition explicit: differentiation turns a previously harmless source ambiguity into a required distinction. The next comparison asks how the operation family itself generates the observation space.
+
+\section{Operator-generated observation: the fivefold and neural comparison}
+\label{sec:fivefold}
+To determine what an operation contributes to observation, the carrier and initial readout must travel with it. Carrier dimension alone leaves the question open. Differentiation, directed cycling and symmetric adjacency provide a finite comparison: they can share a five-coordinate carrier and still make different distinctions accessible.
+\subsection{A chiral fivefold construction}
+\[
+U_5^\chi=e^{\chi2\pi i/5},\quad\chi=\pm1,\qquad
+10=5\times2,\qquad
+\phi=2\cos(\pi/5)=\frac{1+\sqrt5}{2}.
+\]
+I propose five-dimensional consolidation followed by a four-dimensional readout and record $\phi^{-1}=2\cos(2\pi/5)$ \cite{fivefold}. The associated table assigns spatial closure to its third entry, time/foliation to the fourth and observer-aperture projection to the fifth. These are the roles proposed by that construction. To examine what they require, the following finite realization binds a phase, its representation carrier and the operations through which observations are generated.
+
+A character, its carrier and the operation generating future observations are separate bindings. The archived $U_5^\chi$ is a complex phase. Its relation to a five-coordinate cycle can be constructed explicitly. On $V_5=\C^5$ take the regular shift
+$Se_j=e_{j+1\ {\rm mod}\ 5}$.
+The Fourier modes have eigenvalues $e^{2\pi ik/5}$; $U_5^\chi$ selects the corresponding chiral character. Symmetrization gives
+\[
+A=S+S^{-1},\qquad
+\spec(A)=\{2,\phi^{-1},\phi^{-1},-\phi,-\phi\}.
+\]
+The repeated eigenvalues identify the two opposite orientations in each paired Fourier sector.
+
+\subsection{Equal maximal observation rank with different dynamics}
+For any finite operator $T$ and readout $q$, its observation orbit is
+$\mathcal R(q,T)=\Span\{qT^k:k\ge0\}$.
+If the minimal polynomial has degree $d$, every higher power is a combination of the first $d$, so $\dim\mathcal R(q,T)\le d$. A particular readout may attain less than that bound.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{@{}p{.42\textwidth}p{.29\textwidth}p{.18\textwidth}@{}}
+\toprule Operator on a five-coordinate carrier & Minimal polynomial & Maximum single-readout rank \\ \midrule
+Polynomial differentiation $D$ & $t^5$ & $5$ \\
+Directed cycle shift $S$ & $t^5-1$ & $5$ \\
+Symmetric adjacency $S+S^{-1}$ & $(t-2)(t^2+t-1)$ & $3$ \\
+\bottomrule
+\end{tabular}
+\caption{The operator-generated observation space distinguishes carrier dimension, observable dimension and dynamics.}
+\label{tab:cycle}
+\end{table}
+For $D$, nilpotency and the nonzero fourth power give the first minimal polynomial; Proposition \ref{prop:345} supplies a cyclic readout. For $S$, the coordinate readout $e_0^T$ visits all five coordinates. For $A$, the three distinct real eigenvalues give the cubic minimal polynomial, attained by the orbit of $e_0^T$. Its characteristic polynomial is $(t-2)(t^2+t-1)^2$.
+
+The single-readout adjacency construction retains two hidden directions. In standard coordinates one basis is
+\[
+(0,1,0,0,-1)^T,\qquad(0,0,1,-1,0)^T.
+\]
+Every row $e_0^TA^k$ annihilates both. Two further observations of the construction show what would recover those directions. Adding the adjacent readout $e_1^T$ makes the stacked observation matrix rank five. Alternatively, retaining the oriented operation
+$B=S-S^{-1}$ gives $S=(A+B)/2$; closure under the two admitted operations recovers the full shift-generated observation space.
+
+The fivefold-to-observation passage thus has definite requirements to interrogate: a chosen readout, retained orientation information and a bound operator family. Differentiation and directed cycling both attain rank five, yet their minimal polynomials distinguish their dynamics. The phase proposal, its finite regular representation and the calibrated ten-coordinate construction with a rank-five cut remain distinct constructions. Their comparison gains substance from the maps between them, rather than from the recurrence of five.
+
+\subsection{The linear neural face}
+For a recurrent linear state model
+\[
+x_{t+1}=Ax_t,\qquad y_t=Cx_t,
+\]
+the observed history satisfies $y_k=CA^kx_0$. The observability matrix
+\[
+\mathcal O(A,C)=\begin{pmatrix}C\\CA\\CA^2\\\vdots\end{pmatrix}
+\]
+therefore has exactly the row closure used by Theorem \ref{thm:frame} \cite{kalman}. With the symmetric five-cycle as $A$, one coordinate output has rank three and two adjacent outputs have rank five. The operative equivalence depends on both the internal transition and the available channels.
+
+For smooth nonlinear dynamics, successive output Lie derivatives supply a corresponding local investigation \cite{hkr}. In a known time-dependent field use
+$\mathcal L=\partial_t+F\cdot\nabla_x$.
+Rows $d_xh,d_x\mathcal Lh,\ldots$ are the differential evidence of the output jet. A full-rank finite selection gives a locally separating map by the inverse function theorem. The operating point and known drive conditions bind the scope of this local conclusion.
+
+\subsection{A local observation result from the implemented gremlin field}
+\label{sec:fieldobservation}
+One channel of the coupled field has state
+$x=(u,z_a,z_u,c,p)$ and drive $a(t)=\tfrac12+\tfrac14\cos(2t+\theta)+p$.
+Its equations, at the default clocks and gains retained in the source, are
+\[
+\begin{aligned}
+\dot u&=10[-\alpha(u-u_0)+\gamma c\,a],\\
+\dot z_a&=a-z_a,\qquad \dot z_u=u-z_u,\\
+\dot c&=(u z_a-a z_u-c/1000)/100,\qquad
+\dot p=-p/3.
+\end{aligned}
+\]
+Here $u_0=Q_0$, $\gamma=Q_P$ and $\alpha=\mathrm{ALPHA}$ retain their source definitions. The clocks are $\tau=1/10$, $\tau_{\rm trace}=1$, $\tau'=100$, and $\tau_p=3$; the recorded learning factor is one.
+
+The rate routine is vectorized over the channels. In the code, \texttt{za}, \texttt{zu}, \texttt{conn} and \texttt{pressure} correspond to $z_a,z_u,c,p$; \texttt{np} denotes NumPy. Restriction to one channel gives the system above. Its coefficient definitions are:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=31,lastline=33,caption={Coefficients of the field equation.},label={code:fieldcoefficients}]{field_source.py}
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=58,lastline=65,caption={The implemented rate map for the coupled field.},label={code:fieldrates}]{field_source.py}
+\end{minipage}\par
+The parameter values substituted above are \texttt{tau=.1}, \texttt{trace\_tau=1}, \texttt{tau\_prime=100}, \texttt{pressure\_tau=3}, \texttt{learning=1}, \texttt{leak=.001} and \texttt{omega=2}. The retained phase supplies $\theta$. The code specifies the state derivative that enters the output-jet calculation; the following rank comparison interrogates what that derivative makes observable.
+
+
+
+Consider output $h(x)=u$ at
+\[
+t=0,\quad \theta=\pi/2,\quad
+x_0=(u_0,1/2,u_0,0,0),\qquad u_0,\gamma>0.
+\]
+Freezing the oscillatory drive at that phase gives $a=\tfrac12+p$ and observation rank four. Its hidden tangent is
+$n=(0,1/2,u_0,0,0)^T$.
+Retaining the timed drive gives the five-row output-jet Jacobian
+\[
+\mathcal O_F(x_0)=
+\begin{pmatrix}
+d_x h\\d_x\mathcal Lh\\d_x\mathcal L^2h\\
+d_x\mathcal L^3h\\d_x\mathcal L^4h
+\end{pmatrix}_{x_0,t=0},
+\qquad
+\det\mathcal O_F(x_0)=\frac{29\gamma^4u_0^2}{28800}>0.
+\]
+The previously hidden tangent becomes visible in the third output derivative, whose directional response is $\gamma u_0/40$. The calculations are exact on the source-shaped field.
+
+The timed drive changes what one output can distinguish about retained state. This supplies a concrete contact with the polynomial and cycle examples: the observation family depends on the operations and their time dependence. The demonstrated ranks bind one channel at one operating phase; the six source channels keep their separate states and observation bindings. The comparison now reaches a further question: what changes when the extraction and incorporation maps themselves move?
+
+
+\section{Cognition, attention and retained activity}
+\label{sec:cognition}
+\subsection{A constructive cognition model}
+With extraction and incorporation now inside the inquiry, cognition can be approached through discrepancies between a retained organization and incoming constraints. A compatible local update has the form
+\[
+F=V-Ps,\qquad V=Ps+F,\qquad
+\Delta s=B D_g(V-Ps).
+\]
+Here $s$ is retained state, $P$ its extraction into a comparison carrier, $V$ a constructed proposed successor, $D_g$ a declared gain or weighting and $B$ a return map. The variables specify retained state, extraction, proposed successor, conditional incorporation and displacement transport on the declared carrier.
+
+The decomposition $V=Ps+F$ separates a predicted face from its residual on the same comparison carrier. If a metric and a constraint manifold are separately supplied, a residual may be decomposed into tangent and normal components. The normal component then has the form $(I-\Pi_T^g)F$, where $\Pi_T^g$ is the metric-bound tangent projector. Interpreting its sign physically requires an oriented measurement binding.
+
+The update's substance lies in the maps and retained variables. If $P=P(s,p)$ moves with state or task parameter $p$, then
+\[
+d(Ps)=P\,ds+(dP)s.
+\]
+The second term carries the aperture's own contribution to change. Omitting it changes the dynamics, so equivalence with a fixed-aperture model requires more than a substitution of names.
+
+\subsection{A fixed-weight attention block}
+For a representative residual attention block \cite{vaswani}, write
+\[
+Q_H=HW_Q,\quad K_H=HW_K,\quad Z=HW_V,
+\]
+\[
+S=Q_HK_H^T/\sqrt{d_k}+\mathcal M,\quad
+A(H)=\operatorname{softmax}_{\rm row}(S),\quad
+H'=H+A(H)Z(H).
+\]
+Here $H,Z\in\R^{n\times d}$ and $Q_H,K_H\in\R^{n\times d_k}$, so the residual addition has a common carrier. Each row of the bound mask $\mathcal M$ permits at least one key. At fixed weights,
+\begin{equation}\label{eq:attndiff}
+dH'=dH+A\,dZ+(dA)Z.
+\end{equation}
+The last term carries the response of the relational weights themselves. For one softmax row $a$ with score vector $s$,
+\[
+da=(\operatorname{diag}(a)-aa^T)\,ds,\qquad
+(\operatorname{diag}(a)-aa^T)\mathbf1=0.
+\]
+A constant score shift is a gauge-null direction. Token-dependent score changes generally are not. Similarly a common positive factor cancels in normalized weights, while independent factors need not cancel.
+
+Equations \eqref{eq:blocks}, \eqref{eq:attndiff} and the cognition update share extraction, cross-relation and return roles on the carriers specified for them. Their operations retain important differences. Attention performs state-dependent normalized mixing; a fixed linear projector is idempotent, while an arbitrary attention matrix need not be. Layer normalization, nonlinear feed-forward blocks, training, tokenization and decoding supply further operations. The whole-LLM construction carries these together with its decoder.
+
+\subsection{Computational state, retained history and actual execution}
+For a normal fixed-weight call, a representative process can be written
+\[
+h_{t+1}=F_\theta(h_t,\text{token}_t,\text{mask},\text{cache}),\qquad
+\text{token}_{t+1}\sim D_\theta(h_{t+1}),
+\]
+with $\theta$ unchanged unless a separate training procedure runs. Conversation messages, selected memory items, tool returns and system instructions become inputs through a host-managed context process. The cache supports token continuation through a retained computational representation. A durable scientific record also binds the sources, operations and observed consequences through which the work can continue.
+
+PIE retains source identities, admitted contracts, epochs, pending effects, received returns and unresolved fibres as explicit execution state. An LLM can read it and propose changes; a deterministic constructor can also act on it. In either case, a current admitted contract binds the passage to actual execution. Generative capacity participates through these different realizations within the continuing organization.
+
+At least four carriers must therefore survive the comparison: model weights or law, current activity, exported observation and retained execution state. A common answer can conceal different internal activity; identical files can carry different current laws; an unchanged plan can precede different executed consequences. Each agreement must be read on the carrier to which it belongs.
+
+A causal investigation would vary the proposed component while holding comparable task and consequence bindings. Moving extraction, retained history and the current action law are specific components exposed by these comparisons. Their roles can now be investigated through interventions, rather than inferred from the appearance of the final response.
+
+\subsection{History can be a necessary state coordinate}
+The active cluster also supplied a finite linear example whose visible sequence is
+$2,5,13,34,89,\ldots$ and satisfies
+$x_{t+2}=3x_{t+1}-x_t$.
+Eliminating a hidden coordinate changes a first-order two-coordinate process into a second-order visible recurrence. Two histories can share the current visible value yet have different next responses. History can therefore belong to the sufficient carrier: a stronger score on the present value alone need not restore what was lost.
+
+The measured gremlin tests this possibility using candidate feature families. For an observed body vector $x_t$, finite differences estimate velocity and acceleration, with timestamps retained. The candidates include
+\[
+\phi_0=(1,x),\quad
+\phi_1=(1,x,v,a),\quad
+\phi_2=(\phi_1,(x_ix_j)_{i\le j}).
+\]
+Predictions are made before admitting the corresponding outcomes. Supported-query tests and rolling prediction error, with a small feature-count penalty, decide whether an expanded family earns retention. Engineering supplies the candidate families. Predictions made before the outcomes, and their comparison with actual returns, determine which response relations earn retention.
+
+In the controlled same-value/opposite-history examples, history changed the predicted next action. A short live run earned no representation revision, and its recorded count remained zero. Activity supplies observations; a claim of learned change requires the corresponding change to be witnessed.
+
+\section{Shared faces across theories, and where comparison breaks}
+\label{sec:zoo}
+The preceding constructions make observation and continuation depend on their operations, retained state and history. To carry a result between them, those relations must be transported. Widening the comparison therefore asks which parts of a construction can be shared, under which maps, and with what left unresolved.
+\subsection{A comparison needs a declared transport}
+The inventory contains 42 heads, 308 packet deliveries and 67 distinct packet byte versions. Deliveries and source versions are counted separately. All $\binom{42}{2}=861$ unordered contacts were accounted for; a contact without an executable pair transport remains unbound, with no distance assigned to it.
+
+For each comparison, recover a typed face: its carrier and maps, preserved queries, admitted perturbations and failure conditions. The schema gives the constructions a common place to be examined. A shared generator requires the further transport that preserves their specified consequences. Appendix~\ref{app:coverage} maps the heads to their literature and identifies the internal or mixed constructions.
+
+\subsection{Minimal realizations and transported behaviour}
+For a linear controlled system,
+\[
+\dot x=Ax+Bu,\qquad y=Cx+Du,
+\]
+an invertible state change $x'=Tx$ transports all maps:
+\[
+A'=TAT^{-1},\quad B'=TB,\quad C'=CT^{-1},\quad D'=D.
+\]
+Then $C'(zI-A')^{-1}B'+D'=C(zI-A)^{-1}B+D$. The recorded finite example retained transfer function $1/((z+1)(z+2))$ under a nontrivial coordinate change. Minimal realization additionally requires the appropriate reachability/observability hypotheses \cite{kalman}. The transport must include $A$ together with $B,C$ to establish the stated equivalence.
+
+Here every map is supplied, so the shared behaviour can be read through the complete finite state, input and output binding. The equivalence belongs to that transported system.
+
+\subsection{A lossless family inside a lossy channel}
+The commuting recovery test uses
+\[
+C=\begin{pmatrix}1&1&0\\0&0&1\end{pmatrix},\qquad
+R=\begin{pmatrix}1/3&0\\2/3&0\\0&1\end{pmatrix}.
+\]
+For probabilities $p=(a/3,2a/3,1-a)^T$, $RCp=p$. The channel loses the direction $(-1,1,0)^T$ on the full simplex but not information needed to distinguish members of this constrained family. A common conditional ratio inside the merged block also gives equality in the classical relative-entropy processing relation.
+
+The commuting finite example realizes conditional sufficiency \cite{petz}. Beyond its admitted conditional family, the same reverse map fails; reversibility of the required family is therefore a different claim from invertibility of the whole channel. Noncommutative and approximate recovery carry their own hypotheses and bounds \cite{fawzi}.
+
+For positive $p$, the local relative-entropy Hessian on a probability-simplex tangent is $\operatorname{diag}(1/p_i)$ restricted to $\sum_i dp_i=0$. Projection can erase a tangent direction; equality conditions require their own recovery hypotheses \cite{cover,petz}. The holographic canonical-energy/Fisher correspondence binds an additional physical setting and its perturbation assumptions \cite{fisher}.
+
+\subsection{T-duality, jets of a law and projected bulk information}
+For a compact zero-mode face of string theory,
+\[
+p_L=\frac nR+\frac{wR}{\alpha'},\qquad
+p_R=\frac nR-\frac{wR}{\alpha'}.
+\]
+The transport $R\mapsto\alpha'/R$, $n\leftrightarrow w$ preserves $p_L$ and changes the sign of $p_R$. The quadratic spectrum is preserved while the presentation changes \cite{tdual,polchinski}. The test binds $R,\alpha'>0$ and this zero-mode face. 
+
+In an $f(\mathcal R)$ law, coincident values and first derivatives at $\mathcal R_0$ need not determine higher responses. For instance
+$f_2(\mathcal R)=f_1(\mathcal R)+\lambda(\mathcal R-\mathcal R_0)^2$
+has the same first jet and different second derivative when $\lambda\ne0$. Higher derivatives can affect the equations and admitted perturbations \cite{fr}. The second derivative separates the laws. Physical stability requires the corresponding perturbation conditions as well.
+
+Projected brane equations expose a further recoverability obstruction: induced data can leave source information from the bulk unclosed \cite{sms,rs}. A selected metric or projection may agree while hidden warp data or source terms remain unresolved. The unbound content must survive the comparison with the common face.
+
+The wider inventory extends to AdS/CFT dictionaries, anomaly matching, generalized symmetries, effective field theories, causal sets, causal triangulations, asymptotic safety, Lambda-CDM, loop gravity, TeVeS and the Standard Model \cite{maldacena,witten,gkp,thooft,symmetry,eft,causalset,cdt,asymptotic,planck,lqg,teves,weinberg,pdg}. Each enters with its carrier and physical hypotheses. The RT and quantum-extremal-surface heads retain their geometric and entropic settings \cite{rt,qes}; the paired Seiberg heads retain the specified supersymmetric duality \cite{seiberg}.
+
+\subsection{Composition and coordinate-sensitive comparison}
+Structured cospans supply a precise way to compose systems through interfaces \cite{cospans}. Gluing a declared boundary differs from proving an invertible state transport. Similarly a variational multiplier construction can encode equations without uniquely selecting the physical action:
+\[
+F(x)=0,\qquad S(x,\lambda)=\lambda^TF(x).
+\]
+Stationarity in $\lambda$ enforces $F(x)=0$, but stationarity in $x$ also gives $DF(x)^T\lambda=0$. The added variables and equations must be retained. Selecting a native physical action requires additional constraints on admissible variables and variations.
+
+Hessian comparison also needs its chart. For $x=h(u)$,
+\begin{equation}\label{eq:hessian}
+H_{f\circ h}=Dh^TH_fDh+\sum_i(\partial_i f)H_{h_i}.
+\end{equation}
+The second term vanishes for affine charts or at stationary points, not generally. With $f(x)=x$, $h(u)=u^2$, congruence alone gives zero whereas the actual second derivative is two. The verification support Hessian is defined on its declared comparison chart; interpreting another curvature requires that chart's transport.
+
+The wider comparison consequently yields a family of relations: invertible presentation, conditional recovery, quotient sufficiency, boundary composition, scale-dependent law and unresolved extension. Their differences are part of what has been recovered. The same discipline can now be turned on the numerical constructions from which this investigation began.
+
+\section{Interrogating numerical constructions}
+\label{sec:numerical}
+A finite rank construction can generate numerical physical candidates. Its algebra, the choices on which it rests and its proposed physical readings occupy different positions in the inquiry. Their dependencies can be examined with the comparison mechanisms developed above.
+
+\subsection{Conjugate rank faces}
+For dimension $n=11$, rank $k=5$ or $6$, define
+\[
+S=k^2,\qquad I=2k(n-k),\qquad R_c=(n-k)^2,
+\qquad S+I+R_c=121.
+\]
+The two faces are $(25,60,36)$ and $(36,60,25)$. Their interface matrices are
+\[
+B_5=\begin{pmatrix}25&30\\30&36\end{pmatrix},\quad
+B_6=\begin{pmatrix}36&30\\30&25\end{pmatrix}.
+\]
+For the coordinate swap $P$, $PB_5P=B_6$, $P^2=I$, and both spectra are $\{61,0\}$. The finite conjugacy is exact. Transporting the larger dynamics would additionally require an intertwiner for the complete transition families.
+
+With $F=|S-R_c|=11$ and $D=S+R_c=61$,
+$F^2+I^2=D^2$.
+The subsequent declared cascade is
+\[
+\beta=1/60,\quad \Lambda_A=11/4,\quad \Lambda_B=11/5,\quad
+m_A=121/\Lambda_A=44,
+\]
+\[
+M=44I=2640,\quad\Theta=2641,\quad
+\Omega_c=2640/2641,\quad\rho_c=1/2641,\quad
+\Omega_c+\rho_c=1.
+\]
+Once the choices are bound, the relations follow exactly. Whether those choices govern a physical system requires a further binding.
+
+\subsection{Physical readouts require more than algebraic closure}
+One original intended normalization was
+\[
+K_{\rm model}^{(\alpha)}=\frac{11}{4\alpha_{\rm fs}},\qquad
+Z_0^{(\beta)}=\frac{2\pi}{\beta},\qquad
+K_{\rm phys}^{\rm intended}=\frac{K_{\rm model}^{(\alpha)}}{Z_0^{(\beta)}}.
+\]
+Imposing $K_{\rm phys}^{\rm intended}=\Omega_c$ gives
+$\alpha_{\rm fs}=11\beta/(8\pi\Omega_c)$.
+This candidate relation is conditional on the chosen normalization and imposed closure. The chosen ratio, imposed normalization and measured comparison must remain separately recoverable.
+
+Likewise the conventional proton force-ratio identity, using the unreduced Planck mass, is
+\[
+\left(\frac{F_{\rm EM}}{F_G}\right)_{pp}
+=\alpha_{\rm fs}\left(\frac{m_{\rm Pl}}{m_p}\right)^2.
+\]
+The project candidate
+\[
+\log_{10}\left(\frac{F_{\rm EM}}{F_G}\right)_{\rm cand}
+=36+\frac{11}{2I}+
+\log_{10}\left(1+\frac{8\beta^2}{5}\right)
+\]
+is separately specified. CODATA values provide the empirical comparison target for these separately generated expressions \cite{codata}. The calibration choices and held-out comparisons remain part of the empirical binding.
+
+A small normalization residue is
+\[
+\epsilon=\frac1{480\pi},\quad
+C_{\rm constants}=1-\left(\frac{\beta^2}{120}-\frac{\epsilon^2}{8}\right)
+=\frac{431999}{432000}+\frac1{1843200\pi^2}.
+\]
+Its deficit is approximately $2.2598445546$ parts per million. This is not the symbolic $\rho_c=1/2641$. Identifying them would require a predeclared commuting map between the two normalization problems. Numerical proximity can motivate the comparison; the commuting map must be supplied independently.
+
+Delete a choice, alter a cut, transport units, vary a normalization: the candidate supplies concrete material for these interrogations. A formerly privileged input may become a generated readout. A plausible numerical relation may instead prove dependent on the selected premises. The retained consequence in either case is the dependency exposed by the comparison.
+
+\section{PIE as an executable realization}
+\label{sec:software}
+\subsection{Contracts, constructions and consequences}
+To continue beyond a stated obstruction, the inquiry needs an admitted operation, an executor and a return that can change its retained state. PIE realizes a bounded form of this passage through typed problems, source-bound operations and execution consequences \cite{pie}. A pile carries the demand, constraint residents, constituents and joint obligations. A plan binds constructions to executors; a build supplies products and returns; verification compares the resulting build with its declared authority.
+
+For implementation, the retained state can be written
+\[
+\mathfrak P_t=(V_t,E_t,\mathcal O_t,F_t,M_t,\Xi_t,\rho_{\mathrm{res},t}),
+\]
+where $V_t$ contains typed residents, $E_t$ joint obligations, $\mathcal O_t$ admitted operators and apertures, $F_t$ interaction conditions, $M_t$ construction history, and $\Xi_t$ provenance and actual returns. A task record binds its identity, participant role, task family, required channels and permitted operations. A change in role or family reopens the required-channel comparison. These records implement the undertaking-relative requirements of Section~\ref{sec:undertaking}.
+
+The practical state transition is
+\[
+\begin{gathered}
+\text{demand and evidence}
+\longrightarrow\text{admitted construction}\\
+\longrightarrow\text{typed executable operation}
+\longrightarrow\text{actual return}\\
+\longrightarrow\text{revised fibre, law, task and residue}.
+\end{gathered}
+\]
+Reference recovery, current applicability and execution are separate stages. A returned diagnostic such as \texttt{NEEDS\_BINDINGS} carries a missing relation to construct. Executable selection binds the reference to an operation. An empty intake form supplies the fields to bind. The returned data thereby carries the next construction requirement, rather than leaving it dependent on a remembered conversational instruction.
+
+The finite Ratio Construendi route selector filters the supplied candidates against diagnostic fit, invariant preservation, trajectory accounting, witness-realization fields and provenance bindings. It records one-constraint deletion results and selects a route only when the survivor is unique. Those declared records require source-current evidence and actual execution returns through the surrounding executor. The global sufficient-basis problem in Equation~\eqref{eq:ratio-basis} and the realization conditions in Equation~\eqref{eq:ratio-operator} retain their separate requirements.
+
+The ENGINE retains admitted operations and their returns through a recoverable workflow. Completion of one operation and completion of the whole request have separate records; a child request can be retained without being launched implicitly. Comparison, trials and core-update machinery can expose changes to a candidate, its implementation or the governing core. The experiments described here targeted the model and experimental implementation.
+
+\subsection{The persistent gremlin and replaceable generative workers}
+The thought gremlin holds the continuing situation: activity, task state, unresolved pressure, learned observation relations, source handles and actual consequences. Within it, generative workers propose compressions or candidate constructions. Their organization binds inputs, constructors and checks to consequential returns, so a proposal can acquire a definite place in the ongoing work.
+
+Continuity and generation are roles in one coupled organization. A controller retains the situation; a replaceable worker contributes generative capacity. The earlier packet experiments used an LLM worker. The deterministic coding experiment used finite algebraic constructors, generating programs, separating queries and reduced models through the bounded protocols.
+
+A recoverable packet carries the live demand, consequential distinctions, operative objects, source handles and open residue. Its adequacy is tested in continuation: can another executor recover the required operations and return a source-bound successor? A prose summary can provide the navigation surface, provided its handles lead back to the actual sources and contracts.
+
+Cross-host continuity uses this same distinction. A browser-accessible MCP connection can reach the continuing local construction. A model's observable reconstruction can then be retained as a candidate alongside an independently owned activity ledger. Comparing them constructs a third state in which their differences become inspectable while each account keeps its source identity.
+
+\subsection{Retrieval, symbolic solving and the coding host}
+Serena provides semantic source retrieval and editing \cite{serena}. MCP Solver contributes the language-model/symbolic-solver interface and associated operations \cite{solver,solverrepo}. OpenCode provides the coding environment and the file/shell execution interfaces used by the demonstrated loop \cite{opencode}. MCP supplies the protocol boundary through which hosts, clients and servers participate \cite{mcp}.
+
+The inspected OpenCode 2.4.1 checkout exposes prompt/context, model-resolution, request, compaction, execution and idle integration points. These are possible attachment points for broader work. The recorded loop executed against a separately installed OpenCode 2.0.29; each run binds the executor version it actually used.
+
+The deterministic adapter uses the installed executor's concrete operations:
+\[
+\begin{array}{lll}
+\texttt{location.get},&\texttt{fs.read},&\texttt{experimental.fs.write},\\
+\texttt{shell.create},&\texttt{shell.get},&\texttt{shell.output}.
+\end{array}
+\]
+That loop uses the concrete executor operations without a model or session-generation endpoint. The surrounding OpenCode environment retains its ordinary model-assisted coding capacity.
+
+MCP Solver belongs to the software's ancestry and available symbolic infrastructure. The final finite examples also used direct exact rational and symbolic routines. The execution witnesses identify the tool and backend responsible for each recorded result.
+
+\subsection{Implemented module boundaries}
+\label{sec:modules}
+\small
+\begin{longtable}{@{}p{.28\textwidth}p{.64\textwidth}@{}}
+\toprule Module / artifact & Implemented responsibility \\ \midrule\endfirsthead
+\toprule Module / artifact & Implemented responsibility \\ \midrule\endhead
+\texttt{runtime.py}, \texttt{server.py} &
+Persistent runtime, owned service endpoints, lifecycle and domain dispatch. \\
+\texttt{constructive.py} &
+Measured-state prediction, candidate feature families and consequence-sensitive observation recovery. \\
+\texttt{coding.py} &
+Primary coding controller, action selection, durable dispatch/return state and incorporation. \\
+\texttt{coding\_domain.py} &
+Polynomial observational constructor and its domain-specific evidence/validation. \\
+\texttt{recovery\_kernel.py} &
+Exact linear evidence fibres, separating directions, task-frame closure and induced actions. \\
+\texttt{quotient\_domain.py} &
+Typed quotient-transition task construction, current law/model bindings and actual counterexample feedback. \\
+\texttt{opencode.py} &
+Bound OpenCode process/API transport, fixed argument construction, result recovery and containment. \\
+\texttt{context.py}, \texttt{packets.py}, \texttt{recovery.py}, \texttt{field.py} &
+Situation/context packets, recoverable state and presentation surfaces, selected through the current execution binding. \\
+\texttt{gremlin\_mcp.py} in workspace v0.5 &
+Eight tools exposing state, capture, perturbation and coding contracts alongside the existing PIE, Serena and affine services. \\
+\bottomrule
+\end{longtable}
+\normalsize
+The principal source root is
+\path{PIE_v2.0/Fin/pie_runtime/thought_gremlin}.
+The workspace is
+\path{PIE_v2.0/workspaces/relational_construction_v0_5}.
+The plugin's MCP proxy remains in
+\path{PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/mcp_proxy}.
+The manifest binds the actual source bytes for each recorded build and later update.
+
+\subsection{Constructing the executable result}
+The sufficient frame is constructed through the same closure that establishes its mathematical role. Begin with the query rows and repeatedly adjoin their images under the admitted actions. The constructor uses exact rational matrices; \texttt{basis} returns the nonzero rows of reduced row-echelon form, \texttt{matrix} parses rational entries, and \texttt{rows} serializes them as exact strings.
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=42,lastline=73,caption={Exact rational construction of the action-closed task frame.},label={code:frame}]{task_frame_source.py}
+\end{minipage}\par
+At each iteration the old row space is contained in the expanded one. Equality of rank therefore supplies the stopping test. In dimension $n$, strict growth can occur at most $n$ times. With the returned row matrix $R$, the variable \texttt{inverse} is the right inverse $R^+=R^T(RR^T)^{-1}$; the constructed matrices obey
+\[
+\overline A_a=RA_aR^+,\qquad RA_a=\overline A_aR,
+\qquad P=R^+R,\qquad P^2=P.
+\]
+The query maps recover the admitted readouts from $Rx$. These identities give the program its algebraic obligation. The declared coefficient metric determines the orthogonal projector used here.
+
+The evidence must also support the coordinates required by that frame. The constructor queries the retained affine fibre for every row of $R$:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=75,lastline=83,caption={Recovering frame coordinates from the evidence fibre.},label={code:coordinates}]{task_frame_source.py}
+\end{minipage}\par
+An unsupported row returns the separating-observation requirement. Once the coordinates are supported, the next routine constructs the program text, its initial state, reduced actions and query maps:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=57,lastline=81,caption={The constructor emits an executable quotient program.},label={code:emit}]{quotient_constructor_source.py}
+\end{minipage}\par
+The emitted \texttt{apply} and \texttt{read} functions realize the reduced dynamics and readout. The observation record can still leave source coordinates unresolved. What the constructor must recover is the state on which every admitted continuation of the task depends.
+
+\subsection{Three protocol generations and executable authority}
+The retained protocols are:
+\begin{flushleft}\small
+\texttt{polynomial\_observational\_program\_v0\_1}\\
+\texttt{quotient\_transition\_program\_v0\_1}\\
+\texttt{quotient\_transition\_program\_v0\_2}.
+\end{flushleft}
+The current grant binds authority, domain, epoch, owned output path, model sources, interpreter, evaluator and executor identity. Resolved paths are checked for containment. Fixed arguments and encoded scripts bind shell execution to the declared construction.
+
+The implemented limits are explicit: one to 300 operations per bounded run; shell timeout 100 to 60\,000 milliseconds; response aperture 100\,000 bytes; polynomial degree zero to eight and one to 128 distinct rational inputs; quotient dimension one to eight. The current quotient protocol admits rational linear algebra and comparable dimensionless coordinate/query units. These limits define the domain of the implemented experiment.
+
+An absent or incompatible relation produces a construction prescription:
+\begin{flushleft}\small
+\texttt{BIND\_COMPATIBLE\_ALGEBRA\_CONSTRUCTOR}\\
+\texttt{BIND\_COMPARABLE\_COORDINATE\_UNITS}\\
+\texttt{BIND\_COMPARABLE\_QUERY\_UNITS}\\
+\texttt{BIND\_CURRENT\_MODEL\_SOURCES}.
+\end{flushleft}
+Each identifies the algebra, units or source relation required for the next operation.
+
+\subsection{Selecting and dispatching an admitted operation}
+The constructor supplies the currently available operations. The controller admits them against the task's grant and ranks the surviving choices using their declared gain, retained consequences and a small field-pressure contribution:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=173,lastline=191,caption={Consequence-sensitive selection among admitted operations.},label={code:selection}]{primary_controller_source.py}
+\end{minipage}\par
+The hash places a candidate in a field channel; it supplies a repeatable association for the pressure term. The coefficient \texttt{.01} and the score are engineering choices for selection. Admission and the algebraic closure retain their own conditions. Changing the ranking can change the order of investigation while preserving the set of admitted operations.
+
+The dispatch branch of \texttt{step} records the selected operation before invoking OpenCode:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=268,lastline=284,caption={Persisted dispatch through OpenCode.},label={code:dispatch}]{primary_controller_source.py}
+\end{minipage}\par
+Here \texttt{client.write}, \texttt{client.read} and \texttt{client.launch} bind the selected construction to the file and shell operations already described. The pending operation retains its action, identity and executor acknowledgment so its return can be incorporated into that same construction.
+
+\subsection{Durability of effects and restart}
+\label{sec:durability}
+The coding domain has a separate SQLite state store with write-ahead logging and full synchronous durability. The transition order is
+\[
+\begin{array}{c}
+\text{persist selected operation and dispatch intent}\\
+\downarrow\\
+\text{dispatch; retain acknowledged external job identity}\\
+\downarrow\\
+\text{persist actual received return}\\
+\downarrow\\
+\text{incorporate its typed consequence}.
+\end{array}
+\]
+This order makes a received return recoverable before model incorporation. On restart, a stored return can be incorporated without executor polling or redispatch. An acknowledged unfinished job is polled using the same identity. An unknown acknowledgment leaves the external-effect boundary unresolved; redispatch requires that uncertainty to be settled.
+
+The durable ledger distinguishes a received return, an acknowledged unfinished job and an unresolved acknowledgment. It also retains domain attribution. A coding-job return belongs to the construction ledger; a habitat-repair reward requires its own observed consequence.
+
+The received return enters the retained model through the following method:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=207,lastline=236,caption={Persisting a return, incorporating it and retaining its consequences.},label={code:finish}]{primary_controller_source.py}
+\end{minipage}\par
+The first save records the received effect. The domain's \texttt{absorb} operation then changes the task's distinctions; the second save records that change and the consequence used by later selections. In the quotient domain, a failed validation contributes its counterexample as a new observation:
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,firstline=157,lastline=161,caption={The refutation branch of the quotient-domain update.},label={code:refutation}]{quotient_constructor_source.py}
+\end{minipage}\par
+That observation changes the fibre from which the next program is constructed. A changed law can require a new induced action on the existing frame; a newly exposed direction can require a larger frame. These are executable consequences of the distinction established in the task-frame analysis.
+
+\section{Experiments and the evidence they supply}
+\label{sec:experiments}
+\subsection{Recorded stages}
+The following observations bind the preceding construction to saved actual results and executable witnesses. The comparisons first separate mechanisms, then carry selected relations into changed-law execution and interruption tests.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}p{.27\textwidth}p{.20\textwidth}p{.44\textwidth}@{}}
+\toprule Stage & Recorded extent & Consequence demonstrated \\ \midrule
+Active cluster & 16 finite groups & Typed common faces and separating counterexamples under declared carrier and law bindings. \\
+Wider theory comparison & 16 finite groups; 42 heads & Bounded transports, conditional recovery and explicit unbound contacts. \\
+Earlier polynomial loop & 30 operations; 16 shell jobs & Changed polynomial degree, retained source history and live-job restart. \\
+Final active feedback & 22 operations; 16 shell jobs & Two actual parent refutations; task-frame ranks $2,2,3$. \\
+Wider survivor feedback & 8 operations; 6 shell jobs & Lossy action retained; source rank $3$ of $4$, hidden query unsupported. \\
+Compatibility return & 13 polynomial and 7 older quotient operations & Existing constructors still execute. \\
+Workspace controls & 9 checks; 8 tools & Merged coding/retrieval environment remains bound. \\
+Native final verification & 12 supplied predicates passed & Scoped evidence accepted; broader certification remains open. \\
+\bottomrule
+\end{tabular}
+\caption{Each stage retains its own evidence units and comparison scope. The earlier 30-operation run and the final $22+8$ operations are distinct runs.}
+\label{tab:runs}
+\end{table}
+
+\subsection{Active-cluster separation}
+The sixteen active-cluster groups tested: a compatible cognition update; moving extraction; fixed parameters with changing attention relations; normalized common-factor cancellation; equal value/first jet with a separating second response; action-closed frame recovery; newly visible coupling; unchanged frame with changed induced law; identifiable task with ambiguous source; unsupported-query separation; metric/projector transport; inconsistent evidence; history-dependent visible recurrence; nonlinear Hessian transport; separation of numerical forms across algebras; and the nonlinearity of neural/plasticity coupling.
+
+The tests locate three different failures of apparent agreement. A null present response could precede a nonnull next response; a frame could remain unchanged while its law changed; an inventory could match while continuation failed. Each separating example binds its conclusion to the declared finite carrier and operation family.
+
+\subsection{Wider collision}
+The wider groups covered finite minimal realizations, T-dual zero modes, commuting recovery, relative-entropy curvature, score-shift gauge, $f(\mathcal R)$ jets, finite holonomy, pure-coordinate loops, variational multipliers, unit calibration, projected brane source closure, same-metric/different-hidden data, structured boundary gluing, coupling rank, foreign controls and separation of algebraic constructors.
+
+The algebra control is substantive: the same numerical arrays can return $3$ under a min-plus composition and $14$ under ordinary sum-product composition. The displayed resemblance leaves the transport between those algebras unbound. The rational-linear constructor must retain that incompatibility instead of applying its arithmetic to an unbound interpretation.
+
+Film, music, marketing, ideal-gas modelling and Factorio supply five foreign controls \cite{film,music,marketing,callen,factorio}. Carrying the comparison grammar into these different generative settings tests the domain assumptions retained by the construction.
+
+\subsection{Actual changed-law construction}
+OpenCode executed the admitted source, file and shell operations in the final active run. After law changes, the evaluator returned counterexamples to retained programs; the controller incorporated those returns and constructed successors. One successor changed the induced action on the old frame. Another expanded the frame. Their measured ranks were two, two and three.
+
+The final constructor output is itself a program. In the expanded case its retained state and action are
+\[
+z_0=(3,-2,7)^T,\qquad
+\overline A=\begin{pmatrix}2&1&0\\1&0&1\\0&0&1\end{pmatrix},
+\qquad \overline q=(1,0,0).
+\]
+The following listing is the generated module from this run. The \texttt{DATA} literal is line-wrapped for print; its syntax tree and values are preserved.
+\par\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=piepython,caption={The quotient program constructed in the expanded-frame experiment.},label={code:generated}]{generated_quotient_display.py}
+\end{minipage}\par
+Calling \texttt{read('task')}, then \texttt{apply('move')} and \texttt{read('task')} twice gives $3,4,18$. The state has three coordinates although the source carrier has four. The fourth direction remains unresolved in the retained fibre and is absent from the program's admitted query family.
+
+
+
+After the last expansion, one direction of the four-coordinate source remained unknown. The supported task proceeded while a query along that hidden direction remained unresolved. A useful program had been constructed without silently completing its source.
+
+The wider survivor incorporated an irreversible coarse-graining operation together with its reduced action. Its idempotent loss remained part of the model. Eight actual operations returned through the executor, and the hidden query stayed unsupported.
+
+\subsection{Interruption and compatibility controls}
+At the received-return cut, the test committed the external result, interrupted incorporation and restarted the controller. Recovery consumed that stored return without further executor calls or duplicate dispatch. The earlier live-job restart tested a different boundary, where an acknowledged job identity was known. An unacknowledged external effect remains a separate recovery problem.
+
+Typed failure controls exercised incompatible algebra, missing comparable units and missing/current source bindings. The result was a required relation, not a fabricated numeric answer. Compatibility runs exercised the previous polynomial and quotient constructors after the update. The eight workspace tools were \texttt{gremlin\_state}, \texttt{gremlin\_capture}, \texttt{gremlin\_read\_capture}, \texttt{gremlin\_perturb}, \texttt{gremlin\_coding\_state}, \texttt{gremlin\_coding\_start}, \texttt{gremlin\_coding\_perturb} and \texttt{gremlin\_coding\_contracts}.
+
+\subsection{Native verification and its boundary}
+The final native verification bound twelve supplied predicates: coverage, finite mathematics, changed-law recovery, partial source retention, lossy operation, typed bindings, durable received return, live restart, model feedback, legacy compatibility, absence of an LLM generation endpoint in the loop, and exact loaded source identity. All twelve passed.
+
+The returned status was \texttt{SCOPED\_CERTIFICATION\_OPEN}: twelve supplied predicates passed, while the broader dependencies required for a stronger conclusion remained unbound. Predicate verdicts and dependency closure are separate coordinates of that result.
+
+\section{The interrogative principle and its historical setting}
+\label{sec:philosophy}
+\subsection{A relation can generate both questions}
+\begin{quote}
+\emph{``under what conditions does this boundary, identity or distinction persist?''}
+
+\emph{``Which trajectory remains stationary in action under every admissible infinitesimal variation?''}
+\end{quote}
+The principle of stationary action,
+$\delta S=0$,
+specifies a variational condition whose resolution constructs trajectories once a configuration space, action and admissible variations are supplied. The relation supplies conditions from which compatible trajectories are recovered. The persistence construction below exposes the two directions of that question.
+
+Fix a construction carrier $\mathcal X$ and a condition carrier $\mathcal C$. Let $R\subseteq\mathcal X\times\mathcal C$ record persistence of a declared property. For $X\subseteq\mathcal X$ and $C\subseteq\mathcal C$, set
+\[
+F(C)=\{x\in\mathcal X:\forall c\in C,\ R(x,c)\},\quad
+G(X)=\{c\in\mathcal C:\forall x\in X,\ R(x,c)\}.
+\]
+Then
+\[
+X\subseteq F(C)\quad\Longleftrightarrow\quad C\subseteq G(X).
+\]
+Both sides expand to the same universal relation. The maps reverse inclusion; their composites are closure operators, with $FGF=F$ and $GFG=G$. This is the familiar formal-concept/Galois structure \cite{ganter}.
+
+For stationary action one may take
+$R(\gamma,\eta)$ to assert
+$S[\gamma+\varepsilon\eta]=S[\gamma]+o(\varepsilon)$
+as $\varepsilon\to0$, with the action and admissible variations already bound. Supplying trajectories and asking for preserved conditions, or supplying conditions and asking for compatible trajectories, exchanges sides of the relation. Each identity is tested under its admitted conditions and variation family.
+
+\subsection{Formalization of transformations}
+Boole made logical operations algebraically manipulable; Frege gave inference an explicit formal language \cite{boole,frege}. Peirce connected clarification to conceivable practical consequences \cite{peirce}. Church and Turing formalized effective operations and exposed limits on general decision procedures \cite{church,turing}. The formulae-as-types correspondence supplied a precise connection between proofs and constructions \cite{howard}.
+
+The direction pursued here is to formalize the transformations and conditions through which a conclusion becomes available. Object descriptions then enter with the operations that produce, distinguish and transport them. The historical constructions have different aims and limits; their lineage nevertheless connects manipulable operations, effective construction and explicit restrictions on what a procedure can decide.
+
+Analytic continuation gives this direction a mathematical setting. A locally supplied representation, a compatible extension and an entire global object impose different requirements. Extension and overlap compatibility make those requirements explicit, allowing an inquiry to ask what it can continue before its whole source is known.
+
+\subsection{Human speculation, machine generation and scientific credit}
+\label{sec:complaint}
+How much freedom does a researcher have to follow an intuition before its contribution is known? How early must the route justify itself? The questions acquire particular force when extensive machine generation attracts admiration. A human's speculative programme can be judged through an early failure, while a machine-assisted route becomes respectable through its eventual success. I ask whether comparable latitude and standards are afforded to the two \cite{discipline}.
+
+Eddington gives the question a history. Birge's 1929 discussion records his prediction of 136 for the inverse fine-structure constant and compares it with measurement \cite{birge1929}. Noyes later described the reputational damage associated with Eddington's final theoretical programme; Milne's contemporary review of \emph{Fundamental Theory} records respectful engagement and substantial work to preserve it \cite{noyes1995,milne1947}. A conclusion can be criticized while its construction remains material from which something can be recovered.
+
+In particular settings, the conditions of exploration have measurable associations with its outcomes. A comparative study of HHMI and NIH-funded researchers associated tolerance of early failure and longer horizons with changes in high-impact output and exploratory direction \cite{azoulay2009}. In 2,130 randomized evaluator--proposal pairs, a grant-evaluation study found lower evaluations for highly novel proposals \cite{boudreau2016}. These findings give institutional conditions an empirical footing.
+
+The immediate case behind the criticism is the recent LLM-assisted Riemann formalization. Its public verification record reports compilation, axiom audits, kernel checks and comparison of formal statements with the challenge \cite{sutherland2026}. Those procedures establish definite properties of the submitted construction. The question I press concerns the latitude afforded to exploration and the judgments through which its consequences acquire authority.
+
+For a fixed proof environment $\Gamma$, consider a construction $G$ submitted as a proof of $P$:
+\[
+V_{\Gamma,P}(G)=1
+\quad\Longleftrightarrow\quad
+\Gamma\vdash G:P.
+\]
+Successful independent checks strengthen confidence in this declared judgment. Constituent necessity, transport to another problem and recovery of a generator call for further operations and the evidence appropriate to them. Section~\ref{sec:undertaking} supplies the relations through which those questions become consequential.
+
+For the investigator who needs the certified proposition, that result can complete the undertaking. For the investigator who needs a reusable method or an intelligible generator, substantial reconstruction may remain. Calling it later exposition does not carry out that research. Publication can itself advance the inquiry by exposing the construction, inviting independent investigation and making the completed local result available while further work continues.
+
+What accomplishment is claimed, which undertaking pursues it, what operations become available, and who bears the work of continuing? These relations determine the criticism. Greater generative capacity opens opportunities for inquiry; deciding which to pursue and how far to expand them calls for the contribution and burden comparisons of Section~\ref{sec:undertaking}.
+
+Speculation, numerical coincidences, unfamiliar representations and failed constructions can all provide productive pressure. Their contribution becomes inspectable through the conditions they disclose, the alternatives they separate and the investigations they enable. The task-frame theorem gives an exact minimum for a fixed finite query/action family. An intrinsic permissible size for a research programme does not follow from that result.
+
+Masullo's chapters contribute here through spaces, kernels, lifts, evaluation families and compatibility conditions that can be reconstructed and put to work. The same question can be asked of an unfinished construction: which operation or distinction does it make available? A rejected program may expose a law the previous representation could not support. An unsupported query may identify the next informative observation.
+
+The challenge is to allow human generative exploration room to proceed and to develop discriminating means of examining what it produces. Human and machine constructions alike can be interrogated for validity, contribution, burden and continued use, under declared conditions. The machinery earns its place by helping the inquiry pursue those questions.
+
+\subsection{Human evaluates machine: the interview reversal}
+\label{sec:interviews}
+Consider, then, the institution that acquires a chatbot and sets it to interviewing applicants. The instrument's outputs, assumptions and failure conditions require examination; the person seeking employment is instead placed under its evaluative authority. I regard this reversal as the pinnacle of nonsense. The principle is direct: \textbf{human evaluates machine.}
+
+The objection concerns authority. An applicant's answers pass through a selected aperture; a judgment of suitability requires a purpose, a role definition, an observation family, a decision rule and an accountable evaluator. Fluency supplies none of these bindings by itself. If the institution delegates the judgment to an opaque generative response, the person being assessed bears the uncertainty of the instrument.
+
+The employer pursues a purpose; the applicant participates in the undertaking; the instrument occupies a role within it. These relations require an account of how collected evidence supports a consequential judgment. A model of the applicant is a constructed readout, with a scope and unresolved distinctions. Giving that readout evaluative authority leaves the institution responsible for what it supports and what it erases.
+
+The principle has an operational expression. Let $a$ be an applicant's actual circumstances and $E(a)$ the evidence available to a proposed assessment. A judgment $j$ factors through that evidence only when
+\[
+E(a)=E(b)\quad\Longrightarrow\quad j(a)=j(b)
+\]
+on the declared admissible family. Selecting a fluent model as evaluator does not supply this condition. If two admissible situations have the same interview record but differ in a criterion the institution claims to assess, the record is insufficient for that criterion. A proposed remedy must change the evidence, narrow the judgment or expose the unresolved distinction. The remedy must enter through one of these changes to the evidential relation.
+
+The mathematical condition identifies an evidential obligation. The ethical conclusion is my commitment: accountable people bear responsibility for evaluating people, and the machine must remain open to their interrogation. Reversing the relation gives a generated representation power over the person while obscuring who must justify it.
+
+\subsection{Interrogation changes the object of inquiry}
+A presumed input can be challenged by deletion. If the generator still reconstructs the required consequences, that input may become a readout or a redundant parameter. If a required operation fails, the counterexample supplies evidence of necessity within the declared scope. A correction can therefore change the construction before its verbal expression contains a fully named operator.
+
+Objecthood bias can be interrogated in the same way. A stable description may serve as an object for a task while its primitive status remains open to transport and intervention. Names such as AI or Theory of Everything can suggest a completed object before the operative relations have been recovered. Reconstructing those relations can change the object of the inquiry.
+
+An equation also participates through its relations: the carrier of its variables, the law under which it acts, the observation it preserves and the operation for which its output is needed. Recovering that position can clarify an unchanged expression by restoring these bindings. The same arrays under different algebras, or the same frame under different induced laws, already supply separating cases. Logical narrative has a constructive role when it recovers this dependence---when it makes explicit why a relation is available here, what it settles, and what the next operation still requires.
+
+Research that constructs its own means of investigation develops the mathematical result and its executable form together. The closure condition determines the representation the program must retain. The constructor realizes that representation; the executor supplies consequences; a counterexample changes what the next construction requires. Each passage is available for interrogation in both its equations and its code.
+
+This gives the software a position within the result. Its data structures specify the retained carrier and evidence; its routines specify the admitted transformations and incorporation rules; its execution supplies a new condition on the continuing construction. A revised program can therefore be a further mathematical construction, while its value and burden remain relative to the undertaking.
+
+\subsection{Why the loop matters}
+The continuing situation selects admitted work. A coding environment performs it, the actual consequence changes the retained task model, and the revised organization supports the next construction. The maps, failures and persistence boundary give this loop its inspectable realization.
+
+A human perturbation may supply a new constraint or law epoch. Its consequence can change the observation family, the induced law on a retained frame or the admissibility of an action. Incorporating the counterexample requires retaining which of those relations it changes. A reward sign alone would discard that distinction.
+
+Synthesis enters this loop as a candidate relation across an implicit gap. Its inferred status remains available beside the observed return, so a later interaction can refute it. A compressed account can support continuation when that distinction survives the compression.
+
+\section{Limitations, open joins and further construction}
+\label{sec:limits}
+The strongest finite result proves operation-relative sufficiency through explicit kernel and frame criteria. Infinite-dimensional, nonlinear, noisy and partial-operation settings bring further hypotheses. In functional-analytic carriers, topology, bounded lifting and stability must be supplied in forms appropriate to the spaces.
+
+The software demonstrates a persistent typed construction loop on bounded polynomial and rational-linear tasks. Its candidate families and evaluator are engineered; authority over laws and sources remains a supplied input. Wider competence calls for additional constructors, evaluators and law/source bindings.
+
+The wider comparison binds sixteen executed faces to explicit transports. It recovers shared relations together with demonstrated failures of correspondence. The original constant candidates retain their open deletion, perturbation, calibration and held-out comparison questions.
+
+The theorem statements carry their premises and qualifications throughout the construction. Finite closure requires finite isolation; proof preservation presupposes sound inference. Those obligations remain in the claim ledger independently of document compilation.
+
+Useful expansion requires a joint account of contribution, resources, horizons and capability. The exact task-frame minimum and conditional reuse-cost comparison establish particular relations within it. A general quantitative tool still requires the corresponding domain-specific measures and comparison rules.
+
+\subsection{A proposed physical and cognitive correspondence}
+\label{sec:correspondencequestion}
+The polynomial example's staged three-, four- and five-dimensional frames motivate a separate question: do physical state, observation and retained cognitive dynamics admit explicit transports to those information frames? Each carrier, observation family and operation set must first be specified independently. A transport can then be tested on the queries and continuations it preserves. The staged and full-next-jet protocols supply an immediate control: the dimension needed for continuation changes with the admitted observation procedure. The proposed correspondence therefore remains a construction problem in its carriers and transports.
+
+\section{Conclusion}
+An invariant can persist while a configuration changes. A query can be recovered while its source remains ambiguous. An operation can then make that ambiguity consequential. Evidence fibres and action closure turn these passages into exact finite conditions; descendant and theorem constructions retain the machinery, lineage and residue needed to repeat them. The continuing inquiry acquires structure through what its products allow it to observe and do next.
+
+PIE realizes a bounded instance with source-bound operations and actual consequential returns. The controller constructed and revised programs, retained unknown source directions and recovered across tested interruptions without an LLM generation endpoint in that loop. A mathematical obstruction became a changed operation, with its failure still available to the next inquiry.
+
+The same organization gives research a way to examine its products through the accomplishments they establish, the investigations they enable and the burden of continued use. The philosophical question concerns the latitude afforded to human and machine exploration, and the grounds on which their consequences acquire authority. The human evaluates the machine and remains responsible for the purposes and judgments delegated to it. Through such a continuing construction, an operation can make a question answerable that the retained evidence alone had left open.
+
+\section*{Authorship and assistance}
+I developed the theory, originating questions and software research programme. Codex assisted with source recovery, formal restatement, implementation, experimentation and manuscript synthesis. This work develops the earlier holonomy formulations \cite{parents}.
+
+PIE executed the research experiments. Manuscript preparation used \texttt{PrepareManuscript}; compilation used \texttt{CompileManuscript}. The authoring mechanics adapt the pinned OpenResearch \texttt{orx-paper} skill \cite{orx}. Their compilation records concern the document build; the mathematical conclusions rest on their stated derivations and premises.
+
+Appendices~\ref{app:theorems} and~\ref{app:models} give the theorem dependencies and operative model specifications. Appendix~\ref{app:reproduction} identifies the experimental records and sets out the reproduction requirements.
+
+\appendix
+\section{Theorem ancestry and logical dependence}\label{app:theorems}
+\small
+\begin{longtable}{@{}p{.09\textwidth}p{.29\textwidth}p{.54\textwidth}@{}}
+\toprule Source & Operative content & Premise / boundary retained \\ \midrule\endfirsthead
+\toprule Source & Operative content & Premise / boundary retained \\ \midrule\endhead
+1 & Sufficient descendant recovery & Essential distinctions and composition must be exported; necessity does not guarantee availability. \\
+2 & Reconstruction fixed point & Nonempty complete invariant basin and contraction; identification with a source needs adequate faithful traces. \\
+3 & Tail spectral signature & Stable local law and specified noise; stationary covariance is not pathwise monotone convergence. \\
+4 & Description-independent ancestry & Lawful export, blinding, independence, replay, intervention, decoys and leakage controls; nullity is not deletion. \\
+5 & Cross-aperture witness & Joint family separates the target class; exact zero channels alone cannot recover their joint kernel. \\
+6 & Descendant realization & Sound non-erasing sort, sufficient recovery and faithful compiler on an admitted carrier. \\
+7 & Hereditary recovery & Each generation exports recovery/composition machinery, lineage and residue; induction is conditional on that preservation. \\
+8 & Generative lineage identity & Operative class and branch occurrence remain separate coordinates. \\
+9 & Closure with residue & Closure conditional on operative/provenance/composition/residue stabilization. \\
+10 & Recovery of generative law & Recover essential roles and their order/composition; preserve alternative laws and outcome-changing residue. \\
+11 & Overarching closure & Compose the prior obligations on common types/scope; a stipulated Universe-type with its realization premises. \\
+12 & Resolution-indexed residue & Refine upstream evidence before destructive quotient; numeric and symbolic residues require a declared map. \\
+13 & Dimension/interface amplification & Exact graph, metric/count convention and no-wrap conditions; no automatic cognitive or spacetime interpretation. \\
+14 & Counterfactual maintenance & Separating evaluator plus finite isolation/decrement for finite exactness; contraction alone is insufficient. \\
+\bottomrule
+\end{longtable}
+\normalsize
+The dependence is not simply $1\Rightarrow2\Rightarrow\cdots\Rightarrow14$. Trace sufficiency is shared by recovery and law recovery. Realization requires compiler fidelity. Heredity repeats that condition. Closure requires update compatibility. Spectral signatures and graph interfaces participate as diagnostic branches under their own premises. The theorem-building theorem supplies the proof, owner and residue gates.
+
+\input{coverage_appendix.tex}
+
+\section{Protocol and reproduction guide}\label{app:reproduction}
+\subsection{Source groups}
+The primary collision records are under
+\path{PIE_v2.0/piles/PIE_development_v0_1/builds/cluster_theory_zoo_collision_v0_1}.
+The reported trials are identified below by record name and evidence role:
+\small
+\begin{longtable}{@{}p{.40\textwidth}p{.52\textwidth}@{}}
+\toprule File & Evidence role \\ \midrule\endfirsthead
+\toprule File & Evidence role \\ \midrule\endhead
+\path{CLUSTER_TRIALS_BOUND.json} & Sixteen active comparison faces and their boundaries. \\
+\path{WIDE_COLLISION.json} & Sixteen wider groups, packet bindings and 42-head coverage. \\
+\path{SOURCE_INVENTORY.json}, \path{EXCLUSIONS.json} & Stored/deduplicated versions, all heads and excluded ancestry. \\
+\path{LIVE_CLUSTER.json}, \path{LIVE_WIDE_FEEDBACK.json} & Actual operation counts, refutations, ranks and retained hidden direction. \\
+\path{RECEIVED_RETURN_RECOVERY.json} & Recovery of a durable received return without executor invocation. \\
+\path{TYPED_PROTOCOL_CONTROLS.json} & Required bindings for incompatible or absent relations. \\
+\path{POST_WIDE_COMPATIBILITY.json} & Previous polynomial and quotient constructors executed after the update. \\
+\path{WORKSPACE_CONTROLS.json} & Nine workspace checks and eight exposed tools. \\
+\path{FINAL_NATIVE_VERIFICATION.json} & Actual result at \texttt{/actual\_results/3}; twelve predicates and broader open scope. \\
+\path{IMPLEMENTATION_EFFECTS.json}, \path{FINAL_BUILD_WITNESS.json}, \path{FINAL_HEALTH.json} & Changed modules, exact loaded-source witness and recorded live identity. \\
+\bottomrule
+\end{longtable}
+\normalsize
+The final native forcing-return identity and its SHA-256 are:
+\begin{flushleft}\footnotesize
+\texttt{6685569ac7e9a0b56a8175c4be95ccfae1ebd266012272dc90f54d46f61a549c.json}\\
+\texttt{c7169d8ccbb26c0ded3e170c75e17208b2fddf1e6d62e0518b67cd0ad10f793a}
+\end{flushleft}
+\subsection{Minimal repeatable sequence}
+Reproduction first checks the finite identities and separating examples printed in the paper in a symbolic runtime. The external coding-job construction then requires the following sequence.
+
+Use an owned workspace and the retained source bindings. Bind the recorded interpreter, evaluator and OpenCode identities, comparable units and allowed model sources; then start the polynomial or quotient protocol within its operation, timeout and output limits. The primary controller selects an admitted operation, OpenCode executes it, and the return commits before incorporation. Introduce a changed induced law on the retained frame, followed by a coupling that expands it. Compare the resulting counterexamples and reconstructed programs with the retained witnesses.
+
+For the received-return interruption, stop after the result commits and before incorporation. Restart from the same store and check that the stored result is consumed without executor calls. A different interruption cut requires the acknowledgment analysis appropriate to that cut.
+
+Reproduction uses isolated task artifacts under current authority. Historical source snapshots retain their original bytes and freshness checks. These are part of the evidence needed to relate the repeated execution to the recorded one.
+
+\subsection{Claim and proof status}
+The source-bound ledger distinguishes formal results, observations, hypotheses and design commitments, with the premises and evidence of each. Mathematical closure is assessed on the stated claim family. In particular, the interrogation result retains its finite-isolation qualification, and the operation-family inclusion result uses a common finite-dimensional linear carrier.
+
+Document compilation and proof validation have different consequences. Existing proof descendants remain recoverable from the ledger; the body states the premises under which each mathematical conclusion is claimed.
+
+\section{The models used and their operative correspondences}
+\label{app:models}
+The comparison uses fourteen model groups, including the original and proposed repaired LLM constructions. Each is specified through its carrier, transformations, observations and incorporation rule. The labels M01--M14 distinguish their operative roles. The 42-head literature map records the wider comparisons.
+
+\small
+\begin{longtable}{@{}p{.08\textwidth}p{.39\textwidth}p{.45\textwidth}@{}}
+\toprule ID & Model & Role and evidential status \\ \midrule\endfirsthead
+\toprule ID & Model & Role and evidential status \\ \midrule\endhead
+M01 & Whole LLM and host infrastructure & Representative architectural baseline; wrapper observations retained with their source qualifications. \\
+M02 & Semantic relational transport repair & Candidate extension with explicit unbound semantic operators. \\
+M03 & Constructive and pathological cognition & Two independently constructed mechanism catalogues and their consolidated algebraic generator. \\
+M04 & Neural activity and complete paired traces & Source-derived frozen-plasticity receiver with both temporal lobes. \\
+M05 & Six-channel resident field & Executable engineering realization with dynamic connectivity and pressure. \\
+M06 & Masullo chapters 4--5 construction & Source-recorded locally convex, quotient, spectral and chart interfaces. \\
+M07 & Polynomial human-coupled inquiry & Exact finite jet/quotient prototype; supplied observation fixtures distinguished from human trials. \\
+M08 & Affine evidence and action-closed task frame & Exact finite linear recovery and induced-operation model. \\
+M09 & Measured constructive learner & Numerical observation-family comparison from actual returns and retained interventions. \\
+M10 & Primary coding controller and constructors & Typed operation admission, executable construction, OpenCode effects and durable feedback. \\
+M11 & PIE pile, operators and recoverable understanding & Governing construction and authority grammar; executable reference system. \\
+M12 & Finite holonomy and moving aperture & Exact transport witnesses and retained/complementary operator blocks. \\
+M13 & Fivefold, R11 and numerical candidates & Distinct archived and constructed carriers, with explicit proposed bridges. \\
+M14 & Wider theory-zoo comparison faces & Executed bounded faces, declared transports and unresolved whole-theory joins. \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\subsection{M01: the whole LLM from training to first response}
+\label{app:llm}
+Separate the parameters $\theta$, transient computational state $H$, host-retained conversation $\mathcal H_{\rm host}$, selected memory, tool declarations and external effects. Representative objectives and training updates are
+\[
+\mathcal L_{\rm next}=-\mathbb E_{\mathcal D}\sum_j
+\log p_\theta(t_{j+1}\mid t_{\le j}),\qquad
+\mathcal L_{\rm SFT}=-\mathbb E_{(M,Y)}\sum_j
+\log p_\theta(y_j\mid M,y_{<j}),
+\]
+\[
+\theta_{k+1}=\mathcal U(\theta_k,\nabla\mathcal L_k,
+                       \text{optimizer state}).
+\]
+The objectives, optimizer and data belong to a training account. Ordinary inference carries a fixed trained $\theta_*$. A representative serialized bundle separates \path{config.json}, \path{model-*.safetensors}, \path{tokenizer.json}, \path{chat_template.jinja} and \path{generation_config.json}. Host policy and tool authority retain their own artifacts alongside that serialized model bundle.
+
+At invocation,
+\[
+\begin{aligned}
+M&=\operatorname{Assemble}_g(\text{instructions},\mathcal H_{\rm host},\\
+ &\hspace{25mm}\text{selected memory},\text{request},\text{tools/returns}),\\
+X&=\operatorname{Tok}(\operatorname{ChatTemplate}(M)).
+\end{aligned}
+\]
+The host's selection, formatting and truncation change the supplied computation. Embeddings and a representative transformer layer give
+\[
+H^{(0)}=\operatorname{Embed}_{\theta_*}(X)+\operatorname{Pos},
+\]
+\[
+\widetilde H=H+\operatorname{MHA}(\operatorname{Norm}(H)),\qquad
+H^+=\widetilde H+
+\sigma(\operatorname{Norm}(\widetilde H)W_1+b_1)W_2+b_2.
+\]
+Attention uses
+\[
+Q=HW_Q,\quad K=HW_K,\quad Z=HW_V,\qquad
+A(H)=\operatorname{softmax}_{\rm row}
+ \left(QK^\top/\sqrt{d_k}+\mathcal M\right).
+\]
+The output and a representative constrained decoder are
+\[
+\ell=\operatorname{Norm}(h_{\rm last})W_{\rm out}+b_{\rm out},\qquad
+p_t(v)=
+\frac{\mathbf1_{v\in\mathcal A_t}e^{\ell_v/\tau}}
+{\sum_{u\in\mathcal A_t}e^{\ell_u/\tau}}.
+\]
+Architectural variants bind normalization, positional scheme and feature orientation separately. Here $\tau>0$ and the permitted-token set $\mathcal A_t$ is nonempty. The set constrains the decoding language; a claim of truth requires a predicate on the statements admitted within it.
+
+The autoregressive cache appends $(k_{t+1},v_{t+1})$ to the admitted key/value history. Retaining the answer as a message is a further host operation; authorizing and executing a tool call is another. Computation, conversation and external effects therefore change through separately bound maps.
+
+The model exposes a possible propagation route: an unsupported interpretation becomes an assertion, the assertion becomes a preserved message, and that message enters later assembled context. The wrapper examples record observations of this route. Identifying the learned internal mechanism responsible for a particular failure requires further causal evidence. M02 and M03 investigate the transport relations such an account would need.
+
+\subsection{M02: the proposed semantic transport repair and its witness}
+Let $\mathcal R_t$ be operative semantic relations, $\mathcal U_t$ candidate internal transitions, and $\Delta_t$ a realized transition or new information. The proposed repair requires
+\[
+\mathcal U_t^{\rm adm}=\Gamma(\mathcal R_t,\mathcal U_t),\qquad
+\mathcal R_{t+1}=\mathcal T(\mathcal R_t,\Delta_t).
+\]
+Its substantive obligation is to bind $\Gamma$ and $\mathcal T$ to actual selection, incorporation and persistence. New evidence can change the interpretation or method. A change of purpose requires its own admitted operation. State representations, computational interventions and the complete dynamics of these semantic maps remain construction obligations.
+
+The motivating stacking/normalization collision uses
+\[
+W(r)=\sum_{k=1}^{10}e^{-2\Lambda r/k},\qquad
+w_k(r)=e^{-2\Lambda r/k}/W(r),
+\]
+\[
+\partial_r\log W=-2\Lambda\mathbb E_w[1/k],\qquad
+\partial_r^2\log W=4\Lambda^2\operatorname{Var}_w(1/k).
+\]
+On a declared token--stacking tensor carrier define
+\[
+D=\operatorname{diag}(z)/\tau\otimes I
+   -2\Lambda r I\otimes\operatorname{diag}(1/k),\qquad A=e^D,
+\]
+\[
+A_t=V_tAV_t^{-1},\quad \Pi_t=U_t\Pi_0U_t^{-1},\quad
+K_t=\Pi_t A_t\Pi_t,\quad \rho_t=K_t/\operatorname{Tr}K_t.
+\]
+Here logits $z_v$, $r$ and $\Lambda$ are real, $\tau>0$, $U_t,V_t$ are unitary and $\Pi_0=\Pi_0^\dagger=\Pi_0^2$. Thus $A$ is positive definite and $K_t$ is positive semidefinite; normalization requires $\operatorname{Tr}K_t>0$. In the diagonal presentation $U_t=V_t=I$ with $\Pi_0=\operatorname{diag}(m_{vk})$ and $m_{vk}\in\{0,1\}$, the token marginal is proportional to
+$e^{z_v/\tau}\sum_k m_{vk}e^{-2\Lambda r/k}$.
+An identical stacking factor cancels from all token probabilities; unequal factors change their ratios. The comparison binds this common exponential form and its normalization behaviour.
+
+Holding the base operator $A$ fixed, let $\Omega=\dot U U^{-1}$, $\Xi=\dot V V^{-1}$ and $J_{\rm rel}=\Xi-\Omega$. Then
+\[
+\dot K-[\Omega,K]=\Pi[J_{\rm rel},A_t]\Pi.
+\]
+If the base operator also varies, the right-hand side additionally contains $\Pi V_t\dot A V_t^{-1}\Pi$. In aperture-frame blocks $A_t=\left(\begin{smallmatrix}B&C\\C^\dagger&E\end{smallmatrix}\right)$, a constant cross generator
+$J_{\rm rel}=\left(\begin{smallmatrix}0&R\\-R^\dagger&0\end{smallmatrix}\right)$
+at $C=0$ gives
+\[
+\ddot B=2RER^\dagger-\{RR^\dagger,B\}.
+\]
+For $A_1=\operatorname{diag}(1,1,1)$ and
+$A_2=\operatorname{diag}(1,1,9)$, retain the first two coordinates and rotate the first toward the third by $t$. The retained traces are $2$ and $2+8\sin^2t$; their first-coordinate probabilities are $1/2$ and
+$(1+8\sin^2t)/(2+8\sin^2t)$. At zero, values and first derivatives coincide while the second derivatives are respectively $(0,16)$ for trace and $(0,4)$ for probability. Aperture motion makes the previously concealed distinction available in the second response.
+
+In M03's coordinates the candidate extension is
+\[
+S=(H,\mathcal H_{\rm host},\mathcal R,\ldots),\qquad
+S^+=S+BD_{g(S,\mathcal R)}(V-PS).
+\]
+The moving-aperture witness supplies the exact mathematical comparison. Binding this law to a deployed LLM and measuring its contribution to conversational behaviour remain further operations.
+
+\subsection{M03: constructive and pathological cognition}
+Two source catalogues contain 170 constructive and 146 pathological mechanism records, with 24 and 17 selected numerical checks. The counts describe the catalogues and reduced-model work. The algebraic generator below is a subsequent construction drawn from their comparison.
+
+The pathological representation retains
+$S=(x,m,w,g,e)$ and permits delayed stochastic conditional effects:
+\[
+S^+=S+\sum_{\alpha}\nu_\alpha g_\alpha(S)
+ f_\alpha(S_{t-d_\alpha},\xi_t).
+\]
+The constructive representation uses a disjoint union of typed structures,
+\[
+\mathcal S_C=\bigsqcup_{\Gamma\in\mathfrak C}
+ \left[\prod_{v\in V(\Gamma)}X_v
+       \times\prod_{e\in E(\Gamma)}\mathcal R_e\right],
+\]
+and a locally admitted composition
+$V_\alpha=\operatorname{Read}_\alpha[\bigoplus_h\bigotimes_e R_e]$.
+The composition algebra must travel with the displayed contraction. Numerical, Boolean, probabilistic and min-plus contractions can have different consequences on the same displayed arrays.
+
+For compatible numerical coordinates the common update is
+\[
+s^+=s+BD_g(V-Ps),\qquad F=V-Ps,\quad V=Ps+F.
+\]
+Extraction, successor construction, incorporation and displacement transport are different maps. The pathology form follows with $V=Ps+F$; coordinatewise selective write follows with $B=P=I$. For fixed $P$ the change $(s,F)\mapsto(s,Ps+F)$ is an invertible shear. For moving $P$, retain it:
+\[
+\Delta V=\Delta F+P_t\Delta s+\Delta P\,s_{t+1}.
+\]
+Full conjugacy additionally matches the evolution of gates, structure, delays and stochastic inputs. For fixed $B,P$ on differentiable instantaneous coordinates,
+\[
+J_{\rm cog}=I+B(D_gJ_F+D_FJ_g).
+\]
+The term $BD_FJ_g$ retains the response of access or incorporation itself.
+
+Representative discriminating cases include retained memory with gated access,
+$m^+=m,\ r=gm$; knowledge retained while action authority changes,
+$a^*=\arg\max_a[Q(a)+gC_k(a)]$; and correction with a changed delay. The immediate law
+$e_{t+1}=(1-k)e_t$ is stable for $0<k<2$; the delayed law
+$e_{t+1}=e_t-ke_{t-1}$ has unstable roots of modulus $\sqrt{k}$ for $1<k<2$. Context and transport can therefore place the same operation in functional or pathological trajectories.
+
+\subsection{M04--M05: neural receiver, paired traces and resident field}
+The batch-019 receiver retains a fixed recurrent operator and a plastic feed-forward coefficient. In its normalized uniform spatial mode, with frozen $c$,
+\[
+\tau\dot U=-\alpha(U-Q_0)+Q'cA,\qquad
+\tau_z\dot z_A=A-z_A,\quad \tau_z\dot z_U=U-z_U.
+\]
+For $A=A_0+A_1\cos\omega t$, its stationary response is
+\[
+U=Q_0+\frac{Q'cA_0}{\alpha}
+ +\frac{Q'cA_1(\alpha\cos\omega t+\tau\omega\sin\omega t)}
+             {\alpha^2+(\tau\omega)^2}.
+\]
+The paired plastic pressure is
+\[
+\mathcal P(c)=\tau_z
+ \left(A_+\langle Uz_A\rangle+A_-\langle Az_U\rangle\right).
+\]
+The retained constructions compare $A_-=A_+$ and $A_-=-A_+$.
+For the latter, complete paired traces give
+\[
+\mathcal P'(c)=
+\frac{A_+ Q'A_1^2\tau\omega^2\tau_z^2}
+ {(\alpha^2+\tau^2\omega^2)(1+\omega^2\tau_z^2)}.
+\]
+The averaged slow perturbation obeys
+$\tau'\,d(\delta c)/dT=(\mathcal P'-\lambda)\delta c$.
+Transport to an external clock requires its positive factor $dT/dt$. The frozen-coefficient, linear-response and clock assumptions bind this averaged calculation.
+
+The resident field instead evolves its connectivity and pressure continuously:
+\[
+A_j=.5+.25\cos(2t+2\pi j/6)+p_j,\qquad
+3\dot p_j=-p_j,
+\]
+\[
+\dot c_j=\frac{\tau_z(U_jz_{A,j}-A_jz_{U,j})-\lambda c_j}{\tau'}.
+\]
+It uses $\tau=.1,\ \tau_z=1,\ \tau'=100,\ \lambda=.001$,
+$Q_0=\sigma[.26(-58+45)]$, $Q'=.26Q_0(1-Q_0)$ and
+$\alpha=1-Q'(.129-1.08\cdot .136)$.
+The six channels, phase arrangement, pressure inputs and salience readout are engineering bindings. The salience is
+\[
+s_j=(U_j-Q_0)/Q'+(z_{U,j}-U_j)/(2Q')
+       +c_jz_{A,j}+p_j.
+\]
+Eligibility and authority precede this ordering. The body proves a local rank-four/rank-five output-jet distinction for the frozen/timed drive at the stated point. The averaged derivative in M04, nonlinear state in M05 and generic linear observability matrix must each be read under their own dynamical assumptions.
+
+\subsection{M06--M08: analytic, polynomial and affine recovery}
+The Masullo model carries eleven interfaces: basis analysis/synthesis, scalar periodization, isotypic projection, monogenic Mellin components, controlled lifts, polymonogenic jets, theta/zeta quotients, structure I, principal-value operators, structure II charts and structure III dual generation. Each retains its topology, support restrictions, global or localized space and multiplicities.
+
+Representative maps include periodization
+$\Phi_\gamma f(t)=\sum_{k\in\Z}f(\gamma^kt)$,
+character averaging for a one-dimensional unitary $\chi$ and normalized Haar measure,
+$P_\chi=\int_K\overline{\chi(k)}\,\rho(k)\,d\mu(k)$,
+and theta/Mellin factorization
+$\mathcal M=Z\Theta$. Injectivity of the induced $Z$ follows when
+$\ker\mathcal M=\ker\Theta$ on the bound domain. Compatible charts require matching overlap maps and admitted topologies. The following finite models bind the transferred roles to explicit maps.
+
+M07 uses
+$V=\Q[z]_{\le4}$, $m=z^2(z-1)$ and
+$Jf=(f(0),f'(0),f(1))$.
+The task is the remainder's value at two:
+\[
+q(f)=4f(1)-3f(0)-2f'(0),\qquad
+f=3+2z+5z^2+(a+bz)m.
+\]
+Here $q(f)=27$ while $f(2)=27+4a+8b$.
+Differentiation violates kernel invariance:
+$Jm=0$ but $J(Dm)=(0,-2,1)$.
+The staged frames $(J)$, $(J,qD)$ and $(J,qD,qD^2)$ have ranks $3,4,5$. Admitting the whole $JD$ at once gives $3,5$ instead. The progression belongs to that observation protocol.
+
+M08 generalizes this on a rational-linear carrier:
+\[
+\mathcal F_t=\{x:M_tx=y_t\},\qquad
+\ker M_t\subseteq\ker q
+\]
+for a supported query on a nonempty fibre. With declared actions $A_a$ and query rows $Q$, derive
+\[
+\mathcal R^*=\Span\{\row(Q)A_w:w\text{ an admitted finite word}\},
+\qquad RA_a=\bar A_aR,\quad Q=\bar Q R.
+\]
+This is the least action-closed row space containing the queries. One law change alters $\bar A_a$ on the retained frame; another requires the frame to expand. The final four-coordinate source example retained a rank-three frame and one unknown direction.
+
+\subsection{M09--M10: measured learning and primary construction}
+M09 derives candidate observations from timestamped returns:
+\[
+v_t=\frac{x_t-x_{t-1}}{t_t-t_{t-1}},\qquad
+a_t=\frac{2(v_t-v_{t-1})}{t_t-t_{t-2}},
+\]
+\[
+\phi_0=(1,x),\quad \phi_1=(1,x,v,a),\quad
+\phi_2=(\phi_1,(x_ix_j)_{j\le i}).
+\]
+For each anonymous actuator $u$, measured transitions fit
+$Y_u=\mathcal B_u\Theta_u+\epsilon$. Numerical row-space support, observed-range distance and prediction error qualify a query. Each outcome is predicted before admission; rolling squared error plus $10^{-4}$ per feature compares the families. External interventions retain their explicit identity beside the actuator's conditional fit. The three-step, four-branch sequence search and 24-decision revisit budget bound its planning.
+
+M10 operates on a typed task state containing the source fibre, queries, action frame, law epoch, authority, generated program and pending/received effects. Its central construction is
+\[
+(\mathcal F,Q,\mathcal A,\text{law})
+\longmapsto(R,\{\bar A_a\},\bar Q,\text{program}),
+\]
+followed by admission, OpenCode execution, evaluation and actual-return incorporation. The constructor uses rational polynomial or quotient protocols. Interpreters, algebras, units, source versions and path grants are explicit inputs. The retained evidence includes changed-law program refutations and reconstructed successors. The durable transition is
+\[
+\text{intent}\to\text{acknowledged job}\to
+\text{received return}\to\text{incorporated consequence}.
+\]
+Restart at the tested received-return cut consumes the stored result without redispatch. These retained effect states supply the continuation coordinates that the mathematical task answer alone leaves unspecified.
+
+\subsection{M11--M14: PIE, holonomy and the wider constructions}
+PIE's pile state can be represented by
+\[
+\mathfrak P_t=(V_t,E_t,\mathcal O_t,F_t,M_t,\Xi_t,\rho_{\mathrm{res},t}).
+\]
+The coordinates retain typed residents, joint relations, admitted operators, interaction conditions, construction history, evidence and residue. The source grammar supplies
+\begin{samepage}
+\[
+\operatorname{Descriptio}_3=(\text{actor},\text{actionable surface},\text{action}),
+\]
+\latinmeaning{Descriptio}{a construction described through three positions---the actor, the actionable surface and the action.}
+\end{samepage}
+and
+\begin{samepage}
+\[
+\operatorname{Valentia}([x])=
+\operatorname{Ext}_{F,M}\!\left(
+\operatorname{Cl}_{F,M}\left(\bigoplus_i A_i\right)\right).
+\]
+\latinmeaning{Valentia}{the outward typed interaction profile that a constituent or class presents after its constituents interact, under the bound conditions and construction history.}
+\end{samepage}
+The recoverable-understanding law binds task identity, role, family, required channels and allowed operations. Retained claims, history and sources travel with the task. A role or operation change reopens the required-channel comparison, while the caller-bound grant controls the current action. The theorem spine adds the explicit conditions on recovery, compilation, heredity, law reconstruction and closure stated in Appendix~\ref{app:theorems}.
+
+M12 retains closed transport $H_\gamma=T_{n1}\cdots T_{12}$,
+conjugate presentation $H'=CHC^{-1}$, and the aperture decomposition
+$X=\Pi X\Pi+\Pi XQ+QX\Pi+QXQ$.
+The quarter-turn witness, metric/orientation witness and moving-aperture second derivative supply distinct separating experiments. Compatibility with the evidence fibres is the condition under which their reduced transitions can be carried.
+
+M13 comprises several separately bound models. The chiral character
+$e^{\chi2\pi i/5}$, the constructed regular shift $S$ on $\C^5$, its symmetric adjacency $S+S^{-1}$, and the calibrated rank-five cut on a ten-coordinate carrier retain different carriers. The maximal single-readout ranks of the shift and symmetric adjacency are five and three. The older rank/numerical model additionally retains the conjugate $k=5,6$ faces and its stated constant/calibration relations. Their detailed equations and bridge obligations appear in the body and source record. Conjugacy requires its transport in addition to any agreement of rank.
+
+M14 retains independently executed finite faces: minimal state realization; recovery channels and entropy curvature; normalized score gauge; spectral holonomy; variational constraints; coordinate/Hessian transport; physical unit and metric bindings; effective-law jets; interface gluing; lossy coarse-graining; and foreign algebra/domain controls. The 42-head inventory records their contact coverage. Each comparison imports its declared face and carries any unbound contact as an unresolved relation.
+
+\subsection{What is shared, and what each model must still supply}
+A comparison template for these models is
+\[
+\begin{gathered}
+\text{retained source/evidence}\to\text{selected observation}\\
+\to\text{admitted transformation}\to\text{consequence}\\
+\to\text{revised retained organization}.
+\end{gathered}
+\]
+In the affine models the arrows are exact matrices and constructors; in the neural field they are nonlinear differential equations and timed readouts; in cognition they are typed gated updates; in the LLM baseline they include learned transformations and host assembly; in the proposed repair the semantic transport remains to be bound. PIE realizes these bindings in its implemented domains. Extending the comparison requires further explanation of the sources, admissible operations and execution conditions of the proposed transport. That explanatory work carries a burden; its necessity depends on the consequences the undertaking requires.
+
+An exact correspondence requires a declared transport $\phi$ with
+$\phi\circ F_A=F_B\circ\phi$ on an admitted common domain, including relevant state and history. A task-level correspondence may use a weaker observation quotient with its own compatibility condition. The reusable construction is carried through that correspondence together with the distinct mechanisms on which each realization depends.
+
+
+\begingroup\small
+\input{references.tex}
+\endgroup
+\end{document}

@@ -1,0 +1,19 @@
+{
+  "schema": "whole-manuscript-freeze-seal-v0.1",
+  "manifest": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\frozen\\MANIFEST.json",
+    "sha256": "9fcdac8a8bbbfde042ddc8c4d819441f1e4ca144b6c4979537aec98705aed1cd"
+  },
+  "file_bindings": 257,
+  "unique_objects": 192,
+  "source_changes": [],
+  "prior_binding_mismatches": [],
+  "policy": {
+    "repair_candidate": false,
+    "weaken_claims": false,
+    "weaken_trials": false,
+    "replace_candidate_with_passing_control": false,
+    "allow_formalization_and_test_apparatus_only": true,
+    "stopping_condition": "Record the actual verdict and formalization obstructions, then stop."
+  }
+}
