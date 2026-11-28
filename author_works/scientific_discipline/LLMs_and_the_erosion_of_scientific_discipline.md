@@ -66,7 +66,7 @@ A result is scientifically valuable not merely because it terminates an inquiry,
 
 ## 4. The Riemann hypothesis and Navier–Stokes
 
-My objection to the recent LLM-driven efforts concerning the Riemann hypothesis and Navier–Stokes is methodological and moral. [we should emphasize that obviously Alessandros work is far superior to what Claude achieved]
+My objection to the recent LLM-driven efforts concerning the Riemann hypothesis and Navier–Stokes is methodological and moral. I should emphasize that obviously Alessandros work is far superior to what Claude achieved.
 
 The validity of their proposed proofs is a separate question.
 
