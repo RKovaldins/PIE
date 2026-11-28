@@ -3644,7 +3644,7 @@
       "scope": "Observed environment closure; active platform markers and no optional extras. Receiver pip resolves its own environment."
     },
     {
-      "environment": "optional-document-reporting",
+      "environment": "reporting-runtime",
       "packages": [
         {
           "name": "charset-normalizer",
@@ -3653,11 +3653,11 @@
           "requires_dist": [],
           "notices": [
             {
-              "path": "third_party_notices/optional-document-reporting/charset-normalizer/LICENSE",
+              "path": "third_party_notices/reporting-runtime/charset-normalizer/LICENSE",
               "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
             }
           ],
-          "metadata_source": "optional-document-reporting",
+          "metadata_source": "reporting-runtime",
           "declaration_satisfied": true
         },
         {
@@ -3672,15 +3672,15 @@
           ],
           "notices": [
             {
-              "path": "third_party_notices/optional-document-reporting/lxml/LICENSE.txt",
+              "path": "third_party_notices/reporting-runtime/lxml/LICENSE.txt",
               "sha256": "e7c3ce8d76331b0101cc46790ab43958ea90a364bcf962ed8763d5a818340e69"
             },
             {
-              "path": "third_party_notices/optional-document-reporting/lxml/LICENSES.txt",
+              "path": "third_party_notices/reporting-runtime/lxml/LICENSES.txt",
               "sha256": "ce53f508d0cb88bdb4621e236ca34881a3fa1805f97dfccf38960128a4e2ead9"
             }
           ],
-          "metadata_source": "optional-document-reporting",
+          "metadata_source": "reporting-runtime",
           "declaration_satisfied": true
         },
         {
@@ -3717,11 +3717,11 @@
           ],
           "notices": [
             {
-              "path": "third_party_notices/optional-document-reporting/pillow/LICENSE",
+              "path": "third_party_notices/reporting-runtime/pillow/LICENSE",
               "sha256": "09d035982932aa7d5055ac176b5f5db021a15e95fd4144c9374fc1cbea50c992"
             }
           ],
-          "metadata_source": "optional-document-reporting",
+          "metadata_source": "reporting-runtime",
           "declaration_satisfied": true
         },
         {
@@ -3734,11 +3734,11 @@
           ],
           "notices": [
             {
-              "path": "third_party_notices/optional-document-reporting/python-docx/LICENSE",
+              "path": "third_party_notices/reporting-runtime/python-docx/LICENSE",
               "sha256": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132"
             }
           ],
-          "metadata_source": "optional-document-reporting",
+          "metadata_source": "reporting-runtime",
           "declaration_satisfied": true
         },
         {
@@ -3757,11 +3757,11 @@
           ],
           "notices": [
             {
-              "path": "third_party_notices/optional-document-reporting/reportlab/LICENSE",
+              "path": "third_party_notices/reporting-runtime/reportlab/LICENSE",
               "sha256": "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138"
             }
           ],
-          "metadata_source": "optional-document-reporting",
+          "metadata_source": "reporting-runtime",
           "declaration_satisfied": true
         },
         {
@@ -3771,11 +3771,11 @@
           "requires_dist": [],
           "notices": [
             {
-              "path": "third_party_notices/optional-document-reporting/typing-extensions/LICENSE",
+              "path": "third_party_notices/reporting-runtime/typing-extensions/LICENSE",
               "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
             }
           ],
-          "metadata_source": "optional-document-reporting",
+          "metadata_source": "reporting-runtime",
           "declaration_satisfied": true
         }
       ],
@@ -4176,11 +4176,11 @@
         "references": [
           {
             "path": "plugin/mcp_proxy/pie_serena_retrieval_v0_1.py",
-            "line": 120
+            "line": 183
           },
           {
             "path": "plugin/mcp_proxy/pie_serena_retrieval_v0_1.py",
-            "line": 121
+            "line": 184
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/probe_language_document_mcp_v0_1.py",
@@ -4204,11 +4204,11 @@
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_serena_retrieval_v0_1.py",
-            "line": 120
+            "line": 183
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_serena_retrieval_v0_1.py",
-            "line": 121
+            "line": 184
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/check_clients.py",
@@ -4567,23 +4567,27 @@
         "references": [
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
-            "line": 99
+            "line": 122
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
-            "line": 100
+            "line": 123
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
-            "line": 264
+            "line": 124
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
+            "line": 300
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/test_serena_runtime_guard.py",
-            "line": 158
+            "line": 183
           },
           {
             "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/test_serena_runtime_guard.py",
-            "line": 163
+            "line": 188
           }
         ]
       },

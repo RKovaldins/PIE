@@ -1,0 +1,54 @@
+{
+  "schema": "pie-release-relocation-witness-v0.1",
+  "verdict": "PASS",
+  "archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54",
+  "release_version": "0.1.0+release.20261128.2",
+  "extraction_directory_changed": true,
+  "paths_with_spaces": true,
+  "separate_receiver_selected_workspace_and_data": true,
+  "backend_state": "READY",
+  "mcp": {
+    "state": "READY",
+    "calls": [
+      "pie_status",
+      "pie_tools describe SemanticPacketProposal"
+    ],
+    "explicit_request_warning_loaded": true
+  },
+  "rebinding": {
+    "schema": "pie-tool-rebinding-live-witness-v0.1",
+    "verdict": "PASS",
+    "backend_state": "READY",
+    "gateway": "INSTALLED_NATIVE_MCP",
+    "backend_bindings": null,
+    "rebinding_output": {
+      "fresh-sector": [
+        0
+      ]
+    },
+    "collision_steps": 4,
+    "collision_stages": [
+      "freeze",
+      "transport",
+      "comparator",
+      "hessian"
+    ],
+    "binding_mode": "SOURCE_BOUND_LANE_PAIR",
+    "hessian_verdict": "D_AB_ORDER2_FACE_BUILT",
+    "scope": "SOURCE_BOUND_FOUR_STAGE_COMPOSITION; DOMAIN_FRAME_APPLICABILITY_REMAINS_EXPLICIT",
+    "agent_or_model_worker_invoked": false
+  },
+  "post_start_bundle_hash_verification": {
+    "verdict": "PASS",
+    "checked": 1494,
+    "failures": []
+  },
+  "services_started": [
+    "isolated PIE backend"
+  ],
+  "serena_started": false,
+  "existing_services_changed": false,
+  "model_worker_invocations": 0,
+  "agent_dispatches": 0,
+  "scope": "WINDOWS_RELOCATION_AND_LIVE_MCP; dependencies reused, no clean-PC or full-workflow certification"
+}

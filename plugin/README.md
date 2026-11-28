@@ -1,8 +1,8 @@
 # Install PIE
 
-Current plugin release: **0.1.0+release.20261128.1**.
+Current plugin release: **0.1.0+release.20261128.2**.
 
-Download [PIE_plugin_20261128_01.zip](PIE_plugin_20261128_01.zip) and its [SHA-256 sidecar](PIE_plugin_20261128_01.zip.sha256). The archive contains the current installed runtime, model payload, Codex and OpenCode adapters, tools, hooks, skills and receiver setup. Its compressed size is about 1.41 GB; the extracted payload occupies about 1.91 GB before dependency installation.
+Download [PIE_plugin_20261128_02.zip](PIE_plugin_20261128_02.zip) and its [SHA-256 sidecar](PIE_plugin_20261128_02.zip.sha256). The archive contains the current installed runtime, model payload, Codex and OpenCode adapters, tools, hooks, skills and receiver setup. The archive is about 1.4 GB; the extracted payload is about 1.9 GB before dependency installation.
 
 The extraction directory, research workspace, private data directory and Python interpreter need path.
 
@@ -13,7 +13,7 @@ Original PIE code and associated documentation are [MIT licensed](../LICENSE). [
 Install CPython 3.12 x64, uv/uvx and the host application you intend to use. Extract the archive, then open PowerShell in its directory containing `setup.py`.
 
 ```powershell
-Get-FileHash ../PIE_plugin_20261128_01.zip -Algorithm SHA256
+Get-FileHash ../PIE_plugin_20261128_02.zip -Algorithm SHA256
 py -3.12 ./setup.py verify
 py -3.12 ./setup.py configure --repository-root "C:/Research/My field" --data-root "C:/PIE data"
 py -3.12 ./setup.py start
@@ -28,12 +28,14 @@ Agent delegation and model-worker invocation require an explicit user request. T
 
 ## Release certificate
 
-[RELEASE.json](RELEASE.json) identifies the parent and distribution hashes. [RELOCATION_WITNESS.json](RELOCATION_WITNESS.json) records the parent release's extraction, configuration and live MCP check at paths with spaces and independently selected workspace/data roots. [PACKAGING_WITNESS.json](PACKAGING_WITNESS.json) binds this licensed successor to that parent and verifies that every runtime and model member retains its hash.
+[RELEASE.json](RELEASE.json) identifies the current distribution and installed parent. [REBINDING_WITNESS.json](REBINDING_WITNESS.json) records complete source/shipped coverage, regression results and actual fresh-MCP returns. [RELOCATION_WITNESS_v0_2.json](RELOCATION_WITNESS_v0_2.json) records extraction and execution at independently selected paths. The earlier relocation and packaging witnesses remain records of the earlier release.
+
+Every shipped tool script now has a `<module>::REBIND` operation. Bind current inputs, output paths, data parameters and source-backed readouts while retaining its existing code body and declared workflow. The full cross-lane composition still executes freeze, transport, comparator audit and Hessian. See [the binding notation and examples](MODULAR_TOOL_BINDINGS.md), [updated source and skills](source/) and [the executable MCP witness](verify_rebinding.py).
 
 To repeat that bounded witness with an existing runtime Python and Serena executable:
 
 ```powershell
-python ./verify_receiver.py --archive ./PIE_plugin_20261128_01.zip --work "C:/Release checks/PIE trial" --serena "C:/path/to/serena.exe"
+python ./verify_receiver.py --archive ./PIE_plugin_20261128_02.zip --work "C:/Release checks/PIE trial" --serena "C:/path/to/serena.exe"
 ```
 
 Use a new `--work` directory. The witness starts and stops its own isolated PIE backend, reads status and operation metadata through MCP, and checks the configured bundle's hashes. It invokes no agent or model worker and leaves the shared Serena service alone.

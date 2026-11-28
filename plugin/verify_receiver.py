@@ -107,6 +107,12 @@ def main():
         assert Path(bindings['runtime_root']) == plugin / 'runtime/PIE_v1.0'
         assert Path(bindings['run_root']) == run_root
         mcp = asyncio.run(check_mcp(python, plugin, env))
+        rebinding = None
+        if (root / 'verify_rebinding.py').is_file():
+            run([python, root / 'verify_rebinding.py', '--plugin', plugin, '--work', work / 'rebinding'],
+                env, plugin, work / 'rebinding.log', timeout=420)
+            rebinding = json.loads((work / 'rebinding/WITNESS.json').read_text(encoding='utf-8'))
+            assert rebinding['verdict'] == 'PASS'
         run([python, root / 'setup.py', 'verify', '--root', root], env, work, work / 'verify.log')
         result = {
             'schema': 'pie-release-relocation-witness-v0.1', 'verdict': 'PASS',
@@ -114,7 +120,7 @@ def main():
             'release_version': json.loads((root / 'RELEASE.json').read_text())['version'],
             'extraction_directory_changed': True, 'paths_with_spaces': True,
             'separate_receiver_selected_workspace_and_data': True,
-            'backend_state': status['state'], 'mcp': mcp,
+            'backend_state': status['state'], 'mcp': mcp, 'rebinding': rebinding,
             'post_start_bundle_hash_verification': json.loads((work / 'verify.log').read_text()),
             'services_started': ['isolated PIE backend'], 'serena_started': False,
             'existing_services_changed': False, 'model_worker_invocations': 0, 'agent_dispatches': 0,
