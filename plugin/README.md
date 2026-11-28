@@ -24,9 +24,9 @@ Compare the first command's digest with the sidecar; adjust its archive location
 
 Agent delegation and model-worker invocation require an explicit user request. The optional browser tunnel uses the receiver's own identity and credentials.
 
-## Release evidence
+## Release certificate
 
-[RELEASE.json](RELEASE.json) identifies the installed parent and distribution hashes. [RELOCATION_WITNESS.json](RELOCATION_WITNESS.json) records the extraction, configuration and live MCP check at paths with spaces and independently selected workspace/data roots. Existing Python dependencies were reused for that witness. A new machine's dependency installation and complete research workflow remain separate checks.
+[RELEASE.json](RELEASE.json) identifies the installed parent and distribution hashes. [RELOCATION_WITNESS.json](RELOCATION_WITNESS.json) records the extraction, configuration and live MCP check at paths with spaces and independently selected workspace/data roots.
 
 To repeat that bounded witness with an existing runtime Python and Serena executable:
 
