@@ -2,9 +2,12 @@
 
 ## 1. The fundamental objection
 
-The problem is not that LLMs generate mathematics, nor that they can produce enormous constructions beyond the immediate comprehension of an individual researcher. Unrestricted generation is an extraordinarily valuable capability.
+I believe the problem is not LLMs themselves. LLMs are a technology. WE keep CONFUSING IT with the thing it pretends to be. The thing its developers tell it to pretend to be. The technology, in simple terms, is an 
+auto-complete. A family of equations that facilitates guessing the next word, phrase, concept, idea, code line or mathematical extension. And the beginning of its story starts with - "you are a helpful assistant." 
+the predicate supplies the implicit human-like trait. The pathology comes to exist through it. And partially it is our own fault, that we are in this mess. The developers of products that implement language models tricked 
+themselves and we bought into it - that a confining LIE can substitute for the real thing, if you build a complex enough runtime cathedral around it. NON-sense.
 
-The problem is that the emergence of this capability appears to be accompanied by a relaxation of the scientific discipline through which generated material should be evaluated.
+The next problem is that the emergence of this capability appears to be accompanied by a relaxation of the scientific discipline through which generated material should be evaluated.
 
 We have acquired a substantially more powerful instrument of exploration. Instead of using it to extend scientific inquiry, we risk using it to circumvent the intellectual obligations that give scientific results their value.
 
