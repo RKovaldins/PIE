@@ -4,7 +4,7 @@ Current plugin release: **0.1.0+release.20261128**.
 
 Download [PIE_plugin_20261128.zip](PIE_plugin_20261128.zip) and its [SHA-256 sidecar](PIE_plugin_20261128.zip.sha256). The archive contains the current installed runtime, model payload, Codex and OpenCode adapters, tools, hooks, skills and receiver setup. Its compressed size is about 1.41 GB; the extracted payload occupies about 1.91 GB before dependency installation.
 
-The extraction directory, research workspace, private data directory and Python interpreter are receiver bindings. Choose your own paths. The author's user name, drive and development checkout are unnecessary.
+The extraction directory, research workspace, private data directory and Python interpreter need path.
 
 ## Windows setup
 
