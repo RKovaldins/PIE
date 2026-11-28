@@ -2,14 +2,42 @@
 
 Ričards Kovaldins · research manuscript v0.14 · 28 November 2026
 
-[Read the manuscript](dichotomy_of_a_multifaceted_holonomy_v0_14.pdf). Appendix E explains the formal certification procedure, Colosseum, measured results and replication.
+**What must a construction preserve for an inquiry to continue when its questions, observations or available operations change?**
 
-This directory is the publication companion. It contains the theorem documents, mathematical and implementation sources, frozen experimental inputs, proof exports, raw execution evidence and replay tools. The certification target remains the preserved v0.13 snapshot. The added appendix presents that experiment.
+A representation can determine the present answer while leaving its source partly unknown. A subsequent operation can make one of those unresolved distinctions consequential. This investigation follows that transition through mathematical constructions, physical and cognitive models, and executable software. PIE is the accompanying software realization: the publication includes a finite rational-linear constructor that requests missing observations and constructs successor programs under changed conditions.
+
+[Read the manuscript](dichotomy_of_a_multifaceted_holonomy_v0_14.pdf), or enter through a question that interests you.
+
+## Choose your narrative
+
+Each entry point contains an ordered file chain: a motivating question, the construction addressing it, and the evidence or next question it leads to. You can follow one route and branch when another becomes relevant.
+
+| Start here | Follow this question |
+|---|---|
+| [Physics](choose_your_narrative/Physics_entry-point/README.md) | What can an observer recover from within a system, and which distinctions does a physical description erase? |
+| [Mathematics](choose_your_narrative/Mathematics_entry-point/README.md) | What is the least representation sufficient for a declared family of future operations? |
+| [AI and cognition](choose_your_narrative/AI_and_cognition_entry-point/README.md) | What must persist or change when a computational system has to continue under new demands? |
+| [Software](choose_your_narrative/Software_entry-point/README.md) | How does a contract and a set of observations become an executable, revisable program? |
+| [Philosophy of science](choose_your_narrative/Philosophy_of_science_entry-point/README.md) | How are correctness, contribution and the capacity for further inquiry related? |
+| [Research collaboration](choose_your_narrative/Research_collaboration_entry-point/README.md) | What is already inspectable, and what independent investigation could use it? |
+| [One concrete example](choose_your_narrative/First_encounter/README.md) | How can the same observations answer one question completely and leave the next unresolved? |
+| [Certification experiment](choose_your_narrative/Certification_entry-point/README.md) | What does a formal certificate establish, and what additional demands can operational trials distinguish? |
+
+## Why the certification is here
+
+**Certification is itself an object of the experiment.** I applied the formal checking procedure distributed with the public Riemann-hypothesis verification materials to explicit mathematical propositions, then subjected executable constructions to a fixed field of operational demands. The comparison examines the relation between proving the submitted proposition and supporting the undertaking for which a construction is used.
+
+Two contestants pass formal checking of their respective continuation propositions and subsequently pass three and zero of eight operational trials. The already-existing constructor passes all eight. These results make the distinction between a valid proposition, an adequate artifact and reconstructive capability inspectable through actual executions.
+
+I also froze the manuscript and its dependencies and retained the broader target's actual verdict: `NOT_CERTIFIED_WITH_FORMALIZATION_GAPS`. Its unfinished proof translation and untranslated claims remain visible alongside the constructor's successful trials. The experiment stopped at those outcomes. The published result includes the discrepancy between the anticipated failure and the existing constructor's success.
+
+Follow the [certification file chain](choose_your_narrative/Certification_entry-point/README.md) for the propositions, trial requirements, returns and replay commands. The certification target remains the preserved v0.13 snapshot; manuscript v0.14 presents that experiment.
 
 ## Directory guide
 
 | Directory | Contents |
 |---|---|
+| `choose_your_narrative/` | Domain entry points and ordered routes into the existing mathematics, models, software and experiments. |
 | `literature/` | Referenced papers and books; `MISSING_PUBLICATIONS.md` lists cited publications absent from this folder. |
 | `author_works/` | Indexed authored works, earlier manuscript PDFs and sources, plus the named neural calculation inputs. |
 | `theorems/` | Fifteen theorem entries, with original source documents and amendments kept separate. Each theorem carries its references; `theorems/REFERENCES.md` collects the research bibliography. |

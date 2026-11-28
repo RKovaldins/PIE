@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "d57fb4469834711b50f71afe88db33919f46b02d9c22f78f53945c3005aa713d",
-      "bytes": 9366
+      "sha256": "e7e116b1680069fc4121ba54282501753c98cb351c94c626476af8ce935cc69c",
+      "bytes": 13018
     },
     {
       "path": "author_works/INDEX.json",
@@ -4992,6 +4992,51 @@
       "bytes": 15899
     },
     {
+      "path": "choose_your_narrative/AI_and_cognition_entry-point/README.md",
+      "sha256": "1897e8a6a1c9b70982d9f04a45b7a6469b3a3153d2694b365a86cf940fbe6bfb",
+      "bytes": 3630
+    },
+    {
+      "path": "choose_your_narrative/Certification_entry-point/README.md",
+      "sha256": "dac8f4343b55e08f7f2ed50136a0b30b658a010e237aeaf1bc4d87490a3b43f6",
+      "bytes": 5731
+    },
+    {
+      "path": "choose_your_narrative/First_encounter/README.md",
+      "sha256": "e1ec4168fbe99c1580ec5299aea4123e2d1139124db6ec408d969a31fae2b033",
+      "bytes": 2331
+    },
+    {
+      "path": "choose_your_narrative/Mathematics_entry-point/README.md",
+      "sha256": "9796826287efaf28a8692fd550100a7d0cf9fae05122b8627f6d436ab98d0d32",
+      "bytes": 3444
+    },
+    {
+      "path": "choose_your_narrative/Philosophy_of_science_entry-point/README.md",
+      "sha256": "ab1630d15c7af5e6c0806ac9a7585d3c0dfd205f8e6f0365980d38f462c387b2",
+      "bytes": 3574
+    },
+    {
+      "path": "choose_your_narrative/Physics_entry-point/README.md",
+      "sha256": "7347dcb106334a67fd6ef51e22230974ec859f2deb363d05d64382491dc7a78b",
+      "bytes": 4104
+    },
+    {
+      "path": "choose_your_narrative/README.md",
+      "sha256": "d86ef53a9b172c42ab43cf8f1458d63aec16ca41dd41f20bd4bdfc9522d03cf3",
+      "bytes": 1739
+    },
+    {
+      "path": "choose_your_narrative/Research_collaboration_entry-point/README.md",
+      "sha256": "6d5490c43e789e0ee231ccb6b7d91593f4a08d2da3a0ec14cf935753017bf7e6",
+      "bytes": 3136
+    },
+    {
+      "path": "choose_your_narrative/Software_entry-point/README.md",
+      "sha256": "bb6ef93c64f2343ebe48f30af8fde9b5ecceae9b6d899888216a0ab10ca69d07",
+      "bytes": 3425
+    },
+    {
       "path": "dependencies/SOFTWARE_DEPENDENCIES.json",
       "sha256": "b19961c94227352caa6edb1d94656842fc73909ba3fc8033902ed1bbd0d830bf",
       "bytes": 2731
@@ -7097,8 +7142,8 @@
       "bytes": 8843
     }
   ],
-  "file_count": 1419,
-  "bytes": 1680562724,
+  "file_count": 1428,
+  "bytes": 1680597490,
   "excluded_generated_directories": [
     ".git",
     "reproduction_runs",
