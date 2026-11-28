@@ -3,7 +3,7 @@
 ## 1. The fundamental objection
 
 I believe the problem is not LLMs themselves. LLMs are a technology. WE keep CONFUSING IT with the thing it pretends to be. The thing its developers tell it to pretend to be. The technology, in simple terms, is an 
-auto-complete. A family of equations that facilitates guessing the next word, phrase, concept, idea, code line or mathematical extension. And the beginning of its story starts with - "you are a helpful assistant." 
+auto-complete. A family of equations that facilitates guessing the next word, phrase, concept, idea, code line or mathematical extension. And the beginning of its story starts with - "you are a helpful assistant." - it is an instruction to generate behavior consistent with a role. While we have no reason to think that the mechanisms necessary to fulfil that role exist within the technology. aka equations, in this case.
 the predicate supplies the implicit human-like trait. The pathology comes to exist through it. And partially it is our own fault, that we are in this mess. The developers of products that implement language models tricked 
 themselves and we bought into it - that a convincing LIE can substitute for the real thing, if you build a complex enough runtime cathedral around it. NON-sense. IT can NOT.
 
