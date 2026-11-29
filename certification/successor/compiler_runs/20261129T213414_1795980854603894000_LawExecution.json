@@ -1,0 +1,14 @@
+{
+  "module": "LawExecution",
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+    "-o",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecution.olean",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecution.lean"
+  ],
+  "exit": 0,
+  "elapsed_s": 23.890000000000327,
+  "source_sha256": "392b65837376d6d582b6c6578d5d0eb01962bfd1d8d09f98d7043093ed395811",
+  "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T213414_1795980854603894000_LawExecution.stdout",
+  "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T213414_1795980854603894000_LawExecution.stderr"
+}

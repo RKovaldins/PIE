@@ -1,0 +1,148 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_holographic_dictionary",
+  "label": "Holographic Dictionary / GKP-W",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_10\\P_holographic_dictionary_v0_1.json",
+  "packet_sha256": "63bb56e7d82f4dee628572d489d5f50375a701b0b369ef6d2328979e8a8288da",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_holographic_dictionary",
+  "projection_symbol": "Pi_holographic_dictionary",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "cross-dimensional reconciliation operator that aligns bulk and boundary descriptions through one shared generating-functional face",
+      "regime": "structural_bridge",
+      "scale": "bulk-boundary / cross-dimensional compare regime",
+      "domain_exclusions": [
+        "not a single primitive ontology",
+        "not equivalent to all string-theory variants by default"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "descriptions with different apparent dimensionality can still share one lawful readout-generating face",
+        "bulk and boundary data are compared through source/operator transport, not naive object identity"
+      ],
+      "starting_objects": [
+        "bulk fields phi",
+        "boundary source phi_0",
+        "boundary operator O",
+        "generating functional Z"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "shared generating-functional invariance on the admitted dictionary face"
+      ],
+      "gauge_freedoms": [
+        "bulk or boundary presentation freedom under preserved source/readout structure"
+      ],
+      "quotient_structure": [
+        "dimensional labels remain quotient-only until a non-quotient witness forces them active"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "dictionary/source-response coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare only after source conventions and readout face are aligned"
+      ],
+      "limits": [
+        "shared generating-functional behavior does not automatically fix primitive ontology"
+      ],
+      "low_energy_recovery": [
+        "admitted manifest observables must survive the dictionary transport"
+      ],
+      "boundary_conditions": [
+        "source and operator boundary data explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires a lawful shared generating-functional face with residue carried"
+      ],
+      "admissibility_rule": [
+        "cross-dimensional class promotion is illegal without explicit dictionary and quotient control"
+      ],
+      "selection_rule": [
+        "shared generating-functional face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Holographic dictionary import via Epoch 5 tournament-function categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "bulk-boundary description pair -> shared generating-functional compare face"
+      ],
+      "ancestry_notes": [
+        "bulk and boundary receipts must survive any cross-dimensional same-same claim"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "unmapped bulk/boundary structure remains active dictionary residue"
+      ],
+      "mismatch_rule": [
+        "same readout can hide different dimensional interior structure"
+      ],
+      "unresolved_structure_rule": [
+        "cross-dimensional recovery may remain partial even when response alignment is strong"
+      ]
+    },
+    "rho_k_source": [
+      "cross-dimensional recovery may remain partial even when response alignment is strong",
+      "not a single primitive ontology",
+      "not equivalent to all string-theory variants by default"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "bulk or boundary packet -> shared generating-functional readout face"
+    ],
+    "measurement_route": [
+      "compare through source-response and generating-functional witnesses"
+    ],
+    "readout_route": [
+      "same-same candidate under cross-dimensional transport"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "dictionary consistency",
+      "source/operator correspondence",
+      "dimensional quotient burden"
+    ],
+    "empirical_observables": [
+      "indirectly via shared response structure"
+    ],
+    "surrogate_observables": [
+      "cross-dimensional translation burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_holographic_dictionary=(D_holographic_dictionary,A_holographic_dictionary,L_holographic_dictionary,X_holographic_dictionary,Pi_holographic_dictionary,O_holographic_dictionary,G_holographic_dictionary,U_holographic_dictionary,B_holographic_dictionary,C_holographic_dictionary,rho_holographic_dictionary,W_holographic_dictionary,Prov_holographic_dictionary)",
+    "beta_holographic_dictionary=(D_holographic_dictionary,A_holographic_dictionary,G_holographic_dictionary,U_holographic_dictionary,B_holographic_dictionary,C_holographic_dictionary,lambda_holographic_dictionary,Prov_holographic_dictionary)",
+    "rho_holographic_dictionary=(rho_{packet,holographic_dictionary},rho_{source,holographic_dictionary})",
+    "Pi_holographic_dictionary:=['bulk or boundary packet -> shared generating-functional readout face']",
+    "Obs_holographic_dictionary:=['indirectly via shared response structure']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

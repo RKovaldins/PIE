@@ -1,0 +1,99 @@
+{
+  "schema": "pie-executor-return-v0.1",
+  "contract_identity": "final-successor::source-compilation-original-Comparator",
+  "passed": true,
+  "executed_step_count": 4,
+  "actual_results": [
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T215945_1795982385722703900_NumericalCascade.json",
+        "sha256": "65b5dcd16c3728ce357dbcea14bd35b7a33ff904aeb829a03de4d645bc63769d"
+      },
+      "return": {
+        "module": "NumericalCascade",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NumericalCascade.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NumericalCascade.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 43.54699999999866,
+        "source_sha256": "3f12435cad46009c040020fb0feea4e1c2d6c23f085f531a5a14fe3efede4187",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T215945_1795982385722703900_NumericalCascade.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T215945_1795982385722703900_NumericalCascade.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220125_1795982485570893400_ConstructorRefinement.json",
+        "sha256": "4d1141b50862c38eac09e1333559a5505a45f4f4ad77b35558c0871cd6626af4"
+      },
+      "return": {
+        "module": "ConstructorRefinement",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ConstructorRefinement.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ConstructorRefinement.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 12.70299999999952,
+        "source_sha256": "83c70e793be42159cbf04a695e3f8d01c2330e45e5910324e14ea165f021fe6d",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220125_1795982485570893400_ConstructorRefinement.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220125_1795982485570893400_ConstructorRefinement.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220551_1795982751783003100_FinalTarget.json",
+        "sha256": "4849c614d035b061997d72c78fe85b59a09af1b9367b0fa5d7ba2bbc95f334ce"
+      },
+      "return": {
+        "module": "FinalTarget",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FinalTarget.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FinalTarget.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 31.67200000000048,
+        "source_sha256": "92aac14ed5b950c60ffa6c3f3a1515b396b458357091f70a4e80d910020d3f4d",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220551_1795982751783003100_FinalTarget.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220551_1795982751783003100_FinalTarget.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220740_1795982860840700300_FinalMain.json",
+        "sha256": "0258f58e41d8bbdd054cd84a02e1c45d40a80492697501ab5d1b4aac5891fbd9"
+      },
+      "return": {
+        "module": "FinalMain",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FinalMain.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FinalMain.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 9.813000000000102,
+        "source_sha256": "6131a5a7c9e3ee4a04f571032e469933947096734b207fff108b25a7112ebff3",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220740_1795982860840700300_FinalMain.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T220740_1795982860840700300_FinalMain.stderr"
+      }
+    }
+  ],
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CERTIFICATION_ARTIFACT.zip",
+      "sha256": "409267ce166ec3c07bc421492cd9d8a654abc2181af0a10679f9423550e3d969"
+    }
+  ],
+  "checker": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CHECKER_RESULT.json",
+    "sha256": "5004ba42397229cff95750c79cd4693629bf5bb651f9ea582485d4d548d0230b"
+  },
+  "scope": "Successful compilation and accepted full mathematical target; universal implementation refinement remains unproved."
+}

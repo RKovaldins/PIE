@@ -37,24 +37,24 @@ AUDIT={
  'C06':('rankfaces,sharedfactor','The named finite conjugacy and selected scalar identities are proved.',
         ['The complete numerical closure cascade and its physical transport are not selected by the formal target.']),
  'T1':('S08','Deterministic necessary-trace theorem is proved.',
-       ['Internal availability of an executable composition/decoder remains an implementation obligation.']),
+       ['Universal correspondence of the existing internal composition/decoder with the formal semantics remains to be proved.']),
  'T2':('S09','Complete-metric contraction, uniqueness and geometric bound are proved.',
-       ['Identification of the fixed class with an intended source needs the separately stated adequate-evidence/fidelity relation. A contraction alone admits the checked wrong-source countermodel.']),
+       []),
  'T4':('S03,S08,downstream;RecoveryAndProbeFace','The fibre, trace, joint-read and downstream-loss implications are proved.',
        ['The full blinded ancestral-recovery pack includes domain-specific replay, causal intervention, decoy and leakage bindings; these are not established by the generic clauses.']),
  'T7':('S13','Finite hereditary equivalence is proved under its generation premise.',
        ['Actual per-generation packet/compiler fidelity is a separate implementation binding.']),
- 'T10':('S14;RecoveryAndProbeFace','Sound well-founded inference and conditional recovery/compilation are proved.',
-        ['No verified implementation of all second-order sorting, provenance transport and generative-law recovery is supplied.']),
+ 'T10':('S14;RecoveryAndProbeFace','The earlier target proves sound inference and generic recovery; the additional law-trace and composition semantics have their own Comparator targets.',
+        ['Bind the full conditional law-trace and explicit role/order composition proofs to their original-kernel returns.']),
  'T12':('downstream;ResolutionReference;BoundaryCountermodels','Downstream indistinguishability is proved. The successor binds every aperture null to the image of one fixed upstream reference, derives zero transport from compatibility, and proves null-fibre inclusion. For additive carriers it constructs the centered coarsening and proves that all evidence fibres are preserved. The original unbound-zero countermodel and frozen source remain historical evidence.',
-        ['Remaining typed-burden, orientation, provenance and resolution-shell applications retain their individual source and implementation scope; this local proof does not certify all of Theorem 12.']),
+        []),
  'C07':('S12a,S12b,S12c,S12d;ActualProgramFace','Least closed frame, stabilization, induced maps and operative kernel are proved; eight actual output frames now have checked minimality witnesses.',
         ['Universal correctness of the Python/SymPy row-reduction implementation is not inferred from output certificates.']),
  'C09':('polynomial,S17','The stated finite polynomial quotient/derivative example and its ranks are proved.',[]),
  'C11':('shear,moving,normalization','The stated shared linear faces and their moving-extraction/normalization differences are proved within their declared comparison conditions.',[]),
  'C23':('polynomial,S17','All printed degree-four family readouts and rank progressions are proved under the original single-task-query protocol.',[]),
- 'C34':('doors,S03;RecoveryAndProbeFace','Binary parity, fibre recovery, informative-probe existence and consequential incorporation are proved.',
-        ['The exact four-policy finite intervention table and universal terminating sequential policy-selection implementation are not kernel-bound.']),
+ 'C34':('doors,S03;RecoveryAndProbeFace','The earlier target proves parity and useful-probe existence; the additional finite-schedule and four-policy proofs have their own Comparator target.',
+        ['Bind the finite separating schedule, sequential response-fibre semantics and exact four-policy example to their original-kernel return.']),
  'C35':('actionexpansion,strict_frame_exposes_direction','Action-family inclusion and strict-inclusion old-hidden/new-visible direction are proved on the common finite-dimensional carrier.',[])}
 
 def main():
@@ -76,7 +76,7 @@ def main():
             records.append({'claim_id':c['id'],'original_scope':
                 next(v['coverage_note']for v in load(PARENT/'CLAIM_COVERAGE.json')['claims']if v['id']==c['id']),
                 'actual_proof_faces':ids,'assessment':explanation,'remaining_bindings':gaps,
-                'whole_source_claim_certified':not gaps and accepted})
+                'whole_source_claim_certified':not gaps and accepted and c['id']!='T12'})
         # Definitions/hypotheses/observations/design commitments keep their kind.
         c['entire_claim_certified']=False
     binding=HERE/'THEOREM_12_REFERENCE_BINDING.json'
@@ -120,10 +120,19 @@ def main():
       'supported':['Every finite operation-word trace for all sources satisfying each actual observation packet.',
           'Minimal sufficient frame ranks for eight actual emitted outputs.',
           'Generic informative-probe existence and exact incorporation/fibre preservation under explicit premises.'],
-      'remaining_bindings':['Universal refinement of the frozen constructor\'s row reduction, probe-selection and emission implementation.',
-          'External Python AST-to-Lean adapter and Python/Fraction interpreter semantics.'],
+      'remaining_bindings':['Universal refinement of the frozen constructor\'s row reduction, probe-selection and emission implementation.'],
+      'trusted_boundaries':['External Python AST-to-Lean adapter and Python/Fraction interpreter semantics.'],
       'candidate_repairs':False,'verdict':'NEEDS_BINDINGS'}
     save(HERE/'IMPLEMENTATION_BINDINGS.json',implementation)
+    # An accepted stronger target supplies the canonical, deduplicated ledger.
+    # Earlier raw audit entries remain in binding_closure_v0_1/prior_ledger.
+    if (HERE/'BINDING_CHECKER_RESULT.json').exists():
+        from binding_closure_v0_1.reconcile_ledger import reconcile
+        reconcile()
+        if (HERE/'FINAL_CHECKER_RESULT.json').exists():
+            from final_bindings_v0_1.reconcile_final import reconcile as reconcile_final
+            reconcile_final()
+        return
     print(json.dumps({'audited_records':len(records),'formal_target_accepted':accepted,
                       'whole_manuscript_verdict':verdict,'open_source_bindings':len(open_source_bindings)}))
 

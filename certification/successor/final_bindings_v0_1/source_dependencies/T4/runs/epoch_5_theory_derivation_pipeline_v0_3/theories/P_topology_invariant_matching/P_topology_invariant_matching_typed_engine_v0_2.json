@@ -1,0 +1,64 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_topology_invariant_matching",
+  "label": "Topology / Invariant Matching",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "nonlocal invariant agreement is a separate guard face, not a derivative of local response similarity"
+  ],
+  "operator_family": [
+    "invariant transport",
+    "topology witness compare",
+    "veto guard"
+  ],
+  "closure_rule": [
+    "promotion closes only after topology / invariant witnesses agree"
+  ],
+  "selection_rule": [
+    "topological ancestry face is the compare face"
+  ],
+  "projection_route": [
+    "UV/IR or face-pair structures -> invariant compare face"
+  ],
+  "empirical_observables": [
+    "protected topological response"
+  ],
+  "engine_equations": [
+    "Cat_topology_invariant_matching\\subseteq D_topology_invariant_matching",
+    "Pi_star_topology_invariant_matching=\\mu(Cat_topology_invariant_matching)=\\arg\\min_{\\Pi\\in Cat_topology_invariant_matching}E_{face,topology_invariant_matching}[\\Pi]",
+    "P_pack_topology_invariant_matching=Pi_star_topology_invariant_matching X_topology_invariant_matching Pi_star_topology_invariant_matching",
+    "d2(P_pack_topology_invariant_matching)=(Y_minus_topology_invariant_matching,Y_plus_topology_invariant_matching)",
+    "Fer_topology_invariant_matching(Y_minus_topology_invariant_matching,Y_plus_topology_invariant_matching)=Y_rec_topology_invariant_matching",
+    "Close_one_topology_invariant_matching(X_topology_invariant_matching)=Close(Fer_topology_invariant_matching(d2(P_pack_topology_invariant_matching)))",
+    "I_X_topology_invariant_matching=bridge(Pi_topology_invariant_matching,Obs_topology_invariant_matching,rho_topology_invariant_matching)",
+    "T_cont_topology_invariant_matching=select(C_topology_invariant_matching,B_topology_invariant_matching,Obs_topology_invariant_matching)",
+    "J_carry_topology_invariant_matching=J(T_cont_topology_invariant_matching,I_X_topology_invariant_matching)",
+    "partial_mu J_carry_topology_invariant_matching^mu=0",
+    "v_signal_topology_invariant_matching=v(T_cont_topology_invariant_matching,I_X_topology_invariant_matching),\\ |v_signal_topology_invariant_matching|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "global mismatch remains active veto residue"
+    ],
+    "mismatch_rule": [
+      "aligned Hessian or readout can still be fake under invariant mismatch"
+    ],
+    "unresolved_structure_rule": [
+      "global ancestry is not exhausted by local response metrics"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

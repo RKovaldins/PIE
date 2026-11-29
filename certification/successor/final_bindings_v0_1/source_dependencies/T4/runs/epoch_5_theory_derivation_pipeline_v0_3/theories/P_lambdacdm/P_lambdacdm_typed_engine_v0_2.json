@@ -1,0 +1,86 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_lambdacdm",
+  "label": "LambdaCDM",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "background expansion plus perturbation-growth inference via likelihood-constrained parameter exploration",
+    "low-? / high-? / lensing likelihood composition over baseline and extended Planck data packages",
+    "GR plus FLRW symmetry reduction plus declared inventory -> cosmological background and structure readout"
+  ],
+  "operator_family": [
+    "background expansion",
+    "perturbation growth",
+    "dark-sector effective closure",
+    "Commander low-? component-separation operator",
+    "SimAll low-? polarization likelihood",
+    "QML polarization estimator",
+    "lensing reconstruction likelihood",
+    "map-calibration readout",
+    "FLRW reduction of GR"
+  ],
+  "closure_rule": [
+    "fit cosmological parameters against CMB and related data products",
+    "compose likelihood subsets across temperature, polarization, and lensing packages"
+  ],
+  "selection_rule": [
+    "best fits and posterior support select viable cosmological states",
+    "baseline and extended package comparisons select viable cosmological states"
+  ],
+  "projection_route": [
+    "full GR matter-geometry reconciliation -> FLRW reduction plus inventory -> background expansion / structure observables",
+    "full cosmological state -> CMB power spectra / large-scale-structure observables",
+    "full cosmological state -> low-?/high-? TT, TE, EE power-spectrum subsets -> parameter constraints",
+    "full cosmological state -> lensing reconstruction likelihood -> parameter constraints"
+  ],
+  "empirical_observables": [
+    "H0",
+    "S8",
+    "BAO",
+    "CMB",
+    "baryon accounting",
+    "CMB lensing",
+    "temperature/polarization subset consistency",
+    "calibration-constrained best-fit spectra"
+  ],
+  "engine_equations": [
+    "Cat_lambdacdm\\subseteq D_lambdacdm",
+    "Pi_star_lambdacdm=\\mu(Cat_lambdacdm)=\\arg\\min_{\\Pi\\in Cat_lambdacdm}E_{face,lambdacdm}[\\Pi]",
+    "P_pack_lambdacdm=Pi_star_lambdacdm X_lambdacdm Pi_star_lambdacdm",
+    "d2(P_pack_lambdacdm)=(Y_minus_lambdacdm,Y_plus_lambdacdm)",
+    "Fer_lambdacdm(Y_minus_lambdacdm,Y_plus_lambdacdm)=Y_rec_lambdacdm",
+    "Close_one_lambdacdm(X_lambdacdm)=Close(Fer_lambdacdm(d2(P_pack_lambdacdm)))",
+    "I_X_lambdacdm=bridge(Pi_lambdacdm,Obs_lambdacdm,rho_lambdacdm)",
+    "T_cont_lambdacdm=select(C_lambdacdm,B_lambdacdm,Obs_lambdacdm)",
+    "J_carry_lambdacdm=J(T_cont_lambdacdm,I_X_lambdacdm)",
+    "partial_mu J_carry_lambdacdm^mu=0",
+    "v_signal_lambdacdm=v(T_cont_lambdacdm,I_X_lambdacdm),\\ |v_signal_lambdacdm|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "typed cosmological residuals remain when local and homogeneous readouts do not fully reconcile"
+    ],
+    "mismatch_rule": [
+      "H0, S8, and baryon-accounting tensions remain active comparison residues"
+    ],
+    "unresolved_structure_rule": [
+      "dark-sector interpretation remains effective rather than fully constructive at this stage",
+      "foreground/nuisance microstructure is not yet fully packetized locally",
+      "depends on GR reduction and declared cosmic inventory; dark-sector ontology remains additional residue"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

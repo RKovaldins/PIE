@@ -5,12 +5,12 @@
   "whole_manuscript_certified": false,
   "formal_target_accepted_all_three_kernels": true,
   "formal_target": {
-    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\SUCCESSOR_TARGETS.json",
-    "sha256": "d8ab7cd8036445a35c982f8474758765badc9063c00b07c86dc890483ecc73a8"
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_TARGETS.json",
+    "sha256": "3c13dfc214285f6f2c444f8d05ead8de75400ba14aac4f4171e55e143fa65dbf"
   },
   "kernel_returns": {
-    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\SUCCESSOR_CHECKER_RESULT.json",
-    "sha256": "6db78ed4dd6420c92ffccbbb345651655af544eb4d83beb75abde631d27e6545"
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CHECKER_RESULT.json",
+    "sha256": "5004ba42397229cff95750c79cd4693629bf5bb651f9ea582485d4d548d0230b"
   },
   "original_31_clause_return": {
     "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ORIGINAL_CHECKER_RESULT.json",
@@ -29,11 +29,11 @@
     "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
     "result": {
       "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\VERIFICATION_RESULT.json",
-      "sha256": "bd7fe544017871b311088562c8e0a942f4fd123ffb201140ea2f04d7ff3718d8"
+      "sha256": "36ce0b49863a2268d59286583b9ec6c1327dd9afaf7ac85a1e2cf41663823936"
     },
     "native_return": {
       "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\NATIVE_VERIFICATION.json",
-      "sha256": "dbc5e6bbf8de17d1f7326d2d51919af71f44b5fcd370af221827086da825ad78"
+      "sha256": "9a4cf55eb2e0b7108cfdee96fadd24fd10e3a5eb9a6f99f76fdac5da43ed0dc6"
     }
   },
   "original_trials": {
@@ -91,56 +91,18 @@
   },
   "coverage": {
     "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CLAIM_COVERAGE.json",
-    "sha256": "8d5c25762e2a8c24b7bbe8a278bdde361f789911c4e1923e8eda8c40cd812989"
+    "sha256": "aa11b4375f6cc8fcad008279d468c6b120522d5fc93deb8e65fb0aee2202dfa4"
   },
   "implementation": {
     "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\IMPLEMENTATION_BINDINGS.json",
-    "sha256": "41380084ca21ffcae422e7aa0478c0786acf173fb548b71f87247c17d18e0c50"
+    "sha256": "180924203f7ad232697f099d290bbc361d9048e8e267cad125cf7d243f258e27"
   },
   "open_bindings": [
     {
-      "claim_id": "C06",
-      "detail": "The complete numerical closure cascade and its physical transport are not selected by the formal target."
-    },
-    {
-      "claim_id": "T1",
-      "detail": "Internal availability of an executable composition/decoder remains an implementation obligation."
-    },
-    {
-      "claim_id": "T2",
-      "detail": "Identification of the fixed class with an intended source needs the separately stated adequate-evidence/fidelity relation. A contraction alone admits the checked wrong-source countermodel."
-    },
-    {
-      "claim_id": "T4",
-      "detail": "The full blinded ancestral-recovery pack includes domain-specific replay, causal intervention, decoy and leakage bindings; these are not established by the generic clauses."
-    },
-    {
-      "claim_id": "T7",
-      "detail": "Actual per-generation packet/compiler fidelity is a separate implementation binding."
-    },
-    {
-      "claim_id": "T10",
-      "detail": "No verified implementation of all second-order sorting, provenance transport and generative-law recovery is supplied."
-    },
-    {
-      "claim_id": "T12",
-      "detail": "Remaining typed-burden, orientation, provenance and resolution-shell applications retain their individual source and implementation scope; this local proof does not certify all of Theorem 12."
-    },
-    {
-      "claim_id": "C07",
-      "detail": "Universal correctness of the Python/SymPy row-reduction implementation is not inferred from output certificates."
-    },
-    {
-      "claim_id": "C34",
-      "detail": "The exact four-policy finite intervention table and universal terminating sequential policy-selection implementation are not kernel-bound."
-    },
-    {
-      "claim_id": "IMPLEMENTATION",
-      "detail": "Universal refinement of the frozen constructor's row reduction, probe-selection and emission implementation."
-    },
-    {
-      "claim_id": "IMPLEMENTATION",
-      "detail": "External Python AST-to-Lean adapter and Python/Fraction interpreter semantics."
+      "binding_id": "B03",
+      "claim_id": "T1,T6,T7,C07",
+      "category": "UNIVERSAL_IMPLEMENTATION_REFINEMENT",
+      "detail": "Prove the declared constructor implementation refines its formal frame, observation, compilation and succession semantics for every admitted input."
     }
   ],
   "parent_preservation": {
@@ -153,5 +115,173 @@
     "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\THEOREM_12_REFERENCE_BINDING.json",
     "sha256": "0b26f731bf618b8cdb8776dbe69979d9bcfd09d4db18fd5d75d83e8e199e57c0"
   },
-  "publication": "Authorized successor publication; Git commit/remote witness recorded separately."
+  "publication": "Authorized successor publication; Git commit/remote witness recorded separately.",
+  "final_native_verification": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_VERIFY_RESULT.json",
+    "sha256": "36ce0b49863a2268d59286583b9ec6c1327dd9afaf7ac85a1e2cf41663823936"
+  },
+  "trial_bindings": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\TRIAL_BINDINGS.json",
+    "sha256": "64e8a221bc2cde39153def9db5c1de6c3c7973ba62ce26ef1729a15e076192cd"
+  },
+  "reverification": {
+    "verdict": "MATCHED_PARENT_RESPONSE",
+    "parent": {
+      "pointer": "/actual_results/3",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\21184cce8d2fea9d24226e454b20d780451ba93d47158073680541dcaf136ecd.json",
+        "sha256": "814944d00260b02bc67d0e7e7cc31e4e1a3e4c65cbef9631f5b70262e0ff83d9"
+      }
+    },
+    "delta_H_new_minus_parent": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "frobenius_change": 0
+  },
+  "source_binding_progress": {
+    "C06": "BOUND",
+    "T4": "FIXED_APPLICATION_BOUND",
+    "constructor_universal_refinement": "NEEDS_BINDINGS"
+  },
+  "canonical_bindings": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_LEDGER.json",
+    "sha256": "2561cbdfa3d2cd02c97729d38652c33d31d95f28f1bb939295fff2b47bd97bf1"
+  },
+  "application_conditions": [
+    {
+      "id": "A01",
+      "claims": [
+        "T2"
+      ],
+      "category": "APPLICATION_PREMISE",
+      "condition": "Adequate evidence and fidelity identify the contraction fixed class with the intended source.",
+      "status": "EXPLICIT_PREMISE_WITH_COUNTERMODEL_WHEN_OMITTED",
+      "unfinished_theorem_proof": false
+    },
+    {
+      "id": "A02",
+      "claims": [
+        "T10"
+      ],
+      "category": "APPLICATION_PREMISE",
+      "condition": "Role traces, their composition, ordered provenance and residue links are sufficient for the admitted law histories; sorting preserves those faces.",
+      "status": "FORMAL_CONDITIONAL_RECOVERY_PROVED",
+      "unfinished_theorem_proof": false
+    },
+    {
+      "id": "A03",
+      "claims": [
+        "C34"
+      ],
+      "category": "APPLICATION_PREMISE",
+      "condition": "A finite compatible family; target-separating admitted probes; a held-fixed mechanism, reset copies or faithful state transport.",
+      "status": "FORMAL_FINITE_ISOLATION_PROVED",
+      "unfinished_theorem_proof": false
+    }
+  ],
+  "trusted_boundaries": [
+    {
+      "id": "TCB01",
+      "components": [
+        "Python/Fraction execution",
+        "Python AST-to-Lean translation adapter"
+      ],
+      "role": "EXPLICIT_TRUSTED_EXECUTION_AND_TRANSLATION_BOUNDARY",
+      "counted_as_unfinished_proof": false,
+      "stronger_claim_condition": "A certificate claiming verification through these interpreter/adapter layers would require a separate refinement argument."
+    }
+  ],
+  "identified_missing_construction_mechanisms": [],
+  "binding_closure_evidence": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\EVIDENCE.json",
+    "sha256": "b7f9e866d3094e8f20c6665217ea730a612d8b299e06a6a963b3372e97ffe06f"
+  },
+  "composition_formal_target": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\COMPOSITION_TARGETS.json",
+    "sha256": "9decc2d7dfa0ab66e0bf1cb95f12d232ff37f8a3d8504b74b9715918b2f523bf"
+  },
+  "composition_kernel_returns": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\COMPOSITION_CHECKER_RESULT.json",
+    "sha256": "05e8cf33054bc55f2064164276108848aa1e54e1dac9ed7ed261c79cda614f49"
+  },
+  "native_verification_scope": "Unchanged constructor and original operational predicates; the new formal proof extension has its own original three-kernel return."
 }

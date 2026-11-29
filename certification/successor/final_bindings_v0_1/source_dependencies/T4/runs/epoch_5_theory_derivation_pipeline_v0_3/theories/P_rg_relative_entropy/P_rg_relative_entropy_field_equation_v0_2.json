@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_rg_relative_entropy",
+  "label": "RG Flow / Relative Entropy",
+  "field_symbol": "F_rg_relative_entropy",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_rg_relative_entropy(Phi_rg_relative_entropy,Pi_rg_relative_entropy)=S_route(P_pack_rg_relative_entropy,I_X_rg_relative_entropy,T_cont_rg_relative_entropy; scale flow, relative entropy metric, theory-proximity transport)",
+  "stationarity_equations": [
+    "delta S_rg_relative_entropy/delta Phi_rg_relative_entropy=0",
+    "delta S_rg_relative_entropy/delta Pi_rg_relative_entropy=0",
+    "partial_mu J_carry_rg_relative_entropy^mu=0",
+    "delta^2 S_rg_relative_entropy\\to Mode_rg_relative_entropy"
+  ],
+  "component_family_equations": [
+    "F_rg_relative_entropy_effective_action_at_scale_k=Proj_effective_action_at_scale_k(delta S_rg_relative_entropy/delta Phi_rg_relative_entropy)=0",
+    "F_rg_relative_entropy_scale_tube=Proj_scale_tube(delta S_rg_relative_entropy/delta Phi_rg_relative_entropy)=0",
+    "F_rg_relative_entropy_proximity_geometry=Proj_proximity_geometry(delta S_rg_relative_entropy/delta Phi_rg_relative_entropy)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "same theory can diverge outside a scope window"
+    ],
+    "mismatch_rule": [
+      "global identity unsupported"
+    ],
+    "unresolved_structure_rule": [
+      "scale-window overlap"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

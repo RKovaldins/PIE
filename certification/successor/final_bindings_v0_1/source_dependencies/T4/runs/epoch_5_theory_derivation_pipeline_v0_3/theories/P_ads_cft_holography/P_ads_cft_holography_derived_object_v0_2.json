@@ -1,0 +1,143 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_ads_cft_holography",
+  "label": "AdS/CFT Holography",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_ads_cft_holography_v0_1.json",
+  "packet_sha256": "d8f9ea756176d168d55c5f75a359066b7b51f14c99b325297e9bd1685bd75570",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_ads_cft_holography",
+  "projection_symbol": "Pi_ads_cft_holography",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "different-dimensional descriptions sharing one generating-functional face",
+      "regime": "high_speculation",
+      "scale": "holographic duality / bulk-boundary dictionary",
+      "domain_exclusions": [
+        "bulk and boundary are not naively same-dimensional objects"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "radically different descriptions may share one observable generating functional",
+        "bulk geometry and boundary field theory can be dual readable faces"
+      ],
+      "starting_objects": [
+        "Z_string[phi_0] = <exp(int phi_0 O)>_CFT"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "presentation freedom across dimensions"
+      ],
+      "gauge_freedoms": [
+        "bulk and boundary labels are quotient faces over one generating functional"
+      ],
+      "quotient_structure": [
+        "bulk-boundary coordinates"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "holographic regime"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "not arbitrary background"
+      ],
+      "limits": [
+        "shared generating-functional face under declared duality regime"
+      ],
+      "low_energy_recovery": [
+        "dictionary/source map declared"
+      ],
+      "boundary_conditions": [
+        "compare on generating-functional face"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "dictionary must be explicit"
+      ],
+      "admissibility_rule": [
+        "generating-functional face is compare face"
+      ],
+      "selection_rule": [
+        "bulk/boundary difference remains carried"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "primitive_challenger",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "AdS/CFT import via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "bulk-boundary dictionary -> generating-functional face"
+      ],
+      "ancestry_notes": [
+        "bulk-boundary dual ancestry must survive same-same claims"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "dimensional presentations differ"
+      ],
+      "mismatch_rule": [
+        "raw field content compare illegal without dictionary"
+      ],
+      "unresolved_structure_rule": [
+        "shared generating functional"
+      ]
+    },
+    "rho_k_source": [
+      "shared generating functional",
+      "bulk and boundary are not naively same-dimensional objects"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "dictionary comparison"
+    ],
+    "measurement_route": [
+      "shared generating-functional readout"
+    ],
+    "readout_route": [
+      "source/operator map",
+      "boundary correlators",
+      "bulk fields"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "same generating-functional face"
+    ],
+    "empirical_observables": [
+      "dual readout witness"
+    ],
+    "surrogate_observables": [
+      "holographic duality"
+    ]
+  },
+  "derived_object_equations": [
+    "O_ads_cft_holography=(D_ads_cft_holography,A_ads_cft_holography,L_ads_cft_holography,X_ads_cft_holography,Pi_ads_cft_holography,O_ads_cft_holography,G_ads_cft_holography,U_ads_cft_holography,B_ads_cft_holography,C_ads_cft_holography,rho_ads_cft_holography,W_ads_cft_holography,Prov_ads_cft_holography)",
+    "beta_ads_cft_holography=(D_ads_cft_holography,A_ads_cft_holography,G_ads_cft_holography,U_ads_cft_holography,B_ads_cft_holography,C_ads_cft_holography,lambda_ads_cft_holography,Prov_ads_cft_holography)",
+    "rho_ads_cft_holography=(rho_{packet,ads_cft_holography},rho_{source,ads_cft_holography})",
+    "Pi_ads_cft_holography:=['dictionary comparison']",
+    "Obs_ads_cft_holography:=['dual readout witness']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

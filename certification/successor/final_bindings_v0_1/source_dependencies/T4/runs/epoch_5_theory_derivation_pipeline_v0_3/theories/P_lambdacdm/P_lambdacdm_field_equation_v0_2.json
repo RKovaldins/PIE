@@ -1,0 +1,40 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_lambdacdm",
+  "label": "LambdaCDM",
+  "field_symbol": "F_lambdacdm",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_lambdacdm(Phi_lambdacdm,Pi_lambdacdm)=S_route(P_pack_lambdacdm,I_X_lambdacdm,T_cont_lambdacdm; background expansion plus perturbation-growth inference via likelihood-constrained parameter exploration, low-? / high-? / lensing likelihood composition over baseline and extended Planck data packages, GR plus FLRW symmetry reduction plus declared inventory -> cosmological background and structure readout)",
+  "stationarity_equations": [
+    "delta S_lambdacdm/delta Phi_lambdacdm=0",
+    "delta S_lambdacdm/delta Pi_lambdacdm=0",
+    "partial_mu J_carry_lambdacdm^mu=0",
+    "delta^2 S_lambdacdm\\to Mode_lambdacdm"
+  ],
+  "component_family_equations": [
+    "F_lambdacdm_background_expansion=Proj_background_expansion(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_perturbation_growth=Proj_perturbation_growth(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_dark_sector_effective_closure=Proj_dark_sector_effective_closure(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_Commander_low_component_separation_operator=Proj_Commander_low_component_separation_operator(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_SimAll_low_polarization_likelihood=Proj_SimAll_low_polarization_likelihood(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_QML_polarization_estimator=Proj_QML_polarization_estimator(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_lensing_reconstruction_likelihood=Proj_lensing_reconstruction_likelihood(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_map_calibration_readout=Proj_map_calibration_readout(delta S_lambdacdm/delta Phi_lambdacdm)=0",
+    "F_lambdacdm_FLRW_reduction_of_GR=Proj_FLRW_reduction_of_GR(delta S_lambdacdm/delta Phi_lambdacdm)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "typed cosmological residuals remain when local and homogeneous readouts do not fully reconcile"
+    ],
+    "mismatch_rule": [
+      "H0, S8, and baryon-accounting tensions remain active comparison residues"
+    ],
+    "unresolved_structure_rule": [
+      "dark-sector interpretation remains effective rather than fully constructive at this stage",
+      "foreground/nuisance microstructure is not yet fully packetized locally",
+      "depends on GR reduction and declared cosmic inventory; dark-sector ontology remains additional residue"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

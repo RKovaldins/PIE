@@ -1,0 +1,148 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_structured_cospans",
+  "label": "Structured Cospans",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_10\\P_structured_cospans_v0_1.json",
+  "packet_sha256": "6ca593b966db1695968f1c6b1dc4f24759783c92600c863226e2fed2b0cd466c",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_structured_cospans",
+  "projection_symbol": "Pi_structured_cospans",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "open-system composition operator that compares and composes lawful pair debts through shared boundaries rather than replacing either ontology",
+      "regime": "structural_bridge",
+      "scale": "interface / boundary / reconciliation-operator regime",
+      "domain_exclusions": [
+        "not a primitive world ontology",
+        "not a direct empirical theory packet by itself"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "open systems become composable only after their boundary objects are typed explicitly",
+        "the reconciliation object between two packets can itself be a lawful first-class state"
+      ],
+      "starting_objects": [
+        "left packet P_i",
+        "right packet P_j",
+        "boundary embeddings l_i and l_j",
+        "reconciliation apex R_ij"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "boundary relabeling symmetry on one lawful compose face"
+      ],
+      "gauge_freedoms": [
+        "choice of internal apex presentation under preserved boundary map"
+      ],
+      "quotient_structure": [
+        "different internal compose realizations can represent one boundary-equivalent reconciliation"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "boundary/interface coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare only after the shared boundary and apex object are typed"
+      ],
+      "limits": [
+        "composition can fail even when both packets separately compare well to the anchor"
+      ],
+      "low_energy_recovery": [
+        "open-system composition must preserve recoverable behavior on the admitted manifest face"
+      ],
+      "boundary_conditions": [
+        "shared-boundary object explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires one reusable reconciliation object, not just a high similarity score"
+      ],
+      "admissibility_rule": [
+        "subtracting or hybridizing packets before boundary typing is illegal"
+      ],
+      "selection_rule": [
+        "boundary-compatible reconciliation face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Structured cospans import via Epoch 5 tournament-function categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "pair debt -> typed open-system reconciliation object"
+      ],
+      "ancestry_notes": [
+        "pairwise provenance must survive any composed reconciliation object"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "unmatched interface structure remains active pair residue"
+      ],
+      "mismatch_rule": [
+        "same local behavior can still fail at the composed boundary"
+      ],
+      "unresolved_structure_rule": [
+        "some pair structure may remain non-comparable even after boundary typing"
+      ]
+    },
+    "rho_k_source": [
+      "some pair structure may remain non-comparable even after boundary typing",
+      "not a primitive world ontology",
+      "not a direct empirical theory packet by itself"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "pair debt -> lawful shared boundary face"
+    ],
+    "measurement_route": [
+      "compare whether two packets admit one shared open-system reconciliation object"
+    ],
+    "readout_route": [
+      "typed change vector on residue, noncomparability, and admissible shared structure"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "boundary compatibility",
+      "apex recoverability",
+      "composition legality"
+    ],
+    "empirical_observables": [
+      "none directly; operational via exported reconciliation receipts"
+    ],
+    "surrogate_observables": [
+      "pair-composition burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_structured_cospans=(D_structured_cospans,A_structured_cospans,L_structured_cospans,X_structured_cospans,Pi_structured_cospans,O_structured_cospans,G_structured_cospans,U_structured_cospans,B_structured_cospans,C_structured_cospans,rho_structured_cospans,W_structured_cospans,Prov_structured_cospans)",
+    "beta_structured_cospans=(D_structured_cospans,A_structured_cospans,G_structured_cospans,U_structured_cospans,B_structured_cospans,C_structured_cospans,lambda_structured_cospans,Prov_structured_cospans)",
+    "rho_structured_cospans=(rho_{packet,structured_cospans},rho_{source,structured_cospans})",
+    "Pi_structured_cospans:=['pair debt -> lawful shared boundary face']",
+    "Obs_structured_cospans:=['none directly; operational via exported reconciliation receipts']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

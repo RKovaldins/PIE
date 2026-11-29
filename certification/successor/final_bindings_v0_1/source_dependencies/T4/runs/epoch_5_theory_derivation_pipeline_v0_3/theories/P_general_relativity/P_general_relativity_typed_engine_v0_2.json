@@ -1,0 +1,77 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_general_relativity",
+  "label": "General Relativity",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "Einstein-Hilbert stationary action with matter coupling",
+    "metric response plus matter-consistency reconciliation under boundary and symmetry conditions"
+  ],
+  "operator_family": [
+    "matter-to-geometry source export",
+    "geometry-to-matter consistency transport",
+    "covariant conservation gate",
+    "weak-field / Newtonian recovery",
+    "FLRW reduction"
+  ],
+  "closure_rule": [
+    "solve coupled metric-matter reconciliation under admissible boundary and symmetry data",
+    "promote only geometry responses that preserve covariant consistency"
+  ],
+  "selection_rule": [
+    "select solution families by source content, boundary data, and declared readout face",
+    "select FLRW-reduced face only after symmetry reduction is explicitly declared"
+  ],
+  "projection_route": [
+    "matter content -> T_munu[psi,g] -> Einstein equation -> metric response",
+    "full GR solution family -> FLRW reduction plus declared inventory -> Friedmann readout"
+  ],
+  "empirical_observables": [
+    "weak-field gravitational response",
+    "light bending / lensing",
+    "redshift-distance geometry",
+    "gravitational waves",
+    "background expansion after symmetry reduction"
+  ],
+  "engine_equations": [
+    "Cat_general_relativity\\subseteq D_general_relativity",
+    "Pi_star_general_relativity=\\mu(Cat_general_relativity)=\\arg\\min_{\\Pi\\in Cat_general_relativity}E_{face,general_relativity}[\\Pi]",
+    "P_pack_general_relativity=Pi_star_general_relativity X_general_relativity Pi_star_general_relativity",
+    "d2(P_pack_general_relativity)=(Y_minus_general_relativity,Y_plus_general_relativity)",
+    "Fer_general_relativity(Y_minus_general_relativity,Y_plus_general_relativity)=Y_rec_general_relativity",
+    "Close_one_general_relativity(X_general_relativity)=Close(Fer_general_relativity(d2(P_pack_general_relativity)))",
+    "I_X_general_relativity=bridge(Pi_general_relativity,Obs_general_relativity,rho_general_relativity)",
+    "T_cont_general_relativity=select(C_general_relativity,B_general_relativity,Obs_general_relativity)",
+    "J_carry_general_relativity=J(T_cont_general_relativity,I_X_general_relativity)",
+    "partial_mu J_carry_general_relativity^mu=0",
+    "v_signal_general_relativity=v(T_cont_general_relativity,I_X_general_relativity),\\ |v_signal_general_relativity|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "UV completion and quantum corrections remain carried residue",
+      "dark-sector content can remain external to bare GR while the reconciliation law stays active"
+    ],
+    "mismatch_rule": [
+      "SM does not directly compare to geometry until exported through T_munu",
+      "LambdaCDM adds FLRW and inventory assumptions beyond bare GR"
+    ],
+    "unresolved_structure_rule": [
+      "deeper correction tensor Delta_munu^(deeper) remains open until a successor reduces to GR on the tested face",
+      "global singularity and topology residues can remain active outside the local reconciler role"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

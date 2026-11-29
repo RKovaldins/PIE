@@ -1,0 +1,33 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_systems_theory",
+  "label": "Behavioral Systems Theory",
+  "field_symbol": "F_systems_theory",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_systems_theory(Phi_systems_theory,Pi_systems_theory)=S_route(P_pack_systems_theory,I_X_systems_theory,T_cont_systems_theory; trajectory admission and latent elimination before comparison)",
+  "stationarity_equations": [
+    "delta S_systems_theory/delta Phi_systems_theory=0",
+    "delta S_systems_theory/delta Pi_systems_theory=0",
+    "partial_mu J_carry_systems_theory^mu=0",
+    "delta^2 S_systems_theory\\to Mode_systems_theory"
+  ],
+  "component_family_equations": [
+    "F_systems_theory_behavior_space=Proj_behavior_space(delta S_systems_theory/delta Phi_systems_theory)=0",
+    "F_systems_theory_latent_elimination=Proj_latent_elimination(delta S_systems_theory/delta Phi_systems_theory)=0",
+    "F_systems_theory_trajectory_selection=Proj_trajectory_selection(delta S_systems_theory/delta Phi_systems_theory)=0",
+    "F_systems_theory_open_system_boundary_transport=Proj_open_system_boundary_transport(delta S_systems_theory/delta Phi_systems_theory)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "latent completion remains carried"
+    ],
+    "mismatch_rule": [
+      "different equation presentations"
+    ],
+    "unresolved_structure_rule": [
+      "latent structure not exhausted by manifest readout"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

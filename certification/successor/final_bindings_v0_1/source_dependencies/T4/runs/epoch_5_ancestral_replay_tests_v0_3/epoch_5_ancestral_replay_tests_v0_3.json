@@ -1,0 +1,239 @@
+{
+  "schema": "epoch_5_ancestral_replay_tests_v0_2",
+  "tested_count": 32,
+  "replay_pass_count": 32,
+  "replay_fail_or_partial_count": 0,
+  "failure_check_counts": {},
+  "dominant_failure_route": "promote backward parent recovery now that replay closure is broad",
+  "receipts": [
+    {
+      "theory_id": "P_ads_cft_holography",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_ads_cft_holography_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_anomaly_matching",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_anomaly_matching_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_asymptotic_safety_gravity",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_asymptotic_safety_gravity_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_causal_sets",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_causal_sets_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_cdt",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_cdt_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_eft_inflation",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_eft_inflation_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_fR_gravity",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_fR_gravity_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_general_relativity",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_general_relativity_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_generalized_symmetry",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_generalized_symmetry_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_holographic_dictionary",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_holographic_dictionary_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_jacobson_thermodynamic_gr",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_jacobson_thermodynamic_gr_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_lambdacdm",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_lambdacdm_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_minreal_A",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_minreal_A_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_minreal_B",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_minreal_B_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_null_readability_operator",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_null_readability_operator_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_petz_recoverability",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_petz_recoverability_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_quantum_fisher_canonical_energy",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_quantum_fisher_canonical_energy_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_reconciler_stress_family",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_reconciler_stress_family_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_rg_relative_entropy",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_rg_relative_entropy_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_runner",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_runner_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_ryu_takayanagi",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_ryu_takayanagi_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_same_same_comparator",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_same_same_comparator_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_seiberg_electric",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_seiberg_electric_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_seiberg_magnetic",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_seiberg_magnetic_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_standard_model",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_standard_model_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_structured_cospans",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_structured_cospans_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_systems_theory",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_systems_theory_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_tduality_dual",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_tduality_dual_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_tduality_radius",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_tduality_radius_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_teves_mond",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_teves_mond_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_topology_invariant_matching",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_topology_invariant_matching_ancestral_replay_receipt_v0_2.json"
+    },
+    {
+      "theory_id": "P_warped_brane_sms",
+      "recognition_status": "REPLAY_PASS",
+      "FieldRecoveryOK_k": true,
+      "failed_check_keys": [],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_ancestral_replay_tests_v0_3\\replay_receipts\\P_warped_brane_sms_ancestral_replay_receipt_v0_2.json"
+    }
+  ],
+  "verdict": "BROAD_REPLAY_TESTS_EXECUTED_FOR_ALL_ANCESTRY_ADMITTED_DYNAMIC_DESCENDANTS",
+  "next_pressure": [
+    "promote backward parent recovery now that replay closure is broad",
+    "promote backward parent recovery only after the dominant replay wound is either isolated or shown to be non-dominant"
+  ]
+}

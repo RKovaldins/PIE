@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_tduality_radius",
+  "label": "T-duality radius presentation",
+  "field_symbol": "F_tduality_radius",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_tduality_radius(Phi_tduality_radius,Pi_tduality_radius)=S_route(P_pack_tduality_radius,I_X_tduality_radius,T_cont_tduality_radius; p_L=n/R + wR/alpha', p_R=n/R - wR/alpha')",
+  "stationarity_equations": [
+    "delta S_tduality_radius/delta Phi_tduality_radius=0",
+    "delta S_tduality_radius/delta Pi_tduality_radius=0",
+    "partial_mu J_carry_tduality_radius^mu=0",
+    "delta^2 S_tduality_radius\\to Mode_tduality_radius"
+  ],
+  "component_family_equations": [
+    "F_tduality_radius_compactification=Proj_compactification(delta S_tduality_radius/delta Phi_tduality_radius)=0",
+    "F_tduality_radius_spectrum_readout=Proj_spectrum_readout(delta S_tduality_radius/delta Phi_tduality_radius)=0",
+    "F_tduality_radius_momentum_winding_transport=Proj_momentum_winding_transport(delta S_tduality_radius/delta Phi_tduality_radius)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "literal geometry description differs"
+    ],
+    "mismatch_rule": [
+      "radius value and winding/momentum roles differ at presentation face"
+    ],
+    "unresolved_structure_rule": [
+      "presentation-level geometry is not primitive at compare face"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

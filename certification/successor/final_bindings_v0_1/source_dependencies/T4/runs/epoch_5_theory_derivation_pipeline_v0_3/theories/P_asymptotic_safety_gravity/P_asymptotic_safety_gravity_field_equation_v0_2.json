@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_asymptotic_safety_gravity",
+  "label": "Asymptotic Safety Gravity",
+  "field_symbol": "F_asymptotic_safety_gravity",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_asymptotic_safety_gravity(Phi_asymptotic_safety_gravity,Pi_asymptotic_safety_gravity)=S_route(P_pack_asymptotic_safety_gravity,I_X_asymptotic_safety_gravity,T_cont_asymptotic_safety_gravity; the UV completion is a flow object whose admitted IR face must reduce to GR)",
+  "stationarity_equations": [
+    "delta S_asymptotic_safety_gravity/delta Phi_asymptotic_safety_gravity=0",
+    "delta S_asymptotic_safety_gravity/delta Pi_asymptotic_safety_gravity=0",
+    "partial_mu J_carry_asymptotic_safety_gravity^mu=0",
+    "delta^2 S_asymptotic_safety_gravity\\to Mode_asymptotic_safety_gravity"
+  ],
+  "component_family_equations": [
+    "F_asymptotic_safety_gravity_coarse_graining_flow=Proj_coarse_graining_flow(delta S_asymptotic_safety_gravity/delta Phi_asymptotic_safety_gravity)=0",
+    "F_asymptotic_safety_gravity_fixed_point_selector=Proj_fixed_point_selector(delta S_asymptotic_safety_gravity/delta Phi_asymptotic_safety_gravity)=0",
+    "F_asymptotic_safety_gravity_trajectory_transport=Proj_trajectory_transport(delta S_asymptotic_safety_gravity/delta Phi_asymptotic_safety_gravity)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "truncation and high-operator burden remain carried"
+    ],
+    "mismatch_rule": [
+      "same IR readout can hide different UV trajectories"
+    ],
+    "unresolved_structure_rule": [
+      "full microscopic completion is not exhausted by low-dimensional truncations"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

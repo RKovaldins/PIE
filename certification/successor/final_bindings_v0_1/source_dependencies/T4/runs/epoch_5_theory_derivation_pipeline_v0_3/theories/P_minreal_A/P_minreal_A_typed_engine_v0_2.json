@@ -1,0 +1,64 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_minreal_A",
+  "label": "Minimal realization A",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "G(s)=C(sI-A)^-1 B + D"
+  ],
+  "operator_family": [
+    "state-space realization",
+    "transfer-function readout",
+    "similarity transport"
+  ],
+  "closure_rule": [
+    "compare on G(s) and manifest behavior"
+  ],
+  "selection_rule": [
+    "internal coordinate names are not the primary compare face"
+  ],
+  "projection_route": [
+    "internal realization -> manifest transfer function"
+  ],
+  "empirical_observables": [
+    "same input/output response"
+  ],
+  "engine_equations": [
+    "Cat_minreal_A\\subseteq D_minreal_A",
+    "Pi_star_minreal_A=\\mu(Cat_minreal_A)=\\arg\\min_{\\Pi\\in Cat_minreal_A}E_{face,minreal_A}[\\Pi]",
+    "P_pack_minreal_A=Pi_star_minreal_A X_minreal_A Pi_star_minreal_A",
+    "d2(P_pack_minreal_A)=(Y_minus_minreal_A,Y_plus_minreal_A)",
+    "Fer_minreal_A(Y_minus_minreal_A,Y_plus_minreal_A)=Y_rec_minreal_A",
+    "Close_one_minreal_A(X_minreal_A)=Close(Fer_minreal_A(d2(P_pack_minreal_A)))",
+    "I_X_minreal_A=bridge(Pi_minreal_A,Obs_minreal_A,rho_minreal_A)",
+    "T_cont_minreal_A=select(C_minreal_A,B_minreal_A,Obs_minreal_A)",
+    "J_carry_minreal_A=J(T_cont_minreal_A,I_X_minreal_A)",
+    "partial_mu J_carry_minreal_A^mu=0",
+    "v_signal_minreal_A=v(T_cont_minreal_A,I_X_minreal_A),\\ |v_signal_minreal_A|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "internal coordinate labels differ"
+    ],
+    "mismatch_rule": [
+      "matrix entries differ by similarity transform"
+    ],
+    "unresolved_structure_rule": [
+      "internal state names are presentation residue"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

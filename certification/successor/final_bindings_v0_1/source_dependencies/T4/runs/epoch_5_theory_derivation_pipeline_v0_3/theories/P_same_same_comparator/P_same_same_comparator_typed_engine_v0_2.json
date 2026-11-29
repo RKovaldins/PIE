@@ -1,0 +1,67 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_same_same_comparator",
+  "label": "Same-Same Comparator Apparatus",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "subtraction before transport, quotient, and readable-face selection is illegal"
+  ],
+  "operator_family": [
+    "embedding",
+    "transport",
+    "alignment quotient",
+    "readable-face selector",
+    "same-same compare",
+    "Hessian audit"
+  ],
+  "closure_rule": [
+    "promotion requires admitted comparison, carried residue, and no surviving non-quotient separator"
+  ],
+  "selection_rule": [
+    "common readable chart is the compare face"
+  ],
+  "projection_route": [
+    "packet pair -> common readable coordinates"
+  ],
+  "empirical_observables": [
+    "indirectly via compare outputs applied to physics-facing packets"
+  ],
+  "engine_equations": [
+    "Cat_same_same_comparator\\subseteq D_same_same_comparator",
+    "Pi_star_same_same_comparator=\\mu(Cat_same_same_comparator)=\\arg\\min_{\\Pi\\in Cat_same_same_comparator}E_{face,same_same_comparator}[\\Pi]",
+    "P_pack_same_same_comparator=Pi_star_same_same_comparator X_same_same_comparator Pi_star_same_same_comparator",
+    "d2(P_pack_same_same_comparator)=(Y_minus_same_same_comparator,Y_plus_same_same_comparator)",
+    "Fer_same_same_comparator(Y_minus_same_same_comparator,Y_plus_same_same_comparator)=Y_rec_same_same_comparator",
+    "Close_one_same_same_comparator(X_same_same_comparator)=Close(Fer_same_same_comparator(d2(P_pack_same_same_comparator)))",
+    "I_X_same_same_comparator=bridge(Pi_same_same_comparator,Obs_same_same_comparator,rho_same_same_comparator)",
+    "T_cont_same_same_comparator=select(C_same_same_comparator,B_same_same_comparator,Obs_same_same_comparator)",
+    "J_carry_same_same_comparator=J(T_cont_same_same_comparator,I_X_same_same_comparator)",
+    "partial_mu J_carry_same_same_comparator^mu=0",
+    "v_signal_same_same_comparator=v(T_cont_same_same_comparator,I_X_same_same_comparator),\\ |v_signal_same_same_comparator|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "lawful disagreement persists as rho_ab rather than being erased"
+    ],
+    "mismatch_rule": [
+      "the pair can share observables yet still separate under transport or curvature"
+    ],
+    "unresolved_structure_rule": [
+      "nu_ab remains active when the common language is insufficient"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

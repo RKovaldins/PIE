@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_causal_sets",
+  "label": "Causal Sets",
+  "field_symbol": "F_causal_sets",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_causal_sets(Phi_causal_sets,Pi_causal_sets)=S_route(P_pack_causal_sets,I_X_causal_sets,T_cont_causal_sets; causal order, sprinkling, counting measure)",
+  "stationarity_equations": [
+    "delta S_causal_sets/delta Phi_causal_sets=0",
+    "delta S_causal_sets/delta Pi_causal_sets=0",
+    "partial_mu J_carry_causal_sets^mu=0",
+    "delta^2 S_causal_sets\\to Mode_causal_sets"
+  ],
+  "component_family_equations": [
+    "F_causal_sets_causal_relation_set=Proj_causal_relation_set(delta S_causal_sets/delta Phi_causal_sets)=0",
+    "F_causal_sets_sprinkling_history=Proj_sprinkling_history(delta S_causal_sets/delta Phi_causal_sets)=0",
+    "F_causal_sets_effective_geometry_candidate=Proj_effective_geometry_candidate(delta S_causal_sets/delta Phi_causal_sets)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "order and metric are not identical"
+    ],
+    "mismatch_rule": [
+      "full continuum identity unsupported at primitive face"
+    ],
+    "unresolved_structure_rule": [
+      "causal structure witness"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

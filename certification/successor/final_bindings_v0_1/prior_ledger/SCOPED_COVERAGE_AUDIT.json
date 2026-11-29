@@ -1,0 +1,229 @@
+{
+  "records": [
+    {
+      "claim_id": "C02",
+      "original_scope": "General path/presentation and finite loop clauses translated.",
+      "actual_proof_faces": "S06,S07a,S07b",
+      "assessment": "General presentation/pure-coordinate identities and the actual finite noncommuting loop are proved.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C03",
+      "original_scope": "General nonempty-fibre criterion translated.",
+      "actual_proof_faces": "S03",
+      "assessment": "The stated nonempty-fibre factorization criterion is proved on arbitrary carriers.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C04",
+      "original_scope": "Both full block decomposition and double commutator translated.",
+      "actual_proof_faces": "blocks,commutator",
+      "assessment": "Full algebraic projector decomposition and double commutator are proved.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C06",
+      "original_scope": "Finite conjugacy and selected scalar identities translated; the complete numerical/physical cascade is not certified by that face.",
+      "actual_proof_faces": "rankfaces,sharedfactor",
+      "assessment": "The named finite conjugacy and selected scalar identities are proved.",
+      "remaining_bindings": [
+        {
+          "binding_id": "B01"
+        }
+      ],
+      "whole_source_claim_certified": false,
+      "binding_ids": [
+        "B01"
+      ],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "T1",
+      "original_scope": "Necessary trace condition translated. Internal availability of composition machinery needs its execution semantics.",
+      "actual_proof_faces": "S08",
+      "assessment": "Deterministic necessary-trace theorem is proved.",
+      "remaining_bindings": [
+        {
+          "binding_id": "B03"
+        }
+      ],
+      "whole_source_claim_certified": false,
+      "binding_ids": [
+        "B03"
+      ],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "T2",
+      "original_scope": "Complete-metric contraction, uniqueness and geometric bound translated. Identification with an intended source retains its separate hypotheses.",
+      "actual_proof_faces": "S09",
+      "assessment": "Complete-metric contraction, uniqueness and geometric bound are proved.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": [
+        "A01"
+      ]
+    },
+    {
+      "claim_id": "T4",
+      "original_scope": "Fibre, necessary-trace and downstream loss clauses translated. Older theorem ancestry is preserved without claiming its whole source proved.",
+      "actual_proof_faces": "S03,S08,downstream;RecoveryAndProbeFace",
+      "assessment": "The fibre, trace, joint-read and downstream-loss implications are proved.",
+      "remaining_bindings": [
+        {
+          "binding_id": "B02"
+        }
+      ],
+      "whole_source_claim_certified": false,
+      "binding_ids": [
+        "B02"
+      ],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "T7",
+      "original_scope": "Finite hereditary equivalence induction translated under the stated generation premise.",
+      "actual_proof_faces": "S13",
+      "assessment": "Finite hereditary equivalence is proved under its generation premise.",
+      "remaining_bindings": [
+        {
+          "binding_id": "B03"
+        }
+      ],
+      "whole_source_claim_certified": false,
+      "binding_ids": [
+        "B03"
+      ],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "T10",
+      "original_scope": "Sound well-founded inference translated. Full sorting/recovery/compiler and generative-law transports remain separate open bindings.",
+      "actual_proof_faces": [
+        "sorted_trace_separates",
+        "recover_law_class",
+        "essential_role_requires_trace",
+        "fibre_retains_all",
+        "inventory_is_insufficient",
+        "residue_descent"
+      ],
+      "assessment": "The full trace keeps roles, composition, ordered provenance and residue as distinct coordinates. Sorting preserving those coordinates and sufficient composition imply a quotient decoder for the admitted complete law histories. For typed executable laws, recovered individual role operations and recovered program order are proved to imply equal histories at every finite step; history equality is derived rather than assumed. Essential changes require observable traces; the same role inventory can still carry different operations. Open law fibres retain all indistinguishable alternatives.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": false,
+      "binding_ids": [],
+      "application_condition_ids": [
+        "A02"
+      ],
+      "certification_scope": "CONDITIONAL_FORMALIZATION_CLOSED"
+    },
+    {
+      "claim_id": "T12",
+      "original_scope": "General downstream-information obstruction translated; the source theorem remains separately retained.",
+      "actual_proof_faces": "downstream;ResolutionReference;BoundaryCountermodels",
+      "assessment": "The reference/null-fibre gap is proved separately. The prior generic phrase about typed burden, orientation, provenance and resolution shells names no additional failed inference or absent mechanism. It cannot certify all T12 applications and is not counted as an identified defect.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": false,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C07",
+      "original_scope": "Least closed space, finite stabilization, unique induced maps and operative kernel clauses translated.",
+      "actual_proof_faces": "S12a,S12b,S12c,S12d;ActualProgramFace",
+      "assessment": "Least closed frame, stabilization, induced maps and operative kernel are proved; eight actual output frames now have checked minimality witnesses.",
+      "remaining_bindings": [
+        {
+          "binding_id": "B03"
+        }
+      ],
+      "whole_source_claim_certified": false,
+      "binding_ids": [
+        "B03"
+      ],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C09",
+      "original_scope": "Exact polynomial family, quotient/derivative readouts and staged ranks translated; full general analytic lifting is outside this finite face.",
+      "actual_proof_faces": "polynomial,S17",
+      "assessment": "The stated finite polynomial quotient/derivative example and its ranks are proved.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C11",
+      "original_scope": "Selected algebraic transport, moving-extraction and normalization clauses translated. Full attention/cognition dynamics remain distinct.",
+      "actual_proof_faces": "shear,moving,normalization",
+      "assessment": "The stated shared linear faces and their moving-extraction/normalization differences are proved within their declared comparison conditions.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C23",
+      "original_scope": "Exact degree-four family and printed rank progressions translated, preserving the single-task-query protocol.",
+      "actual_proof_faces": "polynomial,S17",
+      "assessment": "All printed degree-four family readouts and rank progressions are proved under the original single-task-query protocol.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    },
+    {
+      "claim_id": "C34",
+      "original_scope": "Binary objective parity and fibre criterion translated. Full sequential probe semantics and policy-identification conditions retain their source scope.",
+      "actual_proof_faces": [
+        "finite_separating_schedule",
+        "finite_target_isolation",
+        "mem_run",
+        "truth_survives",
+        "four_policy_table",
+        "policy_joint_read_injective",
+        "policy_execution"
+      ],
+      "assessment": "Finite target-distinct pairs admit a finite separating schedule even for an infinite admitted probe type. Executing the schedule preserves exactly the candidates compatible with all actual responses and isolates the target. The exact four-policy table, joint-read injectivity and four execution outcomes are proved.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": [
+        "A03"
+      ],
+      "certification_scope": "STATED_FINITE_CLAIM_FORMALIZATION_CLOSED"
+    },
+    {
+      "claim_id": "C35",
+      "original_scope": "Action-word span monotonicity translated. The full strict-inclusion separating-direction clause remains unformalized.",
+      "actual_proof_faces": "actionexpansion,strict_frame_exposes_direction",
+      "assessment": "Action-family inclusion and strict-inclusion old-hidden/new-visible direction are proved on the common finite-dimensional carrier.",
+      "remaining_bindings": [],
+      "whole_source_claim_certified": true,
+      "binding_ids": [],
+      "application_condition_ids": []
+    }
+  ],
+  "audit_status": "CANONICAL_OBLIGATIONS_AND_CONDITIONS",
+  "record_count": 16,
+  "original_claims_rewritten": false,
+  "premises_added_to_frozen_claims": false,
+  "countermodel": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BoundaryCountermodels.lean",
+    "sha256": "b80f34f773184947ce6f15bad9c8a6bc06eb10e0ba3379f7159dbc8fcd677a1c"
+  },
+  "canonical_bindings": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_LEDGER.json",
+    "sha256": "e80666b897616ffee0ade25d63b0d6f10c08dcb1cb7955f440c46e0fc572d404"
+  }
+}

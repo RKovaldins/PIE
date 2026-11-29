@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_ads_cft_holography",
+  "label": "AdS/CFT Holography",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "bulk-boundary dictionary",
+    "generating functional",
+    "holographic transport"
+  ],
+  "operator_family": [
+    "bulk fields",
+    "boundary operators",
+    "generating functional"
+  ],
+  "closure_rule": [
+    "dictionary must be explicit"
+  ],
+  "selection_rule": [
+    "bulk/boundary difference remains carried"
+  ],
+  "projection_route": [
+    "dictionary comparison"
+  ],
+  "empirical_observables": [
+    "dual readout witness"
+  ],
+  "engine_equations": [
+    "Cat_ads_cft_holography\\subseteq D_ads_cft_holography",
+    "Pi_star_ads_cft_holography=\\mu(Cat_ads_cft_holography)=\\arg\\min_{\\Pi\\in Cat_ads_cft_holography}E_{face,ads_cft_holography}[\\Pi]",
+    "P_pack_ads_cft_holography=Pi_star_ads_cft_holography X_ads_cft_holography Pi_star_ads_cft_holography",
+    "d2(P_pack_ads_cft_holography)=(Y_minus_ads_cft_holography,Y_plus_ads_cft_holography)",
+    "Fer_ads_cft_holography(Y_minus_ads_cft_holography,Y_plus_ads_cft_holography)=Y_rec_ads_cft_holography",
+    "Close_one_ads_cft_holography(X_ads_cft_holography)=Close(Fer_ads_cft_holography(d2(P_pack_ads_cft_holography)))",
+    "I_X_ads_cft_holography=bridge(Pi_ads_cft_holography,Obs_ads_cft_holography,rho_ads_cft_holography)",
+    "T_cont_ads_cft_holography=select(C_ads_cft_holography,B_ads_cft_holography,Obs_ads_cft_holography)",
+    "J_carry_ads_cft_holography=J(T_cont_ads_cft_holography,I_X_ads_cft_holography)",
+    "partial_mu J_carry_ads_cft_holography^mu=0",
+    "v_signal_ads_cft_holography=v(T_cont_ads_cft_holography,I_X_ads_cft_holography),\\ |v_signal_ads_cft_holography|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "dimensional presentations differ"
+    ],
+    "mismatch_rule": [
+      "raw field content compare illegal without dictionary"
+    ],
+    "unresolved_structure_rule": [
+      "shared generating functional"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

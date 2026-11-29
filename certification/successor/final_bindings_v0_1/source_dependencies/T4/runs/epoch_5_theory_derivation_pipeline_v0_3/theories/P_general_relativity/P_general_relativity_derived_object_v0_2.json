@@ -1,0 +1,188 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_general_relativity",
+  "label": "General Relativity",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_6\\P_general_relativity_v0_1.json",
+  "packet_sha256": "0e1390a00955910dc511a1f6746759444401c25fb9157414231298513190ff4a",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_general_relativity",
+  "projection_symbol": "Pi_general_relativity",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "content-agnostic matter-geometry reconciliation on the empirically occupied classical relativistic face",
+      "regime": "near_observable",
+      "scale": "classical and infrared gravitational response, from weak field to cosmological symmetry reduction",
+      "domain_exclusions": [
+        "microscopic matter ontology by itself",
+        "full quantum-gravity ultraviolet completion",
+        "standalone dark-sector constructive identity"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "metric geometry is a live dynamical object",
+        "lawful matter content must admit a stress-energy export T_munu[psi,g]",
+        "covariant consistency is enforced through the contracted Bianchi identity",
+        "geometry constrains matter while matter sources geometry"
+      ],
+      "starting_objects": [
+        "metric g_munu",
+        "stress-energy tensor T_munu",
+        "Einstein tensor G_munu[g]",
+        "covariant derivative nabla_mu",
+        "cosmological term Lambda g_munu",
+        "FLRW symmetry-reduced face"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "diffeomorphism covariance",
+        "local Lorentz invariance"
+      ],
+      "gauge_freedoms": [
+        "coordinate freedom under diffeomorphism covariance",
+        "presentation freedom of the same metric solution"
+      ],
+      "quotient_structure": [
+        "different matter ontologies can share one GR reconciliation face after lawful export to T_munu",
+        "LambdaCDM is a symmetry-reduced readout quotient of GR, not the primitive matter-geometry reconciler"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "spacetime coordinates",
+        "covariant tensor coordinates",
+        "weak-field coordinates",
+        "FLRW scale-factor coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "classical relativistic gravity on empirically occupied scales",
+        "cosmological reductions only after declared homogeneity/isotropy and inventory assumptions"
+      ],
+      "limits": [
+        "does not determine microscopic matter content",
+        "does not by itself settle dark matter or dark energy ontology",
+        "must reduce from deeper proposals in the classical tested domain"
+      ],
+      "low_energy_recovery": [
+        "Newtonian gravity in the weak-field slow-motion limit",
+        "LambdaCDM background equations after FLRW symmetry reduction with declared inventory"
+      ],
+      "boundary_conditions": [
+        "requires lawful T_munu export",
+        "requires explicit boundary or symmetry conditions",
+        "cosmological readout requires FLRW reduction and inventory declaration"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "solve coupled metric-matter reconciliation under admissible boundary and symmetry data",
+        "promote only geometry responses that preserve covariant consistency"
+      ],
+      "admissibility_rule": [
+        "a candidate matter packet is geometry-facing only after lawful T_munu export",
+        "classical regime and covariance must remain explicit"
+      ],
+      "selection_rule": [
+        "select solution families by source content, boundary data, and declared readout face",
+        "select FLRW-reduced face only after symmetry reduction is explicitly declared"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "successful_reconciler_anchor",
+      "recurrence_label": "matter_geometry_bridge",
+      "interior_name": "B_GR",
+      "story_label": "local_structural_reclassification"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_gr_reclassification_v0_1\\GR_RECLASSIFICATION_PRESSURE_v0_1.md"
+      ],
+      "transformation_receipts": [
+        "P_standard_model -> T_munu -> B_GR -> FLRW reduction plus inventory -> P_lambdacdm"
+      ],
+      "ancestry_notes": [
+        "General relativity is retyped here as the successful reconciliation anchor between microscopic matter content and cosmological readout products.",
+        "The tournament generalizes a role GR already plays: content-agnostic but highly constrained matter-geometry reconciliation."
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "UV completion and quantum corrections remain carried residue",
+        "dark-sector content can remain external to bare GR while the reconciliation law stays active"
+      ],
+      "mismatch_rule": [
+        "SM does not directly compare to geometry until exported through T_munu",
+        "LambdaCDM adds FLRW and inventory assumptions beyond bare GR"
+      ],
+      "unresolved_structure_rule": [
+        "deeper correction tensor Delta_munu^(deeper) remains open until a successor reduces to GR on the tested face",
+        "global singularity and topology residues can remain active outside the local reconciler role"
+      ]
+    },
+    "rho_k_source": [
+      "deeper correction tensor Delta_munu^(deeper) remains open until a successor reduces to GR on the tested face",
+      "global singularity and topology residues can remain active outside the local reconciler role",
+      "microscopic matter ontology by itself",
+      "full quantum-gravity ultraviolet completion",
+      "standalone dark-sector constructive identity"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "matter content -> T_munu[psi,g] -> Einstein equation -> metric response",
+      "full GR solution family -> FLRW reduction plus declared inventory -> Friedmann readout"
+    ],
+    "measurement_route": [
+      "lawful matter and boundary data -> geometric response tests",
+      "classical gravitational measurements -> metric/curvature constraints"
+    ],
+    "readout_route": [
+      "metric solution families",
+      "weak-field response",
+      "cosmological reduction readout",
+      "stress-energy consistency witnesses"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "curvature response",
+      "causal structure",
+      "covariant conservation",
+      "matter-geometry backreaction",
+      "symmetry-reduced cosmological response"
+    ],
+    "empirical_observables": [
+      "weak-field gravitational response",
+      "light bending / lensing",
+      "redshift-distance geometry",
+      "gravitational waves",
+      "background expansion after symmetry reduction"
+    ],
+    "surrogate_observables": [
+      "Einstein equation",
+      "Einstein-Hilbert action",
+      "Friedmann reduction",
+      "Newtonian limit"
+    ]
+  },
+  "derived_object_equations": [
+    "O_general_relativity=(D_general_relativity,A_general_relativity,L_general_relativity,X_general_relativity,Pi_general_relativity,O_general_relativity,G_general_relativity,U_general_relativity,B_general_relativity,C_general_relativity,rho_general_relativity,W_general_relativity,Prov_general_relativity)",
+    "beta_general_relativity=(D_general_relativity,A_general_relativity,G_general_relativity,U_general_relativity,B_general_relativity,C_general_relativity,lambda_general_relativity,Prov_general_relativity)",
+    "rho_general_relativity=(rho_{packet,general_relativity},rho_{source,general_relativity})",
+    "Pi_general_relativity:=['matter content -> T_munu[psi,g] -> Einstein equation -> metric response', 'full GR solution family -> FLRW reduction plus declared inventory -> Friedmann readout']",
+    "Obs_general_relativity:=['weak-field gravitational response', 'light bending / lensing', 'redshift-distance geometry', 'gravitational waves', 'background expansion after symmetry reduction']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

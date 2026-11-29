@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_petz_recoverability",
+  "label": "Petz / Approximate Recoverability",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "channel projection",
+    "recovery map",
+    "fidelity witness"
+  ],
+  "operator_family": [
+    "input state",
+    "projected state",
+    "recovered state"
+  ],
+  "closure_rule": [
+    "projection must carry recovery map"
+  ],
+  "selection_rule": [
+    "irrecoverable loss remains carried"
+  ],
+  "projection_route": [
+    "fidelity / information-loss comparison"
+  ],
+  "empirical_observables": [
+    "recoverability witness"
+  ],
+  "engine_equations": [
+    "Cat_petz_recoverability\\subseteq D_petz_recoverability",
+    "Pi_star_petz_recoverability=\\mu(Cat_petz_recoverability)=\\arg\\min_{\\Pi\\in Cat_petz_recoverability}E_{face,petz_recoverability}[\\Pi]",
+    "P_pack_petz_recoverability=Pi_star_petz_recoverability X_petz_recoverability Pi_star_petz_recoverability",
+    "d2(P_pack_petz_recoverability)=(Y_minus_petz_recoverability,Y_plus_petz_recoverability)",
+    "Fer_petz_recoverability(Y_minus_petz_recoverability,Y_plus_petz_recoverability)=Y_rec_petz_recoverability",
+    "Close_one_petz_recoverability(X_petz_recoverability)=Close(Fer_petz_recoverability(d2(P_pack_petz_recoverability)))",
+    "I_X_petz_recoverability=bridge(Pi_petz_recoverability,Obs_petz_recoverability,rho_petz_recoverability)",
+    "T_cont_petz_recoverability=select(C_petz_recoverability,B_petz_recoverability,Obs_petz_recoverability)",
+    "J_carry_petz_recoverability=J(T_cont_petz_recoverability,I_X_petz_recoverability)",
+    "partial_mu J_carry_petz_recoverability^mu=0",
+    "v_signal_petz_recoverability=v(T_cont_petz_recoverability,I_X_petz_recoverability),\\ |v_signal_petz_recoverability|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "different channels need not be equivalent"
+    ],
+    "mismatch_rule": [
+      "missing recovery map blocks compare"
+    ],
+    "unresolved_structure_rule": [
+      "recoverability bound satisfied"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

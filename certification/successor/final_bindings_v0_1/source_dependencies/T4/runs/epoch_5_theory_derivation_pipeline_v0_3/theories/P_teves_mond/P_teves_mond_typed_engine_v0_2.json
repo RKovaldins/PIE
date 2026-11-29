@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_teves_mond",
+  "label": "TeVeS / MOND",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "the reconciler law is deformed in the low-acceleration face instead of importing cold dark matter as a primitive burden"
+  ],
+  "operator_family": [
+    "acceleration-scale selector",
+    "interpolation function",
+    "tensor-vector-scalar transport"
+  ],
+  "closure_rule": [
+    "promotion requires one lawful bridge between galactic success and larger-scale readout"
+  ],
+  "selection_rule": [
+    "modified low-acceleration face is the compare face"
+  ],
+  "projection_route": [
+    "source distribution -> modified rotational/lensing readout"
+  ],
+  "empirical_observables": [
+    "rotation curves",
+    "baryonic Tully-Fisher relation",
+    "lensing response"
+  ],
+  "engine_equations": [
+    "Cat_teves_mond\\subseteq D_teves_mond",
+    "Pi_star_teves_mond=\\mu(Cat_teves_mond)=\\arg\\min_{\\Pi\\in Cat_teves_mond}E_{face,teves_mond}[\\Pi]",
+    "P_pack_teves_mond=Pi_star_teves_mond X_teves_mond Pi_star_teves_mond",
+    "d2(P_pack_teves_mond)=(Y_minus_teves_mond,Y_plus_teves_mond)",
+    "Fer_teves_mond(Y_minus_teves_mond,Y_plus_teves_mond)=Y_rec_teves_mond",
+    "Close_one_teves_mond(X_teves_mond)=Close(Fer_teves_mond(d2(P_pack_teves_mond)))",
+    "I_X_teves_mond=bridge(Pi_teves_mond,Obs_teves_mond,rho_teves_mond)",
+    "T_cont_teves_mond=select(C_teves_mond,B_teves_mond,Obs_teves_mond)",
+    "J_carry_teves_mond=J(T_cont_teves_mond,I_X_teves_mond)",
+    "partial_mu J_carry_teves_mond^mu=0",
+    "v_signal_teves_mond=v(T_cont_teves_mond,I_X_teves_mond),\\ |v_signal_teves_mond|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "unabsorbed cosmological burden remains carried"
+    ],
+    "mismatch_rule": [
+      "same galactic readout can fail on lensing or cosmological structure"
+    ],
+    "unresolved_structure_rule": [
+      "full microphysical or cosmological completion is not exhausted by the MOND face"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

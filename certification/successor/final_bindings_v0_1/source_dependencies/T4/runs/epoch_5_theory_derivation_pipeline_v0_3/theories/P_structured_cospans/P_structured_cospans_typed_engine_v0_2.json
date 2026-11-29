@@ -1,0 +1,65 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_structured_cospans",
+  "label": "Structured Cospans",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "a partial reconciler transforms the compare object and carried residue, not the underlying packet identities"
+  ],
+  "operator_family": [
+    "boundary embedding",
+    "cospan composition",
+    "interface transport",
+    "residue propagation"
+  ],
+  "closure_rule": [
+    "promotion requires one reusable reconciliation object, not just a high similarity score"
+  ],
+  "selection_rule": [
+    "boundary-compatible reconciliation face is the compare face"
+  ],
+  "projection_route": [
+    "pair debt -> lawful shared boundary face"
+  ],
+  "empirical_observables": [
+    "none directly; operational via exported reconciliation receipts"
+  ],
+  "engine_equations": [
+    "Cat_structured_cospans\\subseteq D_structured_cospans",
+    "Pi_star_structured_cospans=\\mu(Cat_structured_cospans)=\\arg\\min_{\\Pi\\in Cat_structured_cospans}E_{face,structured_cospans}[\\Pi]",
+    "P_pack_structured_cospans=Pi_star_structured_cospans X_structured_cospans Pi_star_structured_cospans",
+    "d2(P_pack_structured_cospans)=(Y_minus_structured_cospans,Y_plus_structured_cospans)",
+    "Fer_structured_cospans(Y_minus_structured_cospans,Y_plus_structured_cospans)=Y_rec_structured_cospans",
+    "Close_one_structured_cospans(X_structured_cospans)=Close(Fer_structured_cospans(d2(P_pack_structured_cospans)))",
+    "I_X_structured_cospans=bridge(Pi_structured_cospans,Obs_structured_cospans,rho_structured_cospans)",
+    "T_cont_structured_cospans=select(C_structured_cospans,B_structured_cospans,Obs_structured_cospans)",
+    "J_carry_structured_cospans=J(T_cont_structured_cospans,I_X_structured_cospans)",
+    "partial_mu J_carry_structured_cospans^mu=0",
+    "v_signal_structured_cospans=v(T_cont_structured_cospans,I_X_structured_cospans),\\ |v_signal_structured_cospans|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "unmatched interface structure remains active pair residue"
+    ],
+    "mismatch_rule": [
+      "same local behavior can still fail at the composed boundary"
+    ],
+    "unresolved_structure_rule": [
+      "some pair structure may remain non-comparable even after boundary typing"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

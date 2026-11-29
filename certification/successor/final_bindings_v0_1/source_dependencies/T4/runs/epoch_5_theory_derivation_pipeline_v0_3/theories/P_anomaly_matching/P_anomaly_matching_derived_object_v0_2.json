@@ -1,0 +1,143 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_anomaly_matching",
+  "label": "'t Hooft Anomaly Matching",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_anomaly_matching_v0_1.json",
+  "packet_sha256": "b9b26170b72a5df4206fbfcbd2ebb5aaf9c55eceb69ca55e0b852d5c236021d4",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_anomaly_matching",
+  "projection_symbol": "Pi_anomaly_matching",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "UV/IR ancestry conservation for promoted same-same classes",
+      "regime": "ancestry_guard",
+      "scale": "anomaly/invariant preservation",
+      "domain_exclusions": [
+        "response similarity is insufficient without anomaly match"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "UV and IR anomaly data must agree",
+        "fake class leaps are vetoed by ancestry mismatch"
+      ],
+      "starting_objects": [
+        "Tr_UV T^A{T^B,T^C} = Tr_IR T^A{T^B,T^C}",
+        "I^(UV)_(d+2) = I^(IR)_(d+2)"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "presentation freedom irrelevant under mismatch"
+      ],
+      "gauge_freedoms": [
+        "quotient faces invalid when anomaly ancestry breaks"
+      ],
+      "quotient_structure": [
+        "anomaly coordinates"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "promotion-veto regime"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "no promotion under mismatch"
+      ],
+      "limits": [
+        "lawful promotion only after anomaly agreement"
+      ],
+      "low_energy_recovery": [
+        "ancestry guard declared"
+      ],
+      "boundary_conditions": [
+        "class promotion only after anomaly agreement"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "mismatch is veto"
+      ],
+      "admissibility_rule": [
+        "ancestry face is compare face"
+      ],
+      "selection_rule": [
+        "mismatch remains active veto residue"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "ancestry_guardian",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "'t Hooft anomaly matching import via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "UV/IR response -> ancestry guard"
+      ],
+      "ancestry_notes": [
+        "UV/IR anomaly data must survive any promoted equivalence"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "aligned response can still be fake"
+      ],
+      "mismatch_rule": [
+        "no compare if ancestry is broken"
+      ],
+      "unresolved_structure_rule": [
+        "anomaly agreement"
+      ]
+    },
+    "rho_k_source": [
+      "anomaly agreement",
+      "response similarity is insufficient without anomaly match"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "invariant comparison"
+    ],
+    "measurement_route": [
+      "ancestry-preserving readout"
+    ],
+    "readout_route": [
+      "anomaly polynomial",
+      "matching constraints"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "ancestry veto"
+    ],
+    "empirical_observables": [
+      "veto witness"
+    ],
+    "surrogate_observables": [
+      "anomaly symmetry structure"
+    ]
+  },
+  "derived_object_equations": [
+    "O_anomaly_matching=(D_anomaly_matching,A_anomaly_matching,L_anomaly_matching,X_anomaly_matching,Pi_anomaly_matching,O_anomaly_matching,G_anomaly_matching,U_anomaly_matching,B_anomaly_matching,C_anomaly_matching,rho_anomaly_matching,W_anomaly_matching,Prov_anomaly_matching)",
+    "beta_anomaly_matching=(D_anomaly_matching,A_anomaly_matching,G_anomaly_matching,U_anomaly_matching,B_anomaly_matching,C_anomaly_matching,lambda_anomaly_matching,Prov_anomaly_matching)",
+    "rho_anomaly_matching=(rho_{packet,anomaly_matching},rho_{source,anomaly_matching})",
+    "Pi_anomaly_matching:=['invariant comparison']",
+    "Obs_anomaly_matching:=['veto witness']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

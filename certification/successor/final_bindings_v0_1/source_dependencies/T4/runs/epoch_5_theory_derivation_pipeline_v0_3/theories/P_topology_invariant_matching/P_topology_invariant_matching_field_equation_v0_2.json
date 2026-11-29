@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_topology_invariant_matching",
+  "label": "Topology / Invariant Matching",
+  "field_symbol": "F_topology_invariant_matching",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_topology_invariant_matching(Phi_topology_invariant_matching,Pi_topology_invariant_matching)=S_route(P_pack_topology_invariant_matching,I_X_topology_invariant_matching,T_cont_topology_invariant_matching; nonlocal invariant agreement is a separate guard face, not a derivative of local response similarity)",
+  "stationarity_equations": [
+    "delta S_topology_invariant_matching/delta Phi_topology_invariant_matching=0",
+    "delta S_topology_invariant_matching/delta Pi_topology_invariant_matching=0",
+    "partial_mu J_carry_topology_invariant_matching^mu=0",
+    "delta^2 S_topology_invariant_matching\\to Mode_topology_invariant_matching"
+  ],
+  "component_family_equations": [
+    "F_topology_invariant_matching_invariant_transport=Proj_invariant_transport(delta S_topology_invariant_matching/delta Phi_topology_invariant_matching)=0",
+    "F_topology_invariant_matching_topology_witness_compare=Proj_topology_witness_compare(delta S_topology_invariant_matching/delta Phi_topology_invariant_matching)=0",
+    "F_topology_invariant_matching_veto_guard=Proj_veto_guard(delta S_topology_invariant_matching/delta Phi_topology_invariant_matching)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "global mismatch remains active veto residue"
+    ],
+    "mismatch_rule": [
+      "aligned Hessian or readout can still be fake under invariant mismatch"
+    ],
+    "unresolved_structure_rule": [
+      "global ancestry is not exhausted by local response metrics"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

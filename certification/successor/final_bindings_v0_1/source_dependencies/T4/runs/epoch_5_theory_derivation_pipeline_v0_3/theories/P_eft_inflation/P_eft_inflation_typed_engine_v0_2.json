@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_eft_inflation",
+  "label": "EFT of Inflation",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "effective-action projection",
+    "operator truncation",
+    "background fluctuation grammar"
+  ],
+  "operator_family": [
+    "background metric",
+    "fluctuation operators",
+    "Wilson-coefficient surface"
+  ],
+  "closure_rule": [
+    "scoped truncation must be explicit"
+  ],
+  "selection_rule": [
+    "UV completion remains carried"
+  ],
+  "projection_route": [
+    "coefficient comparison"
+  ],
+  "empirical_observables": [
+    "scoped effective language"
+  ],
+  "engine_equations": [
+    "Cat_eft_inflation\\subseteq D_eft_inflation",
+    "Pi_star_eft_inflation=\\mu(Cat_eft_inflation)=\\arg\\min_{\\Pi\\in Cat_eft_inflation}E_{face,eft_inflation}[\\Pi]",
+    "P_pack_eft_inflation=Pi_star_eft_inflation X_eft_inflation Pi_star_eft_inflation",
+    "d2(P_pack_eft_inflation)=(Y_minus_eft_inflation,Y_plus_eft_inflation)",
+    "Fer_eft_inflation(Y_minus_eft_inflation,Y_plus_eft_inflation)=Y_rec_eft_inflation",
+    "Close_one_eft_inflation(X_eft_inflation)=Close(Fer_eft_inflation(d2(P_pack_eft_inflation)))",
+    "I_X_eft_inflation=bridge(Pi_eft_inflation,Obs_eft_inflation,rho_eft_inflation)",
+    "T_cont_eft_inflation=select(C_eft_inflation,B_eft_inflation,Obs_eft_inflation)",
+    "J_carry_eft_inflation=J(T_cont_eft_inflation,I_X_eft_inflation)",
+    "partial_mu J_carry_eft_inflation^mu=0",
+    "v_signal_eft_inflation=v(T_cont_eft_inflation,I_X_eft_inflation),\\ |v_signal_eft_inflation|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "distinct microscopic completions remain open"
+    ],
+    "mismatch_rule": [
+      "higher operators omitted by scope"
+    ],
+    "unresolved_structure_rule": [
+      "common fluctuation grammar"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

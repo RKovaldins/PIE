@@ -1,0 +1,75 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_runner",
+  "label": "PIE Runner",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "projection -> readout -> residue -> repair -> closure -> seed",
+    "Sigma -> Z -> C_ab -> D_ab -> D_ab^(2)"
+  ],
+  "operator_family": [
+    "projection_bridge",
+    "readability_null",
+    "lawful_comparator",
+    "hessian_audit",
+    "carry_residue",
+    "closure_selection",
+    "epoch_reseed",
+    "counterfactual_branching",
+    "constraint_admissibility"
+  ],
+  "closure_rule": [
+    "close only after lawful compare, carried residue, and witness-preserving promotion"
+  ],
+  "selection_rule": [
+    "promote mechanism classes, not story labels, unless a non-quotient split witness forces divergence"
+  ],
+  "projection_route": [
+    "Sigma_lanes -> probe chart Z_L -> X_common -> Delta_Z_transported -> D_ab -> D_ab^(2)"
+  ],
+  "empirical_observables": [
+    "survey_compare_open",
+    "survey_witness_live",
+    "external_pressure_count",
+    "next_seed_count",
+    "domain_accepted"
+  ],
+  "engine_equations": [
+    "Cat_runner\\subseteq D_runner",
+    "Pi_star_runner=\\mu(Cat_runner)=\\arg\\min_{\\Pi\\in Cat_runner}E_{face,runner}[\\Pi]",
+    "P_pack_runner=Pi_star_runner X_runner Pi_star_runner",
+    "d2(P_pack_runner)=(Y_minus_runner,Y_plus_runner)",
+    "Fer_runner(Y_minus_runner,Y_plus_runner)=Y_rec_runner",
+    "Close_one_runner(X_runner)=Close(Fer_runner(d2(P_pack_runner)))",
+    "I_X_runner=bridge(Pi_runner,Obs_runner,rho_runner)",
+    "T_cont_runner=select(C_runner,B_runner,Obs_runner)",
+    "J_carry_runner=J(T_cont_runner,I_X_runner)",
+    "partial_mu J_carry_runner^mu=0",
+    "v_signal_runner=v(T_cont_runner,I_X_runner),\\ |v_signal_runner|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "non-comparable structure is carried as nu_ab and comparable disagreement is carried as rho_ab"
+    ],
+    "mismatch_rule": [
+      "cycle-phase mismatch is quotient metadata; substantive disagreement remains in admission and identity transport sectors"
+    ],
+    "unresolved_structure_rule": [
+      "final non-quotient ontology split remains open until the imported-theory tournament forces it"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

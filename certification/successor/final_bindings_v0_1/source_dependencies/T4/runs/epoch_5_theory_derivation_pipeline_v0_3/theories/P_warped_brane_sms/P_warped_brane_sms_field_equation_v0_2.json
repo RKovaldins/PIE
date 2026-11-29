@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_warped_brane_sms",
+  "label": "Warped Brane / SMS Effective Equation",
+  "field_symbol": "F_warped_brane_sms",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_warped_brane_sms(Phi_warped_brane_sms,Pi_warped_brane_sms)=S_route(P_pack_warped_brane_sms,I_X_warped_brane_sms,T_cont_warped_brane_sms; bulk-to-brane projection with explicit residue carry)",
+  "stationarity_equations": [
+    "delta S_warped_brane_sms/delta Phi_warped_brane_sms=0",
+    "delta S_warped_brane_sms/delta Pi_warped_brane_sms=0",
+    "partial_mu J_carry_warped_brane_sms^mu=0",
+    "delta^2 S_warped_brane_sms\\to Mode_warped_brane_sms"
+  ],
+  "component_family_equations": [
+    "F_warped_brane_sms_warped_bulk_geometry=Proj_warped_bulk_geometry(delta S_warped_brane_sms/delta Phi_warped_brane_sms)=0",
+    "F_warped_brane_sms_projected_brane_dynamics=Proj_projected_brane_dynamics(delta S_warped_brane_sms/delta Phi_warped_brane_sms)=0",
+    "F_warped_brane_sms_Weyl_residue=Proj_Weyl_residue(delta S_warped_brane_sms/delta Phi_warped_brane_sms)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "bulk and brane are not identical"
+    ],
+    "mismatch_rule": [
+      "full bulk reconstruction unavailable"
+    ],
+    "unresolved_structure_rule": [
+      "effective 4D law with explicit residue"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

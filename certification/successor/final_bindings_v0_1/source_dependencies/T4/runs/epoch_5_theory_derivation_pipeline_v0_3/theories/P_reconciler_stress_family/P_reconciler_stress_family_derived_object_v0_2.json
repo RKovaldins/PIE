@@ -1,0 +1,158 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_reconciler_stress_family",
+  "label": "Reconciler Stress Family (f(R) / TeVeS)",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_9\\P_reconciler_stress_family_v0_1.json",
+  "packet_sha256": "534e156e7b1a63c67e0724f4a4d07a46baa30205c40cca026fbebf16c3ec52c9",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_reconciler_stress_family",
+  "projection_symbol": "Pi_reconciler_stress_family",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "shared family where the gravity face stays empirical while unresolved burden is relocated into a deformation of the reconciler law",
+      "regime": "structural_bridge",
+      "scale": "classical / weak-field / cosmological stress regime",
+      "domain_exclusions": [
+        "not a single completed ontology",
+        "not a fully anchored exact same-same class yet",
+        "not a UV completion by itself"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "the observed discrepancy can be pushed into the gravitational law rather than only into a separate dark-sector primitive",
+        "GR recovery remains mandatory on the admitted face",
+        "family members may differ microscopically while sharing one anchor-stress grammar"
+      ],
+      "starting_objects": [
+        "metric g_munu",
+        "matter stress tensor T_munu",
+        "curvature deformation face",
+        "low-acceleration deformation face",
+        "admissibility/screening burden"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "diffeomorphism inheritance on the admitted face"
+      ],
+      "gauge_freedoms": [
+        "field-presentation freedom within the deformed family"
+      ],
+      "quotient_structure": [
+        "different deformed reconciler prescriptions can be quotient faces over one anchor-stress family"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "reconciler-stress family coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare on the admitted deformed-reconciler face"
+      ],
+      "limits": [
+        "family members can still split outside their admitted regime"
+      ],
+      "low_energy_recovery": [
+        "GR must emerge in the admitted recovery limit"
+      ],
+      "boundary_conditions": [
+        "screening / acceleration / regime conditions explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires the shared family to preserve the GR face while carrying the same admissibility wound"
+      ],
+      "admissibility_rule": [
+        "raw law deformation is illegal without declared GR recovery and admissibility face"
+      ],
+      "selection_rule": [
+        "shared anchor-stress face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "reconciler_stress_test",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Promoted from executed stress-isolate refinement v0.1, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "f(R), TeVeS/MOND -> shared anchor-stress family packet"
+      ],
+      "ancestry_notes": [
+        "GR recovery ancestry must survive every family member and every later promotion"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "constraint admissibility remains carried at the LambdaCDM-facing anchor",
+        "quotient-label control remains carried at the GR-facing anchor"
+      ],
+      "mismatch_rule": [
+        "same gravity-facing success can hide different deformation burden and completion cost"
+      ],
+      "unresolved_structure_rule": [
+        "family membership does not yet imply exact same-same closure with deep bridge or substrate clusters"
+      ]
+    },
+    "rho_k_source": [
+      "family membership does not yet imply exact same-same closure with deep bridge or substrate clusters",
+      "not a single completed ontology",
+      "not a fully anchored exact same-same class yet",
+      "not a UV completion by itself"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "deformed gravity law -> effective empirical readout"
+    ],
+    "measurement_route": [
+      "GR-face comparison",
+      "LambdaCDM-face comparison",
+      "family-internal same-same comparison"
+    ],
+    "readout_route": [
+      "effective gravity face with carried admissibility burden"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "GR recovery witness",
+      "low-acceleration / curvature deformation witness",
+      "screening / admissibility witness"
+    ],
+    "empirical_observables": [
+      "weak-field gravity",
+      "rotation/lensing response",
+      "cosmological expansion/structure response"
+    ],
+    "surrogate_observables": [
+      "dark-sector replacement burden",
+      "constraint admissibility burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_reconciler_stress_family=(D_reconciler_stress_family,A_reconciler_stress_family,L_reconciler_stress_family,X_reconciler_stress_family,Pi_reconciler_stress_family,O_reconciler_stress_family,G_reconciler_stress_family,U_reconciler_stress_family,B_reconciler_stress_family,C_reconciler_stress_family,rho_reconciler_stress_family,W_reconciler_stress_family,Prov_reconciler_stress_family)",
+    "beta_reconciler_stress_family=(D_reconciler_stress_family,A_reconciler_stress_family,G_reconciler_stress_family,U_reconciler_stress_family,B_reconciler_stress_family,C_reconciler_stress_family,lambda_reconciler_stress_family,Prov_reconciler_stress_family)",
+    "rho_reconciler_stress_family=(rho_{packet,reconciler_stress_family},rho_{source,reconciler_stress_family})",
+    "Pi_reconciler_stress_family:=['deformed gravity law -> effective empirical readout']",
+    "Obs_reconciler_stress_family:=['weak-field gravity', 'rotation/lensing response', 'cosmological expansion/structure response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

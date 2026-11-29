@@ -1,0 +1,35 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_same_same_comparator",
+  "label": "Same-Same Comparator Apparatus",
+  "field_symbol": "F_same_same_comparator",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_same_same_comparator(Phi_same_same_comparator,Pi_same_same_comparator)=S_route(P_pack_same_same_comparator,I_X_same_same_comparator,T_cont_same_same_comparator; subtraction before transport, quotient, and readable-face selection is illegal)",
+  "stationarity_equations": [
+    "delta S_same_same_comparator/delta Phi_same_same_comparator=0",
+    "delta S_same_same_comparator/delta Pi_same_same_comparator=0",
+    "partial_mu J_carry_same_same_comparator^mu=0",
+    "delta^2 S_same_same_comparator\\to Mode_same_same_comparator"
+  ],
+  "component_family_equations": [
+    "F_same_same_comparator_embedding=Proj_embedding(delta S_same_same_comparator/delta Phi_same_same_comparator)=0",
+    "F_same_same_comparator_transport=Proj_transport(delta S_same_same_comparator/delta Phi_same_same_comparator)=0",
+    "F_same_same_comparator_alignment_quotient=Proj_alignment_quotient(delta S_same_same_comparator/delta Phi_same_same_comparator)=0",
+    "F_same_same_comparator_readable_face_selector=Proj_readable_face_selector(delta S_same_same_comparator/delta Phi_same_same_comparator)=0",
+    "F_same_same_comparator_same_same_compare=Proj_same_same_compare(delta S_same_same_comparator/delta Phi_same_same_comparator)=0",
+    "F_same_same_comparator_Hessian_audit=Proj_Hessian_audit(delta S_same_same_comparator/delta Phi_same_same_comparator)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "lawful disagreement persists as rho_ab rather than being erased"
+    ],
+    "mismatch_rule": [
+      "the pair can share observables yet still separate under transport or curvature"
+    ],
+    "unresolved_structure_rule": [
+      "nu_ab remains active when the common language is insufficient"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

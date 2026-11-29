@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_causal_sets",
+  "label": "Causal Sets",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "causal order",
+    "sprinkling",
+    "counting measure"
+  ],
+  "operator_family": [
+    "causal relation set",
+    "sprinkling history",
+    "effective geometry candidate"
+  ],
+  "closure_rule": [
+    "counting/order primitive must be explicit"
+  ],
+  "selection_rule": [
+    "continuum gap remains carried"
+  ],
+  "projection_route": [
+    "order-statistics comparison"
+  ],
+  "empirical_observables": [
+    "discrete-substrate readout"
+  ],
+  "engine_equations": [
+    "Cat_causal_sets\\subseteq D_causal_sets",
+    "Pi_star_causal_sets=\\mu(Cat_causal_sets)=\\arg\\min_{\\Pi\\in Cat_causal_sets}E_{face,causal_sets}[\\Pi]",
+    "P_pack_causal_sets=Pi_star_causal_sets X_causal_sets Pi_star_causal_sets",
+    "d2(P_pack_causal_sets)=(Y_minus_causal_sets,Y_plus_causal_sets)",
+    "Fer_causal_sets(Y_minus_causal_sets,Y_plus_causal_sets)=Y_rec_causal_sets",
+    "Close_one_causal_sets(X_causal_sets)=Close(Fer_causal_sets(d2(P_pack_causal_sets)))",
+    "I_X_causal_sets=bridge(Pi_causal_sets,Obs_causal_sets,rho_causal_sets)",
+    "T_cont_causal_sets=select(C_causal_sets,B_causal_sets,Obs_causal_sets)",
+    "J_carry_causal_sets=J(T_cont_causal_sets,I_X_causal_sets)",
+    "partial_mu J_carry_causal_sets^mu=0",
+    "v_signal_causal_sets=v(T_cont_causal_sets,I_X_causal_sets),\\ |v_signal_causal_sets|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "order and metric are not identical"
+    ],
+    "mismatch_rule": [
+      "full continuum identity unsupported at primitive face"
+    ],
+    "unresolved_structure_rule": [
+      "causal structure witness"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

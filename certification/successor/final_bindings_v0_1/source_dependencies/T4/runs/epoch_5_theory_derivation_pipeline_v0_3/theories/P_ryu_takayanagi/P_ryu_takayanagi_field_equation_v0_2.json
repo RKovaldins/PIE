@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_ryu_takayanagi",
+  "label": "Ryu-Takayanagi / Quantum Extremal Surface",
+  "field_symbol": "F_ryu_takayanagi",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_ryu_takayanagi(Phi_ryu_takayanagi,Pi_ryu_takayanagi)=S_route(P_pack_ryu_takayanagi,I_X_ryu_takayanagi,T_cont_ryu_takayanagi; boundary information is projected to a geometric readout surface with explicit quantum residue)",
+  "stationarity_equations": [
+    "delta S_ryu_takayanagi/delta Phi_ryu_takayanagi=0",
+    "delta S_ryu_takayanagi/delta Pi_ryu_takayanagi=0",
+    "partial_mu J_carry_ryu_takayanagi^mu=0",
+    "delta^2 S_ryu_takayanagi\\to Mode_ryu_takayanagi"
+  ],
+  "component_family_equations": [
+    "F_ryu_takayanagi_extremal_surface_selector=Proj_extremal_surface_selector(delta S_ryu_takayanagi/delta Phi_ryu_takayanagi)=0",
+    "F_ryu_takayanagi_area_functional=Proj_area_functional(delta S_ryu_takayanagi/delta Phi_ryu_takayanagi)=0",
+    "F_ryu_takayanagi_entanglement_wedge_map=Proj_entanglement_wedge_map(delta S_ryu_takayanagi/delta Phi_ryu_takayanagi)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "bulk quantum correction remains carried"
+    ],
+    "mismatch_rule": [
+      "different wedges or homology classes invalidate shallow same-same"
+    ],
+    "unresolved_structure_rule": [
+      "bulk identity is not exhausted by area term alone"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_runner",
+  "label": "PIE Runner",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_3\\P_runner_v0_1.json",
+  "packet_sha256": "b393bfb91e30baf3c17c597b7d93b568af37143a8a8e1f355d37f2c2ff6157c1",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_runner",
+  "projection_symbol": "Pi_runner",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "PIE self-model/control packet for lawful comparison, hint-package generation, counter-lane reconciliation, and toy-instantiated update grammar",
+      "regime": "control_reference",
+      "scale": "cross-domain self-audit and tournament control",
+      "domain_exclusions": [
+        "not an imported external theory packet",
+        "not a final physical ontology winner by itself"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "lawful distinction and projection precede interpretation collapse",
+        "carried residue is preserved instead of silently zeroed",
+        "lawful comparison requires embedding, transport, quotient, and witness",
+        "higher-order debt faces are descendants of the same comparison debt",
+        "toy-universe instantiation is admitted only when carried bridge and nontrivial runtime lanes coexist"
+      ],
+      "starting_objects": [
+        "frozen lane packets Sigma_a and Sigma_b",
+        "transported hint package",
+        "lawful comparator C_ab",
+        "typed debt D_ab",
+        "order-2 debt face D_ab^(2)",
+        "cross-domain parent M_star"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "same-generator under changed projection angle",
+        "quotient-label invariance under lawful compare",
+        "cross-domain promotion under lawful projection rather than narrative similarity"
+      ],
+      "gauge_freedoms": [
+        "story labels remain quotient-only until non-quotient witness appears"
+      ],
+      "quotient_structure": [
+        "recurrence / repair / cat-lady / admissible-process labels do not change mechanism without witness"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless probe and Hessian control conventions with imported physical units preserved inside partner packets",
+      "dimension_conventions": [
+        "Boolean gates are cast to {0,1} in probe space",
+        "feature counts are carried as scalar probe coordinates",
+        "finite-difference Hessian step is dimensionless in local compare space"
+      ],
+      "normalization_conventions": [
+        "componentwise normalization uses max(1, |u|, |n|)",
+        "alignment-quotient features are excluded before substantive Hessian interpretation"
+      ],
+      "coordinate_conventions": [
+        "shared probe chart basis",
+        "sector blocks: admission / identity_transport / survey_witness / core_ancestry",
+        "finite-difference perturbation step = 0.05"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "PIE internal self-audit, cross-lane comparison, and imported-theory tournament control"
+      ],
+      "limits": [
+        "runner packet is not itself an imported physical theory",
+        "runner packet does not uniquely decide ontology without non-quotient witness"
+      ],
+      "low_energy_recovery": [
+        "recover runner packet from frozen lane receipts, comparator receipts, Hessian receipt, and cross-domain parent receipt"
+      ],
+      "boundary_conditions": [
+        "requires preserved provenance, typed noncomparability, and noncollapsed transport"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "close only after lawful compare, carried residue, and witness-preserving promotion"
+      ],
+      "admissibility_rule": [
+        "a candidate enters tournament control only if its comparison machinery is recoverable and its residues are not silently erased"
+      ],
+      "selection_rule": [
+        "promote mechanism classes, not story labels, unless a non-quotient split witness forces divergence"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "control",
+      "recurrence_label": "unassigned",
+      "interior_name": "runner_control_packet",
+      "story_label": "unassigned"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_open_summary_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_transfer_package_v0_1\\cross_lane_transfer_package_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\cross_lane_freeze_probe_compare_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_comparator_apparatus_v0_1\\comparator_apparatus_C_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_comparator_apparatus_v0_1\\typed_debt_D_UN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_hessian_upgrade_v0_1\\cross_lane_hessian_upgrade_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\update_law_candidate_v0_1\\update_law_candidate_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_V1_0_MISSION_STATEMENT.md",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_V1_0_CONSTRUCTIVE_CHARTER.md"
+      ],
+      "transformation_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_runner_packet_and_state_check_v0_1\\epoch_5_runner_packet_and_state_check_v0_1.json"
+      ],
+      "ancestry_notes": [
+        "Built from the internalized two-lane compare stack plus admitted toy-universe domain instantiation.",
+        "Seats hint-package generation, lawful comparator, typed debt, Hessian debt face, and cross-domain parent promotion inside one control packet."
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "non-comparable structure is carried as nu_ab and comparable disagreement is carried as rho_ab"
+      ],
+      "mismatch_rule": [
+        "cycle-phase mismatch is quotient metadata; substantive disagreement remains in admission and identity transport sectors"
+      ],
+      "unresolved_structure_rule": [
+        "final non-quotient ontology split remains open until the imported-theory tournament forces it"
+      ]
+    },
+    "rho_k_source": [
+      "final non-quotient ontology split remains open until the imported-theory tournament forces it",
+      "not an imported external theory packet",
+      "not a final physical ontology winner by itself"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "Sigma_lanes -> probe chart Z_L -> X_common -> Delta_Z_transported -> D_ab -> D_ab^(2)"
+    ],
+    "measurement_route": [
+      "domain/core-update/CA/survey receipts -> lane states -> probe-space values -> lawful compare"
+    ],
+    "readout_route": [
+      "packet admission, comparison debt, Hessian discord, and tournament equivalence verdicts"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "PacketAdmissionOK",
+      "ComparatorAdmissionOK",
+      "group_norms_substantive",
+      "top_substantive_features",
+      "top_delta_h_rows",
+      "equivalence-class candidate set"
+    ],
+    "empirical_observables": [
+      "survey_compare_open",
+      "survey_witness_live",
+      "external_pressure_count",
+      "next_seed_count",
+      "domain_accepted"
+    ],
+    "surrogate_observables": [
+      "frozen lane packets",
+      "transfer layers",
+      "comparison receipts",
+      "Hessian receipt"
+    ]
+  },
+  "derived_object_equations": [
+    "O_runner=(D_runner,A_runner,L_runner,X_runner,Pi_runner,O_runner,G_runner,U_runner,B_runner,C_runner,rho_runner,W_runner,Prov_runner)",
+    "beta_runner=(D_runner,A_runner,G_runner,U_runner,B_runner,C_runner,lambda_runner,Prov_runner)",
+    "rho_runner=(rho_{packet,runner},rho_{source,runner})",
+    "Pi_runner:=['Sigma_lanes -> probe chart Z_L -> X_common -> Delta_Z_transported -> D_ab -> D_ab^(2)']",
+    "Obs_runner:=['survey_compare_open', 'survey_witness_live', 'external_pressure_count', 'next_seed_count', 'domain_accepted']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

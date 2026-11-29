@@ -1,0 +1,65 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_quantum_fisher_canonical_energy",
+  "label": "Quantum Fisher / Canonical Energy",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "second-order readable curvature maps admitted state variation to gravitational canonical energy"
+  ],
+  "operator_family": [
+    "relative-entropy Hessian",
+    "modular-Hamiltonian variation",
+    "symplectic/canonical-energy transport"
+  ],
+  "closure_rule": [
+    "promotion requires admitted transport from information curvature to canonical energy"
+  ],
+  "selection_rule": [
+    "compare on the admitted second-order readable face"
+  ],
+  "projection_route": [
+    "admitted state family -> Hessian face -> canonical-energy readout"
+  ],
+  "empirical_observables": [
+    "linearized wedge response",
+    "entanglement first-law response"
+  ],
+  "engine_equations": [
+    "Cat_quantum_fisher_canonical_energy\\subseteq D_quantum_fisher_canonical_energy",
+    "Pi_star_quantum_fisher_canonical_energy=\\mu(Cat_quantum_fisher_canonical_energy)=\\arg\\min_{\\Pi\\in Cat_quantum_fisher_canonical_energy}E_{face,quantum_fisher_canonical_energy}[\\Pi]",
+    "P_pack_quantum_fisher_canonical_energy=Pi_star_quantum_fisher_canonical_energy X_quantum_fisher_canonical_energy Pi_star_quantum_fisher_canonical_energy",
+    "d2(P_pack_quantum_fisher_canonical_energy)=(Y_minus_quantum_fisher_canonical_energy,Y_plus_quantum_fisher_canonical_energy)",
+    "Fer_quantum_fisher_canonical_energy(Y_minus_quantum_fisher_canonical_energy,Y_plus_quantum_fisher_canonical_energy)=Y_rec_quantum_fisher_canonical_energy",
+    "Close_one_quantum_fisher_canonical_energy(X_quantum_fisher_canonical_energy)=Close(Fer_quantum_fisher_canonical_energy(d2(P_pack_quantum_fisher_canonical_energy)))",
+    "I_X_quantum_fisher_canonical_energy=bridge(Pi_quantum_fisher_canonical_energy,Obs_quantum_fisher_canonical_energy,rho_quantum_fisher_canonical_energy)",
+    "T_cont_quantum_fisher_canonical_energy=select(C_quantum_fisher_canonical_energy,B_quantum_fisher_canonical_energy,Obs_quantum_fisher_canonical_energy)",
+    "J_carry_quantum_fisher_canonical_energy=J(T_cont_quantum_fisher_canonical_energy,I_X_quantum_fisher_canonical_energy)",
+    "partial_mu J_carry_quantum_fisher_canonical_energy^mu=0",
+    "v_signal_quantum_fisher_canonical_energy=v(T_cont_quantum_fisher_canonical_energy,I_X_quantum_fisher_canonical_energy),\\ |v_signal_quantum_fisher_canonical_energy|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "nonlinear corrections remain carried"
+    ],
+    "mismatch_rule": [
+      "different reference states or regions produce false same-same"
+    ],
+    "unresolved_structure_rule": [
+      "bulk completion is not exhausted by local Hessian data"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

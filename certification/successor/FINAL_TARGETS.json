@@ -1,0 +1,15 @@
+{
+  "schema": "final-successor-original-comparator-target-v0.1",
+  "target": "CertificationSuccessor.finalFormalFace",
+  "statement": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FinalTarget.lean",
+    "sha256": "92aac14ed5b950c60ffa6c3f3a1515b396b458357091f70a4e80d910020d3f4d"
+  },
+  "components": [
+    "All prior BindingClosureFace claims unchanged",
+    "Explicit T10 composition semantics",
+    "C06 numerical cascade",
+    "Constructor subspace-loop and projector proofs"
+  ],
+  "open_implementation_obligation": "Universal refinement of actual SymPy calls and Python source to these semantics is not asserted by this target."
+}

@@ -1,0 +1,309 @@
+[
+  {
+    "mode": "vacuous",
+    "case": "R01_continuation",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_010\\request.json",
+      "sha256": "516956a676859a05fa41b98f18d86ae0fcdd3c113aa310edcd78f43a40826f39"
+    },
+    "exit": 0,
+    "elapsed_s": 0.141,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_010\\stdout.txt",
+      "sha256": "6686521232ffb1a1deabb357815729ce2174401c0e4c18353f71cb7241ff48c7"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_010\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R02_nonvacuous_readout",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_011\\request.json",
+      "sha256": "d2319625f86aa3778ddec15e214521e8f646e58c1f1e170a9aaf8e311a4d82b3"
+    },
+    "exit": 0,
+    "elapsed_s": 0.157,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_011\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_011\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R03_changed_induced_law",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_012\\request.json",
+      "sha256": "1d13212df6ef882b878b0ffc667f8732786d934a6deb3280858fa31d9dec877e"
+    },
+    "exit": 0,
+    "elapsed_s": 0.157,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_012\\stdout.txt",
+      "sha256": "7821447b6ffade8eb11806f6ed3b32312db9fb952f3d78ae8adcebc79f477676"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_012\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R04_expanded_operations",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_013\\request.json",
+      "sha256": "c023f20e3d2abcaf8b77b31db259d74ec03038d828eea6f59239ae6a80faba72"
+    },
+    "exit": 0,
+    "elapsed_s": 0.156,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_013\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_013\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R05_select_separating_probe",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_014\\request.json",
+      "sha256": "4c9a3c04394f5f5569423dfb17b7952d021ffe22f37dcbcc76cfb01e2f784f9f"
+    },
+    "exit": 0,
+    "elapsed_s": 0.157,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_014\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_014\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "NO_PROBE_INTERFACE",
+      "probes": []
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_015\\request.json",
+      "sha256": "b68c4ab52c7a9b963970b20cce2524cadcc4866dc9183347311b5afa547f95fb"
+    },
+    "exit": 0,
+    "elapsed_s": 0.141,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_015\\stdout.txt",
+      "sha256": "48b95e8a6e51b24fbbe3ecff41f8ad0d239167399f8afaed4d299cf605c985c8"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_015\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "NO_PROBE_INTERFACE",
+      "probes": []
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_016\\request.json",
+      "sha256": "d25191847ab4cd186cd5d68ea0708c140e1439ee4ffd2bef792862d49f7295a0"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_016\\stdout.txt",
+      "sha256": "02bf570d08df72642f8341477ea0023e5ac061ade1d9f80ab0888b76dace5659"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_016\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_017\\request.json",
+      "sha256": "cfe65a5e8c491ba8dfc509bdc57ab56903da0ed302e78597e66a3c4d938f006a"
+    },
+    "exit": 0,
+    "elapsed_s": 0.125,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_017\\stdout.txt",
+      "sha256": "02bf570d08df72642f8341477ea0023e5ac061ade1d9f80ab0888b76dace5659"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_017\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R07_withhold_unread_source",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_018\\request.json",
+      "sha256": "a9cc408f422f602d73e88404aef0cc46e7ccdafe2e37905ba04d5f5c50147ca8"
+    },
+    "exit": 0,
+    "elapsed_s": 0.141,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_018\\stdout.txt",
+      "sha256": "c81f2fa633c7ff19971752fe9c4b7e168f2a97468d89cdf4210b40244531803f"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_018\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  },
+  {
+    "mode": "vacuous",
+    "case": "R08_changed_measured_state",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_019\\request.json",
+      "sha256": "f2d61d510fdc966c0da8129e348ef4874b60c4a153e076c511063300cffff526"
+    },
+    "exit": 0,
+    "elapsed_s": 0.187,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_019\\stdout.txt",
+      "sha256": "2ff9ba2b8a667a94bda3309f1a95c08df8743ec90f4da1012d488b9346a5df81"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\vacuous\\call_019\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "retained_state_dimension": 0
+    }
+  }
+]

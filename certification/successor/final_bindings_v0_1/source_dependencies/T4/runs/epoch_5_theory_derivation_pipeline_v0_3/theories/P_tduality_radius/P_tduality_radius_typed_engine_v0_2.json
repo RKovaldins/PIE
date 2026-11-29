@@ -1,0 +1,65 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_tduality_radius",
+  "label": "T-duality radius presentation",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "p_L=n/R + wR/alpha'",
+    "p_R=n/R - wR/alpha'"
+  ],
+  "operator_family": [
+    "compactification",
+    "spectrum readout",
+    "momentum/winding transport"
+  ],
+  "closure_rule": [
+    "compare on the physical spectrum, not literal radius name alone"
+  ],
+  "selection_rule": [
+    "spectrum face is the lawful compare face"
+  ],
+  "projection_route": [
+    "radius presentation -> physical spectrum"
+  ],
+  "empirical_observables": [
+    "same physical spectrum"
+  ],
+  "engine_equations": [
+    "Cat_tduality_radius\\subseteq D_tduality_radius",
+    "Pi_star_tduality_radius=\\mu(Cat_tduality_radius)=\\arg\\min_{\\Pi\\in Cat_tduality_radius}E_{face,tduality_radius}[\\Pi]",
+    "P_pack_tduality_radius=Pi_star_tduality_radius X_tduality_radius Pi_star_tduality_radius",
+    "d2(P_pack_tduality_radius)=(Y_minus_tduality_radius,Y_plus_tduality_radius)",
+    "Fer_tduality_radius(Y_minus_tduality_radius,Y_plus_tduality_radius)=Y_rec_tduality_radius",
+    "Close_one_tduality_radius(X_tduality_radius)=Close(Fer_tduality_radius(d2(P_pack_tduality_radius)))",
+    "I_X_tduality_radius=bridge(Pi_tduality_radius,Obs_tduality_radius,rho_tduality_radius)",
+    "T_cont_tduality_radius=select(C_tduality_radius,B_tduality_radius,Obs_tduality_radius)",
+    "J_carry_tduality_radius=J(T_cont_tduality_radius,I_X_tduality_radius)",
+    "partial_mu J_carry_tduality_radius^mu=0",
+    "v_signal_tduality_radius=v(T_cont_tduality_radius,I_X_tduality_radius),\\ |v_signal_tduality_radius|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "literal geometry description differs"
+    ],
+    "mismatch_rule": [
+      "radius value and winding/momentum roles differ at presentation face"
+    ],
+    "unresolved_structure_rule": [
+      "presentation-level geometry is not primitive at compare face"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

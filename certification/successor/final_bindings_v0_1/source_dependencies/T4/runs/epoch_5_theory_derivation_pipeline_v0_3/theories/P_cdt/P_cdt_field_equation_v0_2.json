@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_cdt",
+  "label": "Causal Dynamical Triangulations",
+  "field_symbol": "F_cdt",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_cdt(Phi_cdt,Pi_cdt)=S_route(P_pack_cdt,I_X_cdt,T_cont_cdt; the substrate is a causal triangulation history whose admitted large-scale face must recover GR-like geometry)",
+  "stationarity_equations": [
+    "delta S_cdt/delta Phi_cdt=0",
+    "delta S_cdt/delta Pi_cdt=0",
+    "partial_mu J_carry_cdt^mu=0",
+    "delta^2 S_cdt\\to Mode_cdt"
+  ],
+  "component_family_equations": [
+    "F_cdt_triangulation_sum=Proj_triangulation_sum(delta S_cdt/delta Phi_cdt)=0",
+    "F_cdt_causal_foliation_selector=Proj_causal_foliation_selector(delta S_cdt/delta Phi_cdt)=0",
+    "F_cdt_phase_transport=Proj_phase_transport(delta S_cdt/delta Phi_cdt)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "microscopic triangulation burden remains carried"
+    ],
+    "mismatch_rule": [
+      "same large-scale volume profile can hide different microscopic phase structure"
+    ],
+    "unresolved_structure_rule": [
+      "full continuum identity is not primitive to the triangulation substrate"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

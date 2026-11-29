@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_jacobson_thermodynamic_gr",
+  "label": "Jacobson Thermodynamic GR",
+  "field_symbol": "F_jacobson_thermodynamic_gr",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_jacobson_thermodynamic_gr(Phi_jacobson_thermodynamic_gr,Pi_jacobson_thermodynamic_gr)=S_route(P_pack_jacobson_thermodynamic_gr,I_X_jacobson_thermodynamic_gr,T_cont_jacobson_thermodynamic_gr; matter flux and horizon entropy are reconciled on a local thermodynamic bridge that reads out GR)",
+  "stationarity_equations": [
+    "delta S_jacobson_thermodynamic_gr/delta Phi_jacobson_thermodynamic_gr=0",
+    "delta S_jacobson_thermodynamic_gr/delta Pi_jacobson_thermodynamic_gr=0",
+    "partial_mu J_carry_jacobson_thermodynamic_gr^mu=0",
+    "delta^2 S_jacobson_thermodynamic_gr\\to Mode_jacobson_thermodynamic_gr"
+  ],
+  "component_family_equations": [
+    "F_jacobson_thermodynamic_gr_heat_flux_projection=Proj_heat_flux_projection(delta S_jacobson_thermodynamic_gr/delta Phi_jacobson_thermodynamic_gr)=0",
+    "F_jacobson_thermodynamic_gr_local_horizon_selector=Proj_local_horizon_selector(delta S_jacobson_thermodynamic_gr/delta Phi_jacobson_thermodynamic_gr)=0",
+    "F_jacobson_thermodynamic_gr_Clausius_bridge=Proj_Clausius_bridge(delta S_jacobson_thermodynamic_gr/delta Phi_jacobson_thermodynamic_gr)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "microscopic entropy mechanism remains carried"
+    ],
+    "mismatch_rule": [
+      "same local thermodynamic response can hide different microscopic entropy stories"
+    ],
+    "unresolved_structure_rule": [
+      "microscopic completion is not exhausted by the thermodynamic bridge"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

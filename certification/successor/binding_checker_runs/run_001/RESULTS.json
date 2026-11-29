@@ -1,0 +1,48 @@
+{
+  "successor": {
+    "target": "CertificationSuccessor.bindingClosureFace",
+    "accepted": true,
+    "actual_return": {
+      "label": "successor_comparator",
+      "argv": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+        "comparator",
+        "--config",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_comparator.json",
+        "--challenge-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_challenge.export",
+        "--solution-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_solution.export",
+        "--inadvisably-no-sandbox"
+      ],
+      "exit": 0,
+      "elapsed_s": 451.6880000000001,
+      "stdout": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_comparator.stdout",
+        "sha256": "9d39111cd3dce6b0f1bc809e46f395e1f851479e12cac589270a57c12b782dbd"
+      },
+      "stderr": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_comparator.stderr",
+        "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+      }
+    },
+    "challenge_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_challenge.export",
+      "sha256": "c5ae8666357de3f3a5d6f364c64d0f167151d812ae0127e0630f87fce69e834b"
+    },
+    "solution_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_solution.export",
+      "sha256": "6da4b6ed9683cf551bd6b7a990efc9010feb365927c5d07cc8ada50f99cfc13d"
+    },
+    "config": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_checker_runs\\run_001\\successor_comparator.json",
+      "sha256": "9425f2d274b6abf7332d383b6f7e6221643ca36ab1143b1e8e99640aebdf3c6a"
+    },
+    "kernel_acceptance_lines": [
+      "Lean paranoid kernel accepts the solution",
+      "nanoda kernel accepts the solution",
+      "Lean default kernel accepts the solution"
+    ],
+    "diagnostic": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\n\nWARNING: Sandbox disabled, this run is not trustworthy.\n"
+  }
+}

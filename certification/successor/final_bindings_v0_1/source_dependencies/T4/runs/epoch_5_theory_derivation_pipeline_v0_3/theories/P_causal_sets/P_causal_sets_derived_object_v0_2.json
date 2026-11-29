@@ -1,0 +1,143 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_causal_sets",
+  "label": "Causal Sets",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_causal_sets_v0_1.json",
+  "packet_sha256": "bcc6a7c2571747297193ba8d0cf28bc781961453d242abba4d5bf9c12c3c7ee5",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_causal_sets",
+  "projection_symbol": "Pi_causal_sets",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "causal order plus counting as primitive substrate",
+      "regime": "high_speculation",
+      "scale": "discrete gravity / order theory",
+      "domain_exclusions": [
+        "metric continuum not assumed primitive"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "causal order and counting may generate effective geometry",
+        "Lorentz-compatible sprinkling is primitive data, not emergent afterthought"
+      ],
+      "starting_objects": [
+        "P(n;V) = (rho V)^n e^{-rho V} / n!"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "labeling freedom"
+      ],
+      "gauge_freedoms": [
+        "different labels are quotient faces over one causal order"
+      ],
+      "quotient_structure": [
+        "order coordinates"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "discrete causal regime"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "continuum is recovered, not primitive"
+      ],
+      "limits": [
+        "continuum witness only in appropriate limit"
+      ],
+      "low_energy_recovery": [
+        "sprinkling density declared"
+      ],
+      "boundary_conditions": [
+        "compare on recovered causal/geometric face"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "counting/order primitive must be explicit"
+      ],
+      "admissibility_rule": [
+        "order-count face is compare face"
+      ],
+      "selection_rule": [
+        "continuum gap remains carried"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "primitive_challenger",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Causal sets import via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "order-count substrate -> recovered geometry face"
+      ],
+      "ancestry_notes": [
+        "order/count ancestry must survive any continuum promotion"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "order and metric are not identical"
+      ],
+      "mismatch_rule": [
+        "full continuum identity unsupported at primitive face"
+      ],
+      "unresolved_structure_rule": [
+        "causal structure witness"
+      ]
+    },
+    "rho_k_source": [
+      "causal structure witness",
+      "metric continuum not assumed primitive"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "order-statistics comparison"
+    ],
+    "measurement_route": [
+      "effective continuum witness"
+    ],
+    "readout_route": [
+      "causal order",
+      "counting density",
+      "sprinkling structure"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "continuum-like witness"
+    ],
+    "empirical_observables": [
+      "discrete-substrate readout"
+    ],
+    "surrogate_observables": [
+      "order symmetries"
+    ]
+  },
+  "derived_object_equations": [
+    "O_causal_sets=(D_causal_sets,A_causal_sets,L_causal_sets,X_causal_sets,Pi_causal_sets,O_causal_sets,G_causal_sets,U_causal_sets,B_causal_sets,C_causal_sets,rho_causal_sets,W_causal_sets,Prov_causal_sets)",
+    "beta_causal_sets=(D_causal_sets,A_causal_sets,G_causal_sets,U_causal_sets,B_causal_sets,C_causal_sets,lambda_causal_sets,Prov_causal_sets)",
+    "rho_causal_sets=(rho_{packet,causal_sets},rho_{source,causal_sets})",
+    "Pi_causal_sets:=['order-statistics comparison']",
+    "Obs_causal_sets:=['discrete-substrate readout']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

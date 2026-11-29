@@ -1,0 +1,3 @@
+'CertificationSuccessor.LawRecovery.recover_law_class' depends on axioms: [Classical.choice, Quot.sound]
+'CertificationSuccessor.LawRecovery.essential_role_requires_trace' does not depend on any axioms
+'CertificationSuccessor.LawRecovery.inventory_is_insufficient' does not depend on any axioms

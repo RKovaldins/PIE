@@ -1,0 +1,148 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_asymptotic_safety_gravity",
+  "label": "Asymptotic Safety Gravity",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_asymptotic_safety_gravity_v0_1.json",
+  "packet_sha256": "5fc1e2eb7c1cd570602ad25b735ea3aee7f3642808088cbc15699dad1f8715fe",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_asymptotic_safety_gravity",
+  "projection_symbol": "Pi_asymptotic_safety_gravity",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "UV completion candidate where gravity flows to a nontrivial fixed point and recovers GR in the IR",
+      "regime": "high_speculation",
+      "scale": "renormalization-group / UV-to-IR completion regime",
+      "domain_exclusions": [
+        "not a finished microscopic ontology",
+        "fixed-point evidence depends on truncation and regulator choices"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "gravitational couplings can flow to a non-Gaussian fixed point",
+        "continuum gravity remains meaningful if the RG trajectory is asymptotically safe"
+      ],
+      "starting_objects": [
+        "effective average action Gamma_k",
+        "dimensionless Newton coupling g_k",
+        "dimensionless cosmological coupling lambda_k"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "background-independent ambition under RG transport"
+      ],
+      "gauge_freedoms": [
+        "regulator / truncation presentation freedom"
+      ],
+      "quotient_structure": [
+        "different truncations can represent one approximate fixed-point face"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "fixed-point trajectory coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare on the admitted IR-recovery face plus declared fixed-point ancestry"
+      ],
+      "limits": [
+        "fixed-point evidence can shift under truncation"
+      ],
+      "low_energy_recovery": [
+        "GR must emerge in the classical IR domain"
+      ],
+      "boundary_conditions": [
+        "truncation and regulator conventions explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires both fixed-point support and lawful GR recovery"
+      ],
+      "admissibility_rule": [
+        "UV fixed-point claims are illegal without a readable IR recovery bridge"
+      ],
+      "selection_rule": [
+        "trajectory-to-IR face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "uv_completion_candidate",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Asymptotic safety gravity import via continued Epoch 5 expansion, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "RG trajectory -> IR GR-like face"
+      ],
+      "ancestry_notes": [
+        "fixed-point trajectory ancestry must survive any GR-class promotion"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "truncation and high-operator burden remain carried"
+      ],
+      "mismatch_rule": [
+        "same IR readout can hide different UV trajectories"
+      ],
+      "unresolved_structure_rule": [
+        "full microscopic completion is not exhausted by low-dimensional truncations"
+      ]
+    },
+    "rho_k_source": [
+      "full microscopic completion is not exhausted by low-dimensional truncations",
+      "not a finished microscopic ontology",
+      "fixed-point evidence depends on truncation and regulator choices"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "UV trajectory -> IR effective gravity face"
+    ],
+    "measurement_route": [
+      "fixed-point and IR-recovery comparison"
+    ],
+    "readout_route": [
+      "GR-like IR response with RG ancestry explicitly carried"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "critical exponents",
+      "fixed-point coordinates",
+      "trajectory stability"
+    ],
+    "empirical_observables": [
+      "IR gravitational behavior",
+      "effective cosmological response"
+    ],
+    "surrogate_observables": [
+      "UV completion burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_asymptotic_safety_gravity=(D_asymptotic_safety_gravity,A_asymptotic_safety_gravity,L_asymptotic_safety_gravity,X_asymptotic_safety_gravity,Pi_asymptotic_safety_gravity,O_asymptotic_safety_gravity,G_asymptotic_safety_gravity,U_asymptotic_safety_gravity,B_asymptotic_safety_gravity,C_asymptotic_safety_gravity,rho_asymptotic_safety_gravity,W_asymptotic_safety_gravity,Prov_asymptotic_safety_gravity)",
+    "beta_asymptotic_safety_gravity=(D_asymptotic_safety_gravity,A_asymptotic_safety_gravity,G_asymptotic_safety_gravity,U_asymptotic_safety_gravity,B_asymptotic_safety_gravity,C_asymptotic_safety_gravity,lambda_asymptotic_safety_gravity,Prov_asymptotic_safety_gravity)",
+    "rho_asymptotic_safety_gravity=(rho_{packet,asymptotic_safety_gravity},rho_{source,asymptotic_safety_gravity})",
+    "Pi_asymptotic_safety_gravity:=['UV trajectory -> IR effective gravity face']",
+    "Obs_asymptotic_safety_gravity:=['IR gravitational behavior', 'effective cosmological response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

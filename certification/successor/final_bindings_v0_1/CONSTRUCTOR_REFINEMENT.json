@@ -1,0 +1,392 @@
+{
+  "schema": "constructor-universal-refinement-obligation-v0.1",
+  "status": "NEEDS_BINDINGS",
+  "mathematical_loop_proof": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ConstructorRefinement.lean",
+    "sha256": "83c70e793be42159cbf04a695e3f8d01c2330e45e5910324e14ea165f021fe6d"
+  },
+  "proved_faces": [
+    "Every equal-rank stop of the increasing subspace loop is the least task frame.",
+    "A stable step exists within dimension+1 checks.",
+    "A right inverse yields an idempotent projector.",
+    "Existing all-word output correctness and actual eight-output minimality certificates remain valid."
+  ],
+  "remaining": [
+    "Prove the actual SymPy basis/rref/rank/nullspace/solve/inverse implementations realize the required mathematical operations.",
+    "Prove the full Python constructor/source translation refines those semantics for all admitted inputs, including admission/refusal and emitted-code paths."
+  ],
+  "not_inferred": [
+    "Universal code refinement is not inferred from finite examples or from assertions of intertwining and projection."
+  ],
+  "trusted_base_unchanged": [
+    "Python/Fraction execution",
+    "External AST-to-Lean adapter"
+  ],
+  "sympy_version": "1.13.1",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "source_call_graph": [
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "symbol": "affine_model",
+      "ast_sha256": "b82eec4d7cea347a47a9b01668e9446e1f33c591f87f0ebe07de16159961b472",
+      "calls": [
+        "AFFINE_PATH.read_bytes",
+        "ValueError",
+        "hashlib.sha256",
+        "hashlib.sha256(AFFINE_PATH.read_bytes()).hexdigest",
+        "importlib.util.module_from_spec",
+        "importlib.util.spec_from_file_location",
+        "model.observe",
+        "spec.loader.exec_module",
+        "sys.modules[name].AffineConstraintModel"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "symbol": "matrix",
+      "ast_sha256": "5aa0debbd5fd8dfb2c9ec4d0a97cd962200e3df80ac1fa40a48312503f5747a0",
+      "calls": [
+        "sp.Matrix",
+        "sp.Rational",
+        "sp.zeros"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "symbol": "rows",
+      "ast_sha256": "06aa45e479a2af18369546d782fefb2a96dd163577f968fa60bd0747a4f64a1c",
+      "calls": [
+        "range",
+        "str"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "symbol": "basis",
+      "ast_sha256": "e14627f625103e5559f7a3763bdb667963a494ae299d2ad22c23b40fe790a037",
+      "calls": [
+        "any",
+        "list",
+        "range",
+        "reduced.row",
+        "sp.Matrix",
+        "sp.zeros",
+        "value.rref"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "symbol": "construct_frame",
+      "ast_sha256": "21f6437f3bb3e18f6ef84aacc66385b675472ac4c560968586e4f84b6c5450d6",
+      "calls": [
+        "(current * current.T).inv",
+        "ArithmeticError",
+        "ValueError",
+        "actions.items",
+        "all",
+        "any",
+        "basis",
+        "isinstance",
+        "list",
+        "matrix",
+        "operators.items",
+        "operators.values",
+        "queries.items",
+        "queries.values",
+        "query_maps.items",
+        "range",
+        "reduced.items",
+        "rows",
+        "sp.Matrix.vstack",
+        "sp.zeros",
+        "trajectory.append"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "symbol": "recover_coordinates",
+      "ast_sha256": "a670667caa038c7f58f11c3904f6f840b27347505a62f813880383782e8f9ce2",
+      "calls": [
+        "affine_model",
+        "all",
+        "answer.get",
+        "model.query",
+        "model.snapshot"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "polynomial_row",
+      "ast_sha256": "2d358360461027f6fa996818875466812a39750af5278c37e7f22ee62362f9dd",
+      "calls": [
+        "range",
+        "sp.Rational"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "observe",
+      "ast_sha256": "450393962bc09886b22f2589aaa1c0f83a2c8927bfc52082452e676b566d3c09",
+      "calls": [
+        "ValueError",
+        "len",
+        "self.evidence.append",
+        "self.snapshot",
+        "sp.Rational"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "_system",
+      "ast_sha256": "829f453658fc55f3721e59f41ba84ac3c8b7c6df1b080e1b21bed67e64f244ad",
+      "calls": [
+        "sp.Matrix",
+        "sp.zeros"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "snapshot",
+      "ast_sha256": "a9c4718e01e1687b0b7e28436841a374e59d567d8fddc2aab77338f8110e7462",
+      "calls": [
+        "len",
+        "matrix.rank",
+        "matrix.row_join",
+        "matrix.row_join(values).rank",
+        "self._system"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "query",
+      "ast_sha256": "ff1512dee2e48db50b4f3d502147c12a806665fdbabc2a08e515fcbbd79cfc13",
+      "calls": [
+        "matrix.gauss_jordan_solve",
+        "matrix.nullspace",
+        "matrix.rank",
+        "matrix.row_join",
+        "matrix.row_join(values).rank",
+        "self._system",
+        "solution.subs",
+        "sp.Matrix",
+        "sp.Rational",
+        "sp.zeros",
+        "str"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "dump",
+      "ast_sha256": "5e70e48184ba0cce6c802ce3c14ed71b9340ce71272616ffc2871eb36fad0fb2",
+      "calls": [
+        "str"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "symbol": "recover",
+      "ast_sha256": "a36383345fe4be76a4c33c9141625ccb16763505666a516773569e5fbbd44ce7",
+      "calls": [
+        "cls",
+        "model.observe"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "require_contract",
+      "ast_sha256": "0491adaafcb009533f80b558e1a9ad18b0642e904572a2cbeffd6191fed0059d",
+      "calls": [
+        "ConstructionBindingRequired",
+        "bound",
+        "sorted",
+        "task['grant'].get",
+        "value.get"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "digest",
+      "ast_sha256": "9c22cc003ff0dae71a7166fa94fea622ca383ce14d9c0efe135d227646767473",
+      "calls": [
+        "hashlib.sha256",
+        "hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest",
+        "json.dumps",
+        "json.dumps(value, sort_keys=True).encode"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "frame",
+      "ast_sha256": "88f2d9181bb24433710edb72638f8ae934d5205266f7d61685f6f6c19412bb8e",
+      "calls": [
+        "kernel.construct_frame",
+        "task.get"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "observation",
+      "ast_sha256": "ad3ffbad5304d06bad8aec5516c12ce5336acc15bf0fc8de459270a8af156c96",
+      "calls": [
+        "ValueError",
+        "any",
+        "kernel.affine_model",
+        "kernel.affine_model(len(row), proposed).snapshot",
+        "kernel.sp.Rational",
+        "len",
+        "str"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "hypothesis",
+      "ast_sha256": "cc3efd7ef71f85ffd4a94d246be20f0c7db9cffc2d3f05fa94faac18905f8df3",
+      "calls": [
+        "digest",
+        "frame",
+        "hashlib.sha256",
+        "hashlib.sha256(source.encode()).hexdigest",
+        "kernel.recover_coordinates",
+        "repr",
+        "source.encode"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "candidates",
+      "ast_sha256": "0a3519275391c1e350b4ab160d0fe925bc785b913f0f7353f556a0d4652f39b3",
+      "calls": [
+        "frame",
+        "hypothesis",
+        "kernel.recover_coordinates",
+        "known.get",
+        "task.get",
+        "task['artifacts'].get",
+        "zip"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "absorb",
+      "ast_sha256": "ab7334f61f481d47e4dd9e58444387c1cd986700c8986f6e49506b0c47d2c895",
+      "calls": [
+        "ValueError",
+        "copy.deepcopy",
+        "kernel.construct_frame",
+        "len",
+        "observation",
+        "record['returns'].append",
+        "require_contract",
+        "str",
+        "task.setdefault",
+        "task.setdefault('parent_contrasts', []).append",
+        "task['artifacts'].setdefault",
+        "task['refutations'].append",
+        "value.get"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "distinctions",
+      "ast_sha256": "8c69a4da49ba1a6658ba7d827951d21297a1b1f4a878ebfef75e3fe80f7484d4",
+      "calls": [
+        "bool",
+        "digest",
+        "frame",
+        "kernel.recover_coordinates",
+        "len",
+        "snapshot.get",
+        "task.get"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "reset_epoch",
+      "ast_sha256": "2731091fdcadac3fabba6f93368009f9cbb6cc7e08a5cd2b674d0f3bdeb55c4a",
+      "calls": [
+        "copy.deepcopy",
+        "task['epochs'][-1].get"
+      ]
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "symbol": "__init__",
+      "ast_sha256": "4cc4961286c0f824fb2f26dce415e4c66280a29690d1e86be9e1091fef10d3cf",
+      "calls": [
+        "super",
+        "super().__init__"
+      ]
+    }
+  ],
+  "existing_constructor_changed": false,
+  "claims_weakened": false
+}

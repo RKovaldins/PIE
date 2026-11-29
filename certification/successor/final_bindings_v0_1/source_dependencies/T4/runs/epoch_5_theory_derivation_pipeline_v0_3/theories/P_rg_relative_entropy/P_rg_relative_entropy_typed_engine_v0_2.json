@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_rg_relative_entropy",
+  "label": "RG Flow / Relative Entropy",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "scale flow",
+    "relative entropy metric",
+    "theory-proximity transport"
+  ],
+  "operator_family": [
+    "effective action at scale k",
+    "scale tube",
+    "proximity geometry"
+  ],
+  "closure_rule": [
+    "scale window must be explicit"
+  ],
+  "selection_rule": [
+    "off-window mismatch remains carried"
+  ],
+  "projection_route": [
+    "scale-conditioned comparison"
+  ],
+  "empirical_observables": [
+    "flow-tube proximity"
+  ],
+  "engine_equations": [
+    "Cat_rg_relative_entropy\\subseteq D_rg_relative_entropy",
+    "Pi_star_rg_relative_entropy=\\mu(Cat_rg_relative_entropy)=\\arg\\min_{\\Pi\\in Cat_rg_relative_entropy}E_{face,rg_relative_entropy}[\\Pi]",
+    "P_pack_rg_relative_entropy=Pi_star_rg_relative_entropy X_rg_relative_entropy Pi_star_rg_relative_entropy",
+    "d2(P_pack_rg_relative_entropy)=(Y_minus_rg_relative_entropy,Y_plus_rg_relative_entropy)",
+    "Fer_rg_relative_entropy(Y_minus_rg_relative_entropy,Y_plus_rg_relative_entropy)=Y_rec_rg_relative_entropy",
+    "Close_one_rg_relative_entropy(X_rg_relative_entropy)=Close(Fer_rg_relative_entropy(d2(P_pack_rg_relative_entropy)))",
+    "I_X_rg_relative_entropy=bridge(Pi_rg_relative_entropy,Obs_rg_relative_entropy,rho_rg_relative_entropy)",
+    "T_cont_rg_relative_entropy=select(C_rg_relative_entropy,B_rg_relative_entropy,Obs_rg_relative_entropy)",
+    "J_carry_rg_relative_entropy=J(T_cont_rg_relative_entropy,I_X_rg_relative_entropy)",
+    "partial_mu J_carry_rg_relative_entropy^mu=0",
+    "v_signal_rg_relative_entropy=v(T_cont_rg_relative_entropy,I_X_rg_relative_entropy),\\ |v_signal_rg_relative_entropy|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "same theory can diverge outside a scope window"
+    ],
+    "mismatch_rule": [
+      "global identity unsupported"
+    ],
+    "unresolved_structure_rule": [
+      "scale-window overlap"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

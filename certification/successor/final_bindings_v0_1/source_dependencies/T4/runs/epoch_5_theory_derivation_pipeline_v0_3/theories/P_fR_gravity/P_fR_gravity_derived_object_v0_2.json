@@ -1,0 +1,150 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_fR_gravity",
+  "label": "f(R) Gravity",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_fR_gravity_v0_1.json",
+  "packet_sha256": "3b3de27c95506fdba6cf2fb9a513a7835b3e94e240861ae12c43ae1ea71cf77b",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_fR_gravity",
+  "projection_symbol": "Pi_fR_gravity",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "metric gravity with curvature self-interaction deformation of the GR reconciler law",
+      "regime": "structural_bridge",
+      "scale": "classical / cosmological modified-gravity regime",
+      "domain_exclusions": [
+        "not arbitrary matter-sector replacement",
+        "not automatically viable in every screening regime"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "Einstein-Hilbert action can be deformed by a nonlinear function of curvature",
+        "the extra scalar degree of freedom must recover the GR face in the admitted limit"
+      ],
+      "starting_objects": [
+        "metric g_munu",
+        "curvature scalar R",
+        "matter stress tensor T_munu",
+        "scalaron f_R"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "diffeomorphism invariance"
+      ],
+      "gauge_freedoms": [
+        "metric presentation freedom"
+      ],
+      "quotient_structure": [
+        "different f(R) parameterizations can share one screened effective face"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "curvature-deformation coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare on the screened effective gravitational face"
+      ],
+      "limits": [
+        "not every curvature deformation preserves solar-system admissibility"
+      ],
+      "low_energy_recovery": [
+        "GR must emerge in the admitted low-curvature / screened limit"
+      ],
+      "boundary_conditions": [
+        "screening regime explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires explicit GR recovery and declared screening success"
+      ],
+      "admissibility_rule": [
+        "raw deformed field equations are illegal without the GR-limit witness"
+      ],
+      "selection_rule": [
+        "effective screened face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "reconciler_stress_test",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "f(R) modified-gravity import via continued Epoch 5 expansion, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "curvature deformation -> screened effective gravity face"
+      ],
+      "ancestry_notes": [
+        "GR recovery ancestry must remain explicit under deformation"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "unscreened scalaron burden remains carried"
+      ],
+      "mismatch_rule": [
+        "same macroscopic response can hide different screening liabilities"
+      ],
+      "unresolved_structure_rule": [
+        "full dark-sector replacement is not exhausted by curvature deformation alone"
+      ]
+    },
+    "rho_k_source": [
+      "full dark-sector replacement is not exhausted by curvature deformation alone",
+      "not arbitrary matter-sector replacement",
+      "not automatically viable in every screening regime"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "deformed curvature law -> effective gravitational readout"
+    ],
+    "measurement_route": [
+      "weak-field / cosmological structure comparison"
+    ],
+    "readout_route": [
+      "effective Einstein-like response with curvature residue"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "curvature response",
+      "screening behavior",
+      "effective gravitational coupling"
+    ],
+    "empirical_observables": [
+      "expansion history",
+      "structure growth",
+      "lensing response"
+    ],
+    "surrogate_observables": [
+      "effective dark-sector replacement burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_fR_gravity=(D_fR_gravity,A_fR_gravity,L_fR_gravity,X_fR_gravity,Pi_fR_gravity,O_fR_gravity,G_fR_gravity,U_fR_gravity,B_fR_gravity,C_fR_gravity,rho_fR_gravity,W_fR_gravity,Prov_fR_gravity)",
+    "beta_fR_gravity=(D_fR_gravity,A_fR_gravity,G_fR_gravity,U_fR_gravity,B_fR_gravity,C_fR_gravity,lambda_fR_gravity,Prov_fR_gravity)",
+    "rho_fR_gravity=(rho_{packet,fR_gravity},rho_{source,fR_gravity})",
+    "Pi_fR_gravity:=['deformed curvature law -> effective gravitational readout']",
+    "Obs_fR_gravity:=['expansion history', 'structure growth', 'lensing response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

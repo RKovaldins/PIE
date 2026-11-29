@@ -1,0 +1,147 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_topology_invariant_matching",
+  "label": "Topology / Invariant Matching",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_topology_invariant_matching_v0_1.json",
+  "packet_sha256": "17b402a58ee95d9720fa3ebc5df261fe18525f77d11f4562c45dcc417e38047f",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_topology_invariant_matching",
+  "projection_symbol": "Pi_topology_invariant_matching",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "nonlocal topology and invariant preservation as a veto against fake same-same promotion",
+      "regime": "ancestry_guard",
+      "scale": "global / topological ancestry regime",
+      "domain_exclusions": [
+        "response matching alone is insufficient",
+        "local agreement does not imply global invariant agreement"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "global invariants can survive changes of local presentation",
+        "fake class leaps are exposed by topological or nonlocal invariant mismatch"
+      ],
+      "starting_objects": [
+        "topological invariant data",
+        "global charge sectors",
+        "Chern / homotopy / winding witnesses"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "topological protection structure"
+      ],
+      "gauge_freedoms": [
+        "local presentation freedom irrelevant under invariant mismatch"
+      ],
+      "quotient_structure": [
+        "quotient faces are invalid when global invariant ancestry breaks"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "topological ancestry coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "class promotion only after invariant agreement"
+      ],
+      "limits": [
+        "local observable alignment can still hide nonlocal mismatch"
+      ],
+      "low_energy_recovery": [
+        "protected invariant data must survive any claimed reduction"
+      ],
+      "boundary_conditions": [
+        "invariant family explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion closes only after topology / invariant witnesses agree"
+      ],
+      "admissibility_rule": [
+        "response-only promotion is illegal when invariant ancestry is undeclared"
+      ],
+      "selection_rule": [
+        "topological ancestry face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "ancestry_guardian",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Topology / invariant matching guard import via continued Epoch 5 expansion, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "global invariant data -> ancestry veto face"
+      ],
+      "ancestry_notes": [
+        "topological and nonlocal invariant ancestry must survive any promotion"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "global mismatch remains active veto residue"
+      ],
+      "mismatch_rule": [
+        "aligned Hessian or readout can still be fake under invariant mismatch"
+      ],
+      "unresolved_structure_rule": [
+        "global ancestry is not exhausted by local response metrics"
+      ]
+    },
+    "rho_k_source": [
+      "global ancestry is not exhausted by local response metrics",
+      "response matching alone is insufficient",
+      "local agreement does not imply global invariant agreement"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "UV/IR or face-pair structures -> invariant compare face"
+    ],
+    "measurement_route": [
+      "topological witness comparison"
+    ],
+    "readout_route": [
+      "ancestry veto or admission witness"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "invariant class",
+      "topological sector",
+      "nonlocal obstruction"
+    ],
+    "empirical_observables": [
+      "protected topological response"
+    ],
+    "surrogate_observables": [
+      "fake equivalence veto burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_topology_invariant_matching=(D_topology_invariant_matching,A_topology_invariant_matching,L_topology_invariant_matching,X_topology_invariant_matching,Pi_topology_invariant_matching,O_topology_invariant_matching,G_topology_invariant_matching,U_topology_invariant_matching,B_topology_invariant_matching,C_topology_invariant_matching,rho_topology_invariant_matching,W_topology_invariant_matching,Prov_topology_invariant_matching)",
+    "beta_topology_invariant_matching=(D_topology_invariant_matching,A_topology_invariant_matching,G_topology_invariant_matching,U_topology_invariant_matching,B_topology_invariant_matching,C_topology_invariant_matching,lambda_topology_invariant_matching,Prov_topology_invariant_matching)",
+    "rho_topology_invariant_matching=(rho_{packet,topology_invariant_matching},rho_{source,topology_invariant_matching})",
+    "Pi_topology_invariant_matching:=['UV/IR or face-pair structures -> invariant compare face']",
+    "Obs_topology_invariant_matching:=['protected topological response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

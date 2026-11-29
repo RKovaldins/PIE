@@ -1,0 +1,33 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_seiberg_magnetic",
+  "label": "Seiberg magnetic SQCD",
+  "field_symbol": "F_seiberg_magnetic",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_seiberg_magnetic(Phi_seiberg_magnetic,Pi_seiberg_magnetic)=S_route(P_pack_seiberg_magnetic,I_X_seiberg_magnetic,T_cont_seiberg_magnetic; W_mag=(1/mu) M q qtilde with RG flow to shared IR fixed structure)",
+  "stationarity_equations": [
+    "delta S_seiberg_magnetic/delta Phi_seiberg_magnetic=0",
+    "delta S_seiberg_magnetic/delta Pi_seiberg_magnetic=0",
+    "partial_mu J_carry_seiberg_magnetic^mu=0",
+    "delta^2 S_seiberg_magnetic\\to Mode_seiberg_magnetic"
+  ],
+  "component_family_equations": [
+    "F_seiberg_magnetic_magnetic_gauge_presentation=Proj_magnetic_gauge_presentation(delta S_seiberg_magnetic/delta Phi_seiberg_magnetic)=0",
+    "F_seiberg_magnetic_superpotential_matching=Proj_superpotential_matching(delta S_seiberg_magnetic/delta Phi_seiberg_magnetic)=0",
+    "F_seiberg_magnetic_IR_flow=Proj_IR_flow(delta S_seiberg_magnetic/delta Phi_seiberg_magnetic)=0",
+    "F_seiberg_magnetic_operator_matching=Proj_operator_matching(delta S_seiberg_magnetic/delta Phi_seiberg_magnetic)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "UV presentation difference remains carried"
+    ],
+    "mismatch_rule": [
+      "gauge group and field names differ at UV face"
+    ],
+    "unresolved_structure_rule": [
+      "magnetic UV ontology is not electric UV ontology"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

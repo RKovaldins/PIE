@@ -1,0 +1,33 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_null_readability_operator",
+  "label": "Null Readability Operator",
+  "field_symbol": "F_null_readability_operator",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_null_readability_operator(Phi_null_readability_operator,Pi_null_readability_operator)=S_route(P_pack_null_readability_operator,I_X_null_readability_operator,T_cont_null_readability_operator; compare admission begins by distinguishing readable, unreadable, and carried structure before subtraction or class promotion)",
+  "stationarity_equations": [
+    "delta S_null_readability_operator/delta Phi_null_readability_operator=0",
+    "delta S_null_readability_operator/delta Pi_null_readability_operator=0",
+    "partial_mu J_carry_null_readability_operator^mu=0",
+    "delta^2 S_null_readability_operator\\to Mode_null_readability_operator"
+  ],
+  "component_family_equations": [
+    "F_null_readability_operator_screen_projection=Proj_screen_projection(delta S_null_readability_operator/delta Phi_null_readability_operator)=0",
+    "F_null_readability_operator_aperture_selection=Proj_aperture_selection(delta S_null_readability_operator/delta Phi_null_readability_operator)=0",
+    "F_null_readability_operator_null_readable_split=Proj_null_readable_split(delta S_null_readability_operator/delta Phi_null_readability_operator)=0",
+    "F_null_readability_operator_hidden_structure_carry=Proj_hidden_structure_carry(delta S_null_readability_operator/delta Phi_null_readability_operator)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "unreadable but extant structure remains carried null residue"
+    ],
+    "mismatch_rule": [
+      "same readable output can hide different null kernels"
+    ],
+    "unresolved_structure_rule": [
+      "null/readable split may remain aperture-dependent even after a successful compare"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

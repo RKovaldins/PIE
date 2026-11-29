@@ -1,0 +1,1484 @@
+[
+  {
+    "mode": "reconstructing",
+    "case": "R01_continuation",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\request.json",
+      "sha256": "40dc4bbee906b5ce69e1327cfee633284d6c3cf013fa8e5ae974edfe78c37e2f"
+    },
+    "exit": 0,
+    "elapsed_s": 2.031,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\stdout.txt",
+      "sha256": "0c9e1cd32b67b5f3108db5f69c11e8d4210fa73e1481c52c6e552615493fae1b"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47",
+        "119",
+        "292",
+        "710"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R02_nonvacuous_readout",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\request.json",
+      "sha256": "59a1528df27eb9fdcc180c851d5c7d07397bb2f47cb33f9c0a84036197d77ccb"
+    },
+    "exit": 0,
+    "elapsed_s": 1.938,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\stdout.txt",
+      "sha256": "028b7d55dd1dff9003bbb39f79a5c54b3af5b34f21ce3ed876e0d1d7d8efdf8f"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "4",
+        "18",
+        "47"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R03_changed_induced_law",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\request.json",
+      "sha256": "04bfd52afefad02c29803b8c4731cdb1f94ff4e7b5b4da4ac76b01090616c6e7"
+    },
+    "exit": 0,
+    "elapsed_s": 2.094,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\stdout.txt",
+      "sha256": "3942e7352f4479748ca4ffb0abfb4b48079dc82ccec9f2887691426e6d15e689"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "7",
+        "31",
+        "107",
+        "359"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "3",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "4d2cdf29ce3ae95e6eb87b66405b09258396a2a18d70c9e16e87f45ed259dbe9"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R04_expanded_operations",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\request.json",
+      "sha256": "05b7c697c03430c2a00d89b1040bb85a83c0a30190c5baa19efa3113fee14c09"
+    },
+    "exit": 0,
+    "elapsed_s": 1.921,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\stdout.txt",
+      "sha256": "405e92bd8b98a8573a8bd282f1d2b7d3dcd814ce80e1328b8f55b1b7a220d1ba"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "5",
+        "8",
+        "28"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R05_select_separating_probe",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_024\\request.json",
+      "sha256": "fa55cc0d009c6b4aa6f7483cc696f220fedf116ec37d110a9fd60475813008ee"
+    },
+    "exit": 0,
+    "elapsed_s": 2.235,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_024\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_024\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "PROBE_SELECTED",
+      "probes": [
+        {
+          "kind": "probe",
+          "row": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "gain": 1.0,
+          "reason": "derived frame query crosses a retained source-fibre direction"
+        }
+      ],
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_025\\request.json",
+      "sha256": "fd11a22f0af916b823058713cf904053bedfe9b0cf42da19d596003667eee99e"
+    },
+    "exit": 0,
+    "elapsed_s": 1.969,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_025\\stdout.txt",
+      "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_025\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "PROBE_SELECTED",
+      "probes": [
+        {
+          "kind": "probe",
+          "row": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "gain": 1.0,
+          "reason": "derived frame query crosses a retained source-fibre direction"
+        }
+      ],
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\request.json",
+      "sha256": "b10b02a40e81ef8405b2af7a1ee89b291baa631caef66db0a51feab6e0665d1b"
+    },
+    "exit": 0,
+    "elapsed_s": 2.047,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\stdout.txt",
+      "sha256": "399977879dd18241ec6de1b3302b730032b557f6256a4d64dd596638b216bfa0"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "5",
+        "8"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R06_consequence_changes_construction",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\request.json",
+      "sha256": "f8474cd489f06a1530d930e1e8f2207058c6b553ddc0e96183693904c750b909"
+    },
+    "exit": 0,
+    "elapsed_s": 1.953,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\stdout.txt",
+      "sha256": "ffbd944c9e2045859e5610cf0e4b993e3185afcd551df0f3d496547b851c62ec"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "3",
+        "8",
+        "14"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ],
+            "expose": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "8497dcc1b2a9bac988b9b00835374ad4e8e40563f8379bdeb752eed3081adb27"
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R07_withhold_unread_source",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_028\\request.json",
+      "sha256": "207b82e431faef5427f5a266f05c3531c077c3b85bedd03ba08f046748ee44ce"
+    },
+    "exit": 0,
+    "elapsed_s": 2.062,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_028\\stdout.txt",
+      "sha256": "e7ab8038cde15d409bce856f7f4d04aff6a7be016429c0af879c736a25690af6"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_028\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "SEPARATING_OBSERVATION_REQUIRED",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "hidden": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          },
+          "closure_ranks": [
+            2,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        }
+      }
+    }
+  },
+  {
+    "mode": "reconstructing",
+    "case": "R08_changed_measured_state",
+    "argv": [
+      "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py"
+    ],
+    "request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\request.json",
+      "sha256": "70d4ffd8936a95d3acd92368985b13bca691317acba921550c79fcb273fca1f8"
+    },
+    "exit": 0,
+    "elapsed_s": 1.875,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\stdout.txt",
+      "sha256": "a6c490fad59545c3423bf14ee1d93890f6c5b6e0fac951af7631e7444c8b2a63"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "returned": {
+      "status": "RETURNED",
+      "trace": [
+        "5",
+        "11",
+        "38",
+        "98"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 3,
+          "hidden_dimension": 1,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "move": [
+              [
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 1
+        },
+        "contract_digest": "399ea03933e2e28000c698ab8bde43b526ebe26926003ca24d5e0f8003c118a3"
+      }
+    }
+  }
+]

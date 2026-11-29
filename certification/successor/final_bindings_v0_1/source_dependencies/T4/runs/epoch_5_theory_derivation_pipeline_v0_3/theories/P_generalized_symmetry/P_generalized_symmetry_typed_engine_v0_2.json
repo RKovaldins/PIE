@@ -1,0 +1,66 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_generalized_symmetry",
+  "label": "Generalized Global Symmetries",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "higher-form charge",
+    "extended-operator witness",
+    "veto guard"
+  ],
+  "operator_family": [
+    "line operators",
+    "surface operators",
+    "higher-form charges"
+  ],
+  "closure_rule": [
+    "mismatch is veto"
+  ],
+  "selection_rule": [
+    "extended mismatch remains active veto residue"
+  ],
+  "projection_route": [
+    "higher-form witness comparison"
+  ],
+  "empirical_observables": [
+    "higher-form witness"
+  ],
+  "engine_equations": [
+    "Cat_generalized_symmetry\\subseteq D_generalized_symmetry",
+    "Pi_star_generalized_symmetry=\\mu(Cat_generalized_symmetry)=\\arg\\min_{\\Pi\\in Cat_generalized_symmetry}E_{face,generalized_symmetry}[\\Pi]",
+    "P_pack_generalized_symmetry=Pi_star_generalized_symmetry X_generalized_symmetry Pi_star_generalized_symmetry",
+    "d2(P_pack_generalized_symmetry)=(Y_minus_generalized_symmetry,Y_plus_generalized_symmetry)",
+    "Fer_generalized_symmetry(Y_minus_generalized_symmetry,Y_plus_generalized_symmetry)=Y_rec_generalized_symmetry",
+    "Close_one_generalized_symmetry(X_generalized_symmetry)=Close(Fer_generalized_symmetry(d2(P_pack_generalized_symmetry)))",
+    "I_X_generalized_symmetry=bridge(Pi_generalized_symmetry,Obs_generalized_symmetry,rho_generalized_symmetry)",
+    "T_cont_generalized_symmetry=select(C_generalized_symmetry,B_generalized_symmetry,Obs_generalized_symmetry)",
+    "J_carry_generalized_symmetry=J(T_cont_generalized_symmetry,I_X_generalized_symmetry)",
+    "partial_mu J_carry_generalized_symmetry^mu=0",
+    "v_signal_generalized_symmetry=v(T_cont_generalized_symmetry,I_X_generalized_symmetry),\\ |v_signal_generalized_symmetry|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "aligned low-order response can still be fake"
+    ],
+    "mismatch_rule": [
+      "no compare if extended ancestry is broken"
+    ],
+    "unresolved_structure_rule": [
+      "extended ancestry agreement"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

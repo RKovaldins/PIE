@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_minreal_B",
+  "label": "Minimal realization B",
+  "field_symbol": "F_minreal_B",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_minreal_B(Phi_minreal_B,Pi_minreal_B)=S_route(P_pack_minreal_B,I_X_minreal_B,T_cont_minreal_B; A'=TAT^-1, B'=TB, C'=CT^-1, D'=D)",
+  "stationarity_equations": [
+    "delta S_minreal_B/delta Phi_minreal_B=0",
+    "delta S_minreal_B/delta Pi_minreal_B=0",
+    "partial_mu J_carry_minreal_B^mu=0",
+    "delta^2 S_minreal_B\\to Mode_minreal_B"
+  ],
+  "component_family_equations": [
+    "F_minreal_B_state_space_realization=Proj_state_space_realization(delta S_minreal_B/delta Phi_minreal_B)=0",
+    "F_minreal_B_transfer_function_readout=Proj_transfer_function_readout(delta S_minreal_B/delta Phi_minreal_B)=0",
+    "F_minreal_B_similarity_transport=Proj_similarity_transport(delta S_minreal_B/delta Phi_minreal_B)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "internal coordinate labels differ"
+    ],
+    "mismatch_rule": [
+      "matrix entries differ by similarity transform"
+    ],
+    "unresolved_structure_rule": [
+      "internal state names are presentation residue"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

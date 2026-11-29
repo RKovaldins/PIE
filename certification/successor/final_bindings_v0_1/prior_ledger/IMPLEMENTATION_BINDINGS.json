@@ -1,0 +1,58 @@
+{
+  "schema": "successor-implementation-binding-v0.2",
+  "actual_programs": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ACTUAL_PROGRAM_BINDINGS.json",
+    "sha256": "18760d4ac3f371db91f91c537d076cc4cbee96a67e667ccabe84524ba536ca9c"
+  },
+  "actual_minimality": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ACTUAL_MINIMALITY_BINDINGS.json",
+    "sha256": "332506cc191d1aa352ea409f2743aa736d96e0e3886a170adf4953e2a9c1ae83"
+  },
+  "formal_semantics": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ConstructorSemantics.lean",
+      "sha256": "8c472eb230781032ec7092672ca9fd1b452b09848a614f8025401f2ac95c7f8c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ProgramMinimality.lean",
+      "sha256": "2271441cadb7510a92c673908f35f36fcc1b69d85f1bd136b3ba1df359fb1146"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\InquirySemantics.lean",
+      "sha256": "aa76cd50ac11086bdc645da51ceac6d80eeed86eccef22d0c80e7d49372bd166"
+    }
+  ],
+  "supported": [
+    "Every finite operation-word trace for all sources satisfying each actual observation packet.",
+    "Minimal sufficient frame ranks for eight actual emitted outputs.",
+    "Generic informative-probe existence and exact incorporation/fibre preservation under explicit premises.",
+    "The full trace keeps roles, composition, ordered provenance and residue as distinct coordinates. Sorting preserving those coordinates and sufficient composition imply a quotient decoder for the admitted complete law histories. For typed executable laws, recovered individual role operations and recovered program order are proved to imply equal histories at every finite step; history equality is derived rather than assumed. Essential changes require observable traces; the same role inventory can still carry different operations. Open law fibres retain all indistinguishable alternatives.",
+    "Finite target-distinct pairs admit a finite separating schedule even for an infinite admitted probe type. Executing the schedule preserves exactly the candidates compatible with all actual responses and isolates the target. The exact four-policy table, joint-read injectivity and four execution outcomes are proved."
+  ],
+  "remaining_bindings": [
+    {
+      "binding_id": "B03"
+    }
+  ],
+  "trusted_boundaries": [
+    {
+      "id": "TCB01",
+      "components": [
+        "Python/Fraction execution",
+        "Python AST-to-Lean translation adapter"
+      ],
+      "role": "EXPLICIT_TRUSTED_EXECUTION_AND_TRANSLATION_BOUNDARY",
+      "counted_as_unfinished_proof": false,
+      "stronger_claim_condition": "A certificate claiming verification through these interpreter/adapter layers would require a separate refinement argument."
+    }
+  ],
+  "candidate_repairs": false,
+  "verdict": "NEEDS_BINDINGS",
+  "binding_ids": [
+    "B03"
+  ],
+  "canonical_bindings": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_LEDGER.json",
+    "sha256": "e80666b897616ffee0ade25d63b0d6f10c08dcb1cb7955f440c46e0fc572d404"
+  }
+}

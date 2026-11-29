@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_quantum_fisher_canonical_energy",
+  "label": "Quantum Fisher / Canonical Energy",
+  "field_symbol": "F_quantum_fisher_canonical_energy",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_quantum_fisher_canonical_energy(Phi_quantum_fisher_canonical_energy,Pi_quantum_fisher_canonical_energy)=S_route(P_pack_quantum_fisher_canonical_energy,I_X_quantum_fisher_canonical_energy,T_cont_quantum_fisher_canonical_energy; second-order readable curvature maps admitted state variation to gravitational canonical energy)",
+  "stationarity_equations": [
+    "delta S_quantum_fisher_canonical_energy/delta Phi_quantum_fisher_canonical_energy=0",
+    "delta S_quantum_fisher_canonical_energy/delta Pi_quantum_fisher_canonical_energy=0",
+    "partial_mu J_carry_quantum_fisher_canonical_energy^mu=0",
+    "delta^2 S_quantum_fisher_canonical_energy\\to Mode_quantum_fisher_canonical_energy"
+  ],
+  "component_family_equations": [
+    "F_quantum_fisher_canonical_energy_relative_entropy_Hessian=Proj_relative_entropy_Hessian(delta S_quantum_fisher_canonical_energy/delta Phi_quantum_fisher_canonical_energy)=0",
+    "F_quantum_fisher_canonical_energy_modular_Hamiltonian_variation=Proj_modular_Hamiltonian_variation(delta S_quantum_fisher_canonical_energy/delta Phi_quantum_fisher_canonical_energy)=0",
+    "F_quantum_fisher_canonical_energy_symplectic_canonical_energy_transport=Proj_symplectic_canonical_energy_transport(delta S_quantum_fisher_canonical_energy/delta Phi_quantum_fisher_canonical_energy)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "nonlinear corrections remain carried"
+    ],
+    "mismatch_rule": [
+      "different reference states or regions produce false same-same"
+    ],
+    "unresolved_structure_rule": [
+      "bulk completion is not exhausted by local Hessian data"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

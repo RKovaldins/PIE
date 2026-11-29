@@ -1,0 +1,33 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_structured_cospans",
+  "label": "Structured Cospans",
+  "field_symbol": "F_structured_cospans",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_structured_cospans(Phi_structured_cospans,Pi_structured_cospans)=S_route(P_pack_structured_cospans,I_X_structured_cospans,T_cont_structured_cospans; a partial reconciler transforms the compare object and carried residue, not the underlying packet identities)",
+  "stationarity_equations": [
+    "delta S_structured_cospans/delta Phi_structured_cospans=0",
+    "delta S_structured_cospans/delta Pi_structured_cospans=0",
+    "partial_mu J_carry_structured_cospans^mu=0",
+    "delta^2 S_structured_cospans\\to Mode_structured_cospans"
+  ],
+  "component_family_equations": [
+    "F_structured_cospans_boundary_embedding=Proj_boundary_embedding(delta S_structured_cospans/delta Phi_structured_cospans)=0",
+    "F_structured_cospans_cospan_composition=Proj_cospan_composition(delta S_structured_cospans/delta Phi_structured_cospans)=0",
+    "F_structured_cospans_interface_transport=Proj_interface_transport(delta S_structured_cospans/delta Phi_structured_cospans)=0",
+    "F_structured_cospans_residue_propagation=Proj_residue_propagation(delta S_structured_cospans/delta Phi_structured_cospans)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "unmatched interface structure remains active pair residue"
+    ],
+    "mismatch_rule": [
+      "same local behavior can still fail at the composed boundary"
+    ],
+    "unresolved_structure_rule": [
+      "some pair structure may remain non-comparable even after boundary typing"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

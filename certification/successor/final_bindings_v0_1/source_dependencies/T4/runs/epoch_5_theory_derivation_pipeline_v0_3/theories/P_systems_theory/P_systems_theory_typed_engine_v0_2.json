@@ -1,0 +1,65 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_systems_theory",
+  "label": "Behavioral Systems Theory",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "trajectory admission and latent elimination before comparison"
+  ],
+  "operator_family": [
+    "behavior space",
+    "latent elimination",
+    "trajectory selection",
+    "open-system boundary transport"
+  ],
+  "closure_rule": [
+    "compare on manifest behavior, not raw presentation"
+  ],
+  "selection_rule": [
+    "boundary / trajectory face is the compare face"
+  ],
+  "projection_route": [
+    "full behavior -> manifest behavior"
+  ],
+  "empirical_observables": [
+    "same manifest behavior under different presentations"
+  ],
+  "engine_equations": [
+    "Cat_systems_theory\\subseteq D_systems_theory",
+    "Pi_star_systems_theory=\\mu(Cat_systems_theory)=\\arg\\min_{\\Pi\\in Cat_systems_theory}E_{face,systems_theory}[\\Pi]",
+    "P_pack_systems_theory=Pi_star_systems_theory X_systems_theory Pi_star_systems_theory",
+    "d2(P_pack_systems_theory)=(Y_minus_systems_theory,Y_plus_systems_theory)",
+    "Fer_systems_theory(Y_minus_systems_theory,Y_plus_systems_theory)=Y_rec_systems_theory",
+    "Close_one_systems_theory(X_systems_theory)=Close(Fer_systems_theory(d2(P_pack_systems_theory)))",
+    "I_X_systems_theory=bridge(Pi_systems_theory,Obs_systems_theory,rho_systems_theory)",
+    "T_cont_systems_theory=select(C_systems_theory,B_systems_theory,Obs_systems_theory)",
+    "J_carry_systems_theory=J(T_cont_systems_theory,I_X_systems_theory)",
+    "partial_mu J_carry_systems_theory^mu=0",
+    "v_signal_systems_theory=v(T_cont_systems_theory,I_X_systems_theory),\\ |v_signal_systems_theory|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "latent completion remains carried"
+    ],
+    "mismatch_rule": [
+      "different equation presentations"
+    ],
+    "unresolved_structure_rule": [
+      "latent structure not exhausted by manifest readout"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

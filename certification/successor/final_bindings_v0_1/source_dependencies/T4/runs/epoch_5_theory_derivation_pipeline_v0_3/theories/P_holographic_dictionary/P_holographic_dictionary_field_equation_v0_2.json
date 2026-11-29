@@ -1,0 +1,33 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_holographic_dictionary",
+  "label": "Holographic Dictionary / GKP-W",
+  "field_symbol": "F_holographic_dictionary",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_holographic_dictionary(Phi_holographic_dictionary,Pi_holographic_dictionary)=S_route(P_pack_holographic_dictionary,I_X_holographic_dictionary,T_cont_holographic_dictionary; promotion occurs on the admitted shared generating-functional face while dimensional story labels remain quotient-only unless independently witnessed)",
+  "stationarity_equations": [
+    "delta S_holographic_dictionary/delta Phi_holographic_dictionary=0",
+    "delta S_holographic_dictionary/delta Pi_holographic_dictionary=0",
+    "partial_mu J_carry_holographic_dictionary^mu=0",
+    "delta^2 S_holographic_dictionary\\to Mode_holographic_dictionary"
+  ],
+  "component_family_equations": [
+    "F_holographic_dictionary_source_injection=Proj_source_injection(delta S_holographic_dictionary/delta Phi_holographic_dictionary)=0",
+    "F_holographic_dictionary_bulk_boundary_transport=Proj_bulk_boundary_transport(delta S_holographic_dictionary/delta Phi_holographic_dictionary)=0",
+    "F_holographic_dictionary_generating_functional_compare=Proj_generating_functional_compare(delta S_holographic_dictionary/delta Phi_holographic_dictionary)=0",
+    "F_holographic_dictionary_dimensional_quotient_control=Proj_dimensional_quotient_control(delta S_holographic_dictionary/delta Phi_holographic_dictionary)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "unmapped bulk/boundary structure remains active dictionary residue"
+    ],
+    "mismatch_rule": [
+      "same readout can hide different dimensional interior structure"
+    ],
+    "unresolved_structure_rule": [
+      "cross-dimensional recovery may remain partial even when response alignment is strong"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

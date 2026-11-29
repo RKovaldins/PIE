@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_anomaly_matching",
+  "label": "'t Hooft Anomaly Matching",
+  "field_symbol": "F_anomaly_matching",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_anomaly_matching(Phi_anomaly_matching,Pi_anomaly_matching)=S_route(P_pack_anomaly_matching,I_X_anomaly_matching,T_cont_anomaly_matching; anomaly polynomial, UV/IR invariant transport, veto guard)",
+  "stationarity_equations": [
+    "delta S_anomaly_matching/delta Phi_anomaly_matching=0",
+    "delta S_anomaly_matching/delta Pi_anomaly_matching=0",
+    "partial_mu J_carry_anomaly_matching^mu=0",
+    "delta^2 S_anomaly_matching\\to Mode_anomaly_matching"
+  ],
+  "component_family_equations": [
+    "F_anomaly_matching_UV_anomaly_data=Proj_UV_anomaly_data(delta S_anomaly_matching/delta Phi_anomaly_matching)=0",
+    "F_anomaly_matching_IR_anomaly_data=Proj_IR_anomaly_data(delta S_anomaly_matching/delta Phi_anomaly_matching)=0",
+    "F_anomaly_matching_invariant_comparison=Proj_invariant_comparison(delta S_anomaly_matching/delta Phi_anomaly_matching)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "aligned response can still be fake"
+    ],
+    "mismatch_rule": [
+      "no compare if ancestry is broken"
+    ],
+    "unresolved_structure_rule": [
+      "anomaly agreement"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

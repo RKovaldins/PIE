@@ -1,0 +1,9 @@
+{
+  "schema": "T10-composition-semantics-target-v0.1",
+  "target": "CertificationSuccessor.LawExecution.compositionClosure",
+  "statement": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecution.lean",
+    "sha256": "392b65837376d6d582b6c6578d5d0eb01962bfd1d8d09f98d7043093ed395811"
+  },
+  "scope": "Recovered individual role operations plus recovered order imply equal execution histories and recovery of the operative law quotient. No whole-history equality premise."
+}

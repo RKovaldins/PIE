@@ -1,0 +1,37 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_general_relativity",
+  "label": "General Relativity",
+  "field_symbol": "F_general_relativity",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_general_relativity(Phi_general_relativity,Pi_general_relativity)=S_route(P_pack_general_relativity,I_X_general_relativity,T_cont_general_relativity; Einstein-Hilbert stationary action with matter coupling, metric response plus matter-consistency reconciliation under boundary and symmetry conditions)",
+  "stationarity_equations": [
+    "delta S_general_relativity/delta Phi_general_relativity=0",
+    "delta S_general_relativity/delta Pi_general_relativity=0",
+    "partial_mu J_carry_general_relativity^mu=0",
+    "delta^2 S_general_relativity\\to Mode_general_relativity"
+  ],
+  "component_family_equations": [
+    "F_general_relativity_matter_to_geometry_source_export=Proj_matter_to_geometry_source_export(delta S_general_relativity/delta Phi_general_relativity)=0",
+    "F_general_relativity_geometry_to_matter_consistency_transport=Proj_geometry_to_matter_consistency_transport(delta S_general_relativity/delta Phi_general_relativity)=0",
+    "F_general_relativity_covariant_conservation_gate=Proj_covariant_conservation_gate(delta S_general_relativity/delta Phi_general_relativity)=0",
+    "F_general_relativity_weak_field_Newtonian_recovery=Proj_weak_field_Newtonian_recovery(delta S_general_relativity/delta Phi_general_relativity)=0",
+    "F_general_relativity_FLRW_reduction=Proj_FLRW_reduction(delta S_general_relativity/delta Phi_general_relativity)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "UV completion and quantum corrections remain carried residue",
+      "dark-sector content can remain external to bare GR while the reconciliation law stays active"
+    ],
+    "mismatch_rule": [
+      "SM does not directly compare to geometry until exported through T_munu",
+      "LambdaCDM adds FLRW and inventory assumptions beyond bare GR"
+    ],
+    "unresolved_structure_rule": [
+      "deeper correction tensor Delta_munu^(deeper) remains open until a successor reduces to GR on the tested face",
+      "global singularity and topology residues can remain active outside the local reconciler role"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

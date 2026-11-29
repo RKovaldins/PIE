@@ -1,0 +1,48 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ConstructorRefinement.lean:37:2: error: Tactic `apply` failed: could not unify the conclusion of `@le_sup_right`
+  ∀ {a b : ?α}, b ≤ a ⊔ b
+with the goal
+  r ∘ₗ A a ∈ frameStage Q A (k + 1)
+
+Note: The full type of `@le_sup_right` is
+  ∀ {α : Type ?u.32} [inst : SemilatticeSup α] {a b : α}, b ≤ a ⊔ b
+
+K V Act : Type
+inst✝² : Field K
+inst✝¹ : AddCommGroup V
+inst✝ : Module K V
+Q : Set (Module.Dual K V)
+A : Act → V →ₗ[K] V
+k : ℕ
+stopped : frameStage Q A (k + 1) = frameStage Q A k
+a : Act
+r : Module.Dual K V
+hr : r ∈ frameStage Q A k
+⊢ r ∘ₗ A a ∈ frameStage Q A (k + 1)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ConstructorRefinement.lean:96:28: error: Application type mismatch: The argument
+  @loop_bound
+has type
+  ∀ {K V Act : Type} [inst : Field K] [inst_1 : AddCommGroup V] [inst_2 : Module K V] (Q : Set (Module.Dual K V))
+    (A : Act → V →ₗ[K] V) [FiniteDimensional K V],
+    ∃ k ≤ Module.finrank K V, frameStage Q A (k + 1) = frameStage Q A k ∧ frameStage Q A k = taskFrame Q A
+but is expected to have type
+  ∀ (K V Act : Type) [inst : Field K] [inst_1 : AddCommGroup V] [inst_2 : Module K V] [FiniteDimensional K V]
+    (Q : Set (Module.Dual K V)) (A : Act → V →ₗ[K] V),
+    ∃ k ≤ Module.finrank K V, frameStage Q A (k + 1) = frameStage Q A k ∧ frameStage Q A k = taskFrame Q A
+in the application
+  And.intro @loop_bound
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ConstructorRefinement.lean:96:40: error: Application type mismatch: The argument
+  @equal_rank_is_valid_stop
+has type
+  ∀ {K V Act : Type} [inst : Field K] [inst_1 : AddCommGroup V] [inst_2 : Module K V] (Q : Set (Module.Dual K V))
+    (A : Act → V →ₗ[K] V) [FiniteDimensional K V] (k : ℕ),
+    Module.finrank K ↥(frameStage Q A (k + 1)) = Module.finrank K ↥(frameStage Q A k) → frameStage Q A k = taskFrame Q A
+but is expected to have type
+  ∀ (K V Act : Type) [inst : Field K] [inst_1 : AddCommGroup V] [inst_2 : Module K V] [FiniteDimensional K V]
+    (Q : Set (Module.Dual K V)) (A : Act → V →ₗ[K] V) (k : ℕ),
+    Module.finrank K ↥(frameStage Q A (k + 1)) = Module.finrank K ↥(frameStage Q A k) → frameStage Q A k = taskFrame Q A
+in the application
+  And.intro @equal_rank_is_valid_stop
+'CertificationSuccessor.ConstructorRefinement.loopFace' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+{
+  "schema": "successor-binding-closure-target-v0.1",
+  "target": "CertificationSuccessor.bindingClosureFace",
+  "statement": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BindingTarget.lean",
+    "sha256": "8617ec1f944ab4d444255d328a0c0eb8944f8e21d5fc3e817e5bd4c37948b503"
+  },
+  "components": [
+    "Entire previously accepted successor target unchanged",
+    "T10 conditional role/composition/provenance/residue trace recovery",
+    "C34 finite separating schedule, actual-response fibres, target isolation and four-policy execution"
+  ],
+  "source_coverage": "CLAIM_COVERAGE.json",
+  "implementation_boundary": "BINDING_LEDGER.json",
+  "whole_manuscript_semantics_inferred_from_target": false
+}

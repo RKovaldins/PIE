@@ -1,0 +1,144 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_rg_relative_entropy",
+  "label": "RG Flow / Relative Entropy",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_rg_relative_entropy_v0_1.json",
+  "packet_sha256": "020bb73dd2d7f6a6730e6dd9d227a6a53e1ece686230f8d3ee53efb11321bebd",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_rg_relative_entropy",
+  "projection_symbol": "Pi_rg_relative_entropy",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "equivalence as a scale tube rather than a point",
+      "regime": "structural_bridge",
+      "scale": "scale flow / information geometry",
+      "domain_exclusions": [
+        "not one fixed-scale identity"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "equivalence can enter or leave under scale flow",
+        "relative entropy gives a local geometry of theory proximity"
+      ],
+      "starting_objects": [
+        "partial_k Gamma_k = 1/2 Tr[(Gamma_k^(2)+R_k)^-1 partial_k R_k]",
+        "D_KL ~ delta lambda^i G_ij^Zam delta lambda^j"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "renormalization-scheme freedom"
+      ],
+      "gauge_freedoms": [
+        "different scales are quotient faces only after transport"
+      ],
+      "quotient_structure": [
+        "scale coordinates"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "effective scale windows"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "not global all-scale identity"
+      ],
+      "limits": [
+        "overlap can be local in scale"
+      ],
+      "low_energy_recovery": [
+        "flow window declared"
+      ],
+      "boundary_conditions": [
+        "compare on transported scale tube"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "scale window must be explicit"
+      ],
+      "admissibility_rule": [
+        "scale-local face is compare face"
+      ],
+      "selection_rule": [
+        "off-window mismatch remains carried"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Wetterich / relative entropy import via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "theory flow -> scale-local compare face"
+      ],
+      "ancestry_notes": [
+        "flow ancestry must preserve RG transport history"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "same theory can diverge outside a scope window"
+      ],
+      "mismatch_rule": [
+        "global identity unsupported"
+      ],
+      "unresolved_structure_rule": [
+        "scale-window overlap"
+      ]
+    },
+    "rho_k_source": [
+      "scale-window overlap",
+      "not one fixed-scale identity"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "scale-conditioned comparison"
+    ],
+    "measurement_route": [
+      "scale-window readout"
+    ],
+    "readout_route": [
+      "running couplings",
+      "flow trajectories",
+      "local metric"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "scale-local agreement"
+    ],
+    "empirical_observables": [
+      "flow-tube proximity"
+    ],
+    "surrogate_observables": [
+      "RG covariance"
+    ]
+  },
+  "derived_object_equations": [
+    "O_rg_relative_entropy=(D_rg_relative_entropy,A_rg_relative_entropy,L_rg_relative_entropy,X_rg_relative_entropy,Pi_rg_relative_entropy,O_rg_relative_entropy,G_rg_relative_entropy,U_rg_relative_entropy,B_rg_relative_entropy,C_rg_relative_entropy,rho_rg_relative_entropy,W_rg_relative_entropy,Prov_rg_relative_entropy)",
+    "beta_rg_relative_entropy=(D_rg_relative_entropy,A_rg_relative_entropy,G_rg_relative_entropy,U_rg_relative_entropy,B_rg_relative_entropy,C_rg_relative_entropy,lambda_rg_relative_entropy,Prov_rg_relative_entropy)",
+    "rho_rg_relative_entropy=(rho_{packet,rg_relative_entropy},rho_{source,rg_relative_entropy})",
+    "Pi_rg_relative_entropy:=['scale-conditioned comparison']",
+    "Obs_rg_relative_entropy:=['flow-tube proximity']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

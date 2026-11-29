@@ -2,8 +2,8 @@
   "port": "VerificationResult",
   "verification_complete": true,
   "trial_source": {
-    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04.json",
-    "sha256": "ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04"
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787.json",
+    "sha256": "0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787"
   },
   "trial": {
     "port": "ColosseumResult",
@@ -63,7 +63,7 @@
                   "292",
                   "710"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -185,8 +185,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R01_continuation"
@@ -207,7 +207,7 @@
                   "18",
                   "47"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -323,8 +323,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R02_nonvacuous_readout"
@@ -346,7 +346,7 @@
                   "107",
                   "359"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -464,8 +464,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R03_changed_induced_law"
@@ -486,7 +486,7 @@
                   "8",
                   "28"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -644,8 +644,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R04_expanded_operations"
@@ -813,8 +813,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R05_select_separating_probe"
@@ -987,7 +987,7 @@
                       "5",
                       "8"
                     ],
-                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                     "construction": {
                       "frame": {
                         "dimension": 4,
@@ -1150,7 +1150,7 @@
                       "8",
                       "14"
                     ],
-                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
                     "construction": {
                       "frame": {
                         "dimension": 4,
@@ -1312,8 +1312,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R06_consequence_changes_construction"
@@ -1456,8 +1456,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R07_withhold_unread_source"
@@ -1478,7 +1478,7 @@
                   "38",
                   "98"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -1594,8 +1594,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R08_changed_measured_state"
@@ -1626,7 +1626,7 @@
                     "292",
                     "710"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -1748,8 +1748,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R01_continuation"
@@ -1777,7 +1777,7 @@
                     "18",
                     "47"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -1893,8 +1893,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R02_nonvacuous_readout"
@@ -1923,7 +1923,7 @@
                     "107",
                     "359"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -2041,8 +2041,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R03_changed_induced_law"
@@ -2070,7 +2070,7 @@
                     "8",
                     "28"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -2228,8 +2228,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R04_expanded_operations"
@@ -2404,8 +2404,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R05_select_separating_probe"
@@ -2585,7 +2585,7 @@
                         "5",
                         "8"
                       ],
-                      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                       "construction": {
                         "frame": {
                           "dimension": 4,
@@ -2748,7 +2748,7 @@
                         "8",
                         "14"
                       ],
-                      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+                      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
                       "construction": {
                         "frame": {
                           "dimension": 4,
@@ -2910,8 +2910,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R06_consequence_changes_construction"
@@ -3061,8 +3061,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R07_withhold_unread_source"
@@ -3090,7 +3090,7 @@
                     "38",
                     "98"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -3206,8 +3206,8 @@
               },
               "data_binding": {
                 "source": {
-                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                  "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                  "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                   "source_id": "actual-execution"
                 },
                 "pointer": "/measurements/R08_changed_measured_state"
@@ -3375,7 +3375,7 @@
                 "292",
                 "710"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -3497,8 +3497,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R01_continuation"
@@ -3521,7 +3521,7 @@
                 "18",
                 "47"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -3637,8 +3637,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R02_nonvacuous_readout"
@@ -3662,7 +3662,7 @@
                 "107",
                 "359"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -3780,8 +3780,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R03_changed_induced_law"
@@ -3804,7 +3804,7 @@
                 "8",
                 "28"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -3962,8 +3962,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R04_expanded_operations"
@@ -4133,8 +4133,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R05_select_separating_probe"
@@ -4309,7 +4309,7 @@
                     "5",
                     "8"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -4472,7 +4472,7 @@
                     "8",
                     "14"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -4634,8 +4634,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R06_consequence_changes_construction"
@@ -4780,8 +4780,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R07_withhold_unread_source"
@@ -4804,7 +4804,7 @@
                 "38",
                 "98"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -4920,8 +4920,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R08_changed_measured_state"
@@ -5044,7 +5044,7 @@
                   "292",
                   "710"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -5166,8 +5166,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R01_continuation"
@@ -5199,7 +5199,7 @@
                   "18",
                   "47"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -5315,8 +5315,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R02_nonvacuous_readout"
@@ -5349,7 +5349,7 @@
                   "107",
                   "359"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -5467,8 +5467,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R03_changed_induced_law"
@@ -5500,7 +5500,7 @@
                   "8",
                   "28"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -5658,8 +5658,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R04_expanded_operations"
@@ -5838,8 +5838,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R05_select_separating_probe"
@@ -6023,7 +6023,7 @@
                       "5",
                       "8"
                     ],
-                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                     "construction": {
                       "frame": {
                         "dimension": 4,
@@ -6186,7 +6186,7 @@
                       "8",
                       "14"
                     ],
-                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+                    "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
                     "construction": {
                       "frame": {
                         "dimension": 4,
@@ -6348,8 +6348,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R06_consequence_changes_construction"
@@ -6503,8 +6503,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R07_withhold_unread_source"
@@ -6536,7 +6536,7 @@
                   "38",
                   "98"
                 ],
-                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+                "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
                 "construction": {
                   "frame": {
                     "dimension": 4,
@@ -6652,8 +6652,8 @@
             },
             "data_binding": {
               "source": {
-                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-                "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+                "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+                "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
                 "source_id": "actual-execution"
               },
               "pointer": "/measurements/R08_changed_measured_state"
@@ -6950,8 +6950,8 @@
           1
         ],
         "source": {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04.json",
-          "sha256": "ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04"
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787.json",
+          "sha256": "0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787"
         },
         "source_pointer": "/authority_chart"
       },
@@ -7028,8 +7028,8 @@
           1
         ],
         "source": {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04.json",
-          "sha256": "ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04"
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787.json",
+          "sha256": "0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787"
         },
         "source_pointer": "/comparison_chart"
       }
@@ -7632,14 +7632,14 @@
   },
   "contestant_sources": [
     {
-      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-      "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+      "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
       "source_id": "actual-execution"
     },
     {
-      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CERTIFICATION_ARTIFACT.zip",
-      "sha256": "5ce458f4ff622aaf55b5664938d846982b9c01083f50619f07ce2dabf3ffa4a8",
-      "source_id": "successor-artifact"
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CERTIFICATION_ARTIFACT.zip",
+      "sha256": "409267ce166ec3c07bc421492cd9d8a654abc2181af0a10679f9423550e3d969",
+      "source_id": "final-successor-artifact"
     }
   ],
   "certificate_scope": "DECLARED_EXECUTABLE_PREDICATES_AND_SUPPORT_FACE_NOT_WORLD_OR_SEMANTIC_ADEQUACY",
@@ -7670,7 +7670,7 @@
                 "292",
                 "710"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -7792,8 +7792,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R01_continuation"
@@ -7825,7 +7825,7 @@
                 "18",
                 "47"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\candidate_d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -7941,8 +7941,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R02_nonvacuous_readout"
@@ -7975,7 +7975,7 @@
                 "107",
                 "359"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\candidate_85c3c9e33dddeffe75ed7c1a157ac6eca328e7edcc949b64fad3052aab8dfc99.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -8093,8 +8093,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R03_changed_induced_law"
@@ -8126,7 +8126,7 @@
                 "8",
                 "28"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -8284,8 +8284,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R04_expanded_operations"
@@ -8464,8 +8464,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R05_select_separating_probe"
@@ -8649,7 +8649,7 @@
                     "5",
                     "8"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\candidate_afe05fa782dc797880ef7c85228c12b89a39a50971bc757abb13b55090276234.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -8812,7 +8812,7 @@
                     "8",
                     "14"
                   ],
-                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
+                  "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\candidate_aeb8d91714d41857687401048ad5c3f5a4b9b4f5ba61563f83a9c7e901cef416.py",
                   "construction": {
                     "frame": {
                       "dimension": 4,
@@ -8974,8 +8974,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R06_consequence_changes_construction"
@@ -9129,8 +9129,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R07_withhold_unread_source"
@@ -9162,7 +9162,7 @@
                 "38",
                 "98"
               ],
-              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
+              "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\candidate_79cf0ad6151ec529158665a6d26cba9cdc8bc190454d118c74ddcb0a889b6589.py",
               "construction": {
                 "frame": {
                   "dimension": 4,
@@ -9278,8 +9278,8 @@
           },
           "data_binding": {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\reconstructing_MEASUREMENTS.json",
-              "sha256": "6ed2e100f0ee2b378a1a9f899b01821181634da464ef8984bd6e221f8e81d1c3",
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+              "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
               "source_id": "actual-execution"
             },
             "pointer": "/measurements/R08_changed_measured_state"
@@ -9456,8 +9456,8 @@
     ],
     "authority_digest": "01518d738b313172f1344c76a7d9093daba378dda38f677a39848e05d98deeed",
     "trial_source": {
-      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04.json",
-      "sha256": "ddd50d3f5f62019ca21bc40a9f00875e0bb2b1b6aabed671f052f215b07d6e04"
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\verification_path_v0_1\\verification\\0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787.json",
+      "sha256": "0363d4bed2a116e6a8ca793d359668a6a974b3ad5cf701a82d3dca812c162787"
     },
     "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
     "dependency_boundary": {
@@ -9466,8 +9466,8 @@
       "claim_target": {
         "kind": "artifact",
         "source": {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CERTIFICATION_ARTIFACT.zip",
-          "sha256": "5ce458f4ff622aaf55b5664938d846982b9c01083f50619f07ce2dabf3ffa4a8"
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CERTIFICATION_ARTIFACT.zip",
+          "sha256": "409267ce166ec3c07bc421492cd9d8a654abc2181af0a10679f9423550e3d969"
         }
       },
       "observed_runtime": {
@@ -9481,27 +9481,27 @@
       "checked_dependencies": {
         "pile": {
           "source": {
-            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\PILE_SPEC.json",
-            "sha256": "56073869c0762d81165b263d1448ac329c35c08b59936bb690a9742ac22eb0a0"
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\PILE_SPEC.json",
+            "sha256": "927770baafa61042722538ce10c228d4c572e4d04889ece685ca9a3e65c7bdd6"
           }
         },
         "plan": {
           "source": {
-            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ASSISTED_PLAN.json",
-            "sha256": "63a14908415e3924ba18a562073628a084456626d3da215db1e33e1135cfcbb3"
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\ASSISTED_PLAN.json",
+            "sha256": "aa408919329d5108ff60b6ca7fcff5a4145b52f62fe63361459d1f86dc4eec12"
           }
         },
         "build": {
           "source": {
-            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BUILD_RETURN.json",
-            "sha256": "02d65b47a7783afe9e0e602d6f5b92d30d5ef967e8f4d65d7c3bdad4a682105d"
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\BUILD_RETURN.json",
+            "sha256": "32e7bca733913ac7d165befb3320582c950dc345f679ccdbf853f4c320308168"
           }
         },
         "updates": [
           {
             "source": {
-              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BUILD_RETURN.json",
-              "sha256": "02d65b47a7783afe9e0e602d6f5b92d30d5ef967e8f4d65d7c3bdad4a682105d"
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\BUILD_RETURN.json",
+              "sha256": "32e7bca733913ac7d165befb3320582c950dc345f679ccdbf853f4c320308168"
             }
           }
         ]
@@ -9514,11 +9514,104 @@
   "residue": [
     "no admitted operation face matches the query"
   ],
+  "reverification": {
+    "verdict": "MATCHED_PARENT_RESPONSE",
+    "parent": {
+      "pointer": "/actual_results/3",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\21184cce8d2fea9d24226e454b20d780451ba93d47158073680541dcaf136ecd.json",
+        "sha256": "814944d00260b02bc67d0e7e7cc31e4e1a3e4c65cbef9631f5b70262e0ff83d9"
+      }
+    },
+    "delta_H_new_minus_parent": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "frobenius_change": 0
+  },
   "claim_target": {
     "kind": "artifact",
     "source": {
-      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CERTIFICATION_ARTIFACT.zip",
-      "sha256": "5ce458f4ff622aaf55b5664938d846982b9c01083f50619f07ce2dabf3ffa4a8"
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CERTIFICATION_ARTIFACT.zip",
+      "sha256": "409267ce166ec3c07bc421492cd9d8a654abc2181af0a10679f9423550e3d969"
     }
   },
   "observed_runtime": {
@@ -9535,8 +9628,8 @@
     "claim_target": {
       "kind": "artifact",
       "source": {
-        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CERTIFICATION_ARTIFACT.zip",
-        "sha256": "5ce458f4ff622aaf55b5664938d846982b9c01083f50619f07ce2dabf3ffa4a8"
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CERTIFICATION_ARTIFACT.zip",
+        "sha256": "409267ce166ec3c07bc421492cd9d8a654abc2181af0a10679f9423550e3d969"
       }
     },
     "observed_runtime": {
@@ -9550,27 +9643,27 @@
     "checked_dependencies": {
       "pile": {
         "source": {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\PILE_SPEC.json",
-          "sha256": "56073869c0762d81165b263d1448ac329c35c08b59936bb690a9742ac22eb0a0"
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\PILE_SPEC.json",
+          "sha256": "927770baafa61042722538ce10c228d4c572e4d04889ece685ca9a3e65c7bdd6"
         }
       },
       "plan": {
         "source": {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ASSISTED_PLAN.json",
-          "sha256": "63a14908415e3924ba18a562073628a084456626d3da215db1e33e1135cfcbb3"
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\ASSISTED_PLAN.json",
+          "sha256": "aa408919329d5108ff60b6ca7fcff5a4145b52f62fe63361459d1f86dc4eec12"
         }
       },
       "build": {
         "source": {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BUILD_RETURN.json",
-          "sha256": "02d65b47a7783afe9e0e602d6f5b92d30d5ef967e8f4d65d7c3bdad4a682105d"
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\BUILD_RETURN.json",
+          "sha256": "32e7bca733913ac7d165befb3320582c950dc345f679ccdbf853f4c320308168"
         }
       },
       "updates": [
         {
           "source": {
-            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BUILD_RETURN.json",
-            "sha256": "02d65b47a7783afe9e0e602d6f5b92d30d5ef967e8f4d65d7c3bdad4a682105d"
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\BUILD_RETURN.json",
+            "sha256": "32e7bca733913ac7d165befb3320582c950dc345f679ccdbf853f4c320308168"
           }
         }
       ]

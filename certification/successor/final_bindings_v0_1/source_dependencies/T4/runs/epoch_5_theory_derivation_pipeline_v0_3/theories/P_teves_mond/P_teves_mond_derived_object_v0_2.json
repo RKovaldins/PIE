@@ -1,0 +1,150 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_teves_mond",
+  "label": "TeVeS / MOND",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_teves_mond_v0_1.json",
+  "packet_sha256": "06cc02957a8e2095a20fedc415cdc0db7336ad0316f7b71da4eafeba32ca44e0",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_teves_mond",
+  "projection_symbol": "Pi_teves_mond",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "low-acceleration gravitational readout deformation that tries to absorb dark-sector burden into the law",
+      "regime": "structural_bridge",
+      "scale": "galactic / weak-acceleration modified-dynamics regime",
+      "domain_exclusions": [
+        "not a full high-energy completion",
+        "not automatically equivalent to GR plus CDM on all faces"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "the observed discrepancy can be shifted from unseen matter to a deformed acceleration/readout law",
+        "relativistic completion requires extra tensor/vector/scalar structure"
+      ],
+      "starting_objects": [
+        "baryonic source distribution",
+        "acceleration scale a_0",
+        "physical metric tilde g_munu",
+        "tensor/vector/scalar fields"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "generally covariant completion claimed on the relativistic face"
+      ],
+      "gauge_freedoms": [
+        "field-presentation freedom across tensor/vector/scalar split"
+      ],
+      "quotient_structure": [
+        "different interpolation prescriptions can share one low-acceleration manifest face"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "low-acceleration readout coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare on the admitted low-acceleration / lensing face"
+      ],
+      "limits": [
+        "cluster and cosmological faces may split from the galactic success face"
+      ],
+      "low_energy_recovery": [
+        "Newtonian / GR behavior must reappear at high acceleration"
+      ],
+      "boundary_conditions": [
+        "acceleration threshold and relativistic completion explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires one lawful bridge between galactic success and larger-scale readout"
+      ],
+      "admissibility_rule": [
+        "raw galactic fit alone is insufficient without cosmological/lensing admissibility"
+      ],
+      "selection_rule": [
+        "modified low-acceleration face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "reconciler_stress_test",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "TeVeS / MOND import via continued Epoch 5 expansion, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "baryonic source -> modified low-acceleration readout"
+      ],
+      "ancestry_notes": [
+        "Newtonian/GR recovery ancestry must stay explicit above the acceleration threshold"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "unabsorbed cosmological burden remains carried"
+      ],
+      "mismatch_rule": [
+        "same galactic readout can fail on lensing or cosmological structure"
+      ],
+      "unresolved_structure_rule": [
+        "full microphysical or cosmological completion is not exhausted by the MOND face"
+      ]
+    },
+    "rho_k_source": [
+      "full microphysical or cosmological completion is not exhausted by the MOND face",
+      "not a full high-energy completion",
+      "not automatically equivalent to GR plus CDM on all faces"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "source distribution -> modified rotational/lensing readout"
+    ],
+    "measurement_route": [
+      "rotation-curve and lensing comparison"
+    ],
+    "readout_route": [
+      "effective gravitational response without primitive CDM burden"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "interpolation regime",
+      "acceleration threshold",
+      "lensing completion burden"
+    ],
+    "empirical_observables": [
+      "rotation curves",
+      "baryonic Tully-Fisher relation",
+      "lensing response"
+    ],
+    "surrogate_observables": [
+      "dark-matter replacement burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_teves_mond=(D_teves_mond,A_teves_mond,L_teves_mond,X_teves_mond,Pi_teves_mond,O_teves_mond,G_teves_mond,U_teves_mond,B_teves_mond,C_teves_mond,rho_teves_mond,W_teves_mond,Prov_teves_mond)",
+    "beta_teves_mond=(D_teves_mond,A_teves_mond,G_teves_mond,U_teves_mond,B_teves_mond,C_teves_mond,lambda_teves_mond,Prov_teves_mond)",
+    "rho_teves_mond=(rho_{packet,teves_mond},rho_{source,teves_mond})",
+    "Pi_teves_mond:=['source distribution -> modified rotational/lensing readout']",
+    "Obs_teves_mond:=['rotation curves', 'baryonic Tully-Fisher relation', 'lensing response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

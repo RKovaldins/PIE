@@ -1,0 +1,581 @@
+{
+  "schema": "epoch_5_theory_derivation_pipeline_v0_2",
+  "core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_23_EPOCH_5_Q_CONSTANTS_POSITIVITY_QUOTIENT_CANDIDATE.txt",
+  "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7",
+  "packet_index_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\THEORY_IMPORT_PACKET_INDEX_v0_12.json",
+  "packet_index_sha256": "7e93f1bba676da11cd35ccc5848b4057e0a18b02e0dc181dd68aa8e05ce1f959",
+  "ancestry_summary_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_2\\epoch_5_same_source_ancestry_tournament_v0_2.json",
+  "intake_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\run_2026_07_02_correct_intake_typed_engine_v0_2\\CORRECT_INTAKE_TYPED_ENGINE_v0_2.json",
+  "intake_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+  "generic_engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\generic_engine_completion_v0_3.json",
+  "packet_count": 35,
+  "admitted_count": 32,
+  "skipped_count": 3,
+  "status_counts": {
+    "packet_explicit": 32,
+    "packet_partial": 0,
+    "generic_completion": 0
+  },
+  "packets": [
+    {
+      "theory_id": "P_runner",
+      "label": "PIE Runner",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_3\\P_runner_v0_1.json",
+      "packet_sha256": "b393bfb91e30baf3c17c597b7d93b568af37143a8a8e1f355d37f2c2ff6157c1",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_runner\\P_runner_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_runner\\P_runner_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_runner\\P_runner_field_equation_v0_2.json",
+      "open_residue": [
+        "final non-quotient ontology split remains open until the imported-theory tournament forces it",
+        "not an imported external theory packet",
+        "not a final physical ontology winner by itself"
+      ]
+    },
+    {
+      "theory_id": "P_standard_model",
+      "label": "Standard Model",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_standard_model_v0_5.json",
+      "packet_sha256": "00c7bb949bbbb2c12f9a7d5cd5f6611d723c201e4f64c92c732fa8fb3be8cc9f",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_standard_model\\P_standard_model_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_standard_model\\P_standard_model_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_standard_model\\P_standard_model_field_equation_v0_2.json",
+      "open_residue": [
+        "gravity and deeper unification are out of scope for the current packet",
+        "full quantum-gravity completion",
+        "matter-geometry reconciliation as a primitive law by itself"
+      ]
+    },
+    {
+      "theory_id": "P_general_relativity",
+      "label": "General Relativity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_6\\P_general_relativity_v0_1.json",
+      "packet_sha256": "0e1390a00955910dc511a1f6746759444401c25fb9157414231298513190ff4a",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_general_relativity\\P_general_relativity_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_general_relativity\\P_general_relativity_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_general_relativity\\P_general_relativity_field_equation_v0_2.json",
+      "open_residue": [
+        "deeper correction tensor Delta_munu^(deeper) remains open until a successor reduces to GR on the tested face",
+        "global singularity and topology residues can remain active outside the local reconciler role",
+        "microscopic matter ontology by itself",
+        "full quantum-gravity ultraviolet completion",
+        "standalone dark-sector constructive identity"
+      ]
+    },
+    {
+      "theory_id": "P_lambdacdm",
+      "label": "LambdaCDM",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_6\\P_lambdacdm_v0_4.json",
+      "packet_sha256": "805a7b9b304c88372cfcd93579181bb72f576159bb419c1a5b7f1618c085a8d3",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_lambdacdm\\P_lambdacdm_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_lambdacdm\\P_lambdacdm_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_lambdacdm\\P_lambdacdm_field_equation_v0_2.json",
+      "open_residue": [
+        "dark-sector interpretation remains effective rather than fully constructive at this stage",
+        "foreground/nuisance microstructure is not yet fully packetized locally",
+        "depends on GR reduction and declared cosmic inventory; dark-sector ontology remains additional residue",
+        "quantum gravity ultraviolet completion",
+        "particle microdynamics beyond effective cosmological sectors"
+      ]
+    },
+    {
+      "theory_id": "P_seiberg_electric",
+      "label": "Seiberg electric SQCD",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_seiberg_electric_v0_1.json",
+      "packet_sha256": "1ec06736b8fa217e98037b000f7efa2f22d4d538a75b066236b5e53d292f31cf",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_electric\\P_seiberg_electric_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_electric\\P_seiberg_electric_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_electric\\P_seiberg_electric_field_equation_v0_2.json",
+      "open_residue": [
+        "electric UV ontology is not magnetic UV ontology",
+        "outside Seiberg duality window",
+        "full UV identity with magnetic description"
+      ]
+    },
+    {
+      "theory_id": "P_seiberg_magnetic",
+      "label": "Seiberg magnetic SQCD",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_seiberg_magnetic_v0_1.json",
+      "packet_sha256": "2be07a70c65645bd0f17055c7511b155730d2b4649d49ba7b22b76d4e7295cc8",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_magnetic\\P_seiberg_magnetic_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_magnetic\\P_seiberg_magnetic_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_magnetic\\P_seiberg_magnetic_field_equation_v0_2.json",
+      "open_residue": [
+        "magnetic UV ontology is not electric UV ontology",
+        "outside Seiberg duality window",
+        "full UV identity with electric description"
+      ]
+    },
+    {
+      "theory_id": "P_tduality_radius",
+      "label": "T-duality radius presentation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_tduality_radius_v0_1.json",
+      "packet_sha256": "2d973f1f224ec2277b10702827874529dbae9b9419ce3662eeeab7d9dc54a05c",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_radius\\P_tduality_radius_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_radius\\P_tduality_radius_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_radius\\P_tduality_radius_field_equation_v0_2.json",
+      "open_residue": [
+        "presentation-level geometry is not primitive at compare face",
+        "non-compact regime",
+        "presentation-specific geometric literalism"
+      ]
+    },
+    {
+      "theory_id": "P_tduality_dual",
+      "label": "T-duality dual-radius presentation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_tduality_dual_v0_1.json",
+      "packet_sha256": "f96d01b19e990dd7597461e36cef761b39634c90786a1ff9d56f78ecafec3f66",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_dual\\P_tduality_dual_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_dual\\P_tduality_dual_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_dual\\P_tduality_dual_field_equation_v0_2.json",
+      "open_residue": [
+        "presentation-level geometry is not primitive at compare face",
+        "non-compact regime",
+        "presentation-specific geometric literalism"
+      ]
+    },
+    {
+      "theory_id": "P_minreal_A",
+      "label": "Minimal realization A",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_minreal_A_v0_1.json",
+      "packet_sha256": "dc5c387e5cf68049bf414cdb8d3925c5adc54aa1e8831f47aac5ffa57c913b6b",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_A\\P_minreal_A_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_A\\P_minreal_A_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_A\\P_minreal_A_field_equation_v0_2.json",
+      "open_residue": [
+        "internal state names are presentation residue",
+        "non-minimal realizations",
+        "internal-state identity as primitive"
+      ]
+    },
+    {
+      "theory_id": "P_minreal_B",
+      "label": "Minimal realization B",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_minreal_B_v0_1.json",
+      "packet_sha256": "f569ea4715176dce2d59ec364b04dc079c5ce65d4bb84496ae81211e93f53cda",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_B\\P_minreal_B_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_B\\P_minreal_B_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_B\\P_minreal_B_field_equation_v0_2.json",
+      "open_residue": [
+        "internal state names are presentation residue",
+        "non-minimal realizations",
+        "internal-state identity as primitive"
+      ]
+    },
+    {
+      "theory_id": "P_systems_theory",
+      "label": "Behavioral Systems Theory",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_systems_theory_v0_3.json",
+      "packet_sha256": "dd1b696ea5c703d9f82b44f97edc0c71714b991647d0cdcb548564a4c3953aa6",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_systems_theory\\P_systems_theory_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_systems_theory\\P_systems_theory_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_systems_theory\\P_systems_theory_field_equation_v0_2.json",
+      "open_residue": [
+        "latent structure not exhausted by manifest readout",
+        "not a complete microscopic ontology by itself"
+      ]
+    },
+    {
+      "theory_id": "P_structured_cospans",
+      "label": "Structured Cospans",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_10\\P_structured_cospans_v0_1.json",
+      "packet_sha256": "6ca593b966db1695968f1c6b1dc4f24759783c92600c863226e2fed2b0cd466c",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_structured_cospans\\P_structured_cospans_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_structured_cospans\\P_structured_cospans_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_structured_cospans\\P_structured_cospans_field_equation_v0_2.json",
+      "open_residue": [
+        "some pair structure may remain non-comparable even after boundary typing",
+        "not a primitive world ontology",
+        "not a direct empirical theory packet by itself"
+      ]
+    },
+    {
+      "theory_id": "P_warped_brane_sms",
+      "label": "Warped Brane / SMS Effective Equation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_warped_brane_sms_v0_1.json",
+      "packet_sha256": "7ee9b4566bf9f4539adc211157566ab559a1926c20e21851cbd8356d0ec23fef",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_warped_brane_sms\\P_warped_brane_sms_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_warped_brane_sms\\P_warped_brane_sms_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_warped_brane_sms\\P_warped_brane_sms_field_equation_v0_2.json",
+      "open_residue": [
+        "effective 4D law with explicit residue",
+        "not full bulk reconstruction from brane observables alone"
+      ]
+    },
+    {
+      "theory_id": "P_eft_inflation",
+      "label": "EFT of Inflation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_eft_inflation_v0_1.json",
+      "packet_sha256": "081dd81b4ea3d56149c011658ffe9b507a589cfc63265808e6555dec6317ff2d",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_eft_inflation\\P_eft_inflation_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_eft_inflation\\P_eft_inflation_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_eft_inflation\\P_eft_inflation_field_equation_v0_2.json",
+      "open_residue": [
+        "common fluctuation grammar",
+        "not a unique microscopic completion"
+      ]
+    },
+    {
+      "theory_id": "P_rg_relative_entropy",
+      "label": "RG Flow / Relative Entropy",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_rg_relative_entropy_v0_1.json",
+      "packet_sha256": "020bb73dd2d7f6a6730e6dd9d227a6a53e1ece686230f8d3ee53efb11321bebd",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_rg_relative_entropy\\P_rg_relative_entropy_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_rg_relative_entropy\\P_rg_relative_entropy_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_rg_relative_entropy\\P_rg_relative_entropy_field_equation_v0_2.json",
+      "open_residue": [
+        "scale-window overlap",
+        "not one fixed-scale identity"
+      ]
+    },
+    {
+      "theory_id": "P_petz_recoverability",
+      "label": "Petz / Approximate Recoverability",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_petz_recoverability_v0_1.json",
+      "packet_sha256": "4d07be44c18c121bb5a0716a03a41d27fe3fc34d0951f06862ff0a09975e64fc",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_petz_recoverability\\P_petz_recoverability_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_petz_recoverability\\P_petz_recoverability_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_petz_recoverability\\P_petz_recoverability_field_equation_v0_2.json",
+      "open_residue": [
+        "recoverability bound satisfied",
+        "not every projection is lawfully admissible"
+      ]
+    },
+    {
+      "theory_id": "P_quantum_fisher_canonical_energy",
+      "label": "Quantum Fisher / Canonical Energy",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_quantum_fisher_canonical_energy_v0_1.json",
+      "packet_sha256": "b99c5f1a40e79f59e7dd7ddfa5be1555f19f83e2e6f3be9d963f0d3039be5235",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_quantum_fisher_canonical_energy\\P_quantum_fisher_canonical_energy_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_quantum_fisher_canonical_energy\\P_quantum_fisher_canonical_energy_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_quantum_fisher_canonical_energy\\P_quantum_fisher_canonical_energy_field_equation_v0_2.json",
+      "open_residue": [
+        "bulk completion is not exhausted by local Hessian data",
+        "not a full nonlinear bulk completion by itself"
+      ]
+    },
+    {
+      "theory_id": "P_ryu_takayanagi",
+      "label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_ryu_takayanagi_v0_1.json",
+      "packet_sha256": "6582b7f2872913b708821ed0c42da20cad8f39889204d75b25db3544dceaf5ab",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ryu_takayanagi\\P_ryu_takayanagi_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ryu_takayanagi\\P_ryu_takayanagi_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ryu_takayanagi\\P_ryu_takayanagi_field_equation_v0_2.json",
+      "open_residue": [
+        "bulk identity is not exhausted by area term alone",
+        "not a universal non-holographic entropy law",
+        "not full bulk dynamics by area term alone"
+      ]
+    },
+    {
+      "theory_id": "P_jacobson_thermodynamic_gr",
+      "label": "Jacobson Thermodynamic GR",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_jacobson_thermodynamic_gr_v0_1.json",
+      "packet_sha256": "0b5fc8ab647916d5c02f4f40b6f0b5af3e25d1bed3691c5d806d0d004f7b2833",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_jacobson_thermodynamic_gr\\P_jacobson_thermodynamic_gr_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_jacobson_thermodynamic_gr\\P_jacobson_thermodynamic_gr_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_jacobson_thermodynamic_gr\\P_jacobson_thermodynamic_gr_field_equation_v0_2.json",
+      "open_residue": [
+        "microscopic completion is not exhausted by the thermodynamic bridge",
+        "not a complete microscopic entropy ontology"
+      ]
+    },
+    {
+      "theory_id": "P_fR_gravity",
+      "label": "f(R) Gravity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_fR_gravity_v0_1.json",
+      "packet_sha256": "3b3de27c95506fdba6cf2fb9a513a7835b3e94e240861ae12c43ae1ea71cf77b",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_fR_gravity\\P_fR_gravity_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_fR_gravity\\P_fR_gravity_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_fR_gravity\\P_fR_gravity_field_equation_v0_2.json",
+      "open_residue": [
+        "full dark-sector replacement is not exhausted by curvature deformation alone",
+        "not arbitrary matter-sector replacement",
+        "not automatically viable in every screening regime"
+      ]
+    },
+    {
+      "theory_id": "P_teves_mond",
+      "label": "TeVeS / MOND",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_teves_mond_v0_1.json",
+      "packet_sha256": "06cc02957a8e2095a20fedc415cdc0db7336ad0316f7b71da4eafeba32ca44e0",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_teves_mond\\P_teves_mond_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_teves_mond\\P_teves_mond_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_teves_mond\\P_teves_mond_field_equation_v0_2.json",
+      "open_residue": [
+        "full microphysical or cosmological completion is not exhausted by the MOND face",
+        "not a full high-energy completion",
+        "not automatically equivalent to GR plus CDM on all faces"
+      ]
+    },
+    {
+      "theory_id": "P_reconciler_stress_family",
+      "label": "Reconciler Stress Family (f(R) / TeVeS)",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_9\\P_reconciler_stress_family_v0_1.json",
+      "packet_sha256": "534e156e7b1a63c67e0724f4a4d07a46baa30205c40cca026fbebf16c3ec52c9",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_reconciler_stress_family\\P_reconciler_stress_family_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_reconciler_stress_family\\P_reconciler_stress_family_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_reconciler_stress_family\\P_reconciler_stress_family_field_equation_v0_2.json",
+      "open_residue": [
+        "family membership does not yet imply exact same-same closure with deep bridge or substrate clusters",
+        "not a single completed ontology",
+        "not a fully anchored exact same-same class yet",
+        "not a UV completion by itself"
+      ]
+    },
+    {
+      "theory_id": "P_anomaly_matching",
+      "label": "'t Hooft Anomaly Matching",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_anomaly_matching_v0_1.json",
+      "packet_sha256": "b9b26170b72a5df4206fbfcbd2ebb5aaf9c55eceb69ca55e0b852d5c236021d4",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_anomaly_matching\\P_anomaly_matching_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_anomaly_matching\\P_anomaly_matching_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_anomaly_matching\\P_anomaly_matching_field_equation_v0_2.json",
+      "open_residue": [
+        "anomaly agreement",
+        "response similarity is insufficient without anomaly match"
+      ]
+    },
+    {
+      "theory_id": "P_generalized_symmetry",
+      "label": "Generalized Global Symmetries",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_generalized_symmetry_v0_1.json",
+      "packet_sha256": "b6a935cabae4a0d82e6a3a82c07147c57c868b83b56bd3d25731eede7da564ce",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_generalized_symmetry\\P_generalized_symmetry_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_generalized_symmetry\\P_generalized_symmetry_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_generalized_symmetry\\P_generalized_symmetry_field_equation_v0_2.json",
+      "open_residue": [
+        "extended ancestry agreement",
+        "ordinary point-particle symmetry data may be insufficient"
+      ]
+    },
+    {
+      "theory_id": "P_topology_invariant_matching",
+      "label": "Topology / Invariant Matching",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_topology_invariant_matching_v0_1.json",
+      "packet_sha256": "17b402a58ee95d9720fa3ebc5df261fe18525f77d11f4562c45dcc417e38047f",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_topology_invariant_matching\\P_topology_invariant_matching_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_topology_invariant_matching\\P_topology_invariant_matching_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_topology_invariant_matching\\P_topology_invariant_matching_field_equation_v0_2.json",
+      "open_residue": [
+        "global ancestry is not exhausted by local response metrics",
+        "response matching alone is insufficient",
+        "local agreement does not imply global invariant agreement"
+      ]
+    },
+    {
+      "theory_id": "P_causal_sets",
+      "label": "Causal Sets",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_causal_sets_v0_1.json",
+      "packet_sha256": "bcc6a7c2571747297193ba8d0cf28bc781961453d242abba4d5bf9c12c3c7ee5",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_causal_sets\\P_causal_sets_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_causal_sets\\P_causal_sets_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_causal_sets\\P_causal_sets_field_equation_v0_2.json",
+      "open_residue": [
+        "causal structure witness",
+        "metric continuum not assumed primitive"
+      ]
+    },
+    {
+      "theory_id": "P_asymptotic_safety_gravity",
+      "label": "Asymptotic Safety Gravity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_asymptotic_safety_gravity_v0_1.json",
+      "packet_sha256": "5fc1e2eb7c1cd570602ad25b735ea3aee7f3642808088cbc15699dad1f8715fe",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_asymptotic_safety_gravity\\P_asymptotic_safety_gravity_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_asymptotic_safety_gravity\\P_asymptotic_safety_gravity_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_asymptotic_safety_gravity\\P_asymptotic_safety_gravity_field_equation_v0_2.json",
+      "open_residue": [
+        "full microscopic completion is not exhausted by low-dimensional truncations",
+        "not a finished microscopic ontology",
+        "fixed-point evidence depends on truncation and regulator choices"
+      ]
+    },
+    {
+      "theory_id": "P_cdt",
+      "label": "Causal Dynamical Triangulations",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_cdt_v0_1.json",
+      "packet_sha256": "55e17b09224f6e53db37046b100ddb36af794a1ceff70882b30a01d4ee6c4cea",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_cdt\\P_cdt_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_cdt\\P_cdt_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_cdt\\P_cdt_field_equation_v0_2.json",
+      "open_residue": [
+        "full continuum identity is not primitive to the triangulation substrate",
+        "not a primitive metric manifold description",
+        "continuum recovery is phase-dependent"
+      ]
+    },
+    {
+      "theory_id": "P_ads_cft_holography",
+      "label": "AdS/CFT Holography",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_ads_cft_holography_v0_1.json",
+      "packet_sha256": "d8f9ea756176d168d55c5f75a359066b7b51f14c99b325297e9bd1685bd75570",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ads_cft_holography\\P_ads_cft_holography_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ads_cft_holography\\P_ads_cft_holography_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ads_cft_holography\\P_ads_cft_holography_field_equation_v0_2.json",
+      "open_residue": [
+        "shared generating functional",
+        "bulk and boundary are not naively same-dimensional objects"
+      ]
+    },
+    {
+      "theory_id": "P_holographic_dictionary",
+      "label": "Holographic Dictionary / GKP-W",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_10\\P_holographic_dictionary_v0_1.json",
+      "packet_sha256": "63bb56e7d82f4dee628572d489d5f50375a701b0b369ef6d2328979e8a8288da",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_holographic_dictionary\\P_holographic_dictionary_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_holographic_dictionary\\P_holographic_dictionary_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_holographic_dictionary\\P_holographic_dictionary_field_equation_v0_2.json",
+      "open_residue": [
+        "cross-dimensional recovery may remain partial even when response alignment is strong",
+        "not a single primitive ontology",
+        "not equivalent to all string-theory variants by default"
+      ]
+    },
+    {
+      "theory_id": "P_null_readability_operator",
+      "label": "Null Readability Operator",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_11\\P_null_readability_operator_v0_1.json",
+      "packet_sha256": "37a00ebf681e105b8122325924368b7f43d84b4d226bd009525dc40a1b63deae",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_null_readability_operator\\P_null_readability_operator_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_null_readability_operator\\P_null_readability_operator_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_null_readability_operator\\P_null_readability_operator_field_equation_v0_2.json",
+      "open_residue": [
+        "null/readable split may remain aperture-dependent even after a successful compare",
+        "not ontological annihilation",
+        "not the claim that unreadable structure is absent"
+      ]
+    },
+    {
+      "theory_id": "P_same_same_comparator",
+      "label": "Same-Same Comparator Apparatus",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_11\\P_same_same_comparator_v0_1.json",
+      "packet_sha256": "5092d72dc8841b02329db53a661b3bbc0ad100eddc71744ab2cbdbf85bc76558",
+      "action_mode": "packet_explicit",
+      "field_detail_status": "source_grounded_family",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_same_same_comparator\\P_same_same_comparator_derived_object_v0_2.json",
+      "engine_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_same_same_comparator\\P_same_same_comparator_typed_engine_v0_2.json",
+      "field_equation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_same_same_comparator\\P_same_same_comparator_field_equation_v0_2.json",
+      "open_residue": [
+        "nu_ab remains active when the common language is insufficient",
+        "not a world ontology by itself",
+        "not a license for subtraction before transport and quotient control"
+      ]
+    }
+  ],
+  "skipped_packets": [
+    {
+      "theory_id": "P_quantum_gravity_generic",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_2\\packet_receipts\\P_quantum_gravity_generic_same_source_receipt_v0_1.json",
+      "reason": "blocked at same-source ancestry admission"
+    },
+    {
+      "theory_id": "P_loop_quantum_gravity",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_2\\packet_receipts\\P_loop_quantum_gravity_same_source_receipt_v0_1.json",
+      "reason": "blocked at same-source ancestry admission"
+    },
+    {
+      "theory_id": "P_string_theory",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_2\\packet_receipts\\P_string_theory_same_source_receipt_v0_1.json",
+      "reason": "blocked at same-source ancestry admission"
+    }
+  ],
+  "verdict": "ADMITTED_THEORIES_NOW_HAVE_COMMON_FURNACE_DYNAMIC_DESCENDANTS",
+  "next_pressure": [
+    "run replay tests on descendants with current dynamic packages",
+    "promote round-trip recovery over simple descendant existence"
+  ]
+}

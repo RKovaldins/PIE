@@ -1,0 +1,34 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_reconciler_stress_family",
+  "label": "Reconciler Stress Family (f(R) / TeVeS)",
+  "field_symbol": "F_reconciler_stress_family",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_reconciler_stress_family(Phi_reconciler_stress_family,Pi_reconciler_stress_family)=S_route(P_pack_reconciler_stress_family,I_X_reconciler_stress_family,T_cont_reconciler_stress_family; shared reconciler-law deformation family; the mechanism stays on the gravity face while burden shifts into admissibility, screening, or low-acceleration structure)",
+  "stationarity_equations": [
+    "delta S_reconciler_stress_family/delta Phi_reconciler_stress_family=0",
+    "delta S_reconciler_stress_family/delta Pi_reconciler_stress_family=0",
+    "partial_mu J_carry_reconciler_stress_family^mu=0",
+    "delta^2 S_reconciler_stress_family\\to Mode_reconciler_stress_family"
+  ],
+  "component_family_equations": [
+    "F_reconciler_stress_family_reconciler_law_deformation=Proj_reconciler_law_deformation(delta S_reconciler_stress_family/delta Phi_reconciler_stress_family)=0",
+    "F_reconciler_stress_family_GR_recovery_selector=Proj_GR_recovery_selector(delta S_reconciler_stress_family/delta Phi_reconciler_stress_family)=0",
+    "F_reconciler_stress_family_screening_admissibility_operator=Proj_screening_admissibility_operator(delta S_reconciler_stress_family/delta Phi_reconciler_stress_family)=0",
+    "F_reconciler_stress_family_low_acceleration_selector=Proj_low_acceleration_selector(delta S_reconciler_stress_family/delta Phi_reconciler_stress_family)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "constraint admissibility remains carried at the LambdaCDM-facing anchor",
+      "quotient-label control remains carried at the GR-facing anchor"
+    ],
+    "mismatch_rule": [
+      "same gravity-facing success can hide different deformation burden and completion cost"
+    ],
+    "unresolved_structure_rule": [
+      "family membership does not yet imply exact same-same closure with deep bridge or substrate clusters"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

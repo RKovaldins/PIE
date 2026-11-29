@@ -1,0 +1,149 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_ryu_takayanagi",
+  "label": "Ryu-Takayanagi / Quantum Extremal Surface",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_ryu_takayanagi_v0_1.json",
+  "packet_sha256": "6582b7f2872913b708821ed0c42da20cad8f39889204d75b25db3544dceaf5ab",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_ryu_takayanagi",
+  "projection_symbol": "Pi_ryu_takayanagi",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "entanglement readout surface linking boundary information to bulk geometric witness",
+      "regime": "structural_bridge",
+      "scale": "semiclassical holographic / subregion compare regime",
+      "domain_exclusions": [
+        "not a universal non-holographic entropy law",
+        "not full bulk dynamics by area term alone"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "boundary entanglement can be read through an extremal-surface face",
+        "area is a readout surface, not the full underlying ontology"
+      ],
+      "starting_objects": [
+        "boundary subregion A",
+        "extremal surface gamma_A",
+        "entanglement wedge",
+        "entropy S_A"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "subregion-preserving symmetry"
+      ],
+      "gauge_freedoms": [
+        "different bulk parameterizations at fixed boundary region"
+      ],
+      "quotient_structure": [
+        "different bulk stories can be quotient faces over one extremal-surface readout"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "subregion / surface coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "holographic subregion regime"
+      ],
+      "limits": [
+        "surface area alone is not full bulk identity"
+      ],
+      "low_energy_recovery": [
+        "surface readout is recovered before full bulk identity"
+      ],
+      "boundary_conditions": [
+        "boundary region and homology condition explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires the same readout surface under admitted region transport"
+      ],
+      "admissibility_rule": [
+        "compare only after boundary region and wedge selection are matched"
+      ],
+      "selection_rule": [
+        "compare on the geometric readout surface, not raw bulk labels"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "metric_bridge",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Ryu-Takayanagi / quantum extremal surface hinge import via live taxonomy activation, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "boundary subregion -> extremal-surface readout"
+      ],
+      "ancestry_notes": [
+        "surface ancestry must survive any same-same promotion across bulk/boundary faces"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "bulk quantum correction remains carried"
+      ],
+      "mismatch_rule": [
+        "different wedges or homology classes invalidate shallow same-same"
+      ],
+      "unresolved_structure_rule": [
+        "bulk identity is not exhausted by area term alone"
+      ]
+    },
+    "rho_k_source": [
+      "bulk identity is not exhausted by area term alone",
+      "not a universal non-holographic entropy law",
+      "not full bulk dynamics by area term alone"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "boundary subregion -> extremal surface -> geometric readout"
+    ],
+    "measurement_route": [
+      "area / entropy comparison"
+    ],
+    "readout_route": [
+      "surface-area / wedge readout face"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "extremal area",
+      "wedge nesting",
+      "surface homology"
+    ],
+    "empirical_observables": [
+      "entanglement entropy pattern",
+      "subregion response profile"
+    ],
+    "surrogate_observables": [
+      "bulk geometry witness via surface readout"
+    ]
+  },
+  "derived_object_equations": [
+    "O_ryu_takayanagi=(D_ryu_takayanagi,A_ryu_takayanagi,L_ryu_takayanagi,X_ryu_takayanagi,Pi_ryu_takayanagi,O_ryu_takayanagi,G_ryu_takayanagi,U_ryu_takayanagi,B_ryu_takayanagi,C_ryu_takayanagi,rho_ryu_takayanagi,W_ryu_takayanagi,Prov_ryu_takayanagi)",
+    "beta_ryu_takayanagi=(D_ryu_takayanagi,A_ryu_takayanagi,G_ryu_takayanagi,U_ryu_takayanagi,B_ryu_takayanagi,C_ryu_takayanagi,lambda_ryu_takayanagi,Prov_ryu_takayanagi)",
+    "rho_ryu_takayanagi=(rho_{packet,ryu_takayanagi},rho_{source,ryu_takayanagi})",
+    "Pi_ryu_takayanagi:=['boundary subregion -> extremal surface -> geometric readout']",
+    "Obs_ryu_takayanagi:=['entanglement entropy pattern', 'subregion response profile']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

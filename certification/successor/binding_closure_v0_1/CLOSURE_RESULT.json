@@ -1,0 +1,126 @@
+{
+  "schema": "T10-C34-binding-closure-v0.1",
+  "status": "COMPLETED",
+  "scope": "Conditional law recovery, explicit composition semantics and stated finite probe construction.",
+  "compiled_sources": [
+    {
+      "module": "LawRecovery",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawRecovery.lean",
+        "sha256": "98ac5903d842ec9a82cbb344eac953b0bdc7d50dad88bdf893a9a109e8c5fa2b"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T211511_1795979711926200100_LawRecovery.json",
+        "sha256": "a9ce30fb21426d8878db1d2644e5e532b638392add21916bfa4d783f126a7a8f"
+      }
+    },
+    {
+      "module": "FiniteProbe",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FiniteProbe.lean",
+        "sha256": "37166b3273ee2580dcbeb79b274e5f73d4dd2e07f1100dbee8896325bebfe6fe"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T211525_1795979725771512500_FiniteProbe.json",
+        "sha256": "bc047a9fc648474dc506b849dc00bdff60fc5bfc8bde763a050d731e09c36a60"
+      }
+    },
+    {
+      "module": "BindingTarget",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BindingTarget.lean",
+        "sha256": "8617ec1f944ab4d444255d328a0c0eb8944f8e21d5fc3e817e5bd4c37948b503"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T212135_1795980095736951700_BindingTarget.json",
+        "sha256": "4247f631036f8f32f8ddf706cdc063560016f8a4003cfe94ecad5805818aea76"
+      }
+    },
+    {
+      "module": "BindingMain",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BindingMain.lean",
+        "sha256": "83efb776c30dd795f7793b2689f45469c9c2ee0ec3f6c94b3728a613fa3e311b"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T212707_1795980427941993900_BindingMain.json",
+        "sha256": "30baa7724aaa48d5217343a349d1959954a5257d7c1a827d050e42b952c5da08"
+      }
+    },
+    {
+      "module": "BindingChallenge",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BindingChallenge.lean",
+        "sha256": "1f532a827cfcc9418c65f61610d2f893e02f282fce1360ce11ec0b7941db1a21"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T212707_1795980427937991900_BindingChallenge.json",
+        "sha256": "457f231afbeb4fc6c6c396c1a62b8ab0be011b2e62835f583250607a974236dc"
+      }
+    },
+    {
+      "module": "LawExecution",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecution.lean",
+        "sha256": "392b65837376d6d582b6c6578d5d0eb01962bfd1d8d09f98d7043093ed395811"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T213414_1795980854603894000_LawExecution.json",
+        "sha256": "2dedb7b85cf608aad961f315b1f7d024932d6ebd8a2c9330b5afc0f4527c6747"
+      }
+    },
+    {
+      "module": "LawExecutionMain",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecutionMain.lean",
+        "sha256": "585aa261d2b4fac848ef56f40aab15e7dad52a5c5bf44403ab2e3f4e8b2fc78d"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T213558_1795980958543901000_LawExecutionMain.json",
+        "sha256": "96cec4da402e3a843a7fb13d47356788268d3d48d0716de16e4ddd5fb12913bf"
+      }
+    },
+    {
+      "module": "LawExecutionChallenge",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecutionChallenge.lean",
+        "sha256": "9ec5034da612e6030439cc712e3e33d94b70ecb1544142084ebde8aee38d7f0d"
+      },
+      "actual_compiler_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T213558_1795980958543901000_LawExecutionChallenge.json",
+        "sha256": "6a0b5ccbcab3690fb1e7494dd0d95cfdba2ce0e66043565726a95fbbc0ea05ed"
+      }
+    }
+  ],
+  "original_kernel_returns": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_CHECKER_RESULT.json",
+      "sha256": "fc64de1d556fd955597bec21ae8b54d7335b484df9d53637b07c7b57068509b5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\COMPOSITION_CHECKER_RESULT.json",
+      "sha256": "05e8cf33054bc55f2064164276108848aa1e54e1dac9ed7ed261c79cda614f49"
+    }
+  ],
+  "finite_evidence": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\EVIDENCE.json",
+    "sha256": "b7f9e866d3094e8f20c6665217ea730a612d8b299e06a6a963b3372e97ffe06f"
+  },
+  "machinery": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\MACHINERY_MAP.json",
+    "sha256": "6b53a95e0f3bba480fcd387a0ecbdcbd90f520970766326ee7b8442417dbcc8b"
+  },
+  "canonical_ledger": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_LEDGER.json",
+    "sha256": "e80666b897616ffee0ade25d63b0d6f10c08dcb1cb7955f440c46e0fc572d404"
+  },
+  "prior_raw_entries": 11,
+  "unique_open_obligations": 3,
+  "frozen_parent_preservation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_PARENT_PRESERVATION.json",
+    "sha256": "6ff39f7172fa3e662e6e30dfeda83b81e23bd83fa74f64198b2e9c3a2b8ba800"
+  },
+  "whole_manuscript_verdict": "NEEDS_BINDINGS",
+  "universal_constructor_refinement_claimed": false,
+  "existing_machinery_modified": false
+}

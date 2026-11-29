@@ -1,0 +1,65 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_null_readability_operator",
+  "label": "Null Readability Operator",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "compare admission begins by distinguishing readable, unreadable, and carried structure before subtraction or class promotion"
+  ],
+  "operator_family": [
+    "screen projection",
+    "aperture selection",
+    "null/readable split",
+    "hidden-structure carry"
+  ],
+  "closure_rule": [
+    "class promotion requires null/readable distinction to remain explicit and recoverable"
+  ],
+  "selection_rule": [
+    "readable screen face is the compare face"
+  ],
+  "projection_route": [
+    "candidate structure -> readable screen face plus null kernel residue"
+  ],
+  "empirical_observables": [
+    "indirectly via what can or cannot appear on the declared readout face"
+  ],
+  "engine_equations": [
+    "Cat_null_readability_operator\\subseteq D_null_readability_operator",
+    "Pi_star_null_readability_operator=\\mu(Cat_null_readability_operator)=\\arg\\min_{\\Pi\\in Cat_null_readability_operator}E_{face,null_readability_operator}[\\Pi]",
+    "P_pack_null_readability_operator=Pi_star_null_readability_operator X_null_readability_operator Pi_star_null_readability_operator",
+    "d2(P_pack_null_readability_operator)=(Y_minus_null_readability_operator,Y_plus_null_readability_operator)",
+    "Fer_null_readability_operator(Y_minus_null_readability_operator,Y_plus_null_readability_operator)=Y_rec_null_readability_operator",
+    "Close_one_null_readability_operator(X_null_readability_operator)=Close(Fer_null_readability_operator(d2(P_pack_null_readability_operator)))",
+    "I_X_null_readability_operator=bridge(Pi_null_readability_operator,Obs_null_readability_operator,rho_null_readability_operator)",
+    "T_cont_null_readability_operator=select(C_null_readability_operator,B_null_readability_operator,Obs_null_readability_operator)",
+    "J_carry_null_readability_operator=J(T_cont_null_readability_operator,I_X_null_readability_operator)",
+    "partial_mu J_carry_null_readability_operator^mu=0",
+    "v_signal_null_readability_operator=v(T_cont_null_readability_operator,I_X_null_readability_operator),\\ |v_signal_null_readability_operator|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "unreadable but extant structure remains carried null residue"
+    ],
+    "mismatch_rule": [
+      "same readable output can hide different null kernels"
+    ],
+    "unresolved_structure_rule": [
+      "null/readable split may remain aperture-dependent even after a successful compare"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

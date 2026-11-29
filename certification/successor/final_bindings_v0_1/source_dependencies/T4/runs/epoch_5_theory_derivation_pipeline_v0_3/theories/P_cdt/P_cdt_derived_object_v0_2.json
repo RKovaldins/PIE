@@ -1,0 +1,148 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_cdt",
+  "label": "Causal Dynamical Triangulations",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_cdt_v0_1.json",
+  "packet_sha256": "55e17b09224f6e53db37046b100ddb36af794a1ceff70882b30a01d4ee6c4cea",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_cdt",
+  "projection_symbol": "Pi_cdt",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "causal triangulated path-sum candidate for recovering continuum spacetime and GR-like behavior",
+      "regime": "high_speculation",
+      "scale": "discrete geometry / continuum-recovery regime",
+      "domain_exclusions": [
+        "not a primitive metric manifold description",
+        "continuum recovery is phase-dependent"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "spacetime can be assembled from causally ordered simplicial histories",
+        "a continuum 4D face may emerge only in the admitted phase"
+      ],
+      "starting_objects": [
+        "triangulation T",
+        "Regge action S_Regge[T]",
+        "causal foliation",
+        "ensemble weight 1/C_T"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "causal gluing constraints"
+      ],
+      "gauge_freedoms": [
+        "labeling/presentation freedom over one triangulated history"
+      ],
+      "quotient_structure": [
+        "different microscopic triangulations can share one continuum witness face"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "triangulation / phase coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare on the admitted continuum-witness face"
+      ],
+      "limits": [
+        "phase changes can destroy continuum recovery"
+      ],
+      "low_energy_recovery": [
+        "GR-like continuum geometry must emerge only in the admitted large-scale phase"
+      ],
+      "boundary_conditions": [
+        "phase and foliation conditions explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires continuum witness plus lawful GR-like large-scale behavior"
+      ],
+      "admissibility_rule": [
+        "raw discrete-histories compare is illegal without the continuum witness map"
+      ],
+      "selection_rule": [
+        "continuum-witness face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "uv_completion_candidate",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Causal Dynamical Triangulations import via continued Epoch 5 expansion, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "triangulated history sum -> continuum witness face"
+      ],
+      "ancestry_notes": [
+        "discrete causal ancestry must remain carried under continuum promotion"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "microscopic triangulation burden remains carried"
+      ],
+      "mismatch_rule": [
+        "same large-scale volume profile can hide different microscopic phase structure"
+      ],
+      "unresolved_structure_rule": [
+        "full continuum identity is not primitive to the triangulation substrate"
+      ]
+    },
+    "rho_k_source": [
+      "full continuum identity is not primitive to the triangulation substrate",
+      "not a primitive metric manifold description",
+      "continuum recovery is phase-dependent"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "triangulated histories -> effective continuum geometry face"
+    ],
+    "measurement_route": [
+      "phase / dimensionality / effective geometry comparison"
+    ],
+    "readout_route": [
+      "emergent large-scale geometric response"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "spectral dimension flow",
+      "phase structure",
+      "effective de Sitter-like volume profile"
+    ],
+    "empirical_observables": [
+      "continuum-like geometric behavior"
+    ],
+    "surrogate_observables": [
+      "continuum recovery burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_cdt=(D_cdt,A_cdt,L_cdt,X_cdt,Pi_cdt,O_cdt,G_cdt,U_cdt,B_cdt,C_cdt,rho_cdt,W_cdt,Prov_cdt)",
+    "beta_cdt=(D_cdt,A_cdt,G_cdt,U_cdt,B_cdt,C_cdt,lambda_cdt,Prov_cdt)",
+    "rho_cdt=(rho_{packet,cdt},rho_{source,cdt})",
+    "Pi_cdt:=['triangulated histories -> effective continuum geometry face']",
+    "Obs_cdt:=['continuum-like geometric behavior']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

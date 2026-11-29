@@ -1,0 +1,67 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_fR_gravity",
+  "label": "f(R) Gravity",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "GR is recovered when f(R) -> R - 2 Lambda or f_R -> 1 on the admitted face"
+  ],
+  "operator_family": [
+    "metric variation",
+    "curvature self-interaction",
+    "scalaron transport",
+    "screening / admissibility check"
+  ],
+  "closure_rule": [
+    "promotion requires explicit GR recovery and declared screening success"
+  ],
+  "selection_rule": [
+    "effective screened face is the compare face"
+  ],
+  "projection_route": [
+    "deformed curvature law -> effective gravitational readout"
+  ],
+  "empirical_observables": [
+    "expansion history",
+    "structure growth",
+    "lensing response"
+  ],
+  "engine_equations": [
+    "Cat_fR_gravity\\subseteq D_fR_gravity",
+    "Pi_star_fR_gravity=\\mu(Cat_fR_gravity)=\\arg\\min_{\\Pi\\in Cat_fR_gravity}E_{face,fR_gravity}[\\Pi]",
+    "P_pack_fR_gravity=Pi_star_fR_gravity X_fR_gravity Pi_star_fR_gravity",
+    "d2(P_pack_fR_gravity)=(Y_minus_fR_gravity,Y_plus_fR_gravity)",
+    "Fer_fR_gravity(Y_minus_fR_gravity,Y_plus_fR_gravity)=Y_rec_fR_gravity",
+    "Close_one_fR_gravity(X_fR_gravity)=Close(Fer_fR_gravity(d2(P_pack_fR_gravity)))",
+    "I_X_fR_gravity=bridge(Pi_fR_gravity,Obs_fR_gravity,rho_fR_gravity)",
+    "T_cont_fR_gravity=select(C_fR_gravity,B_fR_gravity,Obs_fR_gravity)",
+    "J_carry_fR_gravity=J(T_cont_fR_gravity,I_X_fR_gravity)",
+    "partial_mu J_carry_fR_gravity^mu=0",
+    "v_signal_fR_gravity=v(T_cont_fR_gravity,I_X_fR_gravity),\\ |v_signal_fR_gravity|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "unscreened scalaron burden remains carried"
+    ],
+    "mismatch_rule": [
+      "same macroscopic response can hide different screening liabilities"
+    ],
+    "unresolved_structure_rule": [
+      "full dark-sector replacement is not exhausted by curvature deformation alone"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

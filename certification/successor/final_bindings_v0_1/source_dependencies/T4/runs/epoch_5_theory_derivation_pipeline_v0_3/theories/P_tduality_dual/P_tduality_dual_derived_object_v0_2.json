@@ -1,0 +1,148 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_tduality_dual",
+  "label": "T-duality dual-radius presentation",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_tduality_dual_v0_1.json",
+  "packet_sha256": "f96d01b19e990dd7597461e36cef761b39634c90786a1ff9d56f78ecafec3f66",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_tduality_dual",
+  "projection_symbol": "Pi_tduality_dual",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "compact string coordinate, dual-radius presentation",
+      "regime": "equivalence_control",
+      "scale": "structural/control",
+      "domain_exclusions": [
+        "non-compact regime",
+        "presentation-specific geometric literalism"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "compact coordinate with dual radius alpha'/R",
+        "momentum/winding data participate in readout"
+      ],
+      "starting_objects": [
+        "dual radius alpha'/R",
+        "momentum w",
+        "winding n",
+        "spectrum p_L,p_R"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "target-space duality"
+      ],
+      "gauge_freedoms": [
+        "dual-radius presentation"
+      ],
+      "quotient_structure": [
+        "radius value and dual radius are quotient faces over one spectrum"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "dual-radius presentation",
+        "winding-first labeling"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compact string coordinate sector"
+      ],
+      "limits": [
+        "spectrum face only"
+      ],
+      "low_energy_recovery": [
+        "same spectrum under radius/dual-radius exchange"
+      ],
+      "boundary_conditions": [
+        "compactification declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "compare on the physical spectrum, not literal radius name alone"
+      ],
+      "admissibility_rule": [
+        "n<->w exchange must preserve spectrum"
+      ],
+      "selection_rule": [
+        "spectrum face is the lawful compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "exact_equivalence_control",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "control"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "T-duality reference via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "dual-radius presentation -> spectrum face"
+      ],
+      "ancestry_notes": [
+        "spectrum-generating structure preserved under duality"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "literal geometry description differs"
+      ],
+      "mismatch_rule": [
+        "radius value and winding/momentum roles differ at presentation face"
+      ],
+      "unresolved_structure_rule": [
+        "presentation-level geometry is not primitive at compare face"
+      ]
+    },
+    "rho_k_source": [
+      "presentation-level geometry is not primitive at compare face",
+      "non-compact regime",
+      "presentation-specific geometric literalism"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "dual-radius presentation -> physical spectrum"
+    ],
+    "measurement_route": [
+      "left/right moving spectrum comparison"
+    ],
+    "readout_route": [
+      "preserved physical spectrum"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "spectrum p_L,p_R",
+      "compactification channel structure"
+    ],
+    "empirical_observables": [
+      "same physical spectrum"
+    ],
+    "surrogate_observables": [
+      "spectral equivalence"
+    ]
+  },
+  "derived_object_equations": [
+    "O_tduality_dual=(D_tduality_dual,A_tduality_dual,L_tduality_dual,X_tduality_dual,Pi_tduality_dual,O_tduality_dual,G_tduality_dual,U_tduality_dual,B_tduality_dual,C_tduality_dual,rho_tduality_dual,W_tduality_dual,Prov_tduality_dual)",
+    "beta_tduality_dual=(D_tduality_dual,A_tduality_dual,G_tduality_dual,U_tduality_dual,B_tduality_dual,C_tduality_dual,lambda_tduality_dual,Prov_tduality_dual)",
+    "rho_tduality_dual=(rho_{packet,tduality_dual},rho_{source,tduality_dual})",
+    "Pi_tduality_dual:=['dual-radius presentation -> physical spectrum']",
+    "Obs_tduality_dual:=['same physical spectrum']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

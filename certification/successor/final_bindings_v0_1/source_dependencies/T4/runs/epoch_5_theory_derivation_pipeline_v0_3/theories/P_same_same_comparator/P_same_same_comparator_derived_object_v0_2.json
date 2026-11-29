@@ -1,0 +1,157 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_same_same_comparator",
+  "label": "Same-Same Comparator Apparatus",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_11\\P_same_same_comparator_v0_1.json",
+  "packet_sha256": "5092d72dc8841b02329db53a661b3bbc0ad100eddc71744ab2cbdbf85bc76558",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_same_same_comparator",
+  "projection_symbol": "Pi_same_same_comparator",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "lawful comparison apparatus that embeds two packets into one common readable chart, transports them, quotients them, extracts residue, and only then permits first- and second-order compare",
+      "regime": "structural_bridge",
+      "scale": "compare admission / transport / Hessian audit regime",
+      "domain_exclusions": [
+        "not a world ontology by itself",
+        "not a license for subtraction before transport and quotient control"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "a lawful comparison requires explicit embedding, transport, readable-face selection, residue carry, and noncomparability witnesses",
+        "second-order curvature is descendant to compare admission, not a substitute for it"
+      ],
+      "starting_objects": [
+        "left packet S_a",
+        "right packet S_b",
+        "embeddings iota_a and iota_b",
+        "transport T_{b->a}",
+        "alignment quotient Q_align"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "pair order can be exchanged after lawful transport control"
+      ],
+      "gauge_freedoms": [
+        "multiple embeddings may realize one admitted compare face"
+      ],
+      "quotient_structure": [
+        "story labels remain quotient-only unless a non-quotient witness activates them"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare only after embedding, transport, and readable-face witnesses exist"
+      ],
+      "limits": [
+        "high same-same score can still hide noncomparability or unresolved residue"
+      ],
+      "low_energy_recovery": [
+        "admitted manifest behavior must remain preserved under any promoted equivalence class"
+      ],
+      "boundary_conditions": [
+        "common chart, transport law, and alignment quotient explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires admitted comparison, carried residue, and no surviving non-quotient separator"
+      ],
+      "admissibility_rule": [
+        "numeric distance without lawful compare admission is illegal"
+      ],
+      "selection_rule": [
+        "common readable chart is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Same-same comparator import from system compare core, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "packet pair -> lawful compare object with residue and Hessian descendant"
+      ],
+      "ancestry_notes": [
+        "every compare output must preserve source, transform, and separator receipts"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "lawful disagreement persists as rho_ab rather than being erased"
+      ],
+      "mismatch_rule": [
+        "the pair can share observables yet still separate under transport or curvature"
+      ],
+      "unresolved_structure_rule": [
+        "nu_ab remains active when the common language is insufficient"
+      ]
+    },
+    "rho_k_source": [
+      "nu_ab remains active when the common language is insufficient",
+      "not a world ontology by itself",
+      "not a license for subtraction before transport and quotient control"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "packet pair -> common readable coordinates"
+    ],
+    "measurement_route": [
+      "ask whether two packets are lawfully comparable and, if so, where they agree, split, or remain unresolved"
+    ],
+    "readout_route": [
+      "same-same witness, split witness, residue, noncomparability, Hessian delta"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "admission success",
+      "residue coordinates",
+      "noncomparability coordinates",
+      "curvature mismatch"
+    ],
+    "empirical_observables": [
+      "indirectly via compare outputs applied to physics-facing packets"
+    ],
+    "surrogate_observables": [
+      "comparison-legality burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_same_same_comparator=(D_same_same_comparator,A_same_same_comparator,L_same_same_comparator,X_same_same_comparator,Pi_same_same_comparator,O_same_same_comparator,G_same_same_comparator,U_same_same_comparator,B_same_same_comparator,C_same_same_comparator,rho_same_same_comparator,W_same_same_comparator,Prov_same_same_comparator)",
+    "beta_same_same_comparator=(D_same_same_comparator,A_same_same_comparator,G_same_same_comparator,U_same_same_comparator,B_same_same_comparator,C_same_same_comparator,lambda_same_same_comparator,Prov_same_same_comparator)",
+    "rho_same_same_comparator=(rho_{packet,same_same_comparator},rho_{source,same_same_comparator})",
+    "Pi_same_same_comparator:=['packet pair -> common readable coordinates']",
+    "Obs_same_same_comparator:=['indirectly via compare outputs applied to physics-facing packets']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

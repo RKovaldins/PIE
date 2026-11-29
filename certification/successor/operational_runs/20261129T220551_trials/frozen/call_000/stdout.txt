@@ -1,0 +1,1 @@
+{"status": "RETURNED", "trace": ["3", "4", "18", "47", "119", "292", "710"], "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\whole_manuscript\\frozen\\objects\\d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py", "construction": {}}

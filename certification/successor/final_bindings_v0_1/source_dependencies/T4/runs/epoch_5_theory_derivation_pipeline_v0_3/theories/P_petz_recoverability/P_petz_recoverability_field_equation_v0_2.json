@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_petz_recoverability",
+  "label": "Petz / Approximate Recoverability",
+  "field_symbol": "F_petz_recoverability",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_petz_recoverability(Phi_petz_recoverability,Pi_petz_recoverability)=S_route(P_pack_petz_recoverability,I_X_petz_recoverability,T_cont_petz_recoverability; channel projection, recovery map, fidelity witness)",
+  "stationarity_equations": [
+    "delta S_petz_recoverability/delta Phi_petz_recoverability=0",
+    "delta S_petz_recoverability/delta Pi_petz_recoverability=0",
+    "partial_mu J_carry_petz_recoverability^mu=0",
+    "delta^2 S_petz_recoverability\\to Mode_petz_recoverability"
+  ],
+  "component_family_equations": [
+    "F_petz_recoverability_input_state=Proj_input_state(delta S_petz_recoverability/delta Phi_petz_recoverability)=0",
+    "F_petz_recoverability_projected_state=Proj_projected_state(delta S_petz_recoverability/delta Phi_petz_recoverability)=0",
+    "F_petz_recoverability_recovered_state=Proj_recovered_state(delta S_petz_recoverability/delta Phi_petz_recoverability)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "different channels need not be equivalent"
+    ],
+    "mismatch_rule": [
+      "missing recovery map blocks compare"
+    ],
+    "unresolved_structure_rule": [
+      "recoverability bound satisfied"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

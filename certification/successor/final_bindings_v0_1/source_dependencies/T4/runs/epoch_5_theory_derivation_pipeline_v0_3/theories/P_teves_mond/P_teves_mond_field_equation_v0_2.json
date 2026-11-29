@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_teves_mond",
+  "label": "TeVeS / MOND",
+  "field_symbol": "F_teves_mond",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_teves_mond(Phi_teves_mond,Pi_teves_mond)=S_route(P_pack_teves_mond,I_X_teves_mond,T_cont_teves_mond; the reconciler law is deformed in the low-acceleration face instead of importing cold dark matter as a primitive burden)",
+  "stationarity_equations": [
+    "delta S_teves_mond/delta Phi_teves_mond=0",
+    "delta S_teves_mond/delta Pi_teves_mond=0",
+    "partial_mu J_carry_teves_mond^mu=0",
+    "delta^2 S_teves_mond\\to Mode_teves_mond"
+  ],
+  "component_family_equations": [
+    "F_teves_mond_acceleration_scale_selector=Proj_acceleration_scale_selector(delta S_teves_mond/delta Phi_teves_mond)=0",
+    "F_teves_mond_interpolation_function=Proj_interpolation_function(delta S_teves_mond/delta Phi_teves_mond)=0",
+    "F_teves_mond_tensor_vector_scalar_transport=Proj_tensor_vector_scalar_transport(delta S_teves_mond/delta Phi_teves_mond)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "unabsorbed cosmological burden remains carried"
+    ],
+    "mismatch_rule": [
+      "same galactic readout can fail on lensing or cosmological structure"
+    ],
+    "unresolved_structure_rule": [
+      "full microphysical or cosmological completion is not exhausted by the MOND face"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

@@ -1,0 +1,35 @@
+{
+  "contract_identity": "RecoverableUnderstanding::d071057f09406866d196",
+  "request_digest": "9280a001f561296ed39810ac6a2387987ad7873f34c8ec80816c5c965914107c",
+  "input_paths": [],
+  "actual_results": [
+    {
+      "port": "RecoverableUnderstandingResult",
+      "recoverable_understanding_processed": true,
+      "action": "fibre",
+      "case_source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/whole_manuscript_certification_successor_v0_1/binding_closure_v0_1/LAW_FIBRE_CASE.json",
+        "sha256": "ed62ba9405c3490d53ca840e26dcd7603697749950aa9ae28d650c486bd60395"
+      },
+      "readout": {
+        "equivalent": true,
+        "separated": true,
+        "lawful_identity": true,
+        "residue": "identity promotion compatible with separating witness",
+        "role": "T10 same role inventory with different composition and theorem histories",
+        "family": "finite increment/double laws on admitted natural inputs 0..3",
+        "scope": "DECLARED_FINITE_FIBRE_CONVENTION"
+      },
+      "scope": "SCOPED_RETURN_NOT_SEMANTIC_TRUTH_OR_SCIENTIFIC_CERTIFICATION"
+    }
+  ],
+  "executed_step_count": 1,
+  "unaffected_history_preserved": true,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [],
+  "observed_values": {
+    "recoverable_understanding_processed": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER"
+}

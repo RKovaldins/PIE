@@ -1,0 +1,64 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_warped_brane_sms",
+  "label": "Warped Brane / SMS Effective Equation",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "bulk-to-brane projection with explicit residue carry"
+  ],
+  "operator_family": [
+    "warped bulk geometry",
+    "projected brane dynamics",
+    "Weyl residue"
+  ],
+  "closure_rule": [
+    "bulk residue must remain carried"
+  ],
+  "selection_rule": [
+    "unrecovered bulk Weyl structure remains active"
+  ],
+  "projection_route": [
+    "effective-field comparison"
+  ],
+  "empirical_observables": [
+    "projection-plus-residue grammar"
+  ],
+  "engine_equations": [
+    "Cat_warped_brane_sms\\subseteq D_warped_brane_sms",
+    "Pi_star_warped_brane_sms=\\mu(Cat_warped_brane_sms)=\\arg\\min_{\\Pi\\in Cat_warped_brane_sms}E_{face,warped_brane_sms}[\\Pi]",
+    "P_pack_warped_brane_sms=Pi_star_warped_brane_sms X_warped_brane_sms Pi_star_warped_brane_sms",
+    "d2(P_pack_warped_brane_sms)=(Y_minus_warped_brane_sms,Y_plus_warped_brane_sms)",
+    "Fer_warped_brane_sms(Y_minus_warped_brane_sms,Y_plus_warped_brane_sms)=Y_rec_warped_brane_sms",
+    "Close_one_warped_brane_sms(X_warped_brane_sms)=Close(Fer_warped_brane_sms(d2(P_pack_warped_brane_sms)))",
+    "I_X_warped_brane_sms=bridge(Pi_warped_brane_sms,Obs_warped_brane_sms,rho_warped_brane_sms)",
+    "T_cont_warped_brane_sms=select(C_warped_brane_sms,B_warped_brane_sms,Obs_warped_brane_sms)",
+    "J_carry_warped_brane_sms=J(T_cont_warped_brane_sms,I_X_warped_brane_sms)",
+    "partial_mu J_carry_warped_brane_sms^mu=0",
+    "v_signal_warped_brane_sms=v(T_cont_warped_brane_sms,I_X_warped_brane_sms),\\ |v_signal_warped_brane_sms|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "bulk and brane are not identical"
+    ],
+    "mismatch_rule": [
+      "full bulk reconstruction unavailable"
+    ],
+    "unresolved_structure_rule": [
+      "effective 4D law with explicit residue"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_fR_gravity",
+  "label": "f(R) Gravity",
+  "field_symbol": "F_fR_gravity",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_fR_gravity(Phi_fR_gravity,Pi_fR_gravity)=S_route(P_pack_fR_gravity,I_X_fR_gravity,T_cont_fR_gravity; GR is recovered when f(R) -> R - 2 Lambda or f_R -> 1 on the admitted face)",
+  "stationarity_equations": [
+    "delta S_fR_gravity/delta Phi_fR_gravity=0",
+    "delta S_fR_gravity/delta Pi_fR_gravity=0",
+    "partial_mu J_carry_fR_gravity^mu=0",
+    "delta^2 S_fR_gravity\\to Mode_fR_gravity"
+  ],
+  "component_family_equations": [
+    "F_fR_gravity_metric_variation=Proj_metric_variation(delta S_fR_gravity/delta Phi_fR_gravity)=0",
+    "F_fR_gravity_curvature_self_interaction=Proj_curvature_self_interaction(delta S_fR_gravity/delta Phi_fR_gravity)=0",
+    "F_fR_gravity_scalaron_transport=Proj_scalaron_transport(delta S_fR_gravity/delta Phi_fR_gravity)=0",
+    "F_fR_gravity_screening_admissibility_check=Proj_screening_admissibility_check(delta S_fR_gravity/delta Phi_fR_gravity)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "unscreened scalaron burden remains carried"
+    ],
+    "mismatch_rule": [
+      "same macroscopic response can hide different screening liabilities"
+    ],
+    "unresolved_structure_rule": [
+      "full dark-sector replacement is not exhausted by curvature deformation alone"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_runner",
+  "label": "PIE Runner",
+  "field_symbol": "F_runner",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_runner(Phi_runner,Pi_runner)=S_route(P_pack_runner,I_X_runner,T_cont_runner; projection -> readout -> residue -> repair -> closure -> seed, Sigma -> Z -> C_ab -> D_ab -> D_ab^(2))",
+  "stationarity_equations": [
+    "delta S_runner/delta Phi_runner=0",
+    "delta S_runner/delta Pi_runner=0",
+    "partial_mu J_carry_runner^mu=0",
+    "delta^2 S_runner\\to Mode_runner"
+  ],
+  "component_family_equations": [
+    "F_runner_projection_bridge=Proj_projection_bridge(delta S_runner/delta Phi_runner)=0",
+    "F_runner_readability_null=Proj_readability_null(delta S_runner/delta Phi_runner)=0",
+    "F_runner_lawful_comparator=Proj_lawful_comparator(delta S_runner/delta Phi_runner)=0",
+    "F_runner_hessian_audit=Proj_hessian_audit(delta S_runner/delta Phi_runner)=0",
+    "F_runner_carry_residue=Proj_carry_residue(delta S_runner/delta Phi_runner)=0",
+    "F_runner_closure_selection=Proj_closure_selection(delta S_runner/delta Phi_runner)=0",
+    "F_runner_epoch_reseed=Proj_epoch_reseed(delta S_runner/delta Phi_runner)=0",
+    "F_runner_counterfactual_branching=Proj_counterfactual_branching(delta S_runner/delta Phi_runner)=0",
+    "F_runner_constraint_admissibility=Proj_constraint_admissibility(delta S_runner/delta Phi_runner)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "non-comparable structure is carried as nu_ab and comparable disagreement is carried as rho_ab"
+    ],
+    "mismatch_rule": [
+      "cycle-phase mismatch is quotient metadata; substantive disagreement remains in admission and identity transport sectors"
+    ],
+    "unresolved_structure_rule": [
+      "final non-quotient ontology split remains open until the imported-theory tournament forces it"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

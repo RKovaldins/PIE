@@ -1,0 +1,23 @@
+{
+  "contract_identity": "Verify::cfc5fc194d0fbbd839f8",
+  "executed_step_count": 4,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [],
+  "observed_values": {
+    "verification_complete": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+  "execution_witness": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\21184cce8d2fea9d24226e454b20d780451ba93d47158073680541dcaf136ecd.json",
+    "sha256": "814944d00260b02bc67d0e7e7cc31e4e1a3e4c65cbef9631f5b70262e0ff83d9"
+  },
+  "output": {
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\21184cce8d2fea9d24226e454b20d780451ba93d47158073680541dcaf136ecd.json",
+      "sha256": "814944d00260b02bc67d0e7e7cc31e4e1a3e4c65cbef9631f5b70262e0ff83d9"
+    },
+    "pointer": "/actual_results/3",
+    "status": "SOURCE_BOUND_OUTPUT_EXCEEDS_INLINE_APERTURE"
+  }
+}

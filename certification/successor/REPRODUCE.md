@@ -13,9 +13,9 @@ bindings. It leaves the original candidate code and eight operational cases inta
 
 ## What the kernels checked
 
-[SuccessorTarget.lean](formal/SuccessorTarget.lean) states the submitted proposition.
+[FinalTarget.lean](formal/FinalTarget.lean) states the submitted proposition.
 [SuccessorDefs.lean](formal/SuccessorDefs.lean) supplies its additional component
-statements. [SUCCESSOR_CHECKER_RESULT.json](SUCCESSOR_CHECKER_RESULT.json) binds
+statements. [FINAL_CHECKER_RESULT.json](FINAL_CHECKER_RESULT.json) binds
 the actual challenge/solution exports, configurations, compiler sources and
 three kernel returns. The original axiom whitelist is unchanged:
 `propext`, `Classical.choice`, `Quot.sound`.
@@ -87,8 +87,9 @@ See [ACTUAL_PROGRAM_BINDINGS.json](ACTUAL_PROGRAM_BINDINGS.json),
 [ActualPrograms.lean](formal/ActualPrograms.lean) and
 [ActualMinimality.lean](formal/ActualMinimality.lean).
 
-The universal refinement of the frozen Python/SymPy constructor and the
-Python/Fraction execution adapter remains open. Output certificates establish
+The universal refinement of the frozen Python/SymPy constructor remains open.
+Python/Fraction execution and the translation adapter are declared trusted
+boundaries. Output certificates establish
 the particular emitted programs' stated properties. The implementation boundary
 is explicit in [IMPLEMENTATION_BINDINGS.json](IMPLEMENTATION_BINDINGS.json).
 
@@ -119,6 +120,94 @@ previously scoped translations. Definitions, conditional theorems, observations,
 hypotheses and design commitments keep their respective roles. Open source and
 implementation bindings remain in the final verdict.
 
+## T10 and C34 closure
+
+The stronger target retains the entire preceding accepted target and adds the
+actual conditional law-recovery theorem and the finite probe-isolation theorem.
+[LawRecovery.lean](formal/LawRecovery.lean) keeps role traces, composition,
+ordered provenance and residue links distinct. When those traces are sufficient
+and sorting preserves them, a quotient decoder recovers the operative law class.
+The same role inventory can support different compositions; a concrete
+increment/double example proves that difference. All indistinguishable law
+alternatives remain in the surviving fibre.
+
+[LawExecution.lean](formal/LawExecution.lean) supplies the explicit composition
+join: locally recovered role operations and a recovered ordered program imply
+equal execution histories at every finite step, and hence recovery of the law
+class. This proof derives history equality from the component semantics.
+Its additional original three-kernel return is
+[COMPOSITION_CHECKER_RESULT.json](COMPOSITION_CHECKER_RESULT.json).
+
+[FiniteProbe.lean](formal/FiniteProbe.lean) constructs a finite separating
+schedule from a finite target-distinct candidate family, even when the admitted
+probe vocabulary is infinite. Its executable list recursion retains exactly
+the candidates compatible with the actual returns and isolates the target
+under the stated separation and joint-execution premises. The four-policy
+table, injective joint reading and four execution outcomes are proved.
+
+The original five controls passed again from an unchanged isolated script copy.
+The existing gremlin selected and incorporated probes and emitted programs in
+six further exact-rational fixture cases; their observed traces matched the
+independent source calculations. PIE's native finite-fibre operation also
+registered the same role inventory together with separating composition and
+history coordinates. These are scoped execution witnesses in
+[EVIDENCE.json](binding_closure_v0_1/EVIDENCE.json).
+
+The preceding eleven raw entries are reconciled in
+[BINDING_LEDGER.json](BINDING_LEDGER.json). The first reconciliation identified three obligations. The current pass binds C06 and the fixed T4 application. Universal implementation refinement of the existing constructor remains open.
+The T2 adequacy relation is an application premise. Interpreter/adapter layers
+are explicit trusted boundaries. The old T12 bucket did not identify another
+failed inference and is retained as a scope note. Every prior entry has a
+recorded disposition; the original ledger is preserved under
+`binding_closure_v0_1/prior_ledger/`.
+
+The native Colosseum result continues to describe the unchanged constructor and
+the original operational predicates. The new formal extension has a separate
+actual return from the original three-kernel Comparator.
+
+## C06, T4 and the remaining implementation binding
+
+[NumericalCascade.lean](formal/NumericalCascade.lean) formalizes the complete
+declared algebraic cascade: rank counts, conjugate faces, retained/residual
+normalization, fine-structure pullback, mass/force definitions and coherent
+unit/compensating-scale transformations. Native ResearchDiscovery reran the
+eleven original constructions and the inverse four-condition/deletion trials.
+The source-bound native witness is
+[C06_NATIVE_WITNESS.json](final_bindings_v0_1/C06_NATIVE_WITNESS.json).
+
+The fixed Epoch-5 T4 application now has two isolated 16-item recovery processes,
+committed before comparison, sixteen held-out replays, twenty-six registered
+decoy/boundary separations, deletion controls, alpha-renaming transport and
+withheld-channel noninterference. Unexported ancestry remains a raw ghost fibre.
+The historically excluded null-operator-to-CORE ownership claim retains its
+original scope. See [T4_EVIDENCE.json](final_bindings_v0_1/T4_EVIDENCE.json).
+
+[ConstructorRefinement.lean](formal/ConstructorRefinement.lean) proves that the
+increasing-subspace loop stops within the declared dimension bound, that its
+equal-rank stop is the least task frame, and that the right-inverse construction
+produces an idempotent projector. The existing all-word output and eight-program
+minimality certificates remain in the full target.
+
+The complete constructor's universal code/model correspondence has not been
+proved. The actual SymPy row reduction, nullspace, solve and inverse calls, and
+the complete Python admission/emission paths, still require their refinement
+binding. They have not been added to the trusted base. Consequently the final
+whole-manuscript verdict remains **NEEDS_BINDINGS**, with one canonical open
+obligation, B03. Its exact source call graph and proof boundary are in
+[CONSTRUCTOR_REFINEMENT.json](final_bindings_v0_1/CONSTRUCTOR_REFINEMENT.json).
+
+The original eight operational cases and the independent eight-case field were
+rerun. Their complete actual returns and the native Verify_2 comparison accompany
+the final result. All ten operational predicates pass, and the matched-parent
+Hessian difference is zero. The original frozen experiment is preserved byte for byte.
+
+The `ancestral` replication command runs the original T4 recovery functions
+against the included operative descendants in two isolated receiver processes.
+The registered inputs, commitments, held-out results and decoys are retained in
+`final_bindings_v0_1/`. C06's original producer, inputs and case definition are
+copied under `final_bindings_v0_1/source_dependencies/C06/`; the native execution
+witness records the complete ResearchDiscovery composition and its returns.
+
 ## Replication
 
 From the publication checkout, after the existing dependency setup:
@@ -127,6 +216,7 @@ From the publication checkout, after the existing dependency setup:
 python reproduce/successor.py hashes
 python reproduce/successor.py trials
 python reproduce/successor.py adversarial
+python reproduce/successor.py ancestral
 python reproduce/successor.py formal --lean-bin local_tooling/lean-4.36.0-windows/bin --mathlib-root local_tooling/mathlib-v4.36.0
 ```
 

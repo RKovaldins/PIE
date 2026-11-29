@@ -15,7 +15,7 @@ import time
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('command',choices=['formal','trials','adversarial','hashes'])
+    p.add_argument('command',choices=['formal','trials','adversarial','ancestral','hashes'])
     p.add_argument('--publication-root',type=Path)
     p.add_argument('--lean-bin',type=Path)
     p.add_argument('--mathlib-root',type=Path)
@@ -37,6 +37,18 @@ def main():
     target_manifest=json.loads((out/'SUCCESSOR_TARGETS.json').read_text())
     target_manifest['statement']['path']=str(out/'formal/SuccessorTarget.lean')
     (out/'SUCCESSOR_TARGETS.json').write_text(json.dumps(target_manifest,indent=2)+'\n')
+    if (source/'BINDING_TARGETS.json').exists():
+        current=json.loads((source/'BINDING_TARGETS.json').read_text())
+        current['statement']['path']=str(out/'formal/BindingTarget.lean')
+        (out/'BINDING_TARGETS.json').write_text(json.dumps(current,indent=2)+'\n')
+    if (source/'COMPOSITION_TARGETS.json').exists():
+        current=json.loads((source/'COMPOSITION_TARGETS.json').read_text())
+        current['statement']['path']=str(out/'formal/LawExecution.lean')
+        (out/'COMPOSITION_TARGETS.json').write_text(json.dumps(current,indent=2)+'\n')
+    if (source/'FINAL_TARGETS.json').exists():
+        current=json.loads((source/'FINAL_TARGETS.json').read_text())
+        current['statement']['path']=str(out/'formal/FinalTarget.lean')
+        (out/'FINAL_TARGETS.json').write_text(json.dumps(current,indent=2)+'\n')
     env=os.environ.copy()
     env['PIE_PUBLICATION_ROOT']=str(pub)
     env['PIE_ORIGINAL_CERT_ROOT']=str(pub/'certification/initial')
@@ -46,9 +58,18 @@ def main():
         if not args.lean_bin or not args.mathlib_root:p.error('formal requires --lean-bin and --mathlib-root')
         run([sys.executable,'rebuild_sources.py','--lean-bin',args.lean_bin,'--mathlib-root',args.mathlib_root])
         run([sys.executable,'run_original_checker.py'])
-        run([sys.executable,'run_successor_checker.py'])
+        if (out/'FINAL_TARGETS.json').exists():run([sys.executable,'run_final_checker.py'])
+        else:
+            run([sys.executable,'run_successor_checker.py'])
+            if (out/'BINDING_TARGETS.json').exists():run([sys.executable,'run_binding_checker.py'])
+            if (out/'COMPOSITION_TARGETS.json').exists():run([sys.executable,'run_composition_checker.py'])
     elif args.command=='trials':run([sys.executable,'replay_operational.py'])
     elif args.command=='adversarial':run([sys.executable,'adversarial_trials.py'])
+    elif args.command=='ancestral':
+        evidence=source/'final_bindings_v0_1'
+        env['PIE_SOURCE_ROOT']=str(evidence/'source_dependencies/T4')
+        env['PIE_BINDING_OUTPUT']=str(out/'ancestral')
+        run([sys.executable,evidence/'ancestral_evidence.py'])
     else:
         import hashlib,gzip
         manifest=json.loads((source/'PUBLICATION_MANIFEST.json').read_text())

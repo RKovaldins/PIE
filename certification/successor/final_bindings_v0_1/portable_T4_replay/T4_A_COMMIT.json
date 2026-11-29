@@ -1,0 +1,48 @@
+{
+  "source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\source_dependencies\\T4\\EPOCH 5\\specialized tools\\run_epoch_5_blinded_ancestral_identifiability_audit_v0_1.py",
+    "sha256": "8014f310daa1cf9979bff7aa64bc8d0b75ee89da28a90a2c35b6be227c7bb0bf"
+  },
+  "input": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\portable_T4_replay\\T4_A_INPUT.json",
+    "sha256": "5a67b57ea9f2ac66604fe35fbf1804fbc1e5f9cc6a54ea46f7cb99dd10cdeda5"
+  },
+  "readout": {
+    "payload": {
+      "shared_branch_basis": [
+        "A_k",
+        "B_k",
+        "C_k",
+        "D_k",
+        "G_k",
+        "Prov_k",
+        "U_k",
+        "lambda_k"
+      ],
+      "shared_route_slots": [
+        "I_X",
+        "J_carry",
+        "P_pack",
+        "T_cont",
+        "delta2S",
+        "deltaS",
+        "partial_mu"
+      ],
+      "shared_stationarity_slots": [
+        "delta2S",
+        "deltaPhi",
+        "deltaPi",
+        "deltaS",
+        "partial_mu"
+      ],
+      "shared_component_floor": 3,
+      "shared_observable_floor": 1
+    },
+    "fingerprint": "524c63cab959eae954705d2ad040d42a66eb815e0e8225b53d8e196d35c60cfb"
+  },
+  "receiver_globals": [
+    "json",
+    "hashlib",
+    "Python builtins"
+  ]
+}

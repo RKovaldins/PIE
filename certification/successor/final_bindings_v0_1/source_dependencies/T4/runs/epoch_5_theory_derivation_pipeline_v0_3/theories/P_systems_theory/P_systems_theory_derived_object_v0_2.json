@@ -1,0 +1,146 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_systems_theory",
+  "label": "Behavioral Systems Theory",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_systems_theory_v0_3.json",
+  "packet_sha256": "dd1b696ea5c703d9f82b44f97edc0c71714b991647d0cdcb548564a4c3953aa6",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_systems_theory",
+  "projection_symbol": "Pi_systems_theory",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "manifest behavior with latent completion and admissible trajectory grammar",
+      "regime": "structural_bridge",
+      "scale": "open systems / trajectory space / latent-manifest split",
+      "domain_exclusions": [
+        "not a complete microscopic ontology by itself"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "behavior defined as admissible trajectories",
+        "manifest behavior obtained by latent elimination",
+        "open-system boundary is primitive to the description"
+      ],
+      "starting_objects": [
+        "full behavior B_full subseteq W x L",
+        "manifest behavior B = {w : exists l, (w,l) in B_full}",
+        "R(d/dt)w = 0 trajectory law"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "behavioral system symmetries"
+      ],
+      "gauge_freedoms": [
+        "presentation freedom"
+      ],
+      "quotient_structure": [
+        "different equations can be quotient faces over same behavior"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "trajectory coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "open trajectory systems"
+      ],
+      "limits": [
+        "not all latent completions are comparable"
+      ],
+      "low_energy_recovery": [
+        "manifest behavior preserved under lawful elimination"
+      ],
+      "boundary_conditions": [
+        "boundary ports and admissibility declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "compare on manifest behavior, not raw presentation"
+      ],
+      "admissibility_rule": [
+        "latent elimination must be lawful"
+      ],
+      "selection_rule": [
+        "boundary / trajectory face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Willems behavioral systems import via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "full behavior -> manifest behavior"
+      ],
+      "ancestry_notes": [
+        "behavioral equivalence under admissible elimination"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "latent completion remains carried"
+      ],
+      "mismatch_rule": [
+        "different equation presentations"
+      ],
+      "unresolved_structure_rule": [
+        "latent structure not exhausted by manifest readout"
+      ]
+    },
+    "rho_k_source": [
+      "latent structure not exhausted by manifest readout",
+      "not a complete microscopic ontology by itself"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "full behavior -> manifest behavior"
+    ],
+    "measurement_route": [
+      "trajectory witness comparison"
+    ],
+    "readout_route": [
+      "admitted trajectory classes"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "manifest behavior",
+      "trajectory family",
+      "boundary conditions"
+    ],
+    "empirical_observables": [
+      "same manifest behavior under different presentations"
+    ],
+    "surrogate_observables": [
+      "trajectory-level equivalence"
+    ]
+  },
+  "derived_object_equations": [
+    "O_systems_theory=(D_systems_theory,A_systems_theory,L_systems_theory,X_systems_theory,Pi_systems_theory,O_systems_theory,G_systems_theory,U_systems_theory,B_systems_theory,C_systems_theory,rho_systems_theory,W_systems_theory,Prov_systems_theory)",
+    "beta_systems_theory=(D_systems_theory,A_systems_theory,G_systems_theory,U_systems_theory,B_systems_theory,C_systems_theory,lambda_systems_theory,Prov_systems_theory)",
+    "rho_systems_theory=(rho_{packet,systems_theory},rho_{source,systems_theory})",
+    "Pi_systems_theory:=['full behavior -> manifest behavior']",
+    "Obs_systems_theory:=['same manifest behavior under different presentations']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

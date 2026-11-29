@@ -1,0 +1,150 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_seiberg_electric",
+  "label": "Seiberg electric SQCD",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_seiberg_electric_v0_1.json",
+  "packet_sha256": "1ec06736b8fa217e98037b000f7efa2f22d4d538a75b066236b5e53d292f31cf",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_seiberg_electric",
+  "projection_symbol": "Pi_seiberg_electric",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "IR-equivalent supersymmetric non-Abelian gauge theory, electric description",
+      "regime": "equivalence_control",
+      "scale": "structural/control",
+      "domain_exclusions": [
+        "outside Seiberg duality window",
+        "full UV identity with magnetic description"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "electric SQCD presentation",
+        "same IR physics is the relevant face",
+        "duality window declared"
+      ],
+      "starting_objects": [
+        "SU(N_c) electric gauge group",
+        "Q, Qtilde matter fields",
+        "IR operator spectrum"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "supersymmetric non-Abelian gauge symmetry",
+        "global-charge structure"
+      ],
+      "gauge_freedoms": [
+        "electric gauge presentation"
+      ],
+      "quotient_structure": [
+        "electric and magnetic UV names are quotient faces over shared IR behavior"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "electric variables"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "Seiberg duality regime",
+        "IR / long-distance readout face"
+      ],
+      "limits": [
+        "not exact UV identity"
+      ],
+      "low_energy_recovery": [
+        "magnetic and electric descriptions recover same IR physics"
+      ],
+      "boundary_conditions": [
+        "duality window declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "same-IR equivalence only inside declared duality regime"
+      ],
+      "admissibility_rule": [
+        "operator and anomaly matching required"
+      ],
+      "selection_rule": [
+        "compare on the IR face, not raw UV field names"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "exact_equivalence_control",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "control"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Seiberg duality reference via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "electric -> IR face"
+      ],
+      "ancestry_notes": [
+        "'t Hooft anomaly matching preserved across dual descriptions"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "UV presentation difference remains carried"
+      ],
+      "mismatch_rule": [
+        "gauge group and field names differ at UV face"
+      ],
+      "unresolved_structure_rule": [
+        "electric UV ontology is not magnetic UV ontology"
+      ]
+    },
+    "rho_k_source": [
+      "electric UV ontology is not magnetic UV ontology",
+      "outside Seiberg duality window",
+      "full UV identity with magnetic description"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "electric UV presentation -> IR fixed-physics face"
+    ],
+    "measurement_route": [
+      "operator matching / anomaly matching / correlator equivalence"
+    ],
+    "readout_route": [
+      "shared IR observables and operator content"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "IR operator content",
+      "correlator structure",
+      "global-charge matching"
+    ],
+    "empirical_observables": [
+      "same long-distance physics within duality window"
+    ],
+    "surrogate_observables": [
+      "shared IR behavior"
+    ]
+  },
+  "derived_object_equations": [
+    "O_seiberg_electric=(D_seiberg_electric,A_seiberg_electric,L_seiberg_electric,X_seiberg_electric,Pi_seiberg_electric,O_seiberg_electric,G_seiberg_electric,U_seiberg_electric,B_seiberg_electric,C_seiberg_electric,rho_seiberg_electric,W_seiberg_electric,Prov_seiberg_electric)",
+    "beta_seiberg_electric=(D_seiberg_electric,A_seiberg_electric,G_seiberg_electric,U_seiberg_electric,B_seiberg_electric,C_seiberg_electric,lambda_seiberg_electric,Prov_seiberg_electric)",
+    "rho_seiberg_electric=(rho_{packet,seiberg_electric},rho_{source,seiberg_electric})",
+    "Pi_seiberg_electric:=['electric UV presentation -> IR fixed-physics face']",
+    "Obs_seiberg_electric:=['same long-distance physics within duality window']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

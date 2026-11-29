@@ -1,0 +1,148 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_null_readability_operator",
+  "label": "Null Readability Operator",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_11\\P_null_readability_operator_v0_1.json",
+  "packet_sha256": "37a00ebf681e105b8122325924368b7f43d84b4d226bd009525dc40a1b63deae",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_null_readability_operator",
+  "projection_symbol": "Pi_null_readability_operator",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "aperture-relative readability operator: decides what structure is visible, hidden, or null on the admitted compare face without collapsing hidden structure to zero",
+      "regime": "structural_bridge",
+      "scale": "projection / aperture / compare-admission regime",
+      "domain_exclusions": [
+        "not ontological annihilation",
+        "not the claim that unreadable structure is absent"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "readability is relative to an aperture and transport route",
+        "null means unreadable on the admitted screen, not necessarily nonexistent in the interior"
+      ],
+      "starting_objects": [
+        "test object V",
+        "screen projector q",
+        "rank/transport map R",
+        "observer/aperture data u"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "equivalent internal states may share one readable face under one aperture"
+      ],
+      "gauge_freedoms": [
+        "aperture-relative presentation freedom with kernel preserved"
+      ],
+      "quotient_structure": [
+        "same readable face does not imply identical hidden complement"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "readable/null coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "compare only after readable/null split has been typed explicitly"
+      ],
+      "limits": [
+        "different apertures can promote different readable residues without contradiction"
+      ],
+      "low_energy_recovery": [
+        "manifest behavior must agree on the admitted readable face even when hidden structure differs"
+      ],
+      "boundary_conditions": [
+        "aperture and projector explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "class promotion requires null/readable distinction to remain explicit and recoverable"
+      ],
+      "admissibility_rule": [
+        "treating null as zero before transport or quotient is illegal"
+      ],
+      "selection_rule": [
+        "readable screen face is the compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Null readability operator import from system compare core, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "candidate structure -> readable face plus null kernel residue"
+      ],
+      "ancestry_notes": [
+        "projection and null-control receipts must survive any same-same claim"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "unreadable but extant structure remains carried null residue"
+      ],
+      "mismatch_rule": [
+        "same readable output can hide different null kernels"
+      ],
+      "unresolved_structure_rule": [
+        "null/readable split may remain aperture-dependent even after a successful compare"
+      ]
+    },
+    "rho_k_source": [
+      "null/readable split may remain aperture-dependent even after a successful compare",
+      "not ontological annihilation",
+      "not the claim that unreadable structure is absent"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "candidate structure -> readable screen face plus null kernel residue"
+    ],
+    "measurement_route": [
+      "test which parts of a candidate survive one lawful readout aperture"
+    ],
+    "readout_route": [
+      "readability witness, null witness, and carried hidden residue"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "kernel size",
+      "readable rank",
+      "screen dependence"
+    ],
+    "empirical_observables": [
+      "indirectly via what can or cannot appear on the declared readout face"
+    ],
+    "surrogate_observables": [
+      "wrong-face compare burden"
+    ]
+  },
+  "derived_object_equations": [
+    "O_null_readability_operator=(D_null_readability_operator,A_null_readability_operator,L_null_readability_operator,X_null_readability_operator,Pi_null_readability_operator,O_null_readability_operator,G_null_readability_operator,U_null_readability_operator,B_null_readability_operator,C_null_readability_operator,rho_null_readability_operator,W_null_readability_operator,Prov_null_readability_operator)",
+    "beta_null_readability_operator=(D_null_readability_operator,A_null_readability_operator,G_null_readability_operator,U_null_readability_operator,B_null_readability_operator,C_null_readability_operator,lambda_null_readability_operator,Prov_null_readability_operator)",
+    "rho_null_readability_operator=(rho_{packet,null_readability_operator},rho_{source,null_readability_operator})",
+    "Pi_null_readability_operator:=['candidate structure -> readable screen face plus null kernel residue']",
+    "Obs_null_readability_operator:=['indirectly via what can or cannot appear on the declared readout face']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

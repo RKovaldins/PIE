@@ -1,0 +1,36 @@
+{
+  "schema": "successor-implementation-binding-v0.1",
+  "actual_programs": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ACTUAL_PROGRAM_BINDINGS.json",
+    "sha256": "18760d4ac3f371db91f91c537d076cc4cbee96a67e667ccabe84524ba536ca9c"
+  },
+  "actual_minimality": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ACTUAL_MINIMALITY_BINDINGS.json",
+    "sha256": "332506cc191d1aa352ea409f2743aa736d96e0e3886a170adf4953e2a9c1ae83"
+  },
+  "formal_semantics": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ConstructorSemantics.lean",
+      "sha256": "8c472eb230781032ec7092672ca9fd1b452b09848a614f8025401f2ac95c7f8c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ProgramMinimality.lean",
+      "sha256": "2271441cadb7510a92c673908f35f36fcc1b69d85f1bd136b3ba1df359fb1146"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\InquirySemantics.lean",
+      "sha256": "aa76cd50ac11086bdc645da51ceac6d80eeed86eccef22d0c80e7d49372bd166"
+    }
+  ],
+  "supported": [
+    "Every finite operation-word trace for all sources satisfying each actual observation packet.",
+    "Minimal sufficient frame ranks for eight actual emitted outputs.",
+    "Generic informative-probe existence and exact incorporation/fibre preservation under explicit premises."
+  ],
+  "remaining_bindings": [
+    "Universal refinement of the frozen constructor's row reduction, probe-selection and emission implementation.",
+    "External Python AST-to-Lean adapter and Python/Fraction interpreter semantics."
+  ],
+  "candidate_repairs": false,
+  "verdict": "NEEDS_BINDINGS"
+}

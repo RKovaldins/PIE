@@ -1,0 +1,482 @@
+[
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 5,
+    "observable_count": 5
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 4,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 9,
+    "observable_count": 8
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 4,
+    "observable_count": 3
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 9,
+    "observable_count": 5
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 6,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 4,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 4,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 3
+  },
+  {
+    "beta_keys": [
+      "A_k",
+      "B_k",
+      "C_k",
+      "D_k",
+      "G_k",
+      "Prov_k",
+      "U_k",
+      "lambda_k"
+    ],
+    "route_slots": [
+      "I_X",
+      "J_carry",
+      "P_pack",
+      "T_cont",
+      "delta2S",
+      "deltaS",
+      "partial_mu"
+    ],
+    "stationarity_slots": [
+      "delta2S",
+      "deltaPhi",
+      "deltaPi",
+      "deltaS",
+      "partial_mu"
+    ],
+    "component_family_count": 3,
+    "observable_count": 1
+  }
+]

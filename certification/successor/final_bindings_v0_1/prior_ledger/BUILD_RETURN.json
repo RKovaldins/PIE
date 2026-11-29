@@ -1,0 +1,303 @@
+{
+  "schema": "pie-executor-return-v0.1",
+  "contract_identity": "successor::pinned-Lean-compilation-and-original-Comparator",
+  "passed": true,
+  "executed_step_count": 14,
+  "actual_results": [
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T143928_1795955968975535600_WholeMain.json",
+        "sha256": "b75d196943adfff2e37d9a0be7d93ddb5e71b2b063280b385042eebaaa24759f"
+      },
+      "return": {
+        "module": "WholeMain",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\WholeMain.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\WholeMain.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 136.125,
+        "source_sha256": "dc4158963edc05d9398a77e2d4d632c0b4dbb2a82962ed483d5b82ce8933e496",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T143928_1795955968975535600_WholeMain.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T143928_1795955968975535600_WholeMain.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T150621_1795957581457192700_ExpandedMain.json",
+        "sha256": "f6185dc56278133ed07a523b5f4b77fa3cc8c89ad233384f5e9c679c0814454d"
+      },
+      "return": {
+        "module": "ExpandedMain",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ExpandedMain.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ExpandedMain.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 6.25,
+        "source_sha256": "1e3e232f5ebe732cedfb1368c1df84e3c0d626359116a65370dd3fe54120c95b",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T150621_1795957581457192700_ExpandedMain.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T150621_1795957581457192700_ExpandedMain.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195139_1795974699507442000_CovarianceDynamics.json",
+        "sha256": "932f2bf2411a4699704e4b68d72975d8cb9ddcf80c725647caa36e7f3a52775b"
+      },
+      "return": {
+        "module": "CovarianceDynamics",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\CovarianceDynamics.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\CovarianceDynamics.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 7.125,
+        "source_sha256": "5e83c59cbe4cb8d44153c7c93944c9b5812693ca52b1877f64ee77b0e3be02dd",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195139_1795974699507442000_CovarianceDynamics.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195139_1795974699507442000_CovarianceDynamics.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195947_1795975187552030600_StochasticModes.json",
+        "sha256": "4beb596357509f0268485cf5801552511f378835fd2ee2944ac84128dcfbd724"
+      },
+      "return": {
+        "module": "StochasticModes",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\StochasticModes.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\StochasticModes.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 12.875,
+        "source_sha256": "c55461491ca06df390fdb85c3c3ef715ba874fa0834cb7589271f2285114fe77",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195947_1795975187552030600_StochasticModes.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195947_1795975187552030600_StochasticModes.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T202500_1795976700557442400_NeuralJets.json",
+        "sha256": "8560ed479754bf0e6b90dcbea6c69cfc20a1f49b2c23ce41bcf8e91950492a4e"
+      },
+      "return": {
+        "module": "NeuralJets",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralJets.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralJets.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 351.9839999999999,
+        "source_sha256": "0d7f30ba765be139b08353fa7276e49eade51d9f685c2f08de6de5bba11a3cbe",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T202500_1795976700557442400_NeuralJets.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T202500_1795976700557442400_NeuralJets.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203208_1795977128217545900_NeuralClock.json",
+        "sha256": "6a7d190ce95caf944165603423cdfceeafe41d7cfdacefde79aa8cb3eedcf207"
+      },
+      "return": {
+        "module": "NeuralClock",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralClock.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralClock.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 5.5,
+        "source_sha256": "8fd8aab82a35a3ad249d2b085eb0d7ed7f39c4bc535bb7bb21a841766814e863",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203208_1795977128217545900_NeuralClock.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203208_1795977128217545900_NeuralClock.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T150103_1795957263075748500_ActualPrograms.json",
+        "sha256": "b4c9742f60e9c7c2ccc31f6ee97f3a5669b6b1f97c5f475b5e17ed4f6a530cd1"
+      },
+      "return": {
+        "module": "ActualPrograms",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ActualPrograms.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ActualPrograms.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 62.90600000000086,
+        "source_sha256": "8d61a22851b6819d089d43eab28fe95f24a2a686c48d1e364a1c7a6d08620e22",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T150103_1795957263075748500_ActualPrograms.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T150103_1795957263075748500_ActualPrograms.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195742_1795975062082065900_ActualMinimality.json",
+        "sha256": "aaf17f941c4e5a3af4e77278b491a0fb543344a9c3a2e22ba38513b6c37faf34"
+      },
+      "return": {
+        "module": "ActualMinimality",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ActualMinimality.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ActualMinimality.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 72.84300000000007,
+        "source_sha256": "be28913d09c67ffbab9c2edb0337f04ef8e2a1e31353ee813c7148c57c00fb4f",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195742_1795975062082065900_ActualMinimality.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195742_1795975062082065900_ActualMinimality.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T200238_1795975358533307900_BoundaryCountermodels.json",
+        "sha256": "3207a164e666acf9d8cfd4805f027a646e6c107a74b3f3f3afc6c95bde9c115a"
+      },
+      "return": {
+        "module": "BoundaryCountermodels",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BoundaryCountermodels.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BoundaryCountermodels.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 5.8279999999999745,
+        "source_sha256": "b80f34f773184947ce6f15bad9c8a6bc06eb10e0ba3379f7159dbc8fcd677a1c",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T200238_1795975358533307900_BoundaryCountermodels.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T200238_1795975358533307900_BoundaryCountermodels.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T201931_1795976371993553500_ResolutionReference.json",
+        "sha256": "cdbdf482bb413dc549a17de894712ff7d243f817081b0e9d1302ed03f640b3a4"
+      },
+      "return": {
+        "module": "ResolutionReference",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ResolutionReference.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ResolutionReference.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 5.2029999999999745,
+        "source_sha256": "5c5cadd2d09b8197da34baf57434a557643b59323a1702e7bd49f3b900eb2234",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T201931_1795976371993553500_ResolutionReference.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T201931_1795976371993553500_ResolutionReference.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203213_1795977133797430900_SuccessorDefs.json",
+        "sha256": "0f30f51930473a80188d4ae8bb2291c69e24a0d9829e721c6628f03081aac1c3"
+      },
+      "return": {
+        "module": "SuccessorDefs",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorDefs.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorDefs.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 8.891000000000076,
+        "source_sha256": "3d09b029bcfef544eee81c1089e8b1a51262af5bbca0136c7d68ebe84714b9dc",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203213_1795977133797430900_SuccessorDefs.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203213_1795977133797430900_SuccessorDefs.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203222_1795977142768627500_SuccessorTarget.json",
+        "sha256": "6a294e1e7dc571d21f19635346e2d75e0da3ead1da2cfacf6b52916a823feab4"
+      },
+      "return": {
+        "module": "SuccessorTarget",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorTarget.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorTarget.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 6.25,
+        "source_sha256": "368f0a43896f67240fda12b73a6373e5d4bf2cf00f4748a59ea29a2fb32d706f",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203222_1795977142768627500_SuccessorTarget.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203222_1795977142768627500_SuccessorTarget.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203308_1795977188145149700_SuccessorComponents.json",
+        "sha256": "0a3111726d4060b19ed76930e807f2ae6da6384e42be0cffaf6d9f3a8f4a825d"
+      },
+      "return": {
+        "module": "SuccessorComponents",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorComponents.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorComponents.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 6.530999999999949,
+        "source_sha256": "f0cb4245731b6700ead7c3050709472048262d2dacce181117237212b0a95c1c",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203308_1795977188145149700_SuccessorComponents.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203308_1795977188145149700_SuccessorComponents.stderr"
+      }
+    },
+    {
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203314_1795977194747999000_SuccessorMain.json",
+        "sha256": "c517a14a1d0a6690759f691af473b52378f3fcbf9ec4444dc45102be62e7b800"
+      },
+      "return": {
+        "module": "SuccessorMain",
+        "argv": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+          "-o",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorMain.olean",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorMain.lean"
+        ],
+        "exit": 0,
+        "elapsed_s": 5.717999999999847,
+        "source_sha256": "ffefed277cba2b35002918754426ec2904609531c610c6dbdfd18cb4d066662b",
+        "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203314_1795977194747999000_SuccessorMain.stdout",
+        "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203314_1795977194747999000_SuccessorMain.stderr"
+      }
+    }
+  ],
+  "produced_artifacts": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CERTIFICATION_ARTIFACT.zip",
+      "sha256": "5ce458f4ff622aaf55b5664938d846982b9c01083f50619f07ce2dabf3ffa4a8"
+    }
+  ],
+  "scope": "Actual successful source compilation and checked formal target; not whole-manuscript semantic certification.",
+  "checker": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\SUCCESSOR_CHECKER_RESULT.json",
+    "sha256": "6db78ed4dd6420c92ffccbbb345651655af544eb4d83beb75abde631d27e6545"
+  },
+  "recorder": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\prepare_certification_dependencies.py",
+    "sha256": "ddc94926f8790cfb4998e04a6d3b404534a580779f752f74ceda493dda50b249"
+  }
+}

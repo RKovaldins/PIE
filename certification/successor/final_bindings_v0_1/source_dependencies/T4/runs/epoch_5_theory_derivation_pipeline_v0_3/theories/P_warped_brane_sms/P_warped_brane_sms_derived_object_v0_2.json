@@ -1,0 +1,144 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_warped_brane_sms",
+  "label": "Warped Brane / SMS Effective Equation",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_warped_brane_sms_v0_1.json",
+  "packet_sha256": "7ee9b4566bf9f4539adc211157566ab559a1926c20e21851cbd8356d0ec23fef",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_warped_brane_sms",
+  "projection_symbol": "Pi_warped_brane_sms",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "higher-dimensional projection with explicit effective residue on the brane",
+      "regime": "structural_bridge",
+      "scale": "brane/bulk projection",
+      "domain_exclusions": [
+        "not full bulk reconstruction from brane observables alone"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "visible brane is a projected face",
+        "projected Weyl residue remains explicitly carried"
+      ],
+      "starting_objects": [
+        "warped metric ds^2 = e^{-2kr_c|phi|} eta dx dx + r_c^2 dphi^2",
+        "effective brane equation G = -Lambda_4 g + 8 pi G T + kappa_5^4 pi - E"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "bulk-to-brane projection freedom"
+      ],
+      "gauge_freedoms": [
+        "brane observables are quotient face over higher-dimensional mechanism"
+      ],
+      "quotient_structure": [
+        "brane coordinates"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "brane-effective domain"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "not exact bulk recovery"
+      ],
+      "limits": [
+        "effective 4D recovery under projected regime"
+      ],
+      "low_energy_recovery": [
+        "projection boundary declared"
+      ],
+      "boundary_conditions": [
+        "compare on projected effective law plus explicit residue"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "bulk residue must remain carried"
+      ],
+      "admissibility_rule": [
+        "effective brane face is the compare face"
+      ],
+      "selection_rule": [
+        "unrecovered bulk Weyl structure remains active"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "partial_reconciler",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Randall-Sundrum / Shiromizu-Maeda-Sasaki import via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "bulk -> brane effective law"
+      ],
+      "ancestry_notes": [
+        "projected residue must preserve ancestry of higher-dimensional bulk structure"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "bulk and brane are not identical"
+      ],
+      "mismatch_rule": [
+        "full bulk reconstruction unavailable"
+      ],
+      "unresolved_structure_rule": [
+        "effective 4D law with explicit residue"
+      ]
+    },
+    "rho_k_source": [
+      "effective 4D law with explicit residue",
+      "not full bulk reconstruction from brane observables alone"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "effective-field comparison"
+    ],
+    "measurement_route": [
+      "effective 4D projected equation"
+    ],
+    "readout_route": [
+      "brane Einstein tensor",
+      "local quadratic correction",
+      "projected Weyl residue"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "effective 4D gravity face"
+    ],
+    "empirical_observables": [
+      "projection-plus-residue grammar"
+    ],
+    "surrogate_observables": [
+      "brane/bulk covariance"
+    ]
+  },
+  "derived_object_equations": [
+    "O_warped_brane_sms=(D_warped_brane_sms,A_warped_brane_sms,L_warped_brane_sms,X_warped_brane_sms,Pi_warped_brane_sms,O_warped_brane_sms,G_warped_brane_sms,U_warped_brane_sms,B_warped_brane_sms,C_warped_brane_sms,rho_warped_brane_sms,W_warped_brane_sms,Prov_warped_brane_sms)",
+    "beta_warped_brane_sms=(D_warped_brane_sms,A_warped_brane_sms,G_warped_brane_sms,U_warped_brane_sms,B_warped_brane_sms,C_warped_brane_sms,lambda_warped_brane_sms,Prov_warped_brane_sms)",
+    "rho_warped_brane_sms=(rho_{packet,warped_brane_sms},rho_{source,warped_brane_sms})",
+    "Pi_warped_brane_sms:=['effective-field comparison']",
+    "Obs_warped_brane_sms:=['projection-plus-residue grammar']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

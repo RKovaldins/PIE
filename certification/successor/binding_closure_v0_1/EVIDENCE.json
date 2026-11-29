@@ -1,0 +1,785 @@
+{
+  "schema": "T10-C34-existing-machinery-evidence-v0.1",
+  "passed": true,
+  "driver_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\recover_evidence.py",
+    "sha256": "423bdbe6c24d3e64c98ef3cff232379b8e0bdfff0cbd7ab30f1abf9908af6493"
+  },
+  "argv": [
+    "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "PIE_v2.0/piles/whole_manuscript_certification_successor_v0_1/binding_closure_v0_1/recover_evidence.py"
+  ],
+  "original_controls": {
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\manuscripts\\dichotomy_of_a_multifaceted_holonomy_v0_10_working_files\\probe_selection_controls.py",
+      "sha256": "c4fad0f8246b8b5d76c463c27e22137b90aa15ad08d3265fc0272b2cacb3a3d5"
+    },
+    "executed_copy": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\original_controls\\probe_selection_controls.py",
+      "sha256": "c4fad0f8246b8b5d76c463c27e22137b90aa15ad08d3265fc0272b2cacb3a3d5"
+    },
+    "exit": 0,
+    "stdout": "{\"passed\": true, \"checks\": 5, \"latent_models\": 8, \"answer_fibres\": 4}\n",
+    "result": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\original_controls\\PROBE_SELECTION_CONTROLS.json",
+      "sha256": "69289ff86fab5bc7fd0242af6a2d7ce1aba84faa3bdbb28e8f8fe63df6bae748"
+    }
+  },
+  "existing_implementation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+    "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+  },
+  "kernel": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+    "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+  },
+  "probe_cases": [
+    {
+      "dimension": 1,
+      "scope": "rational fixture, not a human or remote source trial",
+      "steps": [
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-1-0",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "1"
+              ],
+              "value": "2/3"
+            }
+          },
+          "rank_before": 0,
+          "rank_after": 1
+        }
+      ],
+      "frame_rank": 1,
+      "source_fibre": {
+        "dimension": 1,
+        "observations": 1,
+        "rank": 1,
+        "consistent": true,
+        "remaining_dimension": 0
+      },
+      "emitted_sha256": "5957a0b7b54c61a8a6a3a1f2c2bdd69a15ca1c8e42a3e9a0add75115b54d482d",
+      "passed": true
+    },
+    {
+      "dimension": 2,
+      "scope": "rational fixture, not a human or remote source trial",
+      "steps": [
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-2-0",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "1",
+                "0"
+              ],
+              "value": "2/3"
+            }
+          },
+          "rank_before": 0,
+          "rank_after": 1
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-2-1",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "1"
+              ],
+              "value": "3/2"
+            }
+          },
+          "rank_before": 1,
+          "rank_after": 2
+        }
+      ],
+      "frame_rank": 2,
+      "source_fibre": {
+        "dimension": 2,
+        "observations": 2,
+        "rank": 2,
+        "consistent": true,
+        "remaining_dimension": 0
+      },
+      "emitted_sha256": "0687dfcf4aec4f7af43431cb851524430e535261b4bfc773bd16766b8ab2495b",
+      "passed": true
+    },
+    {
+      "dimension": 3,
+      "scope": "rational fixture, not a human or remote source trial",
+      "steps": [
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-3-0",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "2/3"
+            }
+          },
+          "rank_before": 0,
+          "rank_after": 1
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-3-1",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "1",
+                "0"
+              ],
+              "value": "3/2"
+            }
+          },
+          "rank_before": 1,
+          "rank_after": 2
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-3-2",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "1"
+              ],
+              "value": "12/5"
+            }
+          },
+          "rank_before": 2,
+          "rank_after": 3
+        }
+      ],
+      "frame_rank": 3,
+      "source_fibre": {
+        "dimension": 3,
+        "observations": 3,
+        "rank": 3,
+        "consistent": true,
+        "remaining_dimension": 0
+      },
+      "emitted_sha256": "4defc5da1d3e89f181e8ef9855217d302636082e189abb13a0d19a5d1b4ed546",
+      "passed": true
+    },
+    {
+      "dimension": 4,
+      "scope": "rational fixture, not a human or remote source trial",
+      "steps": [
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-4-0",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "2/3"
+            }
+          },
+          "rank_before": 0,
+          "rank_after": 1
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-4-1",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "3/2"
+            }
+          },
+          "rank_before": 1,
+          "rank_after": 2
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-4-2",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              "value": "12/5"
+            }
+          },
+          "rank_before": 2,
+          "rank_after": 3
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-4-3",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              "value": "10/3"
+            }
+          },
+          "rank_before": 3,
+          "rank_after": 4
+        }
+      ],
+      "frame_rank": 4,
+      "source_fibre": {
+        "dimension": 4,
+        "observations": 4,
+        "rank": 4,
+        "consistent": true,
+        "remaining_dimension": 0
+      },
+      "emitted_sha256": "497d549a3abdc00f247a25890e7521e91c45da92c162391a4980b4b261b4d3c7",
+      "passed": true
+    },
+    {
+      "dimension": 5,
+      "scope": "rational fixture, not a human or remote source trial",
+      "steps": [
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-5-0",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "2/3"
+            }
+          },
+          "rank_before": 0,
+          "rank_after": 1
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-5-1",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3/2"
+            }
+          },
+          "rank_before": 1,
+          "rank_after": 2
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-5-2",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "12/5"
+            }
+          },
+          "rank_before": 2,
+          "rank_after": 3
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-5-3",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              "value": "10/3"
+            }
+          },
+          "rank_before": 3,
+          "rank_after": 4
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-5-4",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              "value": "30/7"
+            }
+          },
+          "rank_before": 4,
+          "rank_after": 5
+        }
+      ],
+      "frame_rank": 5,
+      "source_fibre": {
+        "dimension": 5,
+        "observations": 5,
+        "rank": 5,
+        "consistent": true,
+        "remaining_dimension": 0
+      },
+      "emitted_sha256": "8fb0f55ef0fa3ffdca6957026272af7c37ce5ccf5ac25e96ba2cab508e996e2f",
+      "passed": true
+    },
+    {
+      "dimension": 6,
+      "scope": "rational fixture, not a human or remote source trial",
+      "steps": [
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-6-0",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "2/3"
+            }
+          },
+          "rank_before": 0,
+          "rank_after": 1
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-6-1",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "3/2"
+            }
+          },
+          "rank_before": 1,
+          "rank_after": 2
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-6-2",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              "value": "12/5"
+            }
+          },
+          "rank_before": 2,
+          "rank_after": 3
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-6-3",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              "value": "10/3"
+            }
+          },
+          "rank_before": 3,
+          "rank_after": 4
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-6-4",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              "value": "30/7"
+            }
+          },
+          "rank_before": 4,
+          "rank_after": 5
+        },
+        {
+          "selected": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "gain": 1.0,
+            "reason": "derived frame query crosses a retained source-fibre direction"
+          },
+          "actual_return": {
+            "exit": 0,
+            "job_id": "isolated-rational-fixture-6-5",
+            "value": {
+              "epoch": "binding-closure",
+              "row": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              "value": "21/4"
+            }
+          },
+          "rank_before": 5,
+          "rank_after": 6
+        }
+      ],
+      "frame_rank": 6,
+      "source_fibre": {
+        "dimension": 6,
+        "observations": 6,
+        "rank": 6,
+        "consistent": true,
+        "remaining_dimension": 0
+      },
+      "emitted_sha256": "c3f1efbe89ad3ac7d1030fd3887b0cb6525a8a1fcf0e88d5faabef81335f6231",
+      "passed": true
+    }
+  ],
+  "native_fibre_witness": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\NATIVE_LAW_WITNESS.json",
+    "sha256": "172288782f4d0e9d289c32456b8949b792f67fae4332eddea74445a6115153cf"
+  },
+  "existing_source_transport": [
+    {
+      "role": "existing_implementation",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "publication_source_exists": true,
+      "identical": true
+    },
+    {
+      "role": "kernel",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "publication_source_exists": true,
+      "identical": true
+    }
+  ],
+  "native_readout_interpretation": "Same role inventory; composition/provenance/history separate the laws. The historical lawful_identity flag is retained as its native convention, not read as equality of the laws.",
+  "implementation_changed": false,
+  "frozen_candidate_repaired": false,
+  "scope": "Finite source-bound witnesses; universal refinement remains a separate obligation."
+}

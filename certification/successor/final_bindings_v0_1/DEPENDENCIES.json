@@ -1,0 +1,9 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sympy": "1.13.1",
+  "z3_solver": "5.4.1",
+  "z3_declared_requirement": "z3-solver>=4.14.1.0",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "original_comparator_and_whitelist_unchanged": true
+}

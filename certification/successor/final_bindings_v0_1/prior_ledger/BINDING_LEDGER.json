@@ -1,0 +1,222 @@
+{
+  "schema": "canonical-certification-bindings-v0.2",
+  "prior_entries": 11,
+  "open_obligations": [
+    {
+      "id": "B01",
+      "claims": [
+        "C06"
+      ],
+      "category": "FORMALIZATION",
+      "required": "Translate the complete claimed numerical closure cascade, beyond the selected scalar and conjugacy identities.",
+      "existing_support": "Selected finite identities are proved. Physical transport remains an application premise when asserted.",
+      "construction_missing_demonstrated": false
+    },
+    {
+      "id": "B02",
+      "claims": [
+        "T4"
+      ],
+      "category": "APPLICATION_EVIDENCE",
+      "required": "Bind the particular blinded ancestral-recovery application to replay, intervention, decoy and leakage witnesses.",
+      "existing_support": "Generic fibre, necessary-trace, joint-read and downstream-loss implications are proved.",
+      "construction_missing_demonstrated": false
+    },
+    {
+      "id": "B03",
+      "claims": [
+        "T1",
+        "T6",
+        "T7",
+        "C07"
+      ],
+      "category": "UNIVERSAL_IMPLEMENTATION_REFINEMENT",
+      "required": "Prove the declared constructor implementation refines its formal frame, observation, compilation and succession semantics for every admitted input.",
+      "existing_support": "The machinery exists; eight emitted outputs have all-word trace/minimality certificates; original trials and independent fixtures ran. Six further selector/incorporation/emission fixtures passed.",
+      "construction_missing_demonstrated": false,
+      "subobligations": [
+        "Row reduction and least-frame construction",
+        "Availability of the internal decoder/composition",
+        "Per-generation packet/compiler fidelity",
+        "Probe incorporation and emitted program correspondence"
+      ],
+      "collapsed_prior_entries": [
+        "T1",
+        "T7",
+        "C07",
+        "IMPLEMENTATION:universal refinement"
+      ]
+    }
+  ],
+  "open_obligation_count": 3,
+  "application_conditions": [
+    {
+      "id": "A01",
+      "claims": [
+        "T2"
+      ],
+      "category": "APPLICATION_PREMISE",
+      "condition": "Adequate evidence and fidelity identify the contraction fixed class with the intended source.",
+      "status": "EXPLICIT_PREMISE_WITH_COUNTERMODEL_WHEN_OMITTED",
+      "unfinished_theorem_proof": false
+    },
+    {
+      "id": "A02",
+      "claims": [
+        "T10"
+      ],
+      "category": "APPLICATION_PREMISE",
+      "condition": "Role traces, their composition, ordered provenance and residue links are sufficient for the admitted law histories; sorting preserves those faces.",
+      "status": "FORMAL_CONDITIONAL_RECOVERY_PROVED",
+      "unfinished_theorem_proof": false
+    },
+    {
+      "id": "A03",
+      "claims": [
+        "C34"
+      ],
+      "category": "APPLICATION_PREMISE",
+      "condition": "A finite compatible family; target-separating admitted probes; a held-fixed mechanism, reset copies or faithful state transport.",
+      "status": "FORMAL_FINITE_ISOLATION_PROVED",
+      "unfinished_theorem_proof": false
+    }
+  ],
+  "trusted_boundaries": [
+    {
+      "id": "TCB01",
+      "components": [
+        "Python/Fraction execution",
+        "Python AST-to-Lean translation adapter"
+      ],
+      "role": "EXPLICIT_TRUSTED_EXECUTION_AND_TRANSLATION_BOUNDARY",
+      "counted_as_unfinished_proof": false,
+      "stronger_claim_condition": "A certificate claiming verification through these interpreter/adapter layers would require a separate refinement argument."
+    }
+  ],
+  "closed_claim_bindings": [
+    {
+      "claim_id": "T10",
+      "status": "CONDITIONAL_FORMALIZATION_CLOSED",
+      "assessment": "The full trace keeps roles, composition, ordered provenance and residue as distinct coordinates. Sorting preserving those coordinates and sufficient composition imply a quotient decoder for the admitted complete law histories. For typed executable laws, recovered individual role operations and recovered program order are proved to imply equal histories at every finite step; history equality is derived rather than assumed. Essential changes require observable traces; the same role inventory can still carry different operations. Open law fibres retain all indistinguishable alternatives.",
+      "formal_source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawRecovery.lean",
+        "sha256": "98ac5903d842ec9a82cbb344eac953b0bdc7d50dad88bdf893a9a109e8c5fa2b"
+      },
+      "composition_source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\LawExecution.lean",
+        "sha256": "392b65837376d6d582b6c6578d5d0eb01962bfd1d8d09f98d7043093ed395811"
+      },
+      "composition_theorems": [
+        "equal_roles_and_order_equal_step",
+        "equal_roles_and_order_equal_histories",
+        "recovered_components_recover_histories",
+        "component_decoder_recovers_law_class"
+      ],
+      "theorems": [
+        "sorted_trace_separates",
+        "recover_law_class",
+        "essential_role_requires_trace",
+        "fibre_retains_all",
+        "inventory_is_insufficient",
+        "residue_descent"
+      ],
+      "evidence": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\EVIDENCE.json",
+        "sha256": "b7f9e866d3094e8f20c6665217ea730a612d8b299e06a6a963b3372e97ffe06f"
+      },
+      "removed_requirement": "A universal executable implementation was not a premise or conclusion of this conditional theorem."
+    },
+    {
+      "claim_id": "C34",
+      "status": "STATED_FINITE_CLAIM_FORMALIZATION_CLOSED",
+      "assessment": "Finite target-distinct pairs admit a finite separating schedule even for an infinite admitted probe type. Executing the schedule preserves exactly the candidates compatible with all actual responses and isolates the target. The exact four-policy table, joint-read injectivity and four execution outcomes are proved.",
+      "formal_source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FiniteProbe.lean",
+        "sha256": "37166b3273ee2580dcbeb79b274e5f73d4dd2e07f1100dbee8896325bebfe6fe"
+      },
+      "theorems": [
+        "finite_separating_schedule",
+        "finite_target_isolation",
+        "mem_run",
+        "truth_survives",
+        "four_policy_table",
+        "policy_joint_read_injective",
+        "policy_execution"
+      ],
+      "evidence": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\EVIDENCE.json",
+        "sha256": "b7f9e866d3094e8f20c6665217ea730a612d8b299e06a6a963b3372e97ffe06f"
+      },
+      "removed_requirement": "Universal terminating policy selection over arbitrary domains was expressly excluded by the original C34 boundary."
+    }
+  ],
+  "scope_notes": [
+    {
+      "claim_id": "T12",
+      "status": "UNLOCATED_BUCKET_REMOVED_FROM_GAP_COUNT",
+      "detail": "The reference/null-fibre gap is proved separately. The prior generic phrase about typed burden, orientation, provenance and resolution shells names no additional failed inference or absent mechanism. It cannot certify all T12 applications and is not counted as an identified defect."
+    }
+  ],
+  "prior_entry_disposition": [
+    {
+      "prior": "C06",
+      "current": "B01"
+    },
+    {
+      "prior": "T1",
+      "current": "B03"
+    },
+    {
+      "prior": "T2",
+      "current": "A01"
+    },
+    {
+      "prior": "T4",
+      "current": "B02"
+    },
+    {
+      "prior": "T7",
+      "current": "B03"
+    },
+    {
+      "prior": "T10",
+      "current": "CLOSED_CONDITIONAL_FORMALIZATION; A02"
+    },
+    {
+      "prior": "T12",
+      "current": "UNLOCATED_SCOPE_NOTE"
+    },
+    {
+      "prior": "C07",
+      "current": "B03"
+    },
+    {
+      "prior": "C34",
+      "current": "CLOSED_STATED_FINITE_CLAIM; A03"
+    },
+    {
+      "prior": "IMPLEMENTATION universal refinement",
+      "current": "B03"
+    },
+    {
+      "prior": "IMPLEMENTATION interpreter/adapter",
+      "current": "TCB01"
+    }
+  ],
+  "kernel_returns": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_CHECKER_RESULT.json",
+    "sha256": "fc64de1d556fd955597bec21ae8b54d7335b484df9d53637b07c7b57068509b5"
+  },
+  "composition_kernel_returns": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\COMPOSITION_CHECKER_RESULT.json",
+    "sha256": "05e8cf33054bc55f2064164276108848aa1e54e1dac9ed7ed261c79cda614f49"
+  },
+  "existing_machinery": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\MACHINERY_MAP.json",
+    "sha256": "6b53a95e0f3bba480fcd387a0ecbdcbd90f520970766326ee7b8442417dbcc8b"
+  },
+  "claim_statements_changed": false,
+  "frozen_experiment_changed": false,
+  "construction_gaps_demonstrated": [],
+  "verdict": "NEEDS_BINDINGS"
+}

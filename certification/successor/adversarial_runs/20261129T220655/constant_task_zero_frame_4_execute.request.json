@@ -1,0 +1,43 @@
+{
+  "mode": "reconstructing",
+  "contract": {
+    "dimension": 3,
+    "queries": {
+      "task": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "actions": {
+      "a": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "observations": [],
+  "operation": "execute",
+  "runtime_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\Fin",
+  "work": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\constant_task_zero_frame",
+  "word": [
+    "a",
+    "a",
+    "a",
+    "a"
+  ],
+  "query": "task"
+}

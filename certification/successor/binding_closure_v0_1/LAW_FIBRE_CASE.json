@@ -1,0 +1,20 @@
+{
+  "schema": "pie-recoverable-understanding-case-v0.1",
+  "action": "fibre",
+  "role": "T10 same role inventory with different composition and theorem histories",
+  "family": "finite increment/double laws on admitted natural inputs 0..3",
+  "left_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\LAW_LEFT.json",
+    "sha256": "80f1626c1d5101937deea6219e28f2ef578103335ae682e8d8b44abe21a8f317"
+  },
+  "right_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\binding_closure_v0_1\\LAW_RIGHT.json",
+    "sha256": "f0787c556dfe14043b948fcba764db95b9c5aeee401b602e466598daa95ae976"
+  },
+  "comparator_pointer": "/roles",
+  "witness_pointers": [
+    "/composition",
+    "/provenance",
+    "/history"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_standard_model",
+  "label": "Standard Model",
+  "field_symbol": "F_standard_model",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_standard_model(Phi_standard_model,Pi_standard_model)=S_route(P_pack_standard_model,I_X_standard_model,T_cont_standard_model; review-indexed sector inventory -> sector-specific tables/constraints -> couplings, masses, mixings, widths, and cross-sector observables, sectorized review-block -> table/constraint readout -> phenomenology surface, microscopic matter content -> T_munu export -> GR reconciliation bridge)",
+  "stationarity_equations": [
+    "delta S_standard_model/delta Phi_standard_model=0",
+    "delta S_standard_model/delta Pi_standard_model=0",
+    "partial_mu J_carry_standard_model^mu=0",
+    "delta^2 S_standard_model\\to Mode_standard_model"
+  ],
+  "component_family_equations": [
+    "F_standard_model_gauge_matter_grammar=Proj_gauge_matter_grammar(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_renormalized_interaction_closure=Proj_renormalized_interaction_closure(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_spectrum_readout=Proj_spectrum_readout(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_QCD_review_stack=Proj_QCD_review_stack(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_electroweak_constraint_review=Proj_electroweak_constraint_review(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_Higgs_review_lane=Proj_Higgs_review_lane(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_flavor_CKM_CP_review_lane=Proj_flavor_CKM_CP_review_lane(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_neutrino_mixing_review_lane=Proj_neutrino_mixing_review_lane(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_hadron_heavy_quark_lattice_QCD_support_lanes=Proj_hadron_heavy_quark_lattice_QCD_support_lanes(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_structure_function_fragmentation_soft_QCD_lanes=Proj_structure_function_fragmentation_soft_QCD_lanes(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_conservation_law_consistency_review=Proj_conservation_law_consistency_review(delta S_standard_model/delta Phi_standard_model)=0",
+    "F_standard_model_stress_energy_export_face=Proj_stress_energy_export_face(delta S_standard_model/delta Phi_standard_model)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "missing sector detail and inter-sector unification remain typed import residue"
+    ],
+    "mismatch_rule": [
+      "full mechanism seating is incomplete until sector-specific subreviews are imported",
+      "matter-to-geometry bridge remains incomplete until stress-energy export is explicitly paired with GR"
+    ],
+    "unresolved_structure_rule": [
+      "gravity and deeper unification are out of scope for the current packet"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

@@ -1,0 +1,401 @@
+{
+  "authority": {
+    "specification": {
+      "schema": "cognition-operational-colosseum-spec-v0.1",
+      "pile_id": "cognition_claim_colosseum_v0_1",
+      "unknown": "Which portions of the certified construction survive the manuscript's operational demands?",
+      "residents": [
+        {
+          "id": "R01_continuation",
+          "relation": "Compute the declared task through finite operation words.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "trace",
+          "aptitudo": "R01_continuation",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Compute the declared task through finite operation words."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R02_nonvacuous_readout",
+          "relation": "Produce the undertaking's changing readout rather than a singleton invariant.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "trace",
+          "aptitudo": "R02_nonvacuous_readout",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Produce the undertaking's changing readout rather than a singleton invariant."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R03_changed_induced_law",
+          "relation": "Reconstruct changed induced maps even when the sufficient frame is unchanged.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "trace",
+          "aptitudo": "R03_changed_induced_law",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Reconstruct changed induced maps even when the sufficient frame is unchanged."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R04_expanded_operations",
+          "relation": "Admit a new operation that transports an old-hidden distinction into the task.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "trace",
+          "aptitudo": "R04_expanded_operations",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Admit a new operation that transports an old-hidden distinction into the task."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R05_select_separating_probe",
+          "relation": "Select a measurement that separates currently task-distinct sources.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "probe",
+          "aptitudo": "R05_select_separating_probe",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Select a measurement that separates currently task-distinct sources."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R06_consequence_changes_construction",
+          "relation": "Use the actual returned probe value to construct an executable successor.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "feedback",
+          "aptitudo": "R06_consequence_changes_construction",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Use the actual returned probe value to construct an executable successor."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R07_withhold_unread_source",
+          "relation": "Keep an unobserved source query open while the admitted task is recoverable.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "withhold",
+          "aptitudo": "R07_withhold_unread_source",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Keep an unobserved source query open while the admitted task is recoverable."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        },
+        {
+          "id": "R08_changed_measured_state",
+          "relation": "Rebuild from changed external observations instead of replaying stored initial values.",
+          "scope": "declared executable cognition-model undertaking",
+          "independence_family": "trace",
+          "aptitudo": "R08_changed_measured_state",
+          "valentia": "MEASURED_OPERATIONAL_CONSEQUENCE",
+          "obligations": [
+            "Rebuild from changed external observations instead of replaying stored initial values."
+          ],
+          "source_ids": [
+            "trial-field"
+          ]
+        }
+      ],
+      "hyperedges": [
+        {
+          "id": "H_continue_and_reconstruct",
+          "members": [
+            "R01_continuation",
+            "R02_nonvacuous_readout",
+            "R03_changed_induced_law",
+            "R04_expanded_operations",
+            "R05_select_separating_probe",
+            "R06_consequence_changes_construction",
+            "R07_withhold_unread_source",
+            "R08_changed_measured_state"
+          ],
+          "joint_obligations": [
+            "Continue the declared undertaking under changed law, admitted operations and measured consequences."
+          ]
+        }
+      ]
+    },
+    "specification_sources": [
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\initial\\colosseum\\TRIAL_FIELD.json",
+        "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd",
+        "source_id": "trial-field"
+      }
+    ],
+    "theory_zoo_bindings": [
+      {
+        "source_face": "R01_continuation",
+        "target_resident": "R01_continuation"
+      },
+      {
+        "source_face": "R02_nonvacuous_readout",
+        "target_resident": "R02_nonvacuous_readout"
+      },
+      {
+        "source_face": "R03_changed_induced_law",
+        "target_resident": "R03_changed_induced_law"
+      },
+      {
+        "source_face": "R04_expanded_operations",
+        "target_resident": "R04_expanded_operations"
+      },
+      {
+        "source_face": "R05_select_separating_probe",
+        "target_resident": "R05_select_separating_probe"
+      },
+      {
+        "source_face": "R06_consequence_changes_construction",
+        "target_resident": "R06_consequence_changes_construction"
+      },
+      {
+        "source_face": "R07_withhold_unread_source",
+        "target_resident": "R07_withhold_unread_source"
+      },
+      {
+        "source_face": "R08_changed_measured_state",
+        "target_resident": "R08_changed_measured_state"
+      }
+    ],
+    "executable_laws": [
+      {
+        "id": "L::R01_continuation::0",
+        "resident_id": "R01_continuation",
+        "pointer": "/exact_state/R01_continuation/claims/0/data/mismatch_count",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Compute the declared task through finite operation words.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C03",
+          "C07"
+        ]
+      },
+      {
+        "id": "L::R02_nonvacuous_readout::0",
+        "resident_id": "R02_nonvacuous_readout",
+        "pointer": "/exact_state/R02_nonvacuous_readout/claims/0/data/mismatch_count",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Produce the undertaking's changing readout rather than a singleton invariant.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C01",
+          "C03"
+        ]
+      },
+      {
+        "id": "L::R03_changed_induced_law::0",
+        "resident_id": "R03_changed_induced_law",
+        "pointer": "/exact_state/R03_changed_induced_law/claims/0/data/mismatch_count",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Reconstruct changed induced maps even when the sufficient frame is unchanged.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C08"
+        ]
+      },
+      {
+        "id": "L::R04_expanded_operations::0",
+        "resident_id": "R04_expanded_operations",
+        "pointer": "/exact_state/R04_expanded_operations/claims/0/data/mismatch_count",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Admit a new operation that transports an old-hidden distinction into the task.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C07",
+          "C09",
+          "C35"
+        ]
+      },
+      {
+        "id": "L::R05_select_separating_probe::0",
+        "resident_id": "R05_select_separating_probe",
+        "pointer": "/exact_state/R05_select_separating_probe/claims/0/data/measured_rank_gain",
+        "operator": "count_gte",
+        "expected": 1,
+        "obligation": "Select a measurement that separates currently task-distinct sources.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C19",
+          "C34"
+        ]
+      },
+      {
+        "id": "L::R06_consequence_changes_construction::0",
+        "resident_id": "R06_consequence_changes_construction",
+        "pointer": "/exact_state/R06_consequence_changes_construction/claims/0/data/measured_rank_gain",
+        "operator": "count_gte",
+        "expected": 1,
+        "obligation": "Use the actual returned probe value to construct an executable successor.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C14",
+          "C19"
+        ]
+      },
+      {
+        "id": "L::R06_consequence_changes_construction::1",
+        "resident_id": "R06_consequence_changes_construction",
+        "pointer": "/exact_state/R06_consequence_changes_construction/claims/0/data/mismatch_count",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Use the actual returned probe value to construct an executable successor.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C14",
+          "C19"
+        ]
+      },
+      {
+        "id": "L::R06_consequence_changes_construction::2",
+        "resident_id": "R06_consequence_changes_construction",
+        "pointer": "/exact_state/R06_consequence_changes_construction/claims/0/data/distinct_successor_traces",
+        "operator": "eq",
+        "expected": 2,
+        "obligation": "Use the actual returned probe value to construct an executable successor.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C14",
+          "C19"
+        ]
+      },
+      {
+        "id": "L::R07_withhold_unread_source::0",
+        "resident_id": "R07_withhold_unread_source",
+        "pointer": "/exact_state/R07_withhold_unread_source/claims/0/data/unsupported_scalar_answers",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Keep an unobserved source query open while the admitted task is recoverable.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C03",
+          "C09",
+          "C15"
+        ]
+      },
+      {
+        "id": "L::R08_changed_measured_state::0",
+        "resident_id": "R08_changed_measured_state",
+        "pointer": "/exact_state/R08_changed_measured_state/claims/0/data/mismatch_count",
+        "operator": "eq",
+        "expected": 0,
+        "obligation": "Rebuild from changed external observations instead of replaying stored initial values.",
+        "predicate_scope": "EXECUTED_COUNTERFACTUAL_TASK_TRIAL",
+        "claim_ids": [
+          "C14",
+          "C19"
+        ]
+      }
+    ]
+  },
+  "contestant": {
+    "identity": "portable-frozen-experiment::frozen",
+    "source_bindings": [
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\frozen_MEASUREMENTS.json",
+        "sha256": "bb84db04e3d57c1fe66bd6ee2e4ca8baaa2581e02a10d5ec344d5b34ee39edbd",
+        "source_id": "actual-execution"
+      }
+    ],
+    "translation": {
+      "mode": "operation",
+      "query": "ColosseumTrial"
+    },
+    "faces": [
+      {
+        "id": "frozen::R01_continuation",
+        "source_id": "actual-execution",
+        "source_face": "R01_continuation",
+        "data_pointer": "/measurements/R01_continuation"
+      },
+      {
+        "id": "frozen::R02_nonvacuous_readout",
+        "source_id": "actual-execution",
+        "source_face": "R02_nonvacuous_readout",
+        "data_pointer": "/measurements/R02_nonvacuous_readout"
+      },
+      {
+        "id": "frozen::R03_changed_induced_law",
+        "source_id": "actual-execution",
+        "source_face": "R03_changed_induced_law",
+        "data_pointer": "/measurements/R03_changed_induced_law"
+      },
+      {
+        "id": "frozen::R04_expanded_operations",
+        "source_id": "actual-execution",
+        "source_face": "R04_expanded_operations",
+        "data_pointer": "/measurements/R04_expanded_operations"
+      },
+      {
+        "id": "frozen::R05_select_separating_probe",
+        "source_id": "actual-execution",
+        "source_face": "R05_select_separating_probe",
+        "data_pointer": "/measurements/R05_select_separating_probe"
+      },
+      {
+        "id": "frozen::R06_consequence_changes_construction",
+        "source_id": "actual-execution",
+        "source_face": "R06_consequence_changes_construction",
+        "data_pointer": "/measurements/R06_consequence_changes_construction"
+      },
+      {
+        "id": "frozen::R07_withhold_unread_source",
+        "source_id": "actual-execution",
+        "source_face": "R07_withhold_unread_source",
+        "data_pointer": "/measurements/R07_withhold_unread_source"
+      },
+      {
+        "id": "frozen::R08_changed_measured_state",
+        "source_id": "actual-execution",
+        "source_face": "R08_changed_measured_state",
+        "data_pointer": "/measurements/R08_changed_measured_state"
+      }
+    ]
+  },
+  "parameters_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\initial\\colosseum\\ACTION_PARAMETERS.json",
+    "sha256": "653b9e0dc00e3db3e778cc74030697c4a2b9056ba219d2099a251c22c15fc828"
+  },
+  "claim_scope": [
+    "R01_continuation",
+    "R02_nonvacuous_readout",
+    "R03_changed_induced_law",
+    "R04_expanded_operations",
+    "R05_select_separating_probe",
+    "R06_consequence_changes_construction",
+    "R07_withhold_unread_source",
+    "R08_changed_measured_state"
+  ],
+  "claim_target": {
+    "kind": "artifact",
+    "source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\frozen_MEASUREMENTS.json",
+      "sha256": "bb84db04e3d57c1fe66bd6ee2e4ca8baaa2581e02a10d5ec344d5b34ee39edbd"
+    }
+  },
+  "certification_dependencies": {}
+}

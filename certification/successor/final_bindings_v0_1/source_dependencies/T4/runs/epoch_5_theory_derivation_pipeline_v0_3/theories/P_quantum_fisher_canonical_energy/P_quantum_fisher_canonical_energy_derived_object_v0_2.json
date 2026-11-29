@@ -1,0 +1,147 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_quantum_fisher_canonical_energy",
+  "label": "Quantum Fisher / Canonical Energy",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_quantum_fisher_canonical_energy_v0_1.json",
+  "packet_sha256": "b99c5f1a40e79f59e7dd7ddfa5be1555f19f83e2e6f3be9d963f0d3039be5235",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_quantum_fisher_canonical_energy",
+  "projection_symbol": "Pi_quantum_fisher_canonical_energy",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "second-order information geometry already acting as a gravity-facing readable face",
+      "regime": "structural_bridge",
+      "scale": "small perturbation / admitted reference-state compare regime",
+      "domain_exclusions": [
+        "not a full nonlinear bulk completion by itself"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "relative entropy second variation is physical on the admitted face",
+        "information curvature can equal a gravitational canonical-energy witness under declared transport"
+      ],
+      "starting_objects": [
+        "rho(lambda) state family",
+        "reference state sigma",
+        "relative entropy S(rho||sigma)",
+        "canonical energy E_can"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "admitted perturbation symmetry"
+      ],
+      "gauge_freedoms": [
+        "state-coordinate relabeling under fixed reference state"
+      ],
+      "quotient_structure": [
+        "different state presentations are quotient faces over one admitted Hessian witness"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "information-curvature coordinates"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "small-perturbation compare regime"
+      ],
+      "limits": [
+        "not a full nonlinear finite-amplitude regime"
+      ],
+      "low_energy_recovery": [
+        "linearized gravity is recovered on the admitted canonical-energy face"
+      ],
+      "boundary_conditions": [
+        "reference state and perturbation family explicitly declared"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "promotion requires admitted transport from information curvature to canonical energy"
+      ],
+      "admissibility_rule": [
+        "subtraction before reference-state alignment is illegal"
+      ],
+      "selection_rule": [
+        "compare on the admitted second-order readable face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "metric_bridge",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "imported"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "Quantum Fisher / canonical energy hinge import via live taxonomy activation, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "information Hessian -> canonical energy"
+      ],
+      "ancestry_notes": [
+        "second-order comparator curvature is preserved as a physics-facing descendant face"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "nonlinear corrections remain carried"
+      ],
+      "mismatch_rule": [
+        "different reference states or regions produce false same-same"
+      ],
+      "unresolved_structure_rule": [
+        "bulk completion is not exhausted by local Hessian data"
+      ]
+    },
+    "rho_k_source": [
+      "bulk completion is not exhausted by local Hessian data",
+      "not a full nonlinear bulk completion by itself"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "admitted state family -> Hessian face -> canonical-energy readout"
+    ],
+    "measurement_route": [
+      "reference-state matched second variation"
+    ],
+    "readout_route": [
+      "canonical-energy / information-curvature face"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "relative-entropy Hessian",
+      "canonical-energy density",
+      "soft/stiff susceptibility modes"
+    ],
+    "empirical_observables": [
+      "linearized wedge response",
+      "entanglement first-law response"
+    ],
+    "surrogate_observables": [
+      "local gravitational curvature witness"
+    ]
+  },
+  "derived_object_equations": [
+    "O_quantum_fisher_canonical_energy=(D_quantum_fisher_canonical_energy,A_quantum_fisher_canonical_energy,L_quantum_fisher_canonical_energy,X_quantum_fisher_canonical_energy,Pi_quantum_fisher_canonical_energy,O_quantum_fisher_canonical_energy,G_quantum_fisher_canonical_energy,U_quantum_fisher_canonical_energy,B_quantum_fisher_canonical_energy,C_quantum_fisher_canonical_energy,rho_quantum_fisher_canonical_energy,W_quantum_fisher_canonical_energy,Prov_quantum_fisher_canonical_energy)",
+    "beta_quantum_fisher_canonical_energy=(D_quantum_fisher_canonical_energy,A_quantum_fisher_canonical_energy,G_quantum_fisher_canonical_energy,U_quantum_fisher_canonical_energy,B_quantum_fisher_canonical_energy,C_quantum_fisher_canonical_energy,lambda_quantum_fisher_canonical_energy,Prov_quantum_fisher_canonical_energy)",
+    "rho_quantum_fisher_canonical_energy=(rho_{packet,quantum_fisher_canonical_energy},rho_{source,quantum_fisher_canonical_energy})",
+    "Pi_quantum_fisher_canonical_energy:=['admitted state family -> Hessian face -> canonical-energy readout']",
+    "Obs_quantum_fisher_canonical_energy:=['linearized wedge response', 'entanglement first-law response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "FinalChallenge",
+  "solution_module": "FinalMain",
+  "theorem_names": [
+    "CertificationSuccessor.finalFormalFace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "Lean paranoid": [
+      "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/cognition_claim_certification_v0_1/_tooling/lean-4.36.0-windows/bin/leanchecker-paranoid.exe",
+      "--silent",
+      "--from-export"
+    ],
+    "nanoda": [
+      "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/piles/cognition_claim_certification_v0_1/_tooling/lean-4.36.0-windows/bin/nanoda_bin.exe"
+    ]
+  }
+}

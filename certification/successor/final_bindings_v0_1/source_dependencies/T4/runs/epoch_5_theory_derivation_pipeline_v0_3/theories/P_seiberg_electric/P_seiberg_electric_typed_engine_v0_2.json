@@ -1,0 +1,64 @@
+{
+  "schema": "pie_theory_typed_engine_v0_2",
+  "theory_id": "P_seiberg_electric",
+  "label": "Seiberg electric SQCD",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "action_mode": "packet_explicit",
+  "action_seed_terms": [
+    "RG flow to shared IR fixed structure under Seiberg duality window"
+  ],
+  "operator_family": [
+    "electric gauge presentation",
+    "IR-flow",
+    "operator matching"
+  ],
+  "closure_rule": [
+    "same-IR equivalence only inside declared duality regime"
+  ],
+  "selection_rule": [
+    "compare on the IR face, not raw UV field names"
+  ],
+  "projection_route": [
+    "electric UV presentation -> IR fixed-physics face"
+  ],
+  "empirical_observables": [
+    "same long-distance physics within duality window"
+  ],
+  "engine_equations": [
+    "Cat_seiberg_electric\\subseteq D_seiberg_electric",
+    "Pi_star_seiberg_electric=\\mu(Cat_seiberg_electric)=\\arg\\min_{\\Pi\\in Cat_seiberg_electric}E_{face,seiberg_electric}[\\Pi]",
+    "P_pack_seiberg_electric=Pi_star_seiberg_electric X_seiberg_electric Pi_star_seiberg_electric",
+    "d2(P_pack_seiberg_electric)=(Y_minus_seiberg_electric,Y_plus_seiberg_electric)",
+    "Fer_seiberg_electric(Y_minus_seiberg_electric,Y_plus_seiberg_electric)=Y_rec_seiberg_electric",
+    "Close_one_seiberg_electric(X_seiberg_electric)=Close(Fer_seiberg_electric(d2(P_pack_seiberg_electric)))",
+    "I_X_seiberg_electric=bridge(Pi_seiberg_electric,Obs_seiberg_electric,rho_seiberg_electric)",
+    "T_cont_seiberg_electric=select(C_seiberg_electric,B_seiberg_electric,Obs_seiberg_electric)",
+    "J_carry_seiberg_electric=J(T_cont_seiberg_electric,I_X_seiberg_electric)",
+    "partial_mu J_carry_seiberg_electric^mu=0",
+    "v_signal_seiberg_electric=v(T_cont_seiberg_electric,I_X_seiberg_electric),\\ |v_signal_seiberg_electric|\\le c"
+  ],
+  "generic_field_family_ref": [
+    "S_{\\rm route}(X;\\Pi)=S(P_{\\rm pack}(X),I_X,T_{\\rm cont}(S_{{\\rm iter},t}))",
+    "\\delta S_{\\rm route}(X;\\Pi)=0",
+    "\\delta^2 S_{\\rm route}(X;\\Pi)\\to \\operatorname{Mode}(P_{\\rm pack}(X),I_X,QXQ)",
+    "J_{\\rm carry}=J(S_{{\\rm iter},t},I_X),\\qquad \\partial_\\mu J_{\\rm carry}^\\mu=0",
+    "|v_{\\rm signal}|\\le c,\\qquad \\Delta S_{\\rm tot}\\ge 0,\\qquad \\frac{dF}{dt}\\le 0"
+  ],
+  "packet_residue": {
+    "residue_rule": [
+      "UV presentation difference remains carried"
+    ],
+    "mismatch_rule": [
+      "gauge group and field names differ at UV face"
+    ],
+    "unresolved_structure_rule": [
+      "electric UV ontology is not magnetic UV ontology"
+    ]
+  },
+  "rederive_on_change": [
+    "packet_sha256",
+    "same_source_signature",
+    "generic_engine_sha256",
+    "core_sha256"
+  ]
+}

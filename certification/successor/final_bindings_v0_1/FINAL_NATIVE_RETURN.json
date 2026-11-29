@@ -1,0 +1,925 @@
+{
+  "current_scope": {
+    "label": "final_three_bindings_successor_archive_actual_v0_1",
+    "authority": "CALLER_DECLARED_HOST_SCOPE",
+    "active_cell_identity": "pie-cell::18a346d61b7e019d1fb92125"
+  },
+  "active_obstruction": {
+    "selected": "FORCED_WITHIN_DECLARED_FIBER",
+    "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+  },
+  "routed_action": {
+    "action_class": "runtime_contract_recovery",
+    "routed_surface": "KnownContract",
+    "primitive": "Verify::14ac2cb196c051c0d370",
+    "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+    "forcing_recovery": {
+      "schema": "pie-forcing-recovery-v0.1",
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+      "survivors": [
+        "Verify::14ac2cb196c051c0d370"
+      ],
+      "excluded": [],
+      "residue": [],
+      "coverage": {
+        "complete": true,
+        "boundary": "only the explicitly requested source-declared composition; not all owner laws",
+        "source": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+          "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+          "pointer": "/operations/1833"
+        }
+      },
+      "qwen_faces_generated": false,
+      "proof_receipt_opened": false,
+      "execution_certified": false,
+      "survivor_classes": [
+        [
+          "Verify::14ac2cb196c051c0d370"
+        ]
+      ],
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "necessity_scope": "only the explicitly requested source-declared composition; not all owner laws",
+      "domain_memory_head": "dc82848c1a88199f6421c67360a04dedb55cab6db30cb26bf4d28d3b47d26550"
+    },
+    "contract_location": {
+      "sources": [],
+      "authority": "LOCATION_NOT_APPLICABILITY",
+      "cached_candidates": []
+    },
+    "composition": {
+      "identity": "Verify::14ac2cb196c051c0d370",
+      "steps": [
+        {
+          "identity": "Verify.bind::d79f11fdb753fb5097bc",
+          "symbol": "verification_bind",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "input_port": "VerificationRequest",
+          "output_port": "VerificationIntake"
+        },
+        {
+          "identity": "Verify.admit::d79f11fdb753fb5097bc",
+          "symbol": "verification_admit",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "input_port": "VerificationIntake",
+          "output_port": "VerificationAdmitted"
+        },
+        {
+          "identity": "Verify.trial::d79f11fdb753fb5097bc",
+          "symbol": "verification_trial",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "input_port": "VerificationAdmitted",
+          "output_port": "VerificationTrial"
+        },
+        {
+          "identity": "Verify.compare::d79f11fdb753fb5097bc",
+          "symbol": "verification_compare",
+          "implementation": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "input_port": "VerificationTrial",
+          "output_port": "VerificationResult"
+        }
+      ],
+      "interfaces": [
+        {
+          "output_port": "VerificationIntake",
+          "input_port": "VerificationIntake",
+          "relation": true,
+          "preserves": "actual typed packet, authority and verification settings",
+          "runtime_binding": {
+            "pointer": "",
+            "target": "input"
+          },
+          "from": "Verify.bind::d79f11fdb753fb5097bc",
+          "to": "Verify.admit::d79f11fdb753fb5097bc",
+          "witness": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+            "pointer": "/operations/1833"
+          }
+        },
+        {
+          "output_port": "VerificationAdmitted",
+          "input_port": "VerificationAdmitted",
+          "relation": true,
+          "preserves": "actual typed packet, authority and verification settings",
+          "runtime_binding": {
+            "pointer": "",
+            "target": "input"
+          },
+          "from": "Verify.admit::d79f11fdb753fb5097bc",
+          "to": "Verify.trial::d79f11fdb753fb5097bc",
+          "witness": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+            "pointer": "/operations/1833"
+          }
+        },
+        {
+          "output_port": "VerificationTrial",
+          "input_port": "VerificationTrial",
+          "relation": true,
+          "preserves": "actual typed packet, authority and verification settings",
+          "runtime_binding": {
+            "pointer": "",
+            "target": "input"
+          },
+          "from": "Verify.trial::d79f11fdb753fb5097bc",
+          "to": "Verify.compare::d79f11fdb753fb5097bc",
+          "witness": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+            "pointer": "/operations/1833"
+          }
+        }
+      ],
+      "authority": "CURRENT_CHECKED_CONTRACT_NOT_EXECUTION"
+    },
+    "lemma_cache": {
+      "verdict": "FORCING_CACHE_COLD",
+      "qwen_faces_generated": false,
+      "execution_certified": false,
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION"
+    },
+    "construction_gap": null,
+    "construction_check": {
+      "construction_state": "COMPILED_AWAITING_ACTUAL_RETURN",
+      "ratio_closure": "CONSTRUCTION_OPEN_CARRIED",
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER"
+    },
+    "construction_return": {
+      "witness": {
+        "witness_id": "witness::Verify::14ac2cb196c051c0d370::Verify::14ac2cb196c051c0d370",
+        "route_id": "Verify::14ac2cb196c051c0d370",
+        "action_class": "operator_refinement",
+        "realization_state": "BOUND_OPERATIONAL_WITNESS",
+        "trajectory": [
+          "Verify.bind::d79f11fdb753fb5097bc",
+          "Verify.admit::d79f11fdb753fb5097bc",
+          "Verify.trial::d79f11fdb753fb5097bc",
+          "Verify.compare::d79f11fdb753fb5097bc"
+        ],
+        "bound_to": "Verify::14ac2cb196c051c0d370",
+        "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+        "preserves_parent": true,
+        "receipt_id": "98a50c692279ce8e7263fa938117d5970a34a70daa64ce7d7d6939ae7fb8915f",
+        "provenance": [
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+            "pointer": "/operations/1833"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\intake-inputs\\759f16168f31b2d34aa24c30f667c7e1d583c4e55ad08ec1eecf8ded72968545.json",
+            "sha256": "ab06136548de9b7ec87dae1bbc902affef6e00d8cca9c081bc255fb885bc8fde"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\run_pie_universal_translation_v0_1.py",
+            "sha256": "2661878d5352119dd0932a0abe13fac98570f27c195aac60b2b6a181346be7af"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_plugin_colosseum_trial_v0_1\\PILE_SPEC_v0_1.json",
+            "sha256": "a1f411346b35e39582cf15b67a0c52c44981e8cea8d794ba59293c8ea3649542"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\pie_plugin_colosseum_trial_v0_1\\COLOSSEUM_PLUGIN_TRIAL_NOTE_v0_1.md",
+            "sha256": "88e8a71f6aaedd9171da8d8f7b9340e1cb532b8c2235def86bf81a13b7bfa890"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\compare_verify\\PILE_SPEC_v0_3.json",
+            "sha256": "255b7df2ff472e3d86502201313b849e0e551c22c75a60f1dd57c1d1fbc52019"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\compare_verify\\ELEVEN_PRESSURE_CHART_v0_1.json",
+            "sha256": "14b79294be1cf3d974e9ad3ac98ce4f00bd2501fcb73a6dc9d896e70211c146f"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\compare_verify\\ADJACENT_SPEC_PRESSURES_v0_1.json",
+            "sha256": "9c2f126ad192615ef64aef56fa70c8c91cef101f9f2782d69ebdcdaabe0cab1c"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\codex_plugin_pie_host_v0_1\\tests\\test_modular_cold_v0_1.py",
+            "sha256": "ba56e3089278cbad3e6804f72c9ac57c36a8fe2bb2ee6f0964b5ab4bdc4715ae"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\compare_verify\\MATCHED_HESSIAN_PARAMETERS_v0_1.json",
+            "sha256": "2e5fe7e3b4058aa3425b9c778fb8b4427109e90afc3870cbe329fdf29c81688b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\forcing_map.py",
+            "sha256": "7b1a72c8e0fb3d99c94af29cd8ca003bba947d74bcdd137ee9b30468b73dd1f9"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\runtime_contracts.py",
+            "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\verification_path_v0_1\\VERIFICATION_PATH_SPEC_v0_1.md",
+            "sha256": "0a4164e941c8e8eab79fee066a784b089dbc5ea20e2c22e60b3b4b479a6e8955"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\CERTIFICATION_DEPENDENCY_CLOSURE_v0_1.md",
+            "sha256": "4628ec853d78267c81c707a7578ae3c99354fb544529fc89bce1e28b56f17b24"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\initial\\colosseum\\TRIAL_FIELD.json",
+            "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd",
+            "source_id": "trial-field"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\MODEL.json",
+            "sha256": "593459aae123904c648834cc5e82112d173e055b4b767f8584a7f926fa07698a"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_MEASUREMENTS.json",
+            "sha256": "4afd7ec53e45c4d1e894c9355619f240c178f6de2cc9ed2291f9b09c1b2406c8",
+            "source_id": "actual-execution"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py",
+            "sha256": "c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\run_trials.py",
+            "sha256": "6cf487ad628c771e28bd8bf577533bb50d36199123b29eaae64a55d0d15a6bd2"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\whole_manuscript\\frozen\\objects\\d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py",
+            "sha256": "d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing_EXECUTOR_JOURNAL.json",
+            "sha256": "64a93ec57c7915c0b35a8a3242ea6b9899e0daa6f15d04a5ce242a54e833a770"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\request.json",
+            "sha256": "40dc4bbee906b5ce69e1327cfee633284d6c3cf013fa8e5ae974edfe78c37e2f"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\stdout.txt",
+            "sha256": "0c9e1cd32b67b5f3108db5f69c11e8d4210fa73e1481c52c6e552615493fae1b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_020\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\request.json",
+            "sha256": "59a1528df27eb9fdcc180c851d5c7d07397bb2f47cb33f9c0a84036197d77ccb"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\stdout.txt",
+            "sha256": "028b7d55dd1dff9003bbb39f79a5c54b3af5b34f21ce3ed876e0d1d7d8efdf8f"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_021\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\request.json",
+            "sha256": "04bfd52afefad02c29803b8c4731cdb1f94ff4e7b5b4da4ac76b01090616c6e7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\stdout.txt",
+            "sha256": "3942e7352f4479748ca4ffb0abfb4b48079dc82ccec9f2887691426e6d15e689"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_022\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\request.json",
+            "sha256": "05b7c697c03430c2a00d89b1040bb85a83c0a30190c5baa19efa3113fee14c09"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\stdout.txt",
+            "sha256": "405e92bd8b98a8573a8bd282f1d2b7d3dcd814ce80e1328b8f55b1b7a220d1ba"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_023\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_024\\request.json",
+            "sha256": "fa55cc0d009c6b4aa6f7483cc696f220fedf116ec37d110a9fd60475813008ee"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_024\\stdout.txt",
+            "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_024\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_025\\request.json",
+            "sha256": "fd11a22f0af916b823058713cf904053bedfe9b0cf42da19d596003667eee99e"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_025\\stdout.txt",
+            "sha256": "09e4a137aea1f02574ea1d8db73ca934e7ff9982304af65eee096afafa73db3c"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_025\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\request.json",
+            "sha256": "b10b02a40e81ef8405b2af7a1ee89b291baa631caef66db0a51feab6e0665d1b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\stdout.txt",
+            "sha256": "399977879dd18241ec6de1b3302b730032b557f6256a4d64dd596638b216bfa0"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_026\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\request.json",
+            "sha256": "f8474cd489f06a1530d930e1e8f2207058c6b553ddc0e96183693904c750b909"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\stdout.txt",
+            "sha256": "ffbd944c9e2045859e5610cf0e4b993e3185afcd551df0f3d496547b851c62ec"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_027\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_028\\request.json",
+            "sha256": "207b82e431faef5427f5a266f05c3531c077c3b85bedd03ba08f046748ee44ce"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_028\\stdout.txt",
+            "sha256": "e7ab8038cde15d409bce856f7f4d04aff6a7be016429c0af879c736a25690af6"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_028\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\request.json",
+            "sha256": "70d4ffd8936a95d3acd92368985b13bca691317acba921550c79fcb273fca1f8"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\stdout.txt",
+            "sha256": "a6c490fad59545c3423bf14ee1d93890f6c5b6e0fac951af7631e7444c8b2a63"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\reconstructing\\call_029\\stderr.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CERTIFICATION_ARTIFACT.zip",
+            "sha256": "409267ce166ec3c07bc421492cd9d8a654abc2181af0a10679f9423550e3d969",
+            "source_id": "final-successor-artifact"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\initial\\colosseum\\ACTION_PARAMETERS.json",
+            "sha256": "653b9e0dc00e3db3e778cc74030697c4a2b9056ba219d2099a251c22c15fc828"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\21184cce8d2fea9d24226e454b20d780451ba93d47158073680541dcaf136ecd.json",
+            "sha256": "814944d00260b02bc67d0e7e7cc31e4e1a3e4c65cbef9631f5b70262e0ff83d9"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+            "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+            "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+            "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
+            "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+            "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+            "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+            "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+            "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+            "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
+            "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
+            "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+            "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\construct_forced_generator_g_v0_1.py",
+            "sha256": "8cc72eb7cd0f60235820a99023e37de451ae8ab7a1155074e1aae9f18e5ddd63"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+            "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\56a9b189ea31966b31b7920885579399c84253b13729d7a8f1a704625e0fff1d.json",
+            "sha256": "98a50c692279ce8e7263fa938117d5970a34a70daa64ce7d7d6939ae7fb8915f"
+          }
+        ]
+      },
+      "carried_residue": [],
+      "closure": "CONSTRUCTION_WITNESS_BOUND"
+    },
+    "actual_consequence": {
+      "contract_identity": "Verify::14ac2cb196c051c0d370",
+      "executed_step_count": 4,
+      "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+      "produced_artifacts": [],
+      "observed_values": {
+        "verification_complete": true
+      },
+      "passed": true,
+      "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "execution_witness": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\56a9b189ea31966b31b7920885579399c84253b13729d7a8f1a704625e0fff1d.json",
+        "sha256": "98a50c692279ce8e7263fa938117d5970a34a70daa64ce7d7d6939ae7fb8915f"
+      },
+      "output": {
+        "source": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\forcing-returns\\56a9b189ea31966b31b7920885579399c84253b13729d7a8f1a704625e0fff1d.json",
+          "sha256": "98a50c692279ce8e7263fa938117d5970a34a70daa64ce7d7d6939ae7fb8915f"
+        },
+        "pointer": "/actual_results/3",
+        "status": "SOURCE_BOUND_OUTPUT_EXCEEDS_INLINE_APERTURE"
+      }
+    },
+    "derivation": null
+  },
+  "intake": {
+    "status": "COMPILED",
+    "schema_id": "pie.intake.verify",
+    "schema_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+      "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+      "pointer": "/operations/1833"
+    },
+    "pressure_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\intake-inputs\\pressures\\d3a0b50b83caef835192f9db709b36284e6f322c0b4921066a74cd5efea662b2.json",
+      "sha256": "d21a5237f5af635cf3621383b614e27c9f29cfd2fa170f0c8fe762a5e6a41358"
+    },
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\pie_development_assistant_certification_v0_1\\intake-inputs\\759f16168f31b2d34aa24c30f667c7e1d583c4e55ad08ec1eecf8ded72968545.json",
+      "sha256": "ab06136548de9b7ec87dae1bbc902affef6e00d8cca9c081bc255fb885bc8fde"
+    },
+    "obligation_digest": "7d7971db6e5e0916999f503a4509e6acf9854cef1fb964eb287deb4830c6bfab",
+    "translation": {
+      "contract_id": "PIE.UNIVERSAL_TRANSLATION.v0_1",
+      "verdict": "TRANSLATED_EXACT",
+      "receipt_sha256": "b308e44cf5c301c6af44f29acb6ac48b17615ac76c6e87283651ec95948fc71d"
+    },
+    "unencoded_demand": "Verify_2",
+    "prose_entailment_claimed": false,
+    "operation_recovery": {
+      "method": "caller-selected operation/form; not semantic entailment",
+      "candidates": [
+        {
+          "identity": "Verify",
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00",
+            "pointer": "/operations/1833"
+          },
+          "evidence": {
+            "mode": "caller_selected_form",
+            "matched_groups": []
+          }
+        }
+      ],
+      "referents": [
+        {
+          "identity": "Verify",
+          "matched_aliases": [
+            "Verify_2"
+          ],
+          "role": "REFERENCE_NOT_EXECUTION"
+        }
+      ],
+      "request_aperture": {
+        "aperture_id": "request_aperture_3550074b080cb85b",
+        "structural_signature_digest": "f4dae753b8f47a1c3318b3b8c2c33bd2f6ec1c2ef4a3a011fc469c01632e920f",
+        "role": "DEMAND_RELATIVE_DOMAIN_EVIDENCE"
+      }
+    }
+  },
+  "construction_continuation": null,
+  "next_action": null,
+  "admitted_files": [
+    "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+    "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+    "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+    "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+    "README.md",
+    "RISK ANALYSIS/forms/generic_risk_instance_form_rules_v0_1.json"
+  ],
+  "declared_output_files": [],
+  "effect_residue": [],
+  "work_cone": {
+    "schema": "pie-work-cone-v0.1",
+    "cell_identity": "pie-cell::18a346d61b7e019d1fb92125",
+    "scope": "final_three_bindings_successor_archive_actual_v0_1",
+    "source_aperture_id": "request_aperture_3550074b080cb85b",
+    "serena": {
+      "endpoint": "http://127.0.0.1:9121/mcp",
+      "project": "PIE_v1.0",
+      "connection": "EXISTING_SHARED_SINGLETON",
+      "targets": [
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+            "sha256": "e30379698314fdb2628aa7714da285a85d9f3aca49dae85b1f8860eebe355f00"
+          },
+          "role": "DECLARED_TARGET",
+          "symbol": null,
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "search_for_pattern",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+              "substring_pattern": ".+",
+              "max_answer_chars": 4000
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\run_pie_universal_translation_v0_1.py",
+            "sha256": "2661878d5352119dd0932a0abe13fac98570f27c195aac60b2b6a181346be7af"
+          },
+          "role": "DECLARED_TARGET",
+          "symbol": null,
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "get_symbols_overview",
+            "arguments": {
+              "relative_path": "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py"
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_open_summary_v0_1.json",
+            "sha256": "158683c4b220472c19e01ab47720a495e579a384fdec997d049deeb1dff1ee21"
+          },
+          "role": "DECLARED_TARGET",
+          "symbol": null,
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "search_for_pattern",
+            "arguments": {
+              "relative_path": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+              "substring_pattern": ".+",
+              "max_answer_chars": 4000
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_theory_import_scaffold_v0_2\\epoch_5_theory_import_scaffold_v0_2.json",
+            "sha256": "8bcf0e7c34d705c59e9a70f1827c5ddcc799df068fa32dc0be85b91bff3a7921"
+          },
+          "role": "DECLARED_TARGET",
+          "symbol": null,
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "search_for_pattern",
+            "arguments": {
+              "relative_path": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+              "substring_pattern": ".+",
+              "max_answer_chars": 4000
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\README.md",
+            "sha256": "c6dd3b0ef377bdd333905a6dfeae49eb8c5388f539e2dc53a0c3a39c1b8dfac0"
+          },
+          "role": "DECLARED_TARGET",
+          "symbol": null,
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "search_for_pattern",
+            "arguments": {
+              "relative_path": "README.md",
+              "substring_pattern": ".+",
+              "max_answer_chars": 4000
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\RISK ANALYSIS\\forms\\generic_risk_instance_form_rules_v0_1.json",
+            "sha256": "77395e9fc3708700a6d43ec2c54a3257746b8de60b88315231408a1b5914970d"
+          },
+          "role": "DECLARED_TARGET",
+          "symbol": null,
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "search_for_pattern",
+            "arguments": {
+              "relative_path": "RISK ANALYSIS/forms/generic_risk_instance_form_rules_v0_1.json",
+              "substring_pattern": ".+",
+              "max_answer_chars": 4000
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "verification_bind",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/verification_path.py",
+              "name_path_pattern": "verification_bind",
+              "include_body": false
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "verification_admit",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/verification_path.py",
+              "name_path_pattern": "verification_admit",
+              "include_body": false
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "verification_trial",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/verification_path.py",
+              "name_path_pattern": "verification_trial",
+              "include_body": false
+            }
+          }
+        },
+        {
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\verification_path.py",
+            "sha256": "db9578f355c787a2f99534ad08c1c9016216231a31cddd5e702844e7d4ffafb2"
+          },
+          "role": "EXECUTABLE_DEPENDENCY_NOT_EDIT_AUTHORITY",
+          "symbol": "verification_compare",
+          "mapping": "IDENTICAL_BYTES",
+          "serena_call": {
+            "tool": "find_symbol",
+            "arguments": {
+              "relative_path": "PIE_v2.0/Fin/pie_runtime/verification_path.py",
+              "name_path_pattern": "verification_compare",
+              "include_body": false
+            }
+          }
+        }
+      ]
+    },
+    "executor": {
+      "admitted_files": [
+        "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+        "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+        "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json",
+        "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json",
+        "README.md",
+        "RISK ANALYSIS/forms/generic_risk_instance_form_rules_v0_1.json"
+      ],
+      "declared_output_files": []
+    },
+    "qwen": {
+      "component_identities": [
+        "Verify::14ac2cb196c051c0d370"
+      ],
+      "role": "ADMITTED_COMPONENT_COORDINATES_NOT_EXECUTION_AUTHORITY"
+    },
+    "verification": {
+      "affected_interfaces": [
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "EPOCH 11/exports/LANE_B_ALLOWED_CONSTANT_RECONCILIATION_ROUTE_REGISTRY_COMPATIBILITY_v0_1.json"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "EPOCH 6/specialized tools/run_epoch_6_residue_mobility_perturbation_v0_1.py"
+        },
+        {
+          "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "PIE_LLM_CYCLE_README_v0_1.md"
+        },
+        {
+          "source": "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "PIE_v2.0/tools/pie_language_index_v0_1.py"
+        },
+        {
+          "source": "README.md",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "PIE_v2.0/architecture/LANGUAGE_INDEX_AND_DOCUMENT_PACKS_v0_1.md"
+        },
+        {
+          "source": "README.md",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "PIE_v2.0/architecture/MANUSCRIPT_PATH_v0_1.md"
+        },
+        {
+          "source": "README.md",
+          "relation": "EXPLICIT_REFERENCE",
+          "target": "docs/architecture/PIE_OPERATOR_CLUSTER_CLOSURE_v0_1.md"
+        }
+      ]
+    },
+    "residue": [],
+    "authority": "RETRIEVAL_PROJECTION_NOT_EXECUTION_OR_EDIT_ADMISSION"
+  },
+  "affected_interfaces": [
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "CABBAGE UNIVERSE/Tamagotchi v0.2/run_world_first_runtime_v0_7.py"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "EPOCH 11/exports/LANE_B_ALLOWED_CONSTANT_RECONCILIATION_ROUTE_REGISTRY_COMPATIBILITY_v0_1.json"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "EPOCH 5/runs/epoch_5_cross_domain_object_open_v0_1/epoch_5_cross_domain_object_open_summary_v0_1.json"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "EPOCH 5/runs/epoch_5_theory_import_scaffold_v0_2/epoch_5_theory_import_scaffold_v0_2.json"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "EPOCH 5/specialized tools/run_epoch_5_theory_import_scaffold_v0_2.py"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "EPOCH 6/specialized tools/run_epoch_6_residue_mobility_perturbation_v0_1.py"
+    },
+    {
+      "source": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "PIE_LLM_CYCLE_README_v0_1.md"
+    },
+    {
+      "source": "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "PIE_v2.0/tools/pie_language_index_v0_1.py"
+    },
+    {
+      "source": "README.md",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "PIE_v2.0/architecture/LANGUAGE_INDEX_AND_DOCUMENT_PACKS_v0_1.md"
+    },
+    {
+      "source": "README.md",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "PIE_v2.0/architecture/MANUSCRIPT_PATH_v0_1.md"
+    },
+    {
+      "source": "README.md",
+      "relation": "EXPLICIT_REFERENCE",
+      "target": "docs/architecture/PIE_OPERATOR_CLUSTER_CLOSURE_v0_1.md"
+    }
+  ],
+  "stopping_condition": {
+    "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+    "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+    "enforced": false
+  },
+  "carried_residue": {
+    "items": [],
+    "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+    "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+    "lemma_cache_verdict": "FORCING_CACHE_COLD"
+  },
+  "source_retrieval": {
+    "status": "CONE_BOUND",
+    "cone_identity": "81b1e0f4858736c56414e8155cc941dacb129e19bfe9eae9188318ae68c2426f",
+    "next_action": {
+      "tool": "pie_source_query",
+      "arguments": {
+        "cone_identity": "81b1e0f4858736c56414e8155cc941dacb129e19bfe9eae9188318ae68c2426f"
+      }
+    },
+    "query_inputs": {
+      "mode": [
+        "text",
+        "symbol",
+        "overview"
+      ],
+      "query": "literal text or symbol name"
+    },
+    "scope": "READ_ONLY_RETRIEVAL_NOT_EDIT_OR_EXECUTION_AUTHORITY",
+    "open_gaps": [
+      "LSP_INITIAL_INDEX_NOT_CONE_SCOPED",
+      "LSP_FRESHNESS_POLL_NOT_CONE_SCOPED"
+    ]
+  }
+}

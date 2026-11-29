@@ -1,0 +1,145 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_minreal_B",
+  "label": "Minimal realization B",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_minreal_B_v0_1.json",
+  "packet_sha256": "f569ea4715176dce2d59ec364b04dc079c5ce65d4bb84496ae81211e93f53cda",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_minreal_B",
+  "projection_symbol": "Pi_minreal_B",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "minimal linear realization, transported coordinate presentation",
+      "regime": "equivalence_control",
+      "scale": "structural/control",
+      "domain_exclusions": [
+        "non-minimal realizations",
+        "internal-state identity as primitive"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "same transfer function is the compare face",
+        "minimality declared"
+      ],
+      "starting_objects": [
+        "A',B',C',D realization",
+        "transfer function G(s)"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "invertible state-coordinate transport"
+      ],
+      "gauge_freedoms": [
+        "internal state basis choice"
+      ],
+      "quotient_structure": [
+        "internal coordinate names are quotient faces over one transfer function"
+      ]
+    },
+    "U_k": {
+      "unit_system": "dimensionless structural compare conventions",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": [
+        "state basis B"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "minimal realizations only"
+      ],
+      "limits": [
+        "not arbitrary nonminimal embeddings"
+      ],
+      "low_energy_recovery": [
+        "same transfer function and manifest behavior"
+      ],
+      "boundary_conditions": [
+        "invertible transport T exists"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "compare on G(s) and manifest behavior"
+      ],
+      "admissibility_rule": [
+        "minimality and invertible transport required"
+      ],
+      "selection_rule": [
+        "internal coordinate names are not the primary compare face"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "exact_equivalence_control",
+      "recurrence_label": "quotient_only",
+      "interior_name": "unassigned",
+      "story_label": "control"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "minimal realization control via user categorization, 2026-07-23"
+      ],
+      "transformation_receipts": [
+        "realization B -> manifest behavior"
+      ],
+      "ancestry_notes": [
+        "behavioral law preserved under invertible coordinate transport"
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "internal coordinate labels differ"
+      ],
+      "mismatch_rule": [
+        "matrix entries differ by similarity transform"
+      ],
+      "unresolved_structure_rule": [
+        "internal state names are presentation residue"
+      ]
+    },
+    "rho_k_source": [
+      "internal state names are presentation residue",
+      "non-minimal realizations",
+      "internal-state identity as primitive"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "transported internal realization -> manifest transfer function"
+    ],
+    "measurement_route": [
+      "behavioral response comparison"
+    ],
+    "readout_route": [
+      "same transfer function G(s)"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "transfer function G(s)",
+      "manifest behavior"
+    ],
+    "empirical_observables": [
+      "same input/output response"
+    ],
+    "surrogate_observables": [
+      "coordinate-independent behavior"
+    ]
+  },
+  "derived_object_equations": [
+    "O_minreal_B=(D_minreal_B,A_minreal_B,L_minreal_B,X_minreal_B,Pi_minreal_B,O_minreal_B,G_minreal_B,U_minreal_B,B_minreal_B,C_minreal_B,rho_minreal_B,W_minreal_B,Prov_minreal_B)",
+    "beta_minreal_B=(D_minreal_B,A_minreal_B,G_minreal_B,U_minreal_B,B_minreal_B,C_minreal_B,lambda_minreal_B,Prov_minreal_B)",
+    "rho_minreal_B=(rho_{packet,minreal_B},rho_{source,minreal_B})",
+    "Pi_minreal_B:=['transported internal realization -> manifest transfer function']",
+    "Obs_minreal_B:=['same input/output response']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

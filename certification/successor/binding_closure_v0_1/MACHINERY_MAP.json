@@ -1,0 +1,63 @@
+{
+  "schema": "T10-C34-machinery-map-v0.1",
+  "entries": [
+    {
+      "path": "orchestrator/run_pie_actuation_bridge_v0_1.py",
+      "symbols": [
+        "execute_sort_2"
+      ],
+      "role": "Existing clause/seat sorting and separation; inspected, not claimed to extract arbitrary laws.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/orchestrator/run_pie_actuation_bridge_v0_1.py",
+        "sha256": "795793c75e2353973791309e5fc601039f3dafa1a82f5ea2ead80abfe460afc9"
+      }
+    },
+    {
+      "path": "operators/pie_main_operator_v1_2.py",
+      "symbols": [
+        "PIEMainOperatorV12.fiber_audit"
+      ],
+      "role": "Inherited quotient equality plus explicit separating witnesses; invoked through the native wrapper.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/operators/pie_main_operator_v1_2.py",
+        "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+      }
+    },
+    {
+      "path": "PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py",
+      "symbols": [
+        "audit_fibre",
+        "recoverable_understanding_case"
+      ],
+      "role": "Actual source-bound finite native comparison; witness retained.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py",
+        "sha256": "9e581b9db273db8e4f7a10fdf151d85ddbc7d26c2fde12d580ec94b6b3bcc224"
+      }
+    },
+    {
+      "path": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
+      "symbols": [
+        "frame",
+        "candidates",
+        "absorb",
+        "hypothesis"
+      ],
+      "role": "Existing frame/probe/incorporation/emission machinery exercised in six rational fixtures.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      }
+    },
+    {
+      "path": "theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+      "symbols": [],
+      "role": "Authoritative conditional theorem; role composition and full trace sufficiency retained as premises.",
+      "source": {
+        "path": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+        "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5"
+      }
+    }
+  ],
+  "existing_mechanisms_modified": false
+}

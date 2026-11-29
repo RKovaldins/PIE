@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_ads_cft_holography",
+  "label": "AdS/CFT Holography",
+  "field_symbol": "F_ads_cft_holography",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_ads_cft_holography(Phi_ads_cft_holography,Pi_ads_cft_holography)=S_route(P_pack_ads_cft_holography,I_X_ads_cft_holography,T_cont_ads_cft_holography; bulk-boundary dictionary, generating functional, holographic transport)",
+  "stationarity_equations": [
+    "delta S_ads_cft_holography/delta Phi_ads_cft_holography=0",
+    "delta S_ads_cft_holography/delta Pi_ads_cft_holography=0",
+    "partial_mu J_carry_ads_cft_holography^mu=0",
+    "delta^2 S_ads_cft_holography\\to Mode_ads_cft_holography"
+  ],
+  "component_family_equations": [
+    "F_ads_cft_holography_bulk_fields=Proj_bulk_fields(delta S_ads_cft_holography/delta Phi_ads_cft_holography)=0",
+    "F_ads_cft_holography_boundary_operators=Proj_boundary_operators(delta S_ads_cft_holography/delta Phi_ads_cft_holography)=0",
+    "F_ads_cft_holography_generating_functional=Proj_generating_functional(delta S_ads_cft_holography/delta Phi_ads_cft_holography)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "dimensional presentations differ"
+    ],
+    "mismatch_rule": [
+      "raw field content compare illegal without dictionary"
+    ],
+    "unresolved_structure_rule": [
+      "shared generating functional"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

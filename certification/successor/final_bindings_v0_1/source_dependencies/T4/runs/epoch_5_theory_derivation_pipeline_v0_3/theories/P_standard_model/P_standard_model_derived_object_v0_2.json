@@ -1,0 +1,223 @@
+{
+  "schema": "pie_theory_derived_object_v0_2",
+  "theory_id": "P_standard_model",
+  "label": "Standard Model",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_standard_model_v0_5.json",
+  "packet_sha256": "00c7bb949bbbb2c12f9a7d5cd5f6611d723c201e4f64c92c732fa8fb3be8cc9f",
+  "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+  "state_symbol": "Phi_standard_model",
+  "projection_symbol": "Pi_standard_model",
+  "beta_payload": {
+    "D_k": {
+      "declared_scope": "standard particle-physics interaction sectors and related review surfaces",
+      "regime": "near_observable",
+      "scale": "particle and interaction phenomenology",
+      "domain_exclusions": [
+        "full quantum-gravity completion",
+        "matter-geometry reconciliation as a primitive law by itself"
+      ]
+    },
+    "A_k": {
+      "primitive_assumptions": [
+        "sectorized gauge-and-matter description",
+        "interaction reviews decomposed by QCD, electroweak, Higgs, flavor, and neutrino lanes",
+        "review-indexed sector inventory is part of the Standard Model import object",
+        "sector survival must preserve QCD, electroweak, Higgs, flavor, neutrino, and related support lanes",
+        "lawful export to T_munu[psi,g] is the geometry-facing output of microscopic matter content"
+      ],
+      "starting_objects": [
+        "QCD review lane",
+        "electroweak review lane",
+        "Higgs review lane",
+        "flavor and neutrino review lanes",
+        "Quantum chromodynamics (rev.)",
+        "Electroweak model and constraints on new physics (rev.)",
+        "Higgs boson physics, status of (rev.)",
+        "CKM quark-mixing matrix",
+        "CP violation in the quark sector (rev.)",
+        "Neutrino masses, mixing, and oscillations (rev.)",
+        "Quark model (rev.)",
+        "Heavy-quark and soft-collinear effective theory",
+        "Lattice quantum chromodynamics (rev.)",
+        "Structure functions (rev.)",
+        "Fragmentation functions in e+ e-, ep, and pp collisions",
+        "High energy soft QCD and diffraction (rev.)",
+        "Tests of conservation laws (rev.)"
+      ],
+      "admitted_defaults_forbidden": true
+    },
+    "G_k": {
+      "symmetries": [
+        "to be grounded from sector-specific review imports",
+        "QCD/electroweak sector split is explicit on the review surface",
+        "flavor and neutrino mixing sectors are distinct review lanes rather than silent appendices"
+      ],
+      "gauge_freedoms": [
+        "to be grounded from sector-specific review imports",
+        "review-surface gauge/matter decomposition is explicit through QCD and electroweak review families"
+      ],
+      "quotient_structure": [
+        "story labels do not alter sector structure without a witness"
+      ]
+    },
+    "U_k": {
+      "unit_system": "high-energy particle review conventions",
+      "dimension_conventions": [
+        "masses, widths, and energies commonly reported in GeV on the current review surface",
+        "branching fractions, many couplings, and mixing observables are dimensionless readouts",
+        "cross sections are commonly carried in barn-derived units such as pb or fb on the review surface",
+        "lifetimes and decay-related quantities are carried in standard time or reciprocal-energy review conventions as scoped by the cited review blocks"
+      ],
+      "normalization_conventions": [
+        "review-table and sector-summary normalization remains scoped to the cited PDG review surfaces",
+        "running vs pole quantities are not collapsed when the review surface distinguishes them"
+      ],
+      "coordinate_conventions": [
+        "sectorized review coordinates: QCD / electroweak / Higgs / flavor / neutrino",
+        "observable tables and review-block coordinates rather than one monolithic Lagrangian chart"
+      ]
+    },
+    "B_k": {
+      "validity_domain": [
+        "particle-physics phenomenology covered by the PDG standard-model review surface"
+      ],
+      "limits": [
+        "full detailed mathematical law remains to be grounded from sector-specific sources",
+        "full field equations and running-law details remain outside the currently archived local review extracts"
+      ],
+      "low_energy_recovery": [
+        "sector summaries recover measured particle-physics observables"
+      ],
+      "boundary_conditions": [
+        "requires deeper subreview import for complete mechanism seating",
+        "review-indexed sector inventory must be preserved when importing deeper Standard Model structure"
+      ]
+    },
+    "C_k": {
+      "closure_rule": [
+        "sector-specific reviews and measurements constrain the admitted interaction picture"
+      ],
+      "admissibility_rule": [
+        "claims must remain scoped to reviewed sectors and observables"
+      ],
+      "selection_rule": [
+        "sector survival is tied to reviewed empirical consistency rather than free ontology labels"
+      ]
+    },
+    "lambda_k": {
+      "scope_label": "content_anchor",
+      "recurrence_label": "unassigned",
+      "interior_name": "P_SM",
+      "story_label": "source_grounded_with_gr_export"
+    },
+    "Prov_k": {
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\sources\\web\\src_pdg_home_2026\\source_receipt_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\sources\\web\\src_pdg_standard_model_related_2025\\source_receipt_v0_1.json"
+      ],
+      "transformation_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_near_observable_source_grounding_v0_1\\epoch_5_near_observable_source_grounding_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_sm_sequence_v0_1\\epoch_5_sm_sequence_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_lcdm_sm_source_grounded_deepening_v0_1\\epoch_5_lcdm_sm_source_grounded_deepening_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_gr_reclassification_v0_1\\epoch_5_gr_reclassification_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_standard_model_action_seed_discharge_receipt_v0_1.json"
+      ],
+      "ancestry_notes": [
+        "Epoch 5 near-observable source grounding from PDG review surfaces.",
+        "Epoch 5 deepening adds explicit PDG Standard Model sector inventory from the archived review-index raw source.",
+        "Epoch 5 GR reclassification turns the Standard Model packet into a microscopic content packet with explicit T_munu export toward the GR bridge.",
+        "Epoch 5 replay-wound discharge seated the missing Standard Model action seed from local sector-inventory and readout structure."
+      ]
+    }
+  },
+  "rho_payload": {
+    "rho_k_packet": {
+      "residue_rule": [
+        "missing sector detail and inter-sector unification remain typed import residue"
+      ],
+      "mismatch_rule": [
+        "full mechanism seating is incomplete until sector-specific subreviews are imported",
+        "matter-to-geometry bridge remains incomplete until stress-energy export is explicitly paired with GR"
+      ],
+      "unresolved_structure_rule": [
+        "gravity and deeper unification are out of scope for the current packet"
+      ]
+    },
+    "rho_k_source": [
+      "gravity and deeper unification are out of scope for the current packet",
+      "full quantum-gravity completion",
+      "matter-geometry reconciliation as a primitive law by itself"
+    ]
+  },
+  "pi_payload": {
+    "projection_route": [
+      "field and sector structure -> measured couplings, masses, scatterings, and flavor observables",
+      "sectorized microscopic content -> T_munu[psi,g] -> General Relativity bridge"
+    ],
+    "measurement_route": [
+      "reviewed particle data -> sector-specific constraints and summaries",
+      "sector review blocks -> sector-specific summaries, tables, and constraints",
+      "review-indexed particle data -> couplings, masses, mixings, widths, and cross-sector observables"
+    ],
+    "readout_route": [
+      "sector reviews, particle properties, constants, and related observables",
+      "sector-resolved review surfaces and review-table readout rather than one monolithic Standard Model summary",
+      "geometry-facing export witness through T_munu"
+    ]
+  },
+  "observable_payload": {
+    "structural_observables": [
+      "sector decomposition",
+      "gauge/matter review lanes",
+      "QCD review stack",
+      "electroweak constraint review",
+      "Higgs review lane",
+      "flavor / CKM / CP review lane",
+      "neutrino mixing review lane",
+      "hadron / heavy-quark / lattice QCD support lanes",
+      "structure-function / fragmentation / soft-QCD lanes",
+      "conservation-law consistency review",
+      "stress-energy export face"
+    ],
+    "empirical_observables": [
+      "couplings",
+      "mass ratios",
+      "scattering",
+      "flavor structure",
+      "branching fractions",
+      "widths",
+      "CKM matrix elements",
+      "CP-violation observables",
+      "neutrino oscillation parameters",
+      "Higgs couplings",
+      "structure functions"
+    ],
+    "surrogate_observables": [
+      "PDG review blocks and tables",
+      "Quantum chromodynamics (rev.)",
+      "Electroweak model and constraints on new physics (rev.)",
+      "Higgs boson physics, status of (rev.)",
+      "CKM quark-mixing matrix",
+      "CP violation in the quark sector (rev.)",
+      "Neutrino masses, mixing, and oscillations (rev.)",
+      "Quark model (rev.)",
+      "Heavy-quark and soft-collinear effective theory",
+      "Lattice quantum chromodynamics (rev.)",
+      "Structure functions (rev.)",
+      "Fragmentation functions in e+ e-, ep, and pp collisions",
+      "High energy soft QCD and diffraction (rev.)",
+      "Tests of conservation laws (rev.)"
+    ]
+  },
+  "derived_object_equations": [
+    "O_standard_model=(D_standard_model,A_standard_model,L_standard_model,X_standard_model,Pi_standard_model,O_standard_model,G_standard_model,U_standard_model,B_standard_model,C_standard_model,rho_standard_model,W_standard_model,Prov_standard_model)",
+    "beta_standard_model=(D_standard_model,A_standard_model,G_standard_model,U_standard_model,B_standard_model,C_standard_model,lambda_standard_model,Prov_standard_model)",
+    "rho_standard_model=(rho_{packet,standard_model},rho_{source,standard_model})",
+    "Pi_standard_model:=['field and sector structure -> measured couplings, masses, scatterings, and flavor observables', 'sectorized microscopic content -> T_munu[psi,g] -> General Relativity bridge']",
+    "Obs_standard_model:=['couplings', 'mass ratios', 'scattering', 'flavor structure', 'branching fractions', 'widths', 'CKM matrix elements', 'CP-violation observables', 'neutrino oscillation parameters', 'Higgs couplings', 'structure functions']"
+  ],
+  "dependency_receipt": {
+    "generic_engine_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7"
+  }
+}

@@ -1,0 +1,496 @@
+[
+  {
+    "case": "rational_noncommuting_1",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_1_0_select_probe.stdout",
+      "sha256": "dfa028b25a56200c194e1d533b57c62c6b12ad29076edbacf4ee1d51b8ec9bed"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_1_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_1",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_1_1_select_probe.stdout",
+      "sha256": "4278219e00a6d54f84220f5d71f2bc8954bf59c316ba4e137994cb221683f709"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_1_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_1",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_1_2_execute.stdout",
+      "sha256": "c0a73c947d2da559adb13b0047bd273819b9f696ef8887b0881a10cf9611829e"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_1_2_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_0_select_probe.stdout",
+      "sha256": "5db4c66b2377b39c598a696fa5b5f099f48413e830434dafa1baaf264460a1f6"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_1_select_probe.stdout",
+      "sha256": "91c56d39b823fb559762be887cb59d9066f49bf42fd42066e3a625c6b680b9c4"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_2_select_probe.stdout",
+      "sha256": "8e6484219d3502c5375bf3d22481ff3e4f0a45f4f98f2e4b66392ce4184e1516"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_2_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_3_execute.stdout",
+      "sha256": "348604dc1250ad9703e8ed49edcb19440aedc9d861d3ab960d8c31d76f16eb04"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_2_3_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_0_select_probe.stdout",
+      "sha256": "db74743398a9d069e50aa624c123885408fa24ceed008d2b37e4ead2f3528061"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_1_select_probe.stdout",
+      "sha256": "a9f0517e769d876322168d8c721241ea6f3b30dd27970424fc58011814f98090"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_2_select_probe.stdout",
+      "sha256": "42b451a1f68f145fe9fd72a43e8ad4c9f4021528781f36bef5c72d94a3cba88d"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_2_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_3_select_probe.stdout",
+      "sha256": "09192ba8a8a5b4f4f3243ad2240a570baa6024b161266dcce314da062cfe28bd"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_3_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_4_execute.stdout",
+      "sha256": "2ef2105e6dec36fec1d227f90a0bab206ca6d7337e885f67474aeaf4eea22eeb"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_3_4_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_0_select_probe.stdout",
+      "sha256": "544bae6222936ee91d5b3b88b179b918de808c534b77a267c2ba96f99f720a74"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_1_select_probe.stdout",
+      "sha256": "75e369583b6e022a8c42d5ca5ac8015387179a8d000fecec0fe8905e1f5732ce"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_2_select_probe.stdout",
+      "sha256": "95d2f0d111b8a90de707a17474d54cdef3737962299a9d85f4c5fdadae489847"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_2_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_3_select_probe.stdout",
+      "sha256": "dd8d6a1129d534726c787c3cd0d34a18154ac1979376477f8b5af29d34a335ac"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_3_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_4_select_probe.stdout",
+      "sha256": "6d7e6ac548300bc9b2b1e9604db604a1dfe7b7004604cbaea0c0e8c899cac739"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_4_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_5_execute.stdout",
+      "sha256": "b7be5559c2ef698669f67e6587dab076580b0e874df296d7bddafa3563bb8174"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_4_5_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_0_select_probe.stdout",
+      "sha256": "a04a37199080e265fb52c8fa91bd7894bbdb004b6746672dffc6952fb83fceca"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_1_select_probe.stdout",
+      "sha256": "845a53f328a24b1cd8a140c26b772c8e807646dd482d4fad0de5ce42b6d6049d"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_2_select_probe.stdout",
+      "sha256": "a1e8e47ebb9aa77f907be74142b862db11fda3567cb9c9e4535a8d3935042eea"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_2_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_3_select_probe.stdout",
+      "sha256": "3d7f2a834ca6a21813219d71d95fc562ae61fdae17eacd1b0309532b16b80a8b"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_3_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_4_select_probe.stdout",
+      "sha256": "99ff03b478fdd29b10f90f9ef51bbb01a5678874d6898d1e7b40a4c1a4e7855a"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_4_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_5_select_probe.stdout",
+      "sha256": "6e9c0190fcf51964d24e26fa3732ff2864d51286d0782f3a740e756376d0f0c4"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_5_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_6_execute.stdout",
+      "sha256": "7a912bd03bd14d2d933a36c05c02463ebf4a10631e78354a2adab23e8587a2b8"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_5_6_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_0_select_probe.stdout",
+      "sha256": "6f1a1fea266339446a68f3880fc5c3c8d5621b161cc2d632fc4580b3525adfef"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_1_select_probe.stdout",
+      "sha256": "acab0ddb7f94f8a46c9612bb17c12c2c7ff186a35e88e1f177493cd4145afe3f"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_2_select_probe.stdout",
+      "sha256": "8b06b5b482c2376ba95e9d1daff44c6063deb2f0f9e1a2d546359570cd64f011"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_2_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_3_select_probe.stdout",
+      "sha256": "322730c9234392ce6b6d57ec2f6eb07b45a69032e21c03e38883c4db6d1ecd81"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_3_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_4_select_probe.stdout",
+      "sha256": "6aabf11e82c5f08547ab8634ff61cfb97450ce65a8c7098ca8bccdf256971c12"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_4_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_5_select_probe.stdout",
+      "sha256": "55d5481948c4b6c0f5768edcc07b6ec4a9caef4ccb8eaeb48a8f8bc0799fd13c"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_5_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_6_select_probe.stdout",
+      "sha256": "2e95aeeb68706e614283b843336bad081a51613138db687bb04e689650e51d40"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_6_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_7_execute.stdout",
+      "sha256": "1ab7ccec60040a5d7b91ee6d4aa1d6cd6432691d7a2510fd6cdbd23daf534964"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\rational_noncommuting_6_7_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "constant_task_zero_frame",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\constant_task_zero_frame_0_select_probe.stdout",
+      "sha256": "3586ebe91474bca6ea735da5c8b631376e02230adeb7b194bb578de987759ee0"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\constant_task_zero_frame_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "constant_task_zero_frame",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\constant_task_zero_frame_4_execute.stdout",
+      "sha256": "3a79702b731a7bc312bade2621a8206b2eae6f5b3c9582865216ed1cbbfa508e"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\constant_task_zero_frame_4_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "proper_quotient_and_redundant_measurements",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\proper_quotient_and_redundant_measurements_0_select_probe.stdout",
+      "sha256": "3b4f8fc6d7ad95d2a8a214ddfa545b6f4f4b945a2442492f2e31045b7d9cb15a"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\proper_quotient_and_redundant_measurements_0_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "proper_quotient_and_redundant_measurements",
+    "operation": "select_probe",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\proper_quotient_and_redundant_measurements_1_select_probe.stdout",
+      "sha256": "e6a5a66518dce72311adcc7fe5ad8ce2af0e517605de03dee5064e206fcab141"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\proper_quotient_and_redundant_measurements_1_select_probe.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "case": "proper_quotient_and_redundant_measurements",
+    "operation": "execute",
+    "exit": 0,
+    "stdout": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\proper_quotient_and_redundant_measurements_5_execute.stdout",
+      "sha256": "4c72f6e22c283a9367c5227d50f11caccb7847b8f75f3e69399404043662de0b"
+    },
+    "stderr": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\proper_quotient_and_redundant_measurements_5_execute.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

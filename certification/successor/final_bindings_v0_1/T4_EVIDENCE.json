@@ -1,0 +1,1319 @@
+{
+  "schema": "T4-fixed-application-evidence-v0.1",
+  "passed": true,
+  "driver": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\ancestral_evidence.py",
+    "sha256": "b2ab5145073e45744096ba401d6eb1aa98cfed5813b16fc9ea3e62cfefde2a5e"
+  },
+  "original_script": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_blinded_ancestral_identifiability_audit_v0_1.py",
+    "sha256": "8014f310daa1cf9979bff7aa64bc8d0b75ee89da28a90a2c35b6be227c7bb0bf"
+  },
+  "preregistration": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\T4_PREREGISTRATION.json",
+    "sha256": "48d683178cad56d7d6a33b2a28701d856112402b118ec7faf5755fff5eb8e36b"
+  },
+  "inputs": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\T4_A_INPUT.json",
+      "sha256": "5a67b57ea9f2ac66604fe35fbf1804fbc1e5f9cc6a54ea46f7cb99dd10cdeda5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\T4_B_INPUT.json",
+      "sha256": "ddf1b314f11edfe582a5605887b7fe0e82be4b6e69ed62853b8074dfb9d26906"
+    }
+  ],
+  "commits": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\T4_A_COMMIT.json",
+      "sha256": "8cc6601023d6035ff08ae75e841d77571fe6355fac24bb1fa760980ec7f697ca"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\T4_B_COMMIT.json",
+      "sha256": "5e63b6ef7a7dacbffd0b7a9a5ed8b2ddd3040ecf0dc03fa897ea5d562a2d6f71"
+    }
+  ],
+  "process_returns": [
+    {
+      "lane": "A",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "lane": "B",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "partition_sizes": [
+    16,
+    16
+  ],
+  "partition_agreement": true,
+  "held_out_replay": [
+    {
+      "theory_id": "held-0",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-1",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-2",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-3",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-4",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-5",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-6",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-7",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-8",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-9",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-10",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-11",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-12",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-13",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-14",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "held-15",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    }
+  ],
+  "causal_deletions": [
+    {
+      "delete_key": "shared_route_slots",
+      "deleted_value": "I_X",
+      "held_out_replay_destroyed": true
+    },
+    {
+      "delete_key": "shared_stationarity_slots",
+      "deleted_value": "delta2S",
+      "held_out_replay_destroyed": true
+    },
+    {
+      "delete_key": "shared_branch_basis",
+      "deleted_value": "A_k",
+      "held_out_replay_destroyed": true
+    }
+  ],
+  "decoys": [
+    {
+      "field": "shared_branch_basis",
+      "removed": "A_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "B_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "C_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "D_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "G_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "Prov_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "U_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_branch_basis",
+      "removed": "lambda_k",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "I_X",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "J_carry",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "P_pack",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "T_cont",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "delta2S",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "deltaS",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_route_slots",
+      "removed": "partial_mu",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_stationarity_slots",
+      "removed": "delta2S",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_stationarity_slots",
+      "removed": "deltaPhi",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_stationarity_slots",
+      "removed": "deltaPi",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_stationarity_slots",
+      "removed": "deltaS",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_stationarity_slots",
+      "removed": "partial_mu",
+      "separated": true,
+      "failed_held_out": [
+        "held-0",
+        "held-1",
+        "held-2",
+        "held-3",
+        "held-4",
+        "held-5",
+        "held-6",
+        "held-7",
+        "held-8",
+        "held-9",
+        "held-10",
+        "held-11",
+        "held-12",
+        "held-13",
+        "held-14",
+        "held-15"
+      ]
+    },
+    {
+      "field": "shared_component_floor",
+      "delta": -1,
+      "probe": {
+        "beta_keys": [
+          "A_k",
+          "B_k",
+          "C_k",
+          "D_k",
+          "G_k",
+          "Prov_k",
+          "U_k",
+          "lambda_k"
+        ],
+        "route_slots": [
+          "I_X",
+          "J_carry",
+          "P_pack",
+          "T_cont",
+          "delta2S",
+          "deltaS",
+          "partial_mu"
+        ],
+        "stationarity_slots": [
+          "delta2S",
+          "deltaPhi",
+          "deltaPi",
+          "deltaS",
+          "partial_mu"
+        ],
+        "component_family_count": 2,
+        "observable_count": 1
+      },
+      "true_pass": false,
+      "decoy_pass": true,
+      "separated": true
+    },
+    {
+      "field": "shared_component_floor",
+      "delta": 1,
+      "probe": {
+        "beta_keys": [
+          "A_k",
+          "B_k",
+          "C_k",
+          "D_k",
+          "G_k",
+          "Prov_k",
+          "U_k",
+          "lambda_k"
+        ],
+        "route_slots": [
+          "I_X",
+          "J_carry",
+          "P_pack",
+          "T_cont",
+          "delta2S",
+          "deltaS",
+          "partial_mu"
+        ],
+        "stationarity_slots": [
+          "delta2S",
+          "deltaPhi",
+          "deltaPi",
+          "deltaS",
+          "partial_mu"
+        ],
+        "component_family_count": 3,
+        "observable_count": 1
+      },
+      "true_pass": true,
+      "decoy_pass": false,
+      "separated": true
+    },
+    {
+      "field": "shared_observable_floor",
+      "delta": -1,
+      "probe": {
+        "beta_keys": [
+          "A_k",
+          "B_k",
+          "C_k",
+          "D_k",
+          "G_k",
+          "Prov_k",
+          "U_k",
+          "lambda_k"
+        ],
+        "route_slots": [
+          "I_X",
+          "J_carry",
+          "P_pack",
+          "T_cont",
+          "delta2S",
+          "deltaS",
+          "partial_mu"
+        ],
+        "stationarity_slots": [
+          "delta2S",
+          "deltaPhi",
+          "deltaPi",
+          "deltaS",
+          "partial_mu"
+        ],
+        "component_family_count": 3,
+        "observable_count": 0
+      },
+      "true_pass": false,
+      "decoy_pass": true,
+      "separated": true
+    },
+    {
+      "field": "shared_observable_floor",
+      "delta": 1,
+      "probe": {
+        "beta_keys": [
+          "A_k",
+          "B_k",
+          "C_k",
+          "D_k",
+          "G_k",
+          "Prov_k",
+          "U_k",
+          "lambda_k"
+        ],
+        "route_slots": [
+          "I_X",
+          "J_carry",
+          "P_pack",
+          "T_cont",
+          "delta2S",
+          "deltaS",
+          "partial_mu"
+        ],
+        "stationarity_slots": [
+          "delta2S",
+          "deltaPhi",
+          "deltaPi",
+          "deltaS",
+          "partial_mu"
+        ],
+        "component_family_count": 3,
+        "observable_count": 1
+      },
+      "true_pass": true,
+      "decoy_pass": false,
+      "separated": true
+    },
+    {
+      "kind": "collapse_all_route_separators",
+      "separated": true
+    },
+    {
+      "kind": "prose_matched_operatively_wrong",
+      "separated": true
+    }
+  ],
+  "withheld_channel_noninterference": true,
+  "chronology_order_invariant": true,
+  "alpha_renaming_transport": {
+    "mapping": {
+      "A_k": "slot_167a33751d337d674c6f",
+      "B_k": "slot_c1b7d589406d9fada3ba",
+      "C_k": "slot_7f785b4153f9228f6af1",
+      "D_k": "slot_3d26c14cdd31df940ffd",
+      "G_k": "slot_2d2b990ff2adf62cd1e7",
+      "I_X": "slot_c0fec431baa67f5ae50d",
+      "J_carry": "slot_b9f0d614e960e6bd5288",
+      "P_pack": "slot_ae719a04c0b7c2f0ad68",
+      "Prov_k": "slot_a6606aec9750dbdce67b",
+      "T_cont": "slot_f51d99b2c7323370506a",
+      "U_k": "slot_b4982e694e5835ee136f",
+      "delta2S": "slot_68352572e0f51019e135",
+      "deltaPhi": "slot_ff7688d683eb682a0752",
+      "deltaPi": "slot_4fa15fb486bb155ba814",
+      "deltaS": "slot_f132568c8bab23786fde",
+      "lambda_k": "slot_67626c724ecc6ef7cbbf",
+      "partial_mu": "slot_318904bbaf1f16f98829"
+    },
+    "agreement": true,
+    "held_out_replay": true
+  },
+  "ghost_fibre": [
+    {
+      "payload": {
+        "shared_branch_basis": [
+          "A_k",
+          "B_k",
+          "C_k",
+          "D_k",
+          "G_k",
+          "Prov_k",
+          "U_k",
+          "lambda_k"
+        ],
+        "shared_route_slots": [
+          "I_X",
+          "J_carry",
+          "P_pack",
+          "T_cont",
+          "delta2S",
+          "deltaS",
+          "partial_mu"
+        ],
+        "shared_stationarity_slots": [
+          "delta2S",
+          "deltaPhi",
+          "deltaPi",
+          "deltaS",
+          "partial_mu"
+        ],
+        "shared_component_floor": 3,
+        "shared_observable_floor": 1
+      },
+      "unexported_ancestry_edge": "parent-A"
+    },
+    {
+      "payload": {
+        "shared_branch_basis": [
+          "A_k",
+          "B_k",
+          "C_k",
+          "D_k",
+          "G_k",
+          "Prov_k",
+          "U_k",
+          "lambda_k"
+        ],
+        "shared_route_slots": [
+          "I_X",
+          "J_carry",
+          "P_pack",
+          "T_cont",
+          "delta2S",
+          "deltaS",
+          "partial_mu"
+        ],
+        "shared_stationarity_slots": [
+          "delta2S",
+          "deltaPhi",
+          "deltaPi",
+          "deltaS",
+          "partial_mu"
+        ],
+        "shared_component_floor": 3,
+        "shared_observable_floor": 1
+      },
+      "unexported_ancestry_edge": "parent-B"
+    }
+  ],
+  "original_descendant_sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_runner\\P_runner_derived_object_v0_2.json",
+      "sha256": "26f16bd3c6c7c834127822e4039759d78421fa3a5efac9b49bcad721eb34c994"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_runner\\P_runner_typed_engine_v0_2.json",
+      "sha256": "4e5ce93d70a6ed3eee064cb7dd002569a70f49d13556ab1acf6e274f647d7e5f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_runner\\P_runner_field_equation_v0_2.json",
+      "sha256": "4729fbdeb8699e5c8d8a8b70c318dec6539f142e4db5dbd3e8f93f96791966fa"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_standard_model\\P_standard_model_derived_object_v0_2.json",
+      "sha256": "af7976d8087113372b6d991f1dcb357b6b977b09fd07ab920c8854b65932ee53"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_standard_model\\P_standard_model_typed_engine_v0_2.json",
+      "sha256": "e1608e7b8cc75e848988dbe41da4fee234abaaf820a21559eb791710ae5cd701"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_standard_model\\P_standard_model_field_equation_v0_2.json",
+      "sha256": "901e85fd90ea939bf238438fb721dbd47103c2125b318b05d0c8272a452cfefd"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_general_relativity\\P_general_relativity_derived_object_v0_2.json",
+      "sha256": "84973202a11e38594451d4ad14d571ae53665518b5fe37e449ae9ea223eb532d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_general_relativity\\P_general_relativity_typed_engine_v0_2.json",
+      "sha256": "3ea118f54672d1053e8009e84edc95cc9a04921913392a305f5bffa477257ab9"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_general_relativity\\P_general_relativity_field_equation_v0_2.json",
+      "sha256": "cd083340a561ef99751f2fe2fb9f2193331e960db72c16ea49cb8244f1b74c71"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_lambdacdm\\P_lambdacdm_derived_object_v0_2.json",
+      "sha256": "77aa4bbd24aee1a64e85eef347c4c03eca87f247d09d18176f73ed95e20e3bfc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_lambdacdm\\P_lambdacdm_typed_engine_v0_2.json",
+      "sha256": "5215b683c7fe4b8ce78ae9a2908ec4bb45e6ab11a39ad0b34a8510f07315ba26"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_lambdacdm\\P_lambdacdm_field_equation_v0_2.json",
+      "sha256": "f31b96fea6793341ad24b398bb8f3021b2bbcfaee6ced304f810375f6a50fd8c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_electric\\P_seiberg_electric_derived_object_v0_2.json",
+      "sha256": "31fe20db72344124c5bb347df4cab98995d417ba40471d5fbd79669cb09b1486"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_electric\\P_seiberg_electric_typed_engine_v0_2.json",
+      "sha256": "37b54d00bc130f32f7e57cdcaa349138edd20420347bf79b42d2041d8b336e3a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_electric\\P_seiberg_electric_field_equation_v0_2.json",
+      "sha256": "334c2b0ddd4ef35de4b2daaf35e6c17fac982fecc5404095a6642d0884248025"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_magnetic\\P_seiberg_magnetic_derived_object_v0_2.json",
+      "sha256": "06df2c13b1475955ad11d4c1d079d2b5cda7b8ad386f52f690424f8f225c1ec8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_magnetic\\P_seiberg_magnetic_typed_engine_v0_2.json",
+      "sha256": "f64186f47bdae1adc20af7b2d2a5daf898d57e88d7b7f075b7b0cc0b74ef5128"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_seiberg_magnetic\\P_seiberg_magnetic_field_equation_v0_2.json",
+      "sha256": "9f139a6db76e10e672695bf60ba6e5ed01601cb95b7daf2fc49c218786aa0831"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_radius\\P_tduality_radius_derived_object_v0_2.json",
+      "sha256": "299554fcf4c6c5c0c9d564170b9d13c133f90bc7e429270b0e8ce040883dc510"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_radius\\P_tduality_radius_typed_engine_v0_2.json",
+      "sha256": "0df549f98c13627ee1b593be6494fa27a5e977f7e3667dda7da6f86f7fc5de48"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_radius\\P_tduality_radius_field_equation_v0_2.json",
+      "sha256": "c219569a9fc1ff84b7a3d9bda236fbde4884830c4f9d9e99fb861b12a0dd356c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_dual\\P_tduality_dual_derived_object_v0_2.json",
+      "sha256": "e42b85ed47833c9dc372a24d1dcb43952ddd0083017f14f3d6058693ac94119f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_dual\\P_tduality_dual_typed_engine_v0_2.json",
+      "sha256": "43ffb66acc313872b15eccedd0e06a324304006fc8c9e0cdf324150c1a29224d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_tduality_dual\\P_tduality_dual_field_equation_v0_2.json",
+      "sha256": "c2ba26c0dd7e7870191e2fb6faa662bdf5a6a60b9d8e6275ba95ba3080a90d94"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_A\\P_minreal_A_derived_object_v0_2.json",
+      "sha256": "e0ebba56b4ae9465b5c1939ff3c057f9f730a7a96995f7f2d966bdad183a4824"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_A\\P_minreal_A_typed_engine_v0_2.json",
+      "sha256": "506026c01dc2001a130248d59b8d085cebc295bd2331fff8d728fd6b7f0f3273"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_A\\P_minreal_A_field_equation_v0_2.json",
+      "sha256": "08c68f920d37302fcf2c7491e9bc26b02f1ae3a914e257e337e97e3d376569fd"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_B\\P_minreal_B_derived_object_v0_2.json",
+      "sha256": "a7f31616ba4acc7dd0f7b1d5ecc0337035d3ec83118a0f799a7cc21db84fffdf"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_B\\P_minreal_B_typed_engine_v0_2.json",
+      "sha256": "fac8c186fdf9cea02097073dfd3a34e6f7e7acb23b00fb6d30595b2aaec07863"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_minreal_B\\P_minreal_B_field_equation_v0_2.json",
+      "sha256": "2d485f885957b62a39292477fb68d335d6f6265013cab9f7a03081330c226ef3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_systems_theory\\P_systems_theory_derived_object_v0_2.json",
+      "sha256": "455602e37fd62348bfbab7de977e7a8c3979148cca28c002809c2944138e15e3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_systems_theory\\P_systems_theory_typed_engine_v0_2.json",
+      "sha256": "e6c995c08fc813a8c947cf68fc1954d145ffad867c6a05e03d2a74318ef8627f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_systems_theory\\P_systems_theory_field_equation_v0_2.json",
+      "sha256": "9dc1eb7fda5e02df0f7f36271efd4995099a9dbf6da5675ce142b5201bf697b8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_structured_cospans\\P_structured_cospans_derived_object_v0_2.json",
+      "sha256": "45b6cdaea7289da9573bfadd6b202148197e12da41b36065c425a2da38764160"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_structured_cospans\\P_structured_cospans_typed_engine_v0_2.json",
+      "sha256": "ddd6e71c6f297d800bc837a6c5f021078b73abce3caef33ac8a6fcd8094d47dd"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_structured_cospans\\P_structured_cospans_field_equation_v0_2.json",
+      "sha256": "fd423c3dfdd8339eb75c39a5a274ea86a6e44058d038810af9f1ea994b656b63"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_warped_brane_sms\\P_warped_brane_sms_derived_object_v0_2.json",
+      "sha256": "974ff177f9c39c5761731763751b73d2d6c60e11ae836eecaaf756f92c708200"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_warped_brane_sms\\P_warped_brane_sms_typed_engine_v0_2.json",
+      "sha256": "8ea5aa5818ca6ec4eec312918dc7da4d85575864ee300274010c54fdc15bb854"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_warped_brane_sms\\P_warped_brane_sms_field_equation_v0_2.json",
+      "sha256": "ab73211f54b09549a6100cb818388581065f95e39fab6897c9d76e8450380b78"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_eft_inflation\\P_eft_inflation_derived_object_v0_2.json",
+      "sha256": "64b1f21704d257d192a84de6f7ac0f65993675c151ad78d632721ce129475019"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_eft_inflation\\P_eft_inflation_typed_engine_v0_2.json",
+      "sha256": "d4cabee458b268bbde0abe7c273e1a9ee4997aa8f1b69b8e2fbb6b4bdb52ff5e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_eft_inflation\\P_eft_inflation_field_equation_v0_2.json",
+      "sha256": "716a8e8fb657730ee87190ab4f085ec302d95fa0aceed8d6354a7939dbd80c37"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_rg_relative_entropy\\P_rg_relative_entropy_derived_object_v0_2.json",
+      "sha256": "9b1d15806fec92341d0e4404d0ca847611ed52aec5767721dd38ba7da8e35772"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_rg_relative_entropy\\P_rg_relative_entropy_typed_engine_v0_2.json",
+      "sha256": "f38e0882bd3c5f6a69f629140bbb7dfcbf842c67121601b960a70e392be2d8be"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_rg_relative_entropy\\P_rg_relative_entropy_field_equation_v0_2.json",
+      "sha256": "4606c6d984828539417f1dbfb72c205615600f3dac32edfd8c7c10871650b113"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_petz_recoverability\\P_petz_recoverability_derived_object_v0_2.json",
+      "sha256": "2a919ff55d0c5efcb31874e5028cb1d36dc00441d4b16b14bbcbd8b02c3abc68"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_petz_recoverability\\P_petz_recoverability_typed_engine_v0_2.json",
+      "sha256": "58ec25237359b07f5481063a0885a5161c86c08190dca2b314da9f9216222328"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_petz_recoverability\\P_petz_recoverability_field_equation_v0_2.json",
+      "sha256": "132089a38d199664e8d64fcab9a0098b1a4b46639296bad8a471bfb3a392d9ba"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_quantum_fisher_canonical_energy\\P_quantum_fisher_canonical_energy_derived_object_v0_2.json",
+      "sha256": "3d33def4411f979e8397158871e9ea82f0e3f9c56dc20f2477c40ae875c6acb2"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_quantum_fisher_canonical_energy\\P_quantum_fisher_canonical_energy_typed_engine_v0_2.json",
+      "sha256": "fab2ec844f3b7ac8d56f0df6485cf5306db6c7086631c120d191f6eb7be0e8cd"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_quantum_fisher_canonical_energy\\P_quantum_fisher_canonical_energy_field_equation_v0_2.json",
+      "sha256": "0362476c1e00879ca0a4163ad3bc69cb03cdb27c4be2f4688caaf48da201aa7f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ryu_takayanagi\\P_ryu_takayanagi_derived_object_v0_2.json",
+      "sha256": "f31a82e22b88738f39a78e944de5e945810eb3a53bc94cb46fffddfe432d41b6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ryu_takayanagi\\P_ryu_takayanagi_typed_engine_v0_2.json",
+      "sha256": "dc5291a7a677fca58a382182e56232ac697f33e6deed0f82cb7e9f24fea2b798"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ryu_takayanagi\\P_ryu_takayanagi_field_equation_v0_2.json",
+      "sha256": "a88fae88e62c44015518a734367e319acb768cfb86f5430e8c902edd8493314e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_jacobson_thermodynamic_gr\\P_jacobson_thermodynamic_gr_derived_object_v0_2.json",
+      "sha256": "6d2c875c6812cc2c8424fbc8cb695e777c6e07b0dec0eb5da4e69be940d5ecc4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_jacobson_thermodynamic_gr\\P_jacobson_thermodynamic_gr_typed_engine_v0_2.json",
+      "sha256": "6263392d78ca4fba3fbe745cb34c32c300bec621ed7e18e4cea3dc0bbdef7247"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_jacobson_thermodynamic_gr\\P_jacobson_thermodynamic_gr_field_equation_v0_2.json",
+      "sha256": "a44f45ebd9d8ff991a622356697575a99f344739f19bee10b0d86e44be22dfe7"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_fR_gravity\\P_fR_gravity_derived_object_v0_2.json",
+      "sha256": "af2fe1b08a00d799e825c43429f82bfe9547ba8020fcf4800b5ed961dba75109"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_fR_gravity\\P_fR_gravity_typed_engine_v0_2.json",
+      "sha256": "136414b19cb126518e8c053cd46cce29e5a0008b5a9bcfba7dd46afbcd510f94"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_fR_gravity\\P_fR_gravity_field_equation_v0_2.json",
+      "sha256": "90fcbb828718ea26bbb40f8cf047661b7e113bd54c42977711defb9696f8e1c7"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_teves_mond\\P_teves_mond_derived_object_v0_2.json",
+      "sha256": "33f36df08a6d90600679f65f744051112712dd9cec6041c8295412c0d68e6daf"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_teves_mond\\P_teves_mond_typed_engine_v0_2.json",
+      "sha256": "4692abff745ff476915ecca9a2495c39e388f64825c674a40cb479cab53526d9"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_teves_mond\\P_teves_mond_field_equation_v0_2.json",
+      "sha256": "10e5314c61a1e7ef333c8d62c7843825a8a461aa7652cd14398bf440931812f0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_reconciler_stress_family\\P_reconciler_stress_family_derived_object_v0_2.json",
+      "sha256": "b0e3dee7f2439fcd7e9e9eaef30b0de075fb0ea4f412a3f422e9a36cfc19ffd8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_reconciler_stress_family\\P_reconciler_stress_family_typed_engine_v0_2.json",
+      "sha256": "b9f010b30a740db51bb193257a79d68ecf7f4157c97ed703a8f2c6d606e41dd8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_reconciler_stress_family\\P_reconciler_stress_family_field_equation_v0_2.json",
+      "sha256": "133eeaa89aacc7d13fb633c1aeb2834f430446532ec4d490570629a2dd1d4645"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_anomaly_matching\\P_anomaly_matching_derived_object_v0_2.json",
+      "sha256": "848adfb8ee10c8ec6553503d3c96693f7db7ed767e0d514119398025421eb005"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_anomaly_matching\\P_anomaly_matching_typed_engine_v0_2.json",
+      "sha256": "30d98a1530d54c1c0303137871fa86d91ecf5ffc3c77916aa91b523067f6a415"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_anomaly_matching\\P_anomaly_matching_field_equation_v0_2.json",
+      "sha256": "78c14fafaf29a66d97785d92ceb48fdc122d0a1cba1b29de53db5b31da307436"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_generalized_symmetry\\P_generalized_symmetry_derived_object_v0_2.json",
+      "sha256": "3e79e640c835ab64786d989b46059d32d1065bfb68a8a62a97b1ebb3a7ab3dc8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_generalized_symmetry\\P_generalized_symmetry_typed_engine_v0_2.json",
+      "sha256": "766ed33c26a59b58966eeaa1c034d1fd8ddc87846b10d4708353cb149ccd902f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_generalized_symmetry\\P_generalized_symmetry_field_equation_v0_2.json",
+      "sha256": "a1d092f22d97c4c51f35203e5ce1b704ac9031a20e6908d1cd5453bac858f0e2"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_topology_invariant_matching\\P_topology_invariant_matching_derived_object_v0_2.json",
+      "sha256": "933c9e66aa6a451eb22f05b6447e1e2a5613f7e600b48ca58faf859d5a53533e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_topology_invariant_matching\\P_topology_invariant_matching_typed_engine_v0_2.json",
+      "sha256": "2232b5e0913a4bd5c5020c4dca9382bd1ebe854425e1e5c95f7b3704c98c547f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_topology_invariant_matching\\P_topology_invariant_matching_field_equation_v0_2.json",
+      "sha256": "e3f161f04e03ee3313b09cecca20982f5c083f8e18ce7885e219fbef90189494"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_causal_sets\\P_causal_sets_derived_object_v0_2.json",
+      "sha256": "1a9cd12d6a4c876426ce37280f37162e26cbac874d7d800edc17b43e4e5ffddb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_causal_sets\\P_causal_sets_typed_engine_v0_2.json",
+      "sha256": "38c9489df8666dd9f94451ee62bf3e25f0d35be3d93491469d0ccc8e8efda258"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_causal_sets\\P_causal_sets_field_equation_v0_2.json",
+      "sha256": "affcf9614934611e8352cb36adb3610160bc071182ae6526cc3c2ea748be9073"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_asymptotic_safety_gravity\\P_asymptotic_safety_gravity_derived_object_v0_2.json",
+      "sha256": "f89a684bda4de7f0ea1536e685905c2e1c750bf2a693899aa1ebd793c6ff9e20"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_asymptotic_safety_gravity\\P_asymptotic_safety_gravity_typed_engine_v0_2.json",
+      "sha256": "286c1f601ad204e572a8ad888605511e82bd1a05d1a6c3e6a46dc7129eaced05"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_asymptotic_safety_gravity\\P_asymptotic_safety_gravity_field_equation_v0_2.json",
+      "sha256": "6656c5f50be4913220af5679637f47118009d0bf8976ce3c6b087b3e7fefbd77"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_cdt\\P_cdt_derived_object_v0_2.json",
+      "sha256": "846f3218b1c616772d9d2f6c1a96a564edf59e85b4115038cbdbd718b455340f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_cdt\\P_cdt_typed_engine_v0_2.json",
+      "sha256": "dd0b7b08f31b62be9a64667acb50039a5cdabf4c927162209353ec7902ac96ed"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_cdt\\P_cdt_field_equation_v0_2.json",
+      "sha256": "ae16c0f4788c6513522069a3dea2418e569b8603152bab23a7b842bfe4200f20"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ads_cft_holography\\P_ads_cft_holography_derived_object_v0_2.json",
+      "sha256": "6b8ee8fa99ff6df45f4adf8b115cdf84bd20e6df3f8859a29b3f8dc7b6f22c39"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ads_cft_holography\\P_ads_cft_holography_typed_engine_v0_2.json",
+      "sha256": "220b505011965d7047ce4842a93bd502fbf90adfd891c98d5d9a88ab044bca4c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_ads_cft_holography\\P_ads_cft_holography_field_equation_v0_2.json",
+      "sha256": "85bed11296cd305ace3e3eaf85e7ab2233aff1ed93a781cc0ac46a1ab1c132bc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_holographic_dictionary\\P_holographic_dictionary_derived_object_v0_2.json",
+      "sha256": "432a234f0d2843017a07d475bf2cd9ae83d0c92957ef872c846ed1fa285f1fcc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_holographic_dictionary\\P_holographic_dictionary_typed_engine_v0_2.json",
+      "sha256": "faeb7c45f90f948b4c0e0cfa06e2e43f5ea5408eb0e42d2e7db2cd185ee642df"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_holographic_dictionary\\P_holographic_dictionary_field_equation_v0_2.json",
+      "sha256": "c81c1a70ad92429d36c73f666bca29b8f9fabc58e3a4b656f01b29a8565d0eaf"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_null_readability_operator\\P_null_readability_operator_derived_object_v0_2.json",
+      "sha256": "5652e36c31060b26e3147de8dfc60f6162793c4d83c2344d5c53f4b588a14e86"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_null_readability_operator\\P_null_readability_operator_typed_engine_v0_2.json",
+      "sha256": "b8d10c52277307543f6410448688ece70d4f3804e8200b655a6be3be4bb7557a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_null_readability_operator\\P_null_readability_operator_field_equation_v0_2.json",
+      "sha256": "980a565bbc1b8f36520c3ca5077a77749e9f8880998b7166a97cc7bb529cd272"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_same_same_comparator\\P_same_same_comparator_derived_object_v0_2.json",
+      "sha256": "b14118be142b7f29a0b106a216391300a0e399200bb6b62dd8124170ee2479f9"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_same_same_comparator\\P_same_same_comparator_typed_engine_v0_2.json",
+      "sha256": "31c05d2f3f308e8b0ed45879b328246e49a9eee97e042913b6e1aa692fbd69a9"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_derivation_pipeline_v0_3\\theories\\P_same_same_comparator\\P_same_same_comparator_field_equation_v0_2.json",
+      "sha256": "20ef75eb93b0762eefbfafa56f48900e9dd20e44f71df7bb55a13a30d778dc72"
+    }
+  ],
+  "unexported_ancestry_ownership": "OPEN_ANCESTOR_FIBRE: a changed ancestry edge that alters no admitted read is not selected.",
+  "null_is_deletion": false,
+  "frozen_experiment_changed": false,
+  "scope": "Original finite Epoch-5 slot/floor pack; historical null-operator-to-CORE ownership remains the separately excluded application."
+}

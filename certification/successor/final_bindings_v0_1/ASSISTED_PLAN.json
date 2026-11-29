@@ -1,0 +1,54 @@
+{
+  "schema": "pie-assisted-plan-v0.1",
+  "identity": "remaining-three-source-bindings",
+  "sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\PILE_SPEC.json",
+      "sha256": "927770baafa61042722538ce10c228d4c572e4d04889ece685ca9a3e65c7bdd6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\BINDING_LEDGER.json",
+      "sha256": "2561cbdfa3d2cd02c97729d38652c33d31d95f28f1bb939295fff2b47bd97bf1"
+    }
+  ],
+  "steps": [
+    {
+      "operation": "formalize",
+      "target": "C06 complete cascade and constructor loop",
+      "actual_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_CHECKER_RESULT.json",
+        "sha256": "5004ba42397229cff95750c79cd4693629bf5bb651f9ea582485d4d548d0230b"
+      }
+    },
+    {
+      "operation": "execute",
+      "target": "Original T4 fixed pack with separated receiver state",
+      "actual_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\T4_EVIDENCE.json",
+        "sha256": "a9458868c7bc4e51e1e38ec986bb27d49cd86f32959ee1302c92897c60b8eec4"
+      }
+    },
+    {
+      "operation": "execute",
+      "target": "Existing ResearchDiscovery numerical construction",
+      "actual_return": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\final_bindings_v0_1\\C06_NATIVE_WITNESS.json",
+        "sha256": "3e612a2ea481ff09f879f0a1f31965bd3a80a0edb0cc69280d9aa971829a27d2"
+      }
+    },
+    {
+      "operation": "verify",
+      "target": "Original eight trials plus independent adversarial field"
+    },
+    {
+      "operation": "publish",
+      "target": "Actual scoped verdict with the open universal implementation join"
+    }
+  ],
+  "preserves": [
+    "Frozen experiment",
+    "Original claims",
+    "Original trial authority",
+    "Original three kernels and axiom whitelist"
+  ]
+}

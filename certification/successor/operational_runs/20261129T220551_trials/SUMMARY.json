@@ -1,0 +1,35 @@
+[
+  {
+    "mode": "frozen",
+    "passed": 3,
+    "total": 8,
+    "laws_passed": 3,
+    "laws_total": 10,
+    "executor_errors": 0,
+    "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+    "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+    "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+  },
+  {
+    "mode": "vacuous",
+    "passed": 0,
+    "total": 8,
+    "laws_passed": 0,
+    "laws_total": 10,
+    "executor_errors": 0,
+    "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+    "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+    "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+  },
+  {
+    "mode": "reconstructing",
+    "passed": 8,
+    "total": 8,
+    "laws_passed": 10,
+    "laws_total": 10,
+    "executor_errors": 0,
+    "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+    "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+    "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "schema": "pie_theory_field_equation_v0_2",
+  "theory_id": "P_generalized_symmetry",
+  "label": "Generalized Global Symmetries",
+  "field_symbol": "F_generalized_symmetry",
+  "action_mode": "packet_explicit",
+  "action_equation": "S_generalized_symmetry(Phi_generalized_symmetry,Pi_generalized_symmetry)=S_route(P_pack_generalized_symmetry,I_X_generalized_symmetry,T_cont_generalized_symmetry; higher-form charge, extended-operator witness, veto guard)",
+  "stationarity_equations": [
+    "delta S_generalized_symmetry/delta Phi_generalized_symmetry=0",
+    "delta S_generalized_symmetry/delta Pi_generalized_symmetry=0",
+    "partial_mu J_carry_generalized_symmetry^mu=0",
+    "delta^2 S_generalized_symmetry\\to Mode_generalized_symmetry"
+  ],
+  "component_family_equations": [
+    "F_generalized_symmetry_line_operators=Proj_line_operators(delta S_generalized_symmetry/delta Phi_generalized_symmetry)=0",
+    "F_generalized_symmetry_surface_operators=Proj_surface_operators(delta S_generalized_symmetry/delta Phi_generalized_symmetry)=0",
+    "F_generalized_symmetry_higher_form_charges=Proj_higher_form_charges(delta S_generalized_symmetry/delta Phi_generalized_symmetry)=0"
+  ],
+  "detail_status": "source_grounded_family",
+  "open_residue": {
+    "residue_rule": [
+      "aligned low-order response can still be fake"
+    ],
+    "mismatch_rule": [
+      "no compare if extended ancestry is broken"
+    ],
+    "unresolved_structure_rule": [
+      "extended ancestry agreement"
+    ]
+  },
+  "rederive_trigger": "packet/core/intake/ancestry signature change => regenerate descendant package"
+}

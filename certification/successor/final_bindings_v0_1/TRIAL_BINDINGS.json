@@ -1,0 +1,11 @@
+{
+  "original_trials": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T220551_trials\\REPLAY_RESULT.json",
+    "sha256": "b7f35254378fb42fb092555dd816436e79c8a75e3c74b1d1fcc969d314aacf4c"
+  },
+  "independent_trials": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T220655\\SUMMARY.json",
+    "sha256": "b9eaa7a284da805a0cb0f84d4dfd89c530b3526706e4e9aa9f27ddeffbcd5c2a"
+  },
+  "original_cases_changed": false
+}
