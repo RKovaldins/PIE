@@ -1,0 +1,14 @@
+{
+  "module": "PolynomialDifferential",
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+    "-o",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\PolynomialDifferential.olean",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\PolynomialDifferential.lean"
+  ],
+  "exit": 0,
+  "elapsed_s": 157.21899999999994,
+  "source_sha256": "43a576ad6d14e4f9fc0fc3f72fee7d9642ff0f32752290a2e5ec099b98cd9abc",
+  "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T193859_1795973939108324900_PolynomialDifferential.stdout",
+  "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T193859_1795973939108324900_PolynomialDifferential.stderr"
+}

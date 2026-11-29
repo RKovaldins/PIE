@@ -1,0 +1,14 @@
+{
+  "module": "HessianTransport",
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+    "-o",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\HessianTransport.olean",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\HessianTransport.lean"
+  ],
+  "exit": 1,
+  "elapsed_s": 5.843999999999141,
+  "source_sha256": "b4182e16ef1ed438b121820ffb1c9ff5eca40b25cb4b8f28bc0cd8801670e758",
+  "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T145223_1795956743239468300_HessianTransport.stdout",
+  "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T145223_1795956743239468300_HessianTransport.stderr"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "SuccessorComponents",
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+    "-o",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorComponents.olean",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorComponents.lean"
+  ],
+  "exit": 0,
+  "elapsed_s": 6.530999999999949,
+  "source_sha256": "f0cb4245731b6700ead7c3050709472048262d2dacce181117237212b0a95c1c",
+  "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203308_1795977188145149700_SuccessorComponents.stdout",
+  "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T203308_1795977188145149700_SuccessorComponents.stderr"
+}

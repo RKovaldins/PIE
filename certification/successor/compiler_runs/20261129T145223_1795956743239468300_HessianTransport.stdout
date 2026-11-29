@@ -1,0 +1,28 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\HessianTransport.lean:50:15: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\HessianTransport.lean:63:43: error: unsolved goals
+E : Type u_1
+inst✝¹ : NormedAddCommGroup E
+inst✝ : NormedSpace ℝ E
+m : ℕ
+f : (Fin m → ℝ) → ℝ
+g : E → Fin m → ℝ
+x v w : E
+hf : ∀ᶠ (z : Fin m → ℝ) in 𝓝 (g x), DifferentiableAt ℝ f z
+hg : ∀ᶠ (y : E) in 𝓝 x, DifferentiableAt ℝ g y
+hff : DifferentiableAt ℝ (fderiv ℝ f) (g x)
+hgg : DifferentiableAt ℝ (fderiv ℝ g) x
+⊢ ∑ i, ((fderiv ℝ (fderiv ℝ f) (g x)) ((fderiv ℝ g x) v)) (Pi.single i 1) * (fderiv ℝ g x) w i +
+      (fderiv ℝ f (g x)) (((fderiv ℝ (fderiv ℝ g) x) v) w) =
+    ∑ i, ((fderiv ℝ (fderiv ℝ f) (g x)) ((fderiv ℝ g x) v)) (Pi.single i 1) * (fderiv ℝ g x) w i +
+      ∑ i, (fderiv ℝ f (g x)) (Pi.single i 1) * ((fderiv ℝ (fderiv ℝ g) x) v) w i
+'CertificationSuccessor.nonlinear_hessian_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.nonlinear_hessian_coordinates' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

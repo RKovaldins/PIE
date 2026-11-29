@@ -1,0 +1,32 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\HessianTransport.lean:33:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  fderiv ℝ (fun y => (fderiv ℝ f ∘ g) y ∘SL fderiv ℝ g y) x
+in the target expression
+  ((fderiv ℝ (fun y => fderiv ℝ f (g y) ∘SL fderiv ℝ g y) x) v) w =
+    ((fderiv ℝ (fderiv ℝ f) (g x)) ((fderiv ℝ g x) v)) ((fderiv ℝ g x) w) +
+      (fderiv ℝ f (g x)) (((fderiv ℝ (fderiv ℝ g) x) v) w)
+
+E : Type u_1
+F : Type u_2
+inst✝³ : NormedAddCommGroup E
+inst✝² : NormedSpace ℝ E
+inst✝¹ : NormedAddCommGroup F
+inst✝ : NormedSpace ℝ F
+f : F → ℝ
+g : E → F
+x v w : E
+hf : ∀ᶠ (z : F) in 𝓝 (g x), DifferentiableAt ℝ f z
+hg : ∀ᶠ (y : E) in 𝓝 x, DifferentiableAt ℝ g y
+hff : DifferentiableAt ℝ (fderiv ℝ f) (g x)
+hgg : DifferentiableAt ℝ (fderiv ℝ g) x
+hg0 : DifferentiableAt ℝ g x
+heq : fderiv ℝ (f ∘ g) =ᶠ[𝓝 x] fun y => fderiv ℝ f (g y) ∘SL fderiv ℝ g y
+hc : HasFDerivAt (fderiv ℝ f ∘ g) (fderiv ℝ (fderiv ℝ f) (g x) ∘SL fderiv ℝ g x) x
+hd :
+  HasFDerivAt (fun y => (fderiv ℝ f ∘ g) y ∘SL fderiv ℝ g y)
+    ((compL ℝ E F ℝ) ((fderiv ℝ f ∘ g) x) ∘SL fderiv ℝ (fderiv ℝ g) x +
+      (compL ℝ E F ℝ).flip (fderiv ℝ g x) ∘SL fderiv ℝ (fderiv ℝ f) (g x) ∘SL fderiv ℝ g x)
+    x
+⊢ ((fderiv ℝ (fun y => fderiv ℝ f (g y) ∘SL fderiv ℝ g y) x) v) w =
+    ((fderiv ℝ (fderiv ℝ f) (g x)) ((fderiv ℝ g x) v)) ((fderiv ℝ g x) w) +
+      (fderiv ℝ f (g x)) (((fderiv ℝ (fderiv ℝ g) x) v) w)
+'CertificationSuccessor.nonlinear_hessian_transport' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

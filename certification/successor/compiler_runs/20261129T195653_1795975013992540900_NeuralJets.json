@@ -1,0 +1,14 @@
+{
+  "module": "NeuralJets",
+  "argv": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lean.exe",
+    "-o",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralJets.olean",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralJets.lean"
+  ],
+  "exit": 4294967295,
+  "elapsed_s": 876.656,
+  "source_sha256": "aac4b9a56c7da3046c2dc2ba1ad0e81f2e51aa55e0b07708fae708c100192b00",
+  "stdout": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195653_1795975013992540900_NeuralJets.stdout",
+  "stderr": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\compiler_runs\\20261129T195653_1795975013992540900_NeuralJets.stderr"
+}

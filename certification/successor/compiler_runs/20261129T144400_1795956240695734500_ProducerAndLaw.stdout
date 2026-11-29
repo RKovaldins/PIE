@@ -1,0 +1,4 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ProducerAndLaw.lean:8:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ProducerAndLaw.lean:11:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+'CertificationSuccessor.metric_collision_retained_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.same_frame_changed_induced_law' depends on axioms: [propext, Classical.choice, Quot.sound]

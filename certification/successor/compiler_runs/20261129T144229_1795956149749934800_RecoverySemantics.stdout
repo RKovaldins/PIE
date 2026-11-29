@@ -1,0 +1,12 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\RecoverySemantics.lean:39:2: error: Type mismatch
+  Prod.mk.injEq
+has type
+  ∀ (fst : ?m.24) (snd : ?m.25) (fst_1 : ?m.24) (snd_1 : ?m.25),
+    ((fst, snd) = (fst_1, snd_1)) = (fst = fst_1 ∧ snd = snd_1)
+but is expected to have type
+  y ∈ {y | (E y, probe y) = (E x, probe x)} ↔ y ∈ {y | E y = E x} ∩ {y | probe y = probe x}
+'CertificationSuccessor.participation_iff_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.recover_class_from_evidence' depends on axioms: [Classical.choice, Quot.sound]
+'CertificationSuccessor.faithful_recovery_compile' does not depend on any axioms
+'CertificationSuccessor.fixed_class_future' does not depend on any axioms
+'CertificationSuccessor.universe_future_closed' does not depend on any axioms

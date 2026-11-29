@@ -1,0 +1,62 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:22:12: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:27:12: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:32:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:51:36: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:51:36: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:47:47: error: unsolved goals
+n L : ℕ
+x : Fin n → ZMod L
+i : Fin n
+a : ZMod L
+hfun : (fun j => (Function.update x i a j).val) = Function.update (fun j => (x j).val) i a.val
+⊢ ∑ x_1 ∈ univ \ {i}, (x x_1).val = ∑ x_1 ∈ univ.erase i, (x x_1).val
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:69:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:76:60: warning: This simp argument is unused:
+  Fintype.card_pi_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:95:4: error: Type mismatch
+  Nat.mod_eq_of_lt (lt_of_lt_of_le a.isLt hk)
+has type
+  ↑a % L = ↑a
+but is expected to have type
+  ↑⟨(↑↑a).val, ⋯⟩ = ↑a
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:99:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:107:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a ^ (?n + 1)
+in the target expression
+  Nat.card { x // (x ⟨0, hn⟩).val < L / 2 } = Nat.card { x // (x 0).val < L / 2 }
+
+case e'_2
+L : ℕ
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+m : ℕ
+hn : 0 < m + 1
+h : Nat.card { x // (x 0).val < L / 2 } = L / 2 * L ^ m
+⊢ Nat.card { x // (x ⟨0, hn⟩).val < L / 2 } = Nat.card { x // (x 0).val < L / 2 }

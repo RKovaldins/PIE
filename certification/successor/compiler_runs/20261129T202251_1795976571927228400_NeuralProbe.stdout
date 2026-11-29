@@ -1,0 +1,6 @@
+DEFINED
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralProbe.lean:9:60: error: unsolved goals
+x : Fin 10 → ℝ
+⊢ x 7 * 10 = 10 * x 7
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralProbe.lean:10:104: error: unexpected token '+'; expected command
+PROVED

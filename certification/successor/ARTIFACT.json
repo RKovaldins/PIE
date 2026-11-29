@@ -1,0 +1,175 @@
+{
+  "schema": "whole-manuscript-successor-artifact-v0.1",
+  "formal_sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ActualMinimality.lean",
+      "sha256": "be28913d09c67ffbab9c2edb0337f04ef8e2a1e31353ee813c7148c57c00fb4f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ActualPrograms.lean",
+      "sha256": "8d61a22851b6819d089d43eab28fe95f24a2a686c48d1e364a1c7a6d08620e22"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\AlgebraicClaims.lean",
+      "sha256": "eec0e522adb9e484821aeca43670c19817e900a95930fe1c2e841959824ac685"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\BoundaryCountermodels.lean",
+      "sha256": "b80f34f773184947ce6f15bad9c8a6bc06eb10e0ba3379f7159dbc8fcd677a1c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ClaimDefs.lean",
+      "sha256": "be86fe6912ccf489bc96208c618c91f7dd228bb9665d7e53d301689cf412c13a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ConstructorSemantics.lean",
+      "sha256": "8c472eb230781032ec7092672ca9fd1b452b09848a614f8025401f2ac95c7f8c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\CovarianceDynamics.lean",
+      "sha256": "5e83c59cbe4cb8d44153c7c93944c9b5812693ca52b1877f64ee77b0e3be02dd"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\CycleObservability.lean",
+      "sha256": "1a3d0382ca3ad6c41a967f7bbadef14b28a4006c0395319dc21b4a4c59fdbd0d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ExpandedChallenge.lean",
+      "sha256": "408b5a9f640e07dcb2960069b828ab59f8b568f697842bbe7335e04f788203be"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ExpandedDefs.lean",
+      "sha256": "7b1cb647dc92ca6e7176b939e589544354ba7903f933d5bd72b84629e15b3c03"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ExpandedMain.lean",
+      "sha256": "1e3e232f5ebe732cedfb1368c1df84e3c0d626359116a65370dd3fe54120c95b"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FinishRanks.lean",
+      "sha256": "9f858f441ea6443fe7fa4ef7fb6c8b488fda612eeccf25fab585da9195ee037d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\FiniteFrameProof.lean",
+      "sha256": "50459b3cb853f0c5e536eb5362bd708dfc3521e2f4dffbc552683a4f100feab8"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\HessianTransport.lean",
+      "sha256": "3bb456c1656719aeb4a80388ef01ab70cc9add4de7144ded5fb527c3d01bbb55"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\InquirySemantics.lean",
+      "sha256": "aa76cd50ac11086bdc645da51ceac6d80eeed86eccef22d0c80e7d49372bd166"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\Intertwining.lean",
+      "sha256": "bc57fd757bf87444200a3ceb6161282eadbc496637d95377bf6b7243eeefd8d1"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\Lyapunov.lean",
+      "sha256": "1fd8e185cfebc22d390852c344054e7f28d053280c009f57a7bce3083cad67a5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralClock.lean",
+      "sha256": "8fd8aab82a35a3ad249d2b085eb0d7ed7f39c4bc535bb7bb21a841766814e863"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\NeuralJets.lean",
+      "sha256": "0d7f30ba765be139b08353fa7276e49eade51d9f685c2f08de6de5bba11a3cbe"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\PolynomialDifferential.lean",
+      "sha256": "43a576ad6d14e4f9fc0fc3f72fee7d9642ff0f32752290a2e5ec099b98cd9abc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ProducerAndLaw.lean",
+      "sha256": "613f1dc51e2f9628cfe09685e16568a5493e15397f8a724471d3e3bf8b4b5376"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ProgramMinimality.lean",
+      "sha256": "2271441cadb7510a92c673908f35f36fcc1b69d85f1bd136b3ba1df359fb1146"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\Proved.lean",
+      "sha256": "99144a87eb67babb5ff0840c4e44ec264a342d15074051286cc47e0f9f410b18"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\RankProofs.lean",
+      "sha256": "27198c08bc476f239aa8894dc401af11ba28df0c20e5c0166abeb2aa6a3ea897"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\RecoverySemantics.lean",
+      "sha256": "050fe09b89bcf13b45bbcef4f02698ab7276f0a5c2a6a7a085c37254612a733c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\ResolutionReference.lean",
+      "sha256": "5c5cadd2d09b8197da34baf57434a557643b59323a1702e7bd49f3b900eb2234"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\StochasticModes.lean",
+      "sha256": "c55461491ca06df390fdb85c3c3ef715ba874fa0834cb7589271f2285114fe77"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorChallenge.lean",
+      "sha256": "269be25c1a8abe41c0da9b17e637b816b943f9a207b85bf68086523158dafb32"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorComponents.lean",
+      "sha256": "f0cb4245731b6700ead7c3050709472048262d2dacce181117237212b0a95c1c"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorDefs.lean",
+      "sha256": "3d09b029bcfef544eee81c1089e8b1a51262af5bbca0136c7d68ebe84714b9dc"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorMain.lean",
+      "sha256": "ffefed277cba2b35002918754426ec2904609531c610c6dbdfd18cb4d066662b"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorTarget.lean",
+      "sha256": "368f0a43896f67240fda12b73a6373e5d4bf2cf00f4748a59ea29a2fb32d706f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\TorusProof.lean",
+      "sha256": "dd0a5d08154f1a8433fe1ed5f5527a457f8345d064497bb4b1e6c62c19698999"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\WholeChallenge.lean",
+      "sha256": "4f4399a140b00c70aedf8a4bde32d065157349262c07c35cd89c8fe8efa25312"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\WholeDefs.lean",
+      "sha256": "c02c9ab4dab6d9e630d042fa8ccbcd6d8953ee64afff556526ca1e4b01b9725d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\WholeMain.lean",
+      "sha256": "dc4158963edc05d9398a77e2d4d632c0b4dbb2a82962ed483d5b82ce8933e496"
+    }
+  ],
+  "kernel_result": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\SUCCESSOR_CHECKER_RESULT.json",
+    "sha256": "6db78ed4dd6420c92ffccbbb345651655af544eb4d83beb75abde631d27e6545"
+  },
+  "coverage": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CLAIM_COVERAGE.json",
+    "sha256": "8d5c25762e2a8c24b7bbe8a278bdde361f789911c4e1923e8eda8c40cd812989"
+  },
+  "implementation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\IMPLEMENTATION_BINDINGS.json",
+    "sha256": "41380084ca21ffcae422e7aa0478c0786acf173fb548b71f87247c17d18e0c50"
+  },
+  "original_trials": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\operational_runs\\20261129T144156_trials\\REPLAY_RESULT.json",
+    "sha256": "b7f35254378fb42fb092555dd816436e79c8a75e3c74b1d1fcc969d314aacf4c"
+  },
+  "independent_trials": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\SUMMARY.json",
+    "sha256": "b9eaa7a284da805a0cb0f84d4dfd89c530b3526706e4e9aa9f27ddeffbcd5c2a"
+  },
+  "preserves_parent": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\PARENT_PRESERVATION.json",
+    "sha256": "6ff39f7172fa3e662e6e30dfeda83b81e23bd83fa74f64198b2e9c3a2b8ba800"
+  },
+  "coverage_verdict": "NEEDS_BINDINGS",
+  "candidate_repaired": false
+}

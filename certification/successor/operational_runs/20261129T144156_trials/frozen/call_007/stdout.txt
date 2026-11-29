@@ -1,0 +1,1 @@
+{"status": "UNSUPPORTED_OPERATION_OR_QUERY", "missing": "'expose'", "partial_trace": ["3"], "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\whole_manuscript\\frozen\\objects\\d49ad309aeef8d0db3531e4c616346a4068cdbfda11527a03be50b2e078d8ff0.py", "construction": {}}

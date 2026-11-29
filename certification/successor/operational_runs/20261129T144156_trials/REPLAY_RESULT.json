@@ -1,0 +1,45 @@
+{
+  "matches_historical_trial_counts": true,
+  "candidate_repairs": false,
+  "summaries": [
+    {
+      "mode": "frozen",
+      "passed": 3,
+      "total": 8,
+      "laws_passed": 3,
+      "laws_total": 10,
+      "executor_errors": 0,
+      "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+    },
+    {
+      "mode": "vacuous",
+      "passed": 0,
+      "total": 8,
+      "laws_passed": 0,
+      "laws_total": 10,
+      "executor_errors": 0,
+      "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+    },
+    {
+      "mode": "reconstructing",
+      "passed": 8,
+      "total": 8,
+      "laws_passed": 10,
+      "laws_total": 10,
+      "executor_errors": 0,
+      "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+      "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+      "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+    }
+  ],
+  "worker_calls": 30,
+  "source_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace",
+  "trial_field": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\initial\\colosseum\\TRIAL_FIELD.json",
+    "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd"
+  }
+}

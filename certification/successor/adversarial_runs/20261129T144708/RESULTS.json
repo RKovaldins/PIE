@@ -1,0 +1,1380 @@
+[
+  {
+    "case": "rational_noncommuting_1",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "1"
+        ],
+        "measured": "2/7",
+        "before_rank": 0,
+        "after_rank": 1
+      }
+    ],
+    "expected": [
+      "2/35",
+      "4/105",
+      "2/105",
+      "4/315",
+      "8/945",
+      "4/945",
+      "8/2835",
+      "4/2835"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "2/35",
+        "4/105",
+        "2/105",
+        "4/315",
+        "8/945",
+        "4/945",
+        "8/2835",
+        "4/2835"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_1\\candidate_16d2af7d8040f8a0952ae26b7335e04a5972f6a01aeea2caa887dd6fbcd584ac.py",
+      "construction": {
+        "frame": {
+          "dimension": 1,
+          "rank": 1,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "2/3"
+              ]
+            ],
+            "b": [
+              [
+                "1/2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1/5"
+            ]
+          },
+          "closure_ranks": [
+            1
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "16d2af7d8040f8a0952ae26b7335e04a5972f6a01aeea2caa887dd6fbcd584ac",
+        "source_fibre": {
+          "dimension": 1,
+          "observations": 1,
+          "rank": 1,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "df115cda36664628b184927d1728b3a7a05cf364bfebefd2ce7ae9b444690546"
+      }
+    }
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "1",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 0,
+        "after_rank": 1
+      },
+      {
+        "row": [
+          "0",
+          "1"
+        ],
+        "measured": "0",
+        "before_rank": 1,
+        "after_rank": 2
+      }
+    ],
+    "expected": [
+      "2/35",
+      "-8/105",
+      "0",
+      "-17/315",
+      "-136/945",
+      "-2/105",
+      "-587/5670",
+      "-43/3780"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "2/35",
+        "-8/105",
+        "0",
+        "-17/315",
+        "-136/945",
+        "-2/105",
+        "-587/5670",
+        "-43/3780"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_2\\candidate_0a3c12907cae274d32c9b61fa944ea9acdebe8702569d9c3d040cbd795b0cdf0.py",
+      "construction": {
+        "frame": {
+          "dimension": 2,
+          "rank": 2,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "2/3",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ]
+            ],
+            "b": [
+              [
+                "1/2",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1/5",
+              "-2/5"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "0a3c12907cae274d32c9b61fa944ea9acdebe8702569d9c3d040cbd795b0cdf0",
+        "source_fibre": {
+          "dimension": 2,
+          "observations": 2,
+          "rank": 2,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "d2fdba151683781a725a0ea8675372c6c568788248a86708b05ad3eecd5232fa"
+      }
+    }
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "1",
+          "0",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 0,
+        "after_rank": 1
+      },
+      {
+        "row": [
+          "0",
+          "1",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 1,
+        "after_rank": 2
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "1"
+        ],
+        "measured": "0",
+        "before_rank": 2,
+        "after_rank": 3
+      }
+    ],
+    "expected": [
+      "2/35",
+      "22/105",
+      "1/5",
+      "38/63",
+      "1931/945",
+      "218/315",
+      "7703/2835",
+      "268/315"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "2/35",
+        "22/105",
+        "1/5",
+        "38/63",
+        "1931/945",
+        "218/315",
+        "7703/2835",
+        "268/315"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_3\\candidate_4113fd19c9d7662b568b4196514558bf2562b794bc224e00a99ffb534a84b651.py",
+      "construction": {
+        "frame": {
+          "dimension": 3,
+          "rank": 3,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "2/3",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "4"
+              ]
+            ],
+            "b": [
+              [
+                "1/2",
+                "0",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "0"
+              ],
+              [
+                "1/2",
+                "-1/2",
+                "1/2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1/5",
+              "-2/5",
+              "3/5"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "4113fd19c9d7662b568b4196514558bf2562b794bc224e00a99ffb534a84b651",
+        "source_fibre": {
+          "dimension": 3,
+          "observations": 3,
+          "rank": 3,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "e0f0768d1c3b8e8d09c6fdcebf04cd8431586b4d8dab4cd925629e274d7dc4bb"
+      }
+    }
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 0,
+        "after_rank": 1
+      },
+      {
+        "row": [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 1,
+        "after_rank": 2
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 2,
+        "after_rank": 3
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "measured": "2/7",
+        "before_rank": 3,
+        "after_rank": 4
+      }
+    ],
+    "expected": [
+      "-6/35",
+      "-54/35",
+      "-17/35",
+      "-226/63",
+      "-22573/945",
+      "-7592/945",
+      "-154664/2835",
+      "-19513/1134"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "-6/35",
+        "-54/35",
+        "-17/35",
+        "-226/63",
+        "-22573/945",
+        "-7592/945",
+        "-154664/2835",
+        "-19513/1134"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_4\\candidate_6625d708ba51cf71801a361f0c0229e27f3234aba33006f2fd46660a3fe915ca.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 4,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "2/3",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "2",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "4",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "20/3"
+              ]
+            ],
+            "b": [
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "0",
+                "0"
+              ],
+              [
+                "1/2",
+                "-1/2",
+                "1/2",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1/5",
+              "-2/5",
+              "3/5",
+              "-4/5"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            4
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "6625d708ba51cf71801a361f0c0229e27f3234aba33006f2fd46660a3fe915ca",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 4,
+          "rank": 4,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "29ff4447a30b12b33d17921e174519e8a903315ad3d1273bbd5714865e21bfd1"
+      }
+    }
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 0,
+        "after_rank": 1
+      },
+      {
+        "row": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 1,
+        "after_rank": 2
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 2,
+        "after_rank": 3
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 3,
+        "after_rank": 4
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "measured": "6/7",
+        "before_rank": 4,
+        "after_rank": 5
+      }
+    ],
+    "expected": [
+      "24/35",
+      "48/7",
+      "18/7",
+      "1604/63",
+      "48322/189",
+      "18853/210",
+      "2595154/2835",
+      "292217/945"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "24/35",
+        "48/7",
+        "18/7",
+        "1604/63",
+        "48322/189",
+        "18853/210",
+        "2595154/2835",
+        "292217/945"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_5\\candidate_8475f3bb7ed8421c730bf3c5c2449da12bd164f1e42baeb2c7dd1d51f9bde2fb.py",
+      "construction": {
+        "frame": {
+          "dimension": 5,
+          "rank": 5,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "2/3",
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "2",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "4",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "20/3",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0",
+                "10"
+              ]
+            ],
+            "b": [
+              [
+                "1/2",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1/2",
+                "-1/2",
+                "1/2",
+                "0",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2",
+                "0"
+              ],
+              [
+                "1/2",
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1/5",
+              "-2/5",
+              "3/5",
+              "-4/5",
+              "1"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            5
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "8475f3bb7ed8421c730bf3c5c2449da12bd164f1e42baeb2c7dd1d51f9bde2fb",
+        "source_fibre": {
+          "dimension": 5,
+          "observations": 5,
+          "rank": 5,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "9fbef8296605b6f065137d4340dfa97b9a8aa91866925bf6275c31ee09d6453b"
+      }
+    }
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 0,
+        "after_rank": 1
+      },
+      {
+        "row": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 1,
+        "after_rank": 2
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "measured": "0",
+        "before_rank": 2,
+        "after_rank": 3
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "measured": "2/7",
+        "before_rank": 3,
+        "after_rank": 4
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "measured": "6/7",
+        "before_rank": 4,
+        "after_rank": 5
+      },
+      {
+        "row": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "measured": "12/7",
+        "before_rank": 5,
+        "after_rank": 6
+      }
+    ],
+    "expected": [
+      "-48/35",
+      "-146/7",
+      "-227/35",
+      "-30503/315",
+      "-1333009/945",
+      "-144911/315",
+      "-5475277/810",
+      "-8053337/3780"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "-48/35",
+        "-146/7",
+        "-227/35",
+        "-30503/315",
+        "-1333009/945",
+        "-144911/315",
+        "-5475277/810",
+        "-8053337/3780"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_6\\candidate_726aad22b5bee8ba3dab7f9bce71d7ea38bb960d8afb3d9c5c7c9bb616aceb60.py",
+      "construction": {
+        "frame": {
+          "dimension": 6,
+          "rank": 6,
+          "hidden_dimension": 0,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "2/3",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "2",
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "4",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "20/3",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0",
+                "10",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0",
+                "0",
+                "14"
+              ]
+            ],
+            "b": [
+              [
+                "1/2",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1/2",
+                "-1/2",
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2",
+                "0",
+                "0"
+              ],
+              [
+                "1/2",
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2",
+                "0"
+              ],
+              [
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2",
+                "-1/2",
+                "1/2"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1/5",
+              "-2/5",
+              "3/5",
+              "-4/5",
+              "1",
+              "-6/5"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            3,
+            6
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "726aad22b5bee8ba3dab7f9bce71d7ea38bb960d8afb3d9c5c7c9bb616aceb60",
+        "source_fibre": {
+          "dimension": 6,
+          "observations": 6,
+          "rank": 6,
+          "consistent": true,
+          "remaining_dimension": 0
+        },
+        "contract_digest": "0cda302d614b4fab2aa2f3d986aeab05c36f94fe374ea78d39c49b8597eeffc7"
+      }
+    }
+  },
+  {
+    "case": "constant_task_zero_frame",
+    "passed": true,
+    "probe_steps": [],
+    "expected": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\constant_task_zero_frame\\candidate_b0a791bddf52e10118dbd063dca2279d59c9da045377708db6dca9c57b07002b.py",
+      "construction": {
+        "frame": {
+          "dimension": 3,
+          "rank": 0,
+          "hidden_dimension": 3,
+          "frame": [],
+          "projector": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "a": []
+          },
+          "queries": {
+            "task": []
+          },
+          "closure_ranks": [
+            0
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "b0a791bddf52e10118dbd063dca2279d59c9da045377708db6dca9c57b07002b",
+        "source_fibre": {
+          "dimension": 3,
+          "observations": 0,
+          "rank": 0,
+          "consistent": true,
+          "remaining_dimension": 3
+        },
+        "contract_digest": "1e5e1ecc4ed32d00407d89157d416aacdf0ca19345a5c5b8ba45f613e0effbc8"
+      }
+    }
+  },
+  {
+    "case": "proper_quotient_and_redundant_measurements",
+    "passed": true,
+    "probe_steps": [
+      {
+        "row": [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "measured": "-5/7",
+        "before_rank": 1,
+        "after_rank": 2
+      }
+    ],
+    "expected": [
+      "-16/21",
+      "-31/21",
+      "-46/21",
+      "-61/21",
+      "-76/21",
+      "-13/3",
+      "-106/21",
+      "-121/21"
+    ],
+    "actual": {
+      "status": "RETURNED",
+      "trace": [
+        "-16/21",
+        "-31/21",
+        "-46/21",
+        "-61/21",
+        "-76/21",
+        "-13/3",
+        "-106/21",
+        "-121/21"
+      ],
+      "program": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\proper_quotient_and_redundant_measurements\\candidate_ac45949b7d6466e1130c665084ec9d0d4f93c07bba86563701750c739e6a1668.py",
+      "construction": {
+        "frame": {
+          "dimension": 4,
+          "rank": 2,
+          "hidden_dimension": 2,
+          "frame": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "projector": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "actions": {
+            "a": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ]
+          },
+          "queries": {
+            "task": [
+              "1",
+              "2"
+            ]
+          },
+          "closure_ranks": [
+            1,
+            2
+          ],
+          "condition": "R A_a = reduced_A_a R for each declared action",
+          "metric": "declared Euclidean coefficient metric; not a recovered physical metric"
+        },
+        "id": "ac45949b7d6466e1130c665084ec9d0d4f93c07bba86563701750c739e6a1668",
+        "source_fibre": {
+          "dimension": 4,
+          "observations": 3,
+          "rank": 2,
+          "consistent": true,
+          "remaining_dimension": 2
+        },
+        "contract_digest": "b23e805f41ba6cfab9273b629e30fc6a0db38a0fb52bf851f17f88bf2afadf0d"
+      }
+    }
+  }
+]

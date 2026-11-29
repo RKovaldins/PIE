@@ -1,0 +1,5 @@
+'CertificationSuccessor.participation_iff_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.recover_class_from_evidence' depends on axioms: [Classical.choice, Quot.sound]
+'CertificationSuccessor.faithful_recovery_compile' does not depend on any axioms
+'CertificationSuccessor.fixed_class_future' does not depend on any axioms
+'CertificationSuccessor.universe_future_closed' does not depend on any axioms

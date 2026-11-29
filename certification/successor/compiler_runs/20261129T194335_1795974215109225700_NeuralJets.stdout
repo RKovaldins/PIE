@@ -1,0 +1,274 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:47:2: warning: Unused tactic linter: there are no goals left for `all_goals ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:47:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:58:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:72:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:86:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:148:2: warning: Unused tactic linter: there are no goals left for `all_goals ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:148:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:159:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:173:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:187:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:227:64: error: unsolved goals
+alpha gamma u0 : ℝ
+⊢ gamma ^ 2 * u0 * alpha *
+                                    ![gamma * u0 * (40000400001 / 200000000000) +
+                                              gamma * u0 * alpha * (300001 / 200000) +
+                                            gamma * u0 * alpha ^ 2 * 5 +
+                                          gamma ^ 2 * u0 * (1 / 800),
+                                        gamma * (-90000500001 / 400000000000) + gamma * alpha * (-400001 / 400000) +
+                                            gamma * alpha ^ 2 * (-5 / 2) +
+                                          gamma ^ 2 * (-1 / 1600),
+                                        gamma * (3999999999699999 / 200000000000000) +
+                                                  gamma * alpha * (-200001 / 200000000) +
+                                                gamma * alpha ^ 2 * (-100001 / 200) -
+                                              gamma * alpha ^ 3 * 5000 +
+                                            gamma ^ 2 * (-250001 / 400000) +
+                                          gamma ^ 2 * alpha * (-5 / 2),
+                                        gamma * u0 * (-670004800009 / 1800000000000) +
+                                              gamma * u0 * alpha * (-1300003 / 600000) -
+                                            gamma * u0 * alpha ^ 2 * 5 +
+                                          gamma ^ 2 * u0 * (-1 / 800)]
+                                      (Fin.succAbove 2 2) *
+                                  ![gamma * u0 * (1 / 20), gamma * (-1 / 40),
+                                      gamma * (-100001 / 20000) - gamma * alpha * 50, gamma * u0 * (-1 / 20)]
+                                    (Fin.succAbove 2 1) *
+                                (5 / 2) +
+                              gamma ^ 2 * u0 * alpha *
+                                    ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                                        gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                                        gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) +
+                                            gamma * alpha ^ 2 * 500 +
+                                          gamma ^ 2 * (1 / 8),
+                                        gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                                      (Fin.succAbove 2 2) *
+                                  ![gamma * u0 * (1 / 20), gamma * (-1 / 40),
+                                      gamma * (-100001 / 20000) - gamma * alpha * 50, gamma * u0 * (-1 / 20)]
+                                    (Fin.succAbove 2 1) *
+                                (300001 / 40000) +
+                            gamma ^ 2 * u0 * alpha *
+                                  ![gamma * u0 * (1 / 20), gamma * (-1 / 40),
+                                      gamma * (-100001 / 20000) - gamma * alpha * 50, gamma * u0 * (-1 / 20)]
+                                    (Fin.succAbove 2 2) *
+                                ![gamma * u0 * (40000400001 / 200000000000) + gamma * u0 * alpha * (300001 / 200000) +
+                                        gamma * u0 * alpha ^ 2 * 5 +
+                                      gamma ^ 2 * u0 * (1 / 800),
+                                    gamma * (-90000500001 / 400000000000) + gamma * alpha * (-400001 / 400000) +
+                                        gamma * alpha ^ 2 * (-5 / 2) +
+                                      gamma ^ 2 * (-1 / 1600),
+                                    gamma * (3999999999699999 / 200000000000000) +
+                                              gamma * alpha * (-200001 / 200000000) +
+                                            gamma * alpha ^ 2 * (-100001 / 200) -
+                                          gamma * alpha ^ 3 * 5000 +
+                                        gamma ^ 2 * (-250001 / 400000) +
+                                      gamma ^ 2 * alpha * (-5 / 2),
+                                    gamma * u0 * (-670004800009 / 1800000000000) +
+                                          gamma * u0 * alpha * (-1300003 / 600000) -
+                                        gamma * u0 * alpha ^ 2 * 5 +
+                                      gamma ^ 2 * u0 * (-1 / 800)]
+                                  (Fin.succAbove 2 (Fin.succAbove 2 1)) *
+                              (-5 / 2) +
+                          gamma ^ 2 * u0 * alpha *
+                                ![gamma * u0 * (1 / 20), gamma * (-1 / 40),
+                                    gamma * (-100001 / 20000) - gamma * alpha * 50, gamma * u0 * (-1 / 20)]
+                                  (Fin.succAbove 2 2) *
+                              ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                                  gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                                  gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) +
+                                      gamma * alpha ^ 2 * 500 +
+                                    gamma ^ 2 * (1 / 8),
+                                  gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                                (Fin.succAbove 2 (Fin.succAbove 2 1)) *
+                            (-300001 / 40000) +
+                        gamma ^ 2 * u0 * alpha ^ 2 *
+                              ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                                  gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                                  gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) +
+                                      gamma * alpha ^ 2 * 500 +
+                                    gamma ^ 2 * (1 / 8),
+                                  gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                                (Fin.succAbove 2 2) *
+                            ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                                gamma * u0 * (-1 / 20)]
+                              (Fin.succAbove 2 1) *
+                          25 -
+                      gamma ^ 2 * u0 * alpha ^ 2 *
+                            ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                                gamma * u0 * (-1 / 20)]
+                              (Fin.succAbove 2 2) *
+                          ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                              gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                              gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) +
+                                  gamma * alpha ^ 2 * 500 +
+                                gamma ^ 2 * (1 / 8),
+                              gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                            (Fin.succAbove 2 (Fin.succAbove 2 1)) *
+                        25 +
+                    gamma ^ 2 * u0 *
+                          ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                              gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                              gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) +
+                                  gamma * alpha ^ 2 * 500 +
+                                gamma ^ 2 * (1 / 8),
+                              gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                            (Fin.succAbove 2 1) *
+                        ![gamma * u0 * (40000400001 / 200000000000) + gamma * u0 * alpha * (300001 / 200000) +
+                                gamma * u0 * alpha ^ 2 * 5 +
+                              gamma ^ 2 * u0 * (1 / 800),
+                            gamma * (-90000500001 / 400000000000) + gamma * alpha * (-400001 / 400000) +
+                                gamma * alpha ^ 2 * (-5 / 2) +
+                              gamma ^ 2 * (-1 / 1600),
+                            gamma * (3999999999699999 / 200000000000000) + gamma * alpha * (-200001 / 200000000) +
+                                    gamma * alpha ^ 2 * (-100001 / 200) -
+                                  gamma * alpha ^ 3 * 5000 +
+                                gamma ^ 2 * (-250001 / 400000) +
+                              gamma ^ 2 * alpha * (-5 / 2),
+                            gamma * u0 * (-670004800009 / 1800000000000) + gamma * u0 * alpha * (-1300003 / 600000) -
+                                gamma * u0 * alpha ^ 2 * 5 +
+                              gamma ^ 2 * u0 * (-1 / 800)]
+                          (Fin.succAbove 2 2) *
+                      (1 / 4) +
+                  gamma ^ 2 * u0 *
+                        ![gamma * u0 * (40000400001 / 200000000000) + gamma * u0 * alpha * (300001 / 200000) +
+                                gamma * u0 * alpha ^ 2 * 5 +
+                              gamma ^ 2 * u0 * (1 / 800),
+                            gamma * (-90000500001 / 400000000000) + gamma * alpha * (-400001 / 400000) +
+                                gamma * alpha ^ 2 * (-5 / 2) +
+                              gamma ^ 2 * (-1 / 1600),
+                            gamma * (3999999999699999 / 200000000000000) + gamma * alpha * (-200001 / 200000000) +
+                                    gamma * alpha ^ 2 * (-100001 / 200) -
+                                  gamma * alpha ^ 3 * 5000 +
+                                gamma ^ 2 * (-250001 / 400000) +
+                              gamma ^ 2 * alpha * (-5 / 2),
+                            gamma * u0 * (-670004800009 / 1800000000000) + gamma * u0 * alpha * (-1300003 / 600000) -
+                                gamma * u0 * alpha ^ 2 * 5 +
+                              gamma ^ 2 * u0 * (-1 / 800)]
+                          (Fin.succAbove 2 2) *
+                      ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                          gamma * u0 * (-1 / 20)]
+                        (Fin.succAbove 2 1) *
+                    (300001 / 400000) +
+                gamma ^ 2 * u0 *
+                      ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                          gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                          gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) + gamma * alpha ^ 2 * 500 +
+                            gamma ^ 2 * (1 / 8),
+                          gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                        (Fin.succAbove 2 2) *
+                    ![gamma * u0 * (40000400001 / 200000000000) + gamma * u0 * alpha * (300001 / 200000) +
+                            gamma * u0 * alpha ^ 2 * 5 +
+                          gamma ^ 2 * u0 * (1 / 800),
+                        gamma * (-90000500001 / 400000000000) + gamma * alpha * (-400001 / 400000) +
+                            gamma * alpha ^ 2 * (-5 / 2) +
+                          gamma ^ 2 * (-1 / 1600),
+                        gamma * (3999999999699999 / 200000000000000) + gamma * alpha * (-200001 / 200000000) +
+                                gamma * alpha ^ 2 * (-100001 / 200) -
+                              gamma * alpha ^ 3 * 5000 +
+                            gamma ^ 2 * (-250001 / 400000) +
+                          gamma ^ 2 * alpha * (-5 / 2),
+                        gamma * u0 * (-670004800009 / 1800000000000) + gamma * u0 * alpha * (-1300003 / 600000) -
+                            gamma * u0 * alpha ^ 2 * 5 +
+                          gamma ^ 2 * u0 * (-1 / 800)]
+                      (Fin.succAbove 2 1) *
+                  (-1 / 4) +
+              gamma ^ 2 * u0 *
+                    ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                        gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                        gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) + gamma * alpha ^ 2 * 500 +
+                          gamma ^ 2 * (1 / 8),
+                        gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                      (Fin.succAbove 2 2) *
+                  ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                      gamma * u0 * (-1 / 20)]
+                    (Fin.succAbove 2 1) *
+                (40000400001 / 40000000000) +
+            gamma ^ 2 * u0 *
+                  ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                      gamma * u0 * (-1 / 20)]
+                    (Fin.succAbove 2 2) *
+                ![gamma * u0 * (40000400001 / 200000000000) + gamma * u0 * alpha * (300001 / 200000) +
+                        gamma * u0 * alpha ^ 2 * 5 +
+                      gamma ^ 2 * u0 * (1 / 800),
+                    gamma * (-90000500001 / 400000000000) + gamma * alpha * (-400001 / 400000) +
+                        gamma * alpha ^ 2 * (-5 / 2) +
+                      gamma ^ 2 * (-1 / 1600),
+                    gamma * (3999999999699999 / 200000000000000) + gamma * alpha * (-200001 / 200000000) +
+                            gamma * alpha ^ 2 * (-100001 / 200) -
+                          gamma * alpha ^ 3 * 5000 +
+                        gamma ^ 2 * (-250001 / 400000) +
+                      gamma ^ 2 * alpha * (-5 / 2),
+                    gamma * u0 * (-670004800009 / 1800000000000) + gamma * u0 * alpha * (-1300003 / 600000) -
+                        gamma * u0 * alpha ^ 2 * 5 +
+                      gamma ^ 2 * u0 * (-1 / 800)]
+                  (Fin.succAbove 2 (Fin.succAbove 2 1)) *
+              (-300001 / 400000) +
+          gamma ^ 2 * u0 *
+                ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                    gamma * u0 * (-1 / 20)]
+                  (Fin.succAbove 2 2) *
+              ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                  gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                  gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) + gamma * alpha ^ 2 * 500 +
+                    gamma ^ 2 * (1 / 8),
+                  gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                (Fin.succAbove 2 (Fin.succAbove 2 1)) *
+            (-40000400001 / 40000000000) +
+        gamma ^ 3 * u0 *
+              ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+                  gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+                  gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) + gamma * alpha ^ 2 * 500 +
+                    gamma ^ 2 * (1 / 8),
+                  gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+                (Fin.succAbove 2 2) *
+            ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                gamma * u0 * (-1 / 20)]
+              (Fin.succAbove 2 1) *
+          (1 / 160) +
+      gamma ^ 3 * u0 *
+            ![gamma * u0 * (1 / 20), gamma * (-1 / 40), gamma * (-100001 / 20000) - gamma * alpha * 50,
+                gamma * u0 * (-1 / 20)]
+              (Fin.succAbove 2 2) *
+          ![gamma * u0 * (-300001 / 2000000) + gamma * u0 * alpha * (-1 / 2),
+              gamma * (400001 / 4000000) + gamma * alpha * (1 / 4),
+              gamma * (200001 / 2000000000) + gamma * alpha * (100001 / 2000) + gamma * alpha ^ 2 * 500 +
+                gamma ^ 2 * (1 / 8),
+              gamma * u0 * (1300003 / 6000000) + gamma * u0 * alpha * (1 / 2)]
+            (Fin.succAbove 2 (Fin.succAbove 2 1)) *
+        (-1 / 160) =
+    gamma ^ 4 * u0 ^ 2 * (29 / 28800)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralJets.lean:252:2: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'CertificationSuccessor.NeuralJets.timedRank' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CertificationSuccessor.NeuralJets.frozenRank' depends on axioms: [propext, Classical.choice, Quot.sound]

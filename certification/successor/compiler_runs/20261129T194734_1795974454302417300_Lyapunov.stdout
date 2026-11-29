@@ -1,0 +1,37 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\Lyapunov.lean:43:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  A.map ⇑Complex.ofRealHom ^ j
+in the target expression
+  ‖A ^ j‖ = ‖A.map Complex.ofReal ^ j‖
+
+n : ℕ
+A : Matrix (Fin n) (Fin n) ℝ
+j : ℕ
+⊢ ‖A ^ j‖ = ‖A.map Complex.ofReal ^ j‖
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\Lyapunov.lean:77:2: error: Type mismatch: After simplification, term
+  he
+ has type
+  @Eq (Matrix (Fin n) (Fin n) ℝ) (∑' (b : ℕ), A ^ b * N * Aᵀ ^ b) (N + ∑' (b : ℕ), A ^ (b + 1) * N * Aᵀ ^ (b + 1))
+but is expected to have type
+  @Eq (Matrix (Fin n) (Fin n) ℝ) (stationaryCovariance A N) (N + ∑' (j : ℕ), A ^ (j + 1) * N * Aᵀ ^ (j + 1))
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\Lyapunov.lean:110:2: error: Type mismatch: After simplification, term
+  Tendsto.add ht hs
+ has type
+  @Tendsto ℕ (Matrix (Fin n) (Fin n) ℝ) (fun x => covarianceTerm A S0 x + ∑ i ∈ Finset.range x, covarianceTerm A N i)
+    atTop (𝓝 (∑' (i : ℕ), covarianceTerm A N i))
+but is expected to have type
+  @Tendsto ℕ (Matrix (Fin n) (Fin n) ℝ) (covarianceSequence A N S0) atTop (𝓝 (∑' (j : ℕ), covarianceTerm A N j))
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\Lyapunov.lean:119:2: error: Type mismatch: After simplification, term
+  ht
+ has type
+  Tendsto (covarianceSequence A N (S 0)) atTop (𝓝 (stationaryCovariance A N))
+but is expected to have type
+  Tendsto S atTop (𝓝 (stationaryCovariance A N))
+'CertificationSuccessor.covariance_recurrence_tendsto' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.stationary_covariance_unique' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.mode_variance' depends on axioms: [propext, Classical.choice, Quot.sound]

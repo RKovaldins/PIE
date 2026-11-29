@@ -1,0 +1,227 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:12:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:12:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:12:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:12:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:17:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:17:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:17:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:17:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:21:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:21:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:21:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:21:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:27:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ≤ E.rank
+Error: Application type mismatch: The argument
+  E
+has type
+  Matrix (Fin s) (Fin 1) ℚ
+but is expected to have type
+  Matrix (Fin s) (Fin _a) ℚ
+in the application
+  E.rank
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+s : ℕ
+E : Matrix (Fin s) (Fin 1) ℚ
+sufficient :
+  ∀ (w : List (Fin 2)),
+    ∃ v, wordReadout case0Certificate.sourceActions (case0Certificate.sourceQueries 0) w = Matrix.vecMul v E
+⊢ 1 ≤ E.rank
+'CertificationSuccessor.ActualPrograms.case0Minimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:51:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ≤ E.rank
+Error: Application type mismatch: The argument
+  E
+has type
+  Matrix (Fin s) (Fin 2) ℚ
+but is expected to have type
+  Matrix (Fin s) (Fin _a) ℚ
+in the application
+  E.rank
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+s : ℕ
+E : Matrix (Fin s) (Fin 2) ℚ
+sufficient :
+  ∀ (w : List (Fin 2)),
+    ∃ v, wordReadout case1Certificate.sourceActions (case1Certificate.sourceQueries 0) w = Matrix.vecMul v E
+⊢ 2 ≤ E.rank
+'CertificationSuccessor.ActualPrograms.case1Minimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:75:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ≤ E.rank
+Error: Application type mismatch: The argument
+  E
+has type
+  Matrix (Fin s) (Fin 3) ℚ
+but is expected to have type
+  Matrix (Fin s) (Fin _a) ℚ
+in the application
+  E.rank
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+s : ℕ
+E : Matrix (Fin s) (Fin 3) ℚ
+sufficient :
+  ∀ (w : List (Fin 2)),
+    ∃ v, wordReadout case2Certificate.sourceActions (case2Certificate.sourceQueries 0) w = Matrix.vecMul v E
+⊢ 3 ≤ E.rank
+'CertificationSuccessor.ActualPrograms.case2Minimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:99:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ≤ E.rank
+Error: Application type mismatch: The argument
+  E
+has type
+  Matrix (Fin s) (Fin 4) ℚ
+but is expected to have type
+  Matrix (Fin s) (Fin _a) ℚ
+in the application
+  E.rank
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+s : ℕ
+E : Matrix (Fin s) (Fin 4) ℚ
+sufficient :
+  ∀ (w : List (Fin 2)),
+    ∃ v, wordReadout case3Certificate.sourceActions (case3Certificate.sourceQueries 0) w = Matrix.vecMul v E
+⊢ 4 ≤ E.rank
+'CertificationSuccessor.ActualPrograms.case3Minimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:123:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ≤ E.rank
+Error: Application type mismatch: The argument
+  E
+has type
+  Matrix (Fin s) (Fin 5) ℚ
+but is expected to have type
+  Matrix (Fin s) (Fin _a) ℚ
+in the application
+  E.rank
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+s : ℕ
+E : Matrix (Fin s) (Fin 5) ℚ
+sufficient :
+  ∀ (w : List (Fin 2)),
+    ∃ v, wordReadout case4Certificate.sourceActions (case4Certificate.sourceQueries 0) w = Matrix.vecMul v E
+⊢ 5 ≤ E.rank
+'CertificationSuccessor.ActualPrograms.case4Minimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:147:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => _a ≤ E.rank
+Error: Application type mismatch: The argument
+  E
+has type
+  Matrix (Fin s) (Fin 6) ℚ
+but is expected to have type
+  Matrix (Fin s) (Fin _a) ℚ
+in the application
+  E.rank
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+s : ℕ
+E : Matrix (Fin s) (Fin 6) ℚ
+sufficient :
+  ∀ (w : List (Fin 2)),
+    ∃ v, wordReadout case5Certificate.sourceActions (case5Certificate.sourceQueries 0) w = Matrix.vecMul v E
+⊢ 6 ≤ E.rank
+'CertificationSuccessor.ActualPrograms.case5Minimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:156:23: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:156:27: warning: Unused tactic linter: `fin_cases j` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:156:39: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:157:4: warning: Unused tactic linter: `norm_num [case6Certificate, case6Words, case6WordMatrix, case6Span, wordRows, wordReadout,
+  Matrix.vecMul, dotProduct, Fin.sum_univ_succ, Fin.succ]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:156:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:157:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:161:23: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:161:27: warning: Unused tactic linter: `fin_cases j` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:161:39: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:162:4: warning: Unused tactic linter: `norm_num [case6Certificate, case6Words, case6WordMatrix, case6Span, Matrix.mul_apply,
+  Fin.sum_univ_succ, Fin.succ]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:161:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:162:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:165:23: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:165:27: warning: Unused tactic linter: `fin_cases j` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:165:39: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:166:4: warning: Unused tactic linter: `norm_num [case6Certificate, Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply,
+  Fin.sum_univ_succ, Fin.succ]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:165:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ActualMinimality.lean:166:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'CertificationSuccessor.ActualPrograms.case6Minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.ActualPrograms.case7Minimal' depends on axioms: [propext, Classical.choice, Quot.sound]

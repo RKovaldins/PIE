@@ -1,0 +1,114 @@
+[
+  {
+    "case": "rational_noncommuting_1",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_1\\candidate_16d2af7d8040f8a0952ae26b7335e04a5972f6a01aeea2caa887dd6fbcd584ac.py",
+      "sha256": "3c98bf484778480f668c05245c6b3fab60726dcbf49dae0e7b7037120245690d"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_1_2_execute.request.json",
+      "sha256": "73c9fb68d8401d9cbd2066b5bf82fecdd2a9bec20f8c4bf5bd58a073decd8049"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case0EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_2\\candidate_0a3c12907cae274d32c9b61fa944ea9acdebe8702569d9c3d040cbd795b0cdf0.py",
+      "sha256": "31f51386deab1a692c46a9283ef6e0403728b0341568b0bb0c31fd0f6f1ae695"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_2_3_execute.request.json",
+      "sha256": "cb1c6e6ac0899c0d771614c075df7de74519551e7f41ce4ba7ac202bd08cae26"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case1EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_3\\candidate_4113fd19c9d7662b568b4196514558bf2562b794bc224e00a99ffb534a84b651.py",
+      "sha256": "54455831542b83cec3ab1a685607b0abe4645f1e4bb4894df06b45a20681f31e"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_3_4_execute.request.json",
+      "sha256": "88aa1e31b6ce75e84ae5f206c706250cbd90f4c0c40669e722e14c55d61923fb"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case2EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_4\\candidate_6625d708ba51cf71801a361f0c0229e27f3234aba33006f2fd46660a3fe915ca.py",
+      "sha256": "f3f9c45eb001e3737e7ab3ba7130a14723bbcabf63a2081dea1af6afe4d4e158"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_4_5_execute.request.json",
+      "sha256": "5b76ae8441a02a0473b4d53d84ac344113ae320d85c2c955a931b5711f8c6449"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case3EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_5\\candidate_8475f3bb7ed8421c730bf3c5c2449da12bd164f1e42baeb2c7dd1d51f9bde2fb.py",
+      "sha256": "fee3f0258a73cf931e8c126eded6475f861f2b54987ab834d952c6e88c93b2ee"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_5_6_execute.request.json",
+      "sha256": "acf5e58a92580dc91dbbfb9e709e86f70170a9bc46286e30648cfa68707b6758"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case4EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_6\\candidate_726aad22b5bee8ba3dab7f9bce71d7ea38bb960d8afb3d9c5c7c9bb616aceb60.py",
+      "sha256": "9f8555c6d1b4393f08848a9b1f94f4e7ecacad409445db534119d17fc4a6b7d6"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_6_7_execute.request.json",
+      "sha256": "f37c6ff08b4fd0e4d4affe3c6e7a262ae891be2e9178d11c59d2cdc7e8d8a358"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case5EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "constant_task_zero_frame",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\constant_task_zero_frame\\candidate_b0a791bddf52e10118dbd063dca2279d59c9da045377708db6dca9c57b07002b.py",
+      "sha256": "af2af34bf21e8a392120cb9f1eed0ad3c5324405c0efee775fa7e9b3212d1d38"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\constant_task_zero_frame_4_execute.request.json",
+      "sha256": "03fda71c3ee95761c12b43c0a2d68d023b126f6bcc833e5b3bd7b5cd16ddc5e8"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case6EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  },
+  {
+    "case": "proper_quotient_and_redundant_measurements",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\proper_quotient_and_redundant_measurements\\candidate_ac45949b7d6466e1130c665084ec9d0d4f93c07bba86563701750c739e6a1668.py",
+      "sha256": "4c8668b15d2b573d0dbd75f7c68740cb81f05079e128f74834062a6dda48bf94"
+    },
+    "actual_execution_request": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\proper_quotient_and_redundant_measurements_5_execute.request.json",
+      "sha256": "7e0f4b98b65219818136fc4993739dee3f0cbb1cf24a480958a336e9a4b54198"
+    },
+    "template_ast_checked": true,
+    "kernel_theorem": "CertificationSuccessor.ActualPrograms.case7EveryConsistentSource",
+    "semantic_boundary": "External AST adapter and Python/Fraction operational semantics remain trusted; not a universal RREF implementation proof."
+  }
+]

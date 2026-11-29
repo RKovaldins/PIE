@@ -1,0 +1,44 @@
+{
+  "expanded": {
+    "target": "CertificationSuccessor.expandedFormalFace",
+    "accepted": false,
+    "actual_return": {
+      "label": "expanded_comparator",
+      "argv": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\_tooling\\lean-4.36.0-windows\\bin\\lake.exe",
+        "comparator",
+        "--config",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_comparator.json",
+        "--challenge-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_challenge.export",
+        "--solution-from-export",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_solution.export",
+        "--inadvisably-no-sandbox"
+      ],
+      "exit": 1,
+      "elapsed_s": 12.609000000000378,
+      "stdout": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_comparator.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_comparator.stderr",
+        "sha256": "0227019a1cce849b1cec7d00d06e97d75fe874694fa919d1391de46cf131e16b"
+      }
+    },
+    "challenge_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_challenge.export",
+      "sha256": "cbe51fb6f7f1f2d99ccae5704de1ad0ef84ac5ec7f8c2f19ee12441c6fcde254"
+    },
+    "solution_export": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_solution.export",
+      "sha256": "a636ac610be3b26b4653bd7a8c1652f5d40a329dadfda7c963f5ff07e32f1bc5"
+    },
+    "config": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\expanded_checker_runs\\run_002\\expanded_comparator.json",
+      "sha256": "c16158d292a700b016f3bcec59cc719341d49e82dd5a5b38e97dbe42a7a7414b"
+    },
+    "kernel_acceptance_lines": [],
+    "diagnostic": "\nWARNING: Sandbox disabled, this run is not trustworthy.\nerror: Challenge and solution constant kind don't match: 'CertificationSuccessor.expandedFormalFace'\n"
+  }
+}

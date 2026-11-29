@@ -1,0 +1,56 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:30:4: error: Type mismatch: After simplification, term
+  HasFDerivAt.add hp hq
+ has type
+  @HasFDerivAt ℝ DenselyNormedField.toNontriviallyNormedField (Fin n → ℝ) Pi.normedAddCommGroup.toAddCommGroup
+    Pi.normedSpace.toModule PseudoMetricSpace.toUniformSpace.toTopologicalSpace ℝ Real.normedAddCommGroup.toAddCommGroup
+    RCLike.toInnerProductSpaceReal.toModule PseudoMetricSpace.toUniformSpace.toTopologicalSpace
+    ((fun y => (MvPolynomial.eval y) p) + fun y => (MvPolynomial.eval y) q) (polynomialGradient (p + q) x) x
+but is expected to have type
+  @HasFDerivAt ℝ DenselyNormedField.toNontriviallyNormedField (Fin n → ℝ) Pi.addCommGroup
+    (Pi.Function.module (Fin n) ℝ ℝ) Pi.topologicalSpace ℝ Real.instAddCommGroup Semiring.toModule
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (fun y => (MvPolynomial.eval y) p + (MvPolynomial.eval y) q)
+    (polynomialGradient (p + q) x) x
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:33:55: error: unsolved goals
+n : ℕ
+x : Fin n → ℝ
+p : MvPolynomial (Fin n) ℝ
+j : Fin n
+hp : HasFDerivAt (fun y => (MvPolynomial.eval y) p) (polynomialGradient p x) x
+v : Fin n → ℝ
+⊢ (MvPolynomial.eval x) p * v j = ∑ x_1, (MvPolynomial.eval x) p * (MvPolynomial.eval x) (Pi.single x_1 1 j) * v x_1
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:38:4: error: Type mismatch: After simplification, term
+  HasFDerivAt.mul hp (hasFDerivAt_apply j x)
+ has type
+  @HasFDerivAt ℝ DenselyNormedField.toNontriviallyNormedField (Fin n → ℝ) Pi.normedAddCommGroup.toAddCommGroup
+    Pi.normedSpace.toModule PseudoMetricSpace.toUniformSpace.toTopologicalSpace ℝ
+    Real.normedCommRing.toCommRing.toAddCommGroup (NormedAlgebra.toNormedSpace ℝ).toModule
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace ((fun y => (MvPolynomial.eval y) p) * fun f => f j)
+    (polynomialGradient (p * MvPolynomial.X j) x) x
+but is expected to have type
+  @HasFDerivAt ℝ DenselyNormedField.toNontriviallyNormedField (Fin n → ℝ) Pi.addCommGroup
+    (Pi.Function.module (Fin n) ℝ ℝ) Pi.topologicalSpace ℝ Real.instAddCommGroup Semiring.toModule
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (fun y => (MvPolynomial.eval y) p * y j)
+    (polynomialGradient (p * MvPolynomial.X j) x) x
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:35:38: warning: This simp argument is unused:
+  MvPolynomial.pderiv_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polynomialGradient_apply, MvPolynomial.pderiv_X, Finset.sum_add_distrib, add_mul, mul_add,
+    Finset.mul_sum, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:36:41: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polynomialGradient_apply, MvPolynomial.pderiv_mul, MvPolynomial.pderiv_X, Finset.sum_add_distrib,
+    add_mul, Finset.mul_sum, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CertificationSuccessor.polynomial_hasFDerivAt' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

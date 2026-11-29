@@ -1,0 +1,98 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:32:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:70:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:77:60: warning: This simp argument is unused:
+  Fintype.card_pi_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:100:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:133:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:168:31: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  direction true
+in the target expression
+  1 + 1 = -1 + 1
+
+n L : ℕ
+inst✝ : NeZero L
+hL : 4 ≤ L
+x : Fin n → ZMod L
+i : Fin n
+h : (fun z => step x z.1 z.2) (i, false) = (fun z => step x z.1 z.2) (i, true)
+hv : (fun z => step x z.1 z.2) (i, false) i = (fun z => step x z.1 z.2) (i, true) i
+hd : direction false = direction true
+⊢ 1 + 1 = -1 + 1
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:175:31: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  direction true
+in the target expression
+  1 + 1 = -1 + 1
+
+n L : ℕ
+inst✝ : NeZero L
+hL : 4 ≤ L
+x : Fin n → ZMod L
+i : Fin n
+h : (fun z => step x z.1 z.2) (i, true) = (fun z => step x z.1 z.2) (i, false)
+hv : (fun z => step x z.1 z.2) (i, true) i = (fun z => step x z.1 z.2) (i, false) i
+hd : direction true = direction false
+⊢ 1 + 1 = -1 + 1
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:237:38: error: Application type mismatch: The argument
+  hstep
+has type
+  step (↑x) i d = step (↑x) j e
+but is expected to have type
+  (fun z => step (↑x) z.1 z.2) ?m.212 = (fun z => step (↑x) z.1 z.2) ?m.213
+in the application
+  step_injective hL (↑x) hstep
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:247:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:249:40: error: Application type mismatch: The argument
+  x
+has type
+  x✝ ∈ {x | parity x}
+of sort `Prop` but is expected to have type
+  Fin ?m.51 → ZMod L
+of sort `Type` in the application
+  step_parity hL hE x
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:246:40: error: unsolved goals
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+⊢ cut n L {x | parity x} = n * L ^ n

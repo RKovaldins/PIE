@@ -1,0 +1,157 @@
+{
+  "schema": "whole-manuscript-certification-successor-result-v0.1",
+  "status": "CERTIFICATION_RUN_COMPLETED",
+  "verdict": "NEEDS_BINDINGS",
+  "whole_manuscript_certified": false,
+  "formal_target_accepted_all_three_kernels": true,
+  "formal_target": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\SUCCESSOR_TARGETS.json",
+    "sha256": "d8ab7cd8036445a35c982f8474758765badc9063c00b07c86dc890483ecc73a8"
+  },
+  "kernel_returns": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\SUCCESSOR_CHECKER_RESULT.json",
+    "sha256": "6db78ed4dd6420c92ffccbbb345651655af544eb4d83beb75abde631d27e6545"
+  },
+  "original_31_clause_return": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\ORIGINAL_CHECKER_RESULT.json",
+    "sha256": "6296a397df8fe86446997f144d4f135fa82de1cb6a9ea4e85cc6562b3725916e"
+  },
+  "colosseum": {
+    "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+    "dependency_status": "DEPENDENCIES_BOUND",
+    "stages": [
+      "exact_state",
+      "law_trial",
+      "normalization",
+      "recoverability_exit",
+      "separation"
+    ],
+    "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+    "result": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\VERIFICATION_RESULT.json",
+      "sha256": "bd7fe544017871b311088562c8e0a942f4fd123ffb201140ea2f04d7ff3718d8"
+    },
+    "native_return": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\NATIVE_VERIFICATION.json",
+      "sha256": "dbc5e6bbf8de17d1f7326d2d51919af71f44b5fcd370af221827086da825ad78"
+    }
+  },
+  "original_trials": {
+    "matches_historical_trial_counts": true,
+    "candidate_repairs": false,
+    "summaries": [
+      {
+        "mode": "frozen",
+        "passed": 3,
+        "total": 8,
+        "laws_passed": 3,
+        "laws_total": 10,
+        "executor_errors": 0,
+        "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+        "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+        "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+      },
+      {
+        "mode": "vacuous",
+        "passed": 0,
+        "total": 8,
+        "laws_passed": 0,
+        "laws_total": 10,
+        "executor_errors": 0,
+        "predicate_verdict": "SCOPED_CERTIFICATION_OPEN",
+        "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+        "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+      },
+      {
+        "mode": "reconstructing",
+        "passed": 8,
+        "total": 8,
+        "laws_passed": 10,
+        "laws_total": 10,
+        "executor_errors": 0,
+        "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+        "certificate_verdict": "SCOPED_CERTIFICATION_OPEN",
+        "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+      }
+    ],
+    "worker_calls": 30,
+    "source_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace",
+    "trial_field": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\certification\\initial\\colosseum\\TRIAL_FIELD.json",
+      "sha256": "cdeeccaea75c935f56f79b3348d2a2c929ca9d36ab265b688d0a6318e4998dbd"
+    }
+  },
+  "independent_trials": {
+    "passed": 8,
+    "total": 8,
+    "failures": [],
+    "worker_calls": 38,
+    "original_trials_modified": false,
+    "scope": "separate finite rational-linear constructor trials; no universal certification"
+  },
+  "coverage": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\CLAIM_COVERAGE.json",
+    "sha256": "8d5c25762e2a8c24b7bbe8a278bdde361f789911c4e1923e8eda8c40cd812989"
+  },
+  "implementation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\IMPLEMENTATION_BINDINGS.json",
+    "sha256": "41380084ca21ffcae422e7aa0478c0786acf173fb548b71f87247c17d18e0c50"
+  },
+  "open_bindings": [
+    {
+      "claim_id": "C06",
+      "detail": "The complete numerical closure cascade and its physical transport are not selected by the formal target."
+    },
+    {
+      "claim_id": "T1",
+      "detail": "Internal availability of an executable composition/decoder remains an implementation obligation."
+    },
+    {
+      "claim_id": "T2",
+      "detail": "Identification of the fixed class with an intended source needs the separately stated adequate-evidence/fidelity relation. A contraction alone admits the checked wrong-source countermodel."
+    },
+    {
+      "claim_id": "T4",
+      "detail": "The full blinded ancestral-recovery pack includes domain-specific replay, causal intervention, decoy and leakage bindings; these are not established by the generic clauses."
+    },
+    {
+      "claim_id": "T7",
+      "detail": "Actual per-generation packet/compiler fidelity is a separate implementation binding."
+    },
+    {
+      "claim_id": "T10",
+      "detail": "No verified implementation of all second-order sorting, provenance transport and generative-law recovery is supplied."
+    },
+    {
+      "claim_id": "T12",
+      "detail": "Remaining typed-burden, orientation, provenance and resolution-shell applications retain their individual source and implementation scope; this local proof does not certify all of Theorem 12."
+    },
+    {
+      "claim_id": "C07",
+      "detail": "Universal correctness of the Python/SymPy row-reduction implementation is not inferred from output certificates."
+    },
+    {
+      "claim_id": "C34",
+      "detail": "The exact four-policy finite intervention table and universal terminating sequential policy-selection implementation are not kernel-bound."
+    },
+    {
+      "claim_id": "IMPLEMENTATION",
+      "detail": "Universal refinement of the frozen constructor's row reduction, probe-selection and emission implementation."
+    },
+    {
+      "claim_id": "IMPLEMENTATION",
+      "detail": "External Python AST-to-Lean adapter and Python/Fraction interpreter semantics."
+    }
+  ],
+  "parent_preservation": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\FINAL_PARENT_PRESERVATION.json",
+    "sha256": "6ff39f7172fa3e662e6e30dfeda83b81e23bd83fa74f64198b2e9c3a2b8ba800"
+  },
+  "frozen_candidate_repaired": false,
+  "claims_weakened": false,
+  "t12_successor_binding": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\THEOREM_12_REFERENCE_BINDING.json",
+    "sha256": "0b26f731bf618b8cdb8776dbe69979d9bcfd09d4db18fd5d75d83e8e199e57c0"
+  },
+  "publication": "Authorized successor publication; Git commit/remote witness recorded separately."
+}

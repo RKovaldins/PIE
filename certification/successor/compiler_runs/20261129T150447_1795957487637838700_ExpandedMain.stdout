@@ -1,0 +1,11 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ExpandedMain.lean:10:4: error: Application type mismatch: The argument
+  fixed_class_future
+has type
+  ∀ (s : Setoid ?m.21) (f : ?m.21 → ?m.21),
+    (∀ (x y : ?m.21), s x y → s (f x) (f y)) → ∀ (x : ?m.21), s (f x) x → ∀ (n : ℕ), s (iterate f n x) x
+but is expected to have type
+  ∀ (X : Type) (s : Setoid X) (f : X → X),
+    (∀ (x y : X), s x y → s (f x) (f y)) → ∀ (x : X), s (f x) x → ∀ (n : ℕ), s (iterate f n x) x
+in the application
+  And.intro fixed_class_future
+'CertificationSuccessor.expandedFormalFace' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

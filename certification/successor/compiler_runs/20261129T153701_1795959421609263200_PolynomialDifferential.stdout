@@ -1,0 +1,24 @@
+MvPolynomial.induction_on.{u, u_1} {R : Type u} {σ : Type u_1} [CommSemiring R] {motive : MvPolynomial σ R → Prop}
+  (p : MvPolynomial σ R) (C : ∀ (a : R), motive (MvPolynomial.C a))
+  (add : ∀ (p q : MvPolynomial σ R), motive p → motive q → motive (p + q))
+  (mul_X : ∀ (p : MvPolynomial σ R) (n : σ), motive p → motive (p * MvPolynomial.X n)) : motive p
+ContinuousLinearMap.proj.{u_1, u_4, u_5} {R : Type u_1} [Semiring R] {ι : Type u_4} {φ : ι → Type u_5}
+  [(i : ι) → TopologicalSpace (φ i)] [(i : ι) → AddCommMonoid (φ i)] [(i : ι) → Module R (φ i)] (i : ι) :
+  ((i : ι) → φ i) →L[R] φ i
+hasFDerivAt_apply.{u_1, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {ι : Type u_6} {F' : ι → Type u_7}
+  [(i : ι) → NormedAddCommGroup (F' i)] [(i : ι) → NormedSpace 𝕜 (F' i)] (i : ι) (f : (i : ι) → F' i) :
+  HasFDerivAt (fun f => f i) (ContinuousLinearMap.proj i) f
+HasFDerivAt.mul.{u_1, u_2, u_5} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] {x : E} {𝔸' : Type u_5} [NormedCommRing 𝔸'] [NormedAlgebra 𝕜 𝔸'] {c d : E → 𝔸'} {c' d' : E →L[𝕜] 𝔸'}
+  (hc : HasFDerivAt c c' x) (hd : HasFDerivAt d d' x) : HasFDerivAt (c * d) (c x • d' + d x • c') x
+MvPolynomial.eval_C.{u, u_1} {R : Type u} {σ : Type u_1} [CommSemiring R] {f : σ → R} (a : R) :
+  (MvPolynomial.eval f) (MvPolynomial.C a) = a
+MvPolynomial.eval_X.{u, u_1} {R : Type u} {σ : Type u_1} [CommSemiring R] {f : σ → R} (n : σ) :
+  (MvPolynomial.eval f) (MvPolynomial.X n) = f n
+MvPolynomial.eval_mul.{u, u_1} {R : Type u} {σ : Type u_1} [CommSemiring R] {p q : MvPolynomial σ R} {f : σ → R} :
+  (MvPolynomial.eval f) (p * q) = (MvPolynomial.eval f) p * (MvPolynomial.eval f) q
+MvPolynomial.eval_add.{u, u_1} {R : Type u} {σ : Type u_1} [CommSemiring R] {p q : MvPolynomial σ R} {f : σ → R} :
+  (MvPolynomial.eval f) (p + q) = (MvPolynomial.eval f) p + (MvPolynomial.eval f) q
+ContinuousLinearMap.sum_apply.{u_8, u_9, u_10, u_11} {F : Type u_8} {α : Type u_9} {β : Type u_10} {ι : Type u_11}
+  [FunLike F α β] [AddCommMonoid β] [AddCommMonoid F] [IsZeroApply F] [IsAddApply F] (s : Finset ι) (f : ι → F)
+  (x : α) : (∑ i ∈ s, f i) x = ∑ i ∈ s, (f i) x

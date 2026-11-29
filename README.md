@@ -35,6 +35,12 @@ I also froze the manuscript and its dependencies and retained the broader target
 
 Follow the [certification file chain](choose_your_narrative/Certification_entry-point/README.md) for the propositions, trial requirements, returns and replay commands. The certification target remains the preserved v0.13 snapshot; manuscript v0.14 presents that experiment.
 
+## Certification successor — 29 November 2026
+
+The [successor certification](certification/successor/README.md) closes the original 31-clause target and extends the checked mathematical body with stochastic covariance, the timed/frozen neural observation calculation, actual-program trace and minimality certificates, and the common-reference binding for Theorem 12. Lean paranoid, nanoda and the Lean default kernel accept its explicit formal target.
+
+The final PIE verification completes separation, normalization, exact-state construction, law trial and recoverability exit, with matched Hessians and bound certification dependencies. Its scoped executable predicates pass. The whole-manuscript verdict remains **NEEDS_BINDINGS**: the [result](certification/successor/RESULT.json) locates the remaining source and universal implementation obligations. The original frozen experiment and its verdict remain unchanged. [Replication commands](certification/successor/README.md#replication) use a fresh output directory.
+
 ## Install PIE
 
 The [current plugin release and setup](plugin/README.md) include the runtime, tools, models, hooks and skills. Installation binds your own workspace and data paths. The publication's frozen certification sources remain available in their existing directories.
@@ -52,6 +58,7 @@ The [current plugin release and setup](plugin/README.md) include the runtime, to
 | `source/workspace/` | Copied source closure at its original relative layout, including PIE runtime, gremlin, quotient constructor, model files and the examined manuscript snapshot. |
 | `certification/initial/` | Initial formal challenge and solution, original checking-method configuration, accepted exports and the subsequent Colosseum experiment. |
 | `certification/whole_manuscript/` | Whole-source freeze, coverage ledger, thirty-one-clause translation, accepted thirty-clause face, raw compiler/checker returns and frozen software trials. |
+| `certification/successor/` | Completed successor certification run: extended formal sources, accepted exports, native full verification, actual-program bindings and explicit remaining obligations. |
 | `certification/native_receipts/` | Copied native PIE execution/trial records, named by digest. |
 | `dependencies/` | Lean release archive and licenses, pinned Mathlib and its eight package source archives, numerical Python package copies and retained research-source dependencies. |
 | `reproduce/` | Portable setup, experiment replay and optional formal-source rebuild entry points. |
@@ -73,7 +80,7 @@ The [current plugin release and setup](plugin/README.md) include the runtime, to
 | Singleton quotient control | 0/8 | 0/10 |
 | Complete already-existing constructor | 8/8 | 10/10 |
 
-The whole manuscript's verdict is **NOT_CERTIFIED_WITH_FORMALIZATION_GAPS**. The torus-interface proof translation is unfinished. The claim ledger separately identifies other untranslated mathematical claims, observations, hypotheses and authorial commitments. The complete constructor's eight passing trials are retained alongside that boundary.
+The frozen whole-manuscript experiment's verdict is **NOT_CERTIFIED_WITH_FORMALIZATION_GAPS**. Its preserved torus-interface proof translation is unfinished. The claim ledger separately identifies other untranslated mathematical claims, observations, hypotheses and authorial commitments. The complete constructor's eight passing trials are retained alongside that boundary. The separate successor above records the later proof completion and current coverage.
 
 The standalone program and the complete constructor are different contestants. The passing constructor was already present in the frozen sources; it was not repaired during certification. The singleton control proves a different proposition using the same checking method. These distinctions are part of the experimental result.
 

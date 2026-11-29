@@ -1,0 +1,56 @@
+{
+  "schema": "pie-assisted-plan-v0.1",
+  "identity": "whole-manuscript-successor-certification",
+  "sources": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\PILE_SPEC.json",
+      "sha256": "56073869c0762d81165b263d1448ac329c35c08b59936bb690a9742ac22eb0a0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\RESULT.json",
+      "sha256": "cb3d3e298085a2181b7b6b1e06ef82691878d09203cfec2226bdab9bad484cd3"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_frozen_certification_v0_1\\STATEMENT_INVENTORY.json",
+      "sha256": "1f09f10f9769248d28a02699b45a0e66bea6648a6b7f7fb7290039fa7b4ef680"
+    }
+  ],
+  "steps": [
+    {
+      "operation": "formalize",
+      "target": "T3 and C25",
+      "preserves": "Original spectral stability and timed/frozen field equations."
+    },
+    {
+      "operation": "audit",
+      "target": "All sixteen scoped translations and forty-nine claim records",
+      "preserves": "Kinds, original premises and unresolved bindings."
+    },
+    {
+      "operation": "bind",
+      "target": "Actual emitted programs and constructor semantics",
+      "preserves": "Frozen executable bytes; no algorithm repair."
+    },
+    {
+      "operation": "check",
+      "target": "Original and expanded mathematical targets",
+      "preserves": "Original Comparator, three kernels, permitted axioms."
+    },
+    {
+      "operation": "verify",
+      "target": "Original eight-trial field plus independent adversarial returns",
+      "preserves": "All five stages and matched Hessians."
+    },
+    {
+      "operation": "publish",
+      "target": "Successor sources, exports, receipts and actual verdict",
+      "preserves": "Original failed experiment remains unchanged."
+    }
+  ],
+  "origin": "Explicit user completion checklist and continuation request; host-authored implementation plan.",
+  "earlier_native_plan": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\PLAN.json",
+    "sha256": "12e2b19ba7c1e7738bef87f38a44de54b6c7a66a496a1f55c22423224c10b525"
+  },
+  "earlier_route_disposition": "CoreMechanismPullUp is not executed; it does not describe this artifact-certification task."
+}

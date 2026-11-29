@@ -1,0 +1,143 @@
+{
+  "source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\field.py",
+    "sha256": "616d149f8e15bec69ff1d18ec44606da021d4b26af543869dec44285e26ca7ba",
+    "symbol": "Field.rates"
+  },
+  "source_ast_lowering": "Field.rates one-channel real-arithmetic denotation with exact decimal default parameters; NumPy IEEE rounding is outside this differential model",
+  "prior_probe_sha256": "96cb5ed946cb041f9e1206aef646fd65a0d90cad89649a3095b461625de9fce5",
+  "state_order": [
+    "u",
+    "za",
+    "zu",
+    "c",
+    "p",
+    "co",
+    "si",
+    "alpha",
+    "gamma",
+    "u0"
+  ],
+  "models": {
+    "timed": {
+      "field": [
+        "-10*alpha*u + 10*alpha*u0 + 5*c*co*gamma/2 + 10*c*gamma*p + 5*c*gamma",
+        "co/4 + p - za + 1/2",
+        "u - zu",
+        "-c/100000 - co*zu/400 - p*zu/100 + u*za/100 - zu/200",
+        "-p/3",
+        "-2*si",
+        "2*co",
+        "0",
+        "0",
+        "0"
+      ],
+      "jets": [
+        "u",
+        "-10*alpha*u + 10*alpha*u0 + 5*c*co*gamma/2 + 10*c*gamma*p + 5*c*gamma",
+        "100*alpha**2*u - 100*alpha**2*u0 - 25*alpha*c*co*gamma - 100*alpha*c*gamma*p - 50*alpha*c*gamma - c*co*gamma/40000 - 100003*c*gamma*p/30000 - 5*c*gamma*si - c*gamma/20000 - co**2*gamma*zu/160 - co*gamma*p*zu/20 + co*gamma*u*za/40 - co*gamma*zu/40 - gamma*p**2*zu/10 + gamma*p*u*za/10 - gamma*p*zu/10 + gamma*u*za/20 - gamma*zu/40",
+        "-1000*alpha**3*u + 1000*alpha**3*u0 + 250*alpha**2*c*co*gamma + 1000*alpha**2*c*gamma*p + 500*alpha**2*c*gamma + alpha*c*co*gamma/4000 + 100003*alpha*c*gamma*p/3000 + 50*alpha*c*gamma*si + alpha*c*gamma/2000 + alpha*co**2*gamma*zu/16 + alpha*co*gamma*p*zu/2 - alpha*co*gamma*u*za/2 + alpha*co*gamma*u0*za/4 + alpha*co*gamma*zu/4 + alpha*gamma*p**2*zu - 2*alpha*gamma*p*u*za + alpha*gamma*p*u0*za + alpha*gamma*p*zu - alpha*gamma*u*za + alpha*gamma*u0*za/2 + alpha*gamma*zu/4 + c*co**2*gamma**2*za/16 + c*co*gamma**2*p*za/2 + c*co*gamma**2*za/4 - 39999999999*c*co*gamma/4000000000 + c*gamma**2*p**2*za + c*gamma**2*p*za + c*gamma**2*za/4 + 10000600009*c*gamma*p/9000000000 + c*gamma*si/10000 + c*gamma/2000000000 + 100001*co**2*gamma*zu/16000000 + 150001*co*gamma*p*zu/2000000 + 3*co*gamma*si*zu/80 - 100001*co*gamma*u*za/4000000 + 100001*co*gamma*zu/4000000 + 200001*gamma*p**2*zu/1000000 + 3*gamma*p*si*zu/20 - 500003*gamma*p*u*za/3000000 + 150001*gamma*p*zu/1000000 - gamma*si*u*za/10 + 3*gamma*si*zu/40 - 100001*gamma*u*za/2000000 + 100001*gamma*zu/4000000",
+        "10000*alpha**4*u - 10000*alpha**4*u0 - 2500*alpha**3*c*co*gamma - 10000*alpha**3*c*gamma*p - 5000*alpha**3*c*gamma - alpha**2*c*co*gamma/400 - 100003*alpha**2*c*gamma*p/300 - 500*alpha**2*c*gamma*si - alpha**2*c*gamma/200 - 5*alpha**2*co**2*gamma*zu/8 - 5*alpha**2*co*gamma*p*zu + 15*alpha**2*co*gamma*u*za/2 - 5*alpha**2*co*gamma*u0*za - 5*alpha**2*co*gamma*zu/2 - 10*alpha**2*gamma*p**2*zu + 30*alpha**2*gamma*p*u*za - 20*alpha**2*gamma*p*u0*za - 10*alpha**2*gamma*p*zu + 15*alpha**2*gamma*u*za - 10*alpha**2*gamma*u0*za - 5*alpha**2*gamma*zu/2 - 5*alpha*c*co**2*gamma**2*za/4 - 10*alpha*c*co*gamma**2*p*za - 5*alpha*c*co*gamma**2*za + 39999999999*alpha*c*co*gamma/400000000 - 20*alpha*c*gamma**2*p**2*za - 20*alpha*c*gamma**2*p*za - 5*alpha*c*gamma**2*za - 10000600009*alpha*c*gamma*p/900000000 - alpha*c*gamma*si/1000 - alpha*c*gamma/200000000 - alpha*co**2*gamma*u/16 + alpha*co**2*gamma*u0/16 - 100001*alpha*co**2*gamma*zu/1600000 - alpha*co*gamma*p*u/2 + alpha*co*gamma*p*u0/2 - 150001*alpha*co*gamma*p*zu/200000 - 3*alpha*co*gamma*si*zu/8 + 150001*alpha*co*gamma*u*za/200000 - alpha*co*gamma*u/4 - 200001*alpha*co*gamma*u0*za/400000 + alpha*co*gamma*u0/4 - 100001*alpha*co*gamma*zu/400000 - alpha*gamma*p**2*u + alpha*gamma*p**2*u0 - 200001*alpha*gamma*p**2*zu/100000 - 3*alpha*gamma*p*si*zu/2 + 700003*alpha*gamma*p*u*za/150000 - alpha*gamma*p*u - 300001*alpha*gamma*p*u0*za/100000 + alpha*gamma*p*u0 - 150001*alpha*gamma*p*zu/100000 + 5*alpha*gamma*si*u*za/2 - 3*alpha*gamma*si*u0*za/2 - 3*alpha*gamma*si*zu/4 + 150001*alpha*gamma*u*za/100000 - alpha*gamma*u/4 - 200001*alpha*gamma*u0*za/200000 + alpha*gamma*u0/4 - 100001*alpha*gamma*zu/400000 + c*co**3*gamma**2/64 + 3*c*co**2*gamma**2*p/16 - 100001*c*co**2*gamma**2*za/800000 + 3*c*co**2*gamma**2/32 + 3*c*co*gamma**2*p**2/4 - 400003*c*co*gamma**2*p*za/300000 + 3*c*co*gamma**2*p/4 - c*co*gamma**2*si*za/2 - 100001*c*co*gamma**2*za/200000 + 3*c*co*gamma**2/16 + 119999999999*c*co*gamma/400000000000000 + c*gamma**2*p**3 - 500003*c*gamma**2*p**2*za/150000 + 3*c*gamma**2*p**2/2 - 2*c*gamma**2*p*si*za - 400003*c*gamma**2*p*za/150000 + 3*c*gamma**2*p/4 - c*gamma**2*si*za - 100001*c*gamma**2*za/200000 + c*gamma**2/8 - 1000090002700027*c*gamma*p/2700000000000000 + 39999999997*c*gamma*si/2000000000 - c*gamma/200000000000000 - co**3*gamma**2*za*zu/6400 - 3*co**2*gamma**2*p*za*zu/1600 + co**2*gamma**2*u*za**2/1600 - 3*co**2*gamma**2*za*zu/3200 + 149999899999*co**2*gamma*zu/1600000000000 - 3*co*gamma**2*p**2*za*zu/400 + co*gamma**2*p*u*za**2/200 - 3*co*gamma**2*p*za*zu/400 + co*gamma**2*u*za**2/400 - 3*co*gamma**2*za*zu/1600 + co*gamma*p*u/120 + 534998499991*co*gamma*p*zu/1800000000000 + co*gamma*si*u/80 - 125001*co*gamma*si*zu/2000000 - 109999899999*co*gamma*u*za/400000000000 + 69999899999*co*gamma*zu/400000000000 - gamma**2*p**3*za*zu/100 + gamma**2*p**2*u*za**2/100 - 3*gamma**2*p**2*za*zu/200 + gamma**2*p*u*za**2/100 - 3*gamma**2*p*za*zu/400 + gamma**2*u*za**2/400 - gamma**2*za*zu/800 + gamma*p**2*u/30 - 310002100009*gamma*p**2*zu/900000000000 + gamma*p*si*u/20 - 175001*gamma*p*si*zu/500000 + 70000600003*gamma*p*u*za/300000000000 + gamma*p*u/60 - 185001500009*gamma*p*zu/900000000000 - 3*gamma*si**2*zu/40 + 300003*gamma*si*u*za/2000000 + gamma*si*u/40 - 125001*gamma*si*zu/1000000 + 10000100001*gamma*u*za/200000000000 - 10000100001*gamma*zu/400000000000"
+      ],
+      "observation_matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-10*alpha",
+          "0",
+          "0",
+          "5*gamma",
+          "0"
+        ],
+        [
+          "100*alpha**2 + gamma/40",
+          "gamma*u0/20",
+          "-gamma/40",
+          "-50*alpha*gamma - 100001*gamma/20000",
+          "-gamma*u0/20"
+        ],
+        [
+          "-1000*alpha**3 - alpha*gamma/2 - 300001*gamma/4000000",
+          "-alpha*gamma*u0/2 - 300001*gamma*u0/2000000",
+          "alpha*gamma/4 + 400001*gamma/4000000",
+          "500*alpha**2*gamma + 100001*alpha*gamma/2000 + gamma**2/8 + 200001*gamma/2000000000",
+          "alpha*gamma*u0/2 + 1300003*gamma*u0/6000000"
+        ],
+        [
+          "10000*alpha**4 + 15*alpha**2*gamma/2 + 350001*alpha*gamma/200000 + gamma**2/1600 + 50000400001*gamma/400000000000",
+          "5*alpha**2*gamma*u0 + 300001*alpha*gamma*u0/200000 + gamma**2*u0/800 + 40000400001*gamma*u0/200000000000",
+          "-5*alpha**2*gamma/2 - 400001*alpha*gamma/400000 - gamma**2/1600 - 90000500001*gamma/400000000000",
+          "-5000*alpha**3*gamma - 100001*alpha**2*gamma/200 - 5*alpha*gamma**2/2 - 200001*alpha*gamma/200000000 - 250001*gamma**2/400000 + 3999999999699999*gamma/200000000000000",
+          "-5*alpha**2*gamma*u0 - 1300003*alpha*gamma*u0/600000 - gamma**2*u0/800 - 670004800009*gamma*u0/1800000000000"
+        ]
+      ],
+      "determinant": "29*gamma**4*u0**2/28800"
+    },
+    "frozen": {
+      "field": [
+        "-10*alpha*u + 10*alpha*u0 + 10*c*gamma*p + 5*c*gamma",
+        "p - za + 1/2",
+        "u - zu",
+        "-c/100000 - p*zu/100 + u*za/100 - zu/200",
+        "-p/3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "jets": [
+        "u",
+        "-10*alpha*u + 10*alpha*u0 + 10*c*gamma*p + 5*c*gamma",
+        "100*alpha**2*u - 100*alpha**2*u0 - 100*alpha*c*gamma*p - 50*alpha*c*gamma - 100003*c*gamma*p/30000 - c*gamma/20000 - gamma*p**2*zu/10 + gamma*p*u*za/10 - gamma*p*zu/10 + gamma*u*za/20 - gamma*zu/40",
+        "-1000*alpha**3*u + 1000*alpha**3*u0 + 1000*alpha**2*c*gamma*p + 500*alpha**2*c*gamma + 100003*alpha*c*gamma*p/3000 + alpha*c*gamma/2000 + alpha*gamma*p**2*zu - 2*alpha*gamma*p*u*za + alpha*gamma*p*u0*za + alpha*gamma*p*zu - alpha*gamma*u*za + alpha*gamma*u0*za/2 + alpha*gamma*zu/4 + c*gamma**2*p**2*za + c*gamma**2*p*za + c*gamma**2*za/4 + 10000600009*c*gamma*p/9000000000 + c*gamma/2000000000 + 200001*gamma*p**2*zu/1000000 - 500003*gamma*p*u*za/3000000 + 150001*gamma*p*zu/1000000 - 100001*gamma*u*za/2000000 + 100001*gamma*zu/4000000",
+        "10000*alpha**4*u - 10000*alpha**4*u0 - 10000*alpha**3*c*gamma*p - 5000*alpha**3*c*gamma - 100003*alpha**2*c*gamma*p/300 - alpha**2*c*gamma/200 - 10*alpha**2*gamma*p**2*zu + 30*alpha**2*gamma*p*u*za - 20*alpha**2*gamma*p*u0*za - 10*alpha**2*gamma*p*zu + 15*alpha**2*gamma*u*za - 10*alpha**2*gamma*u0*za - 5*alpha**2*gamma*zu/2 - 20*alpha*c*gamma**2*p**2*za - 20*alpha*c*gamma**2*p*za - 5*alpha*c*gamma**2*za - 10000600009*alpha*c*gamma*p/900000000 - alpha*c*gamma/200000000 - alpha*gamma*p**2*u + alpha*gamma*p**2*u0 - 200001*alpha*gamma*p**2*zu/100000 + 700003*alpha*gamma*p*u*za/150000 - alpha*gamma*p*u - 300001*alpha*gamma*p*u0*za/100000 + alpha*gamma*p*u0 - 150001*alpha*gamma*p*zu/100000 + 150001*alpha*gamma*u*za/100000 - alpha*gamma*u/4 - 200001*alpha*gamma*u0*za/200000 + alpha*gamma*u0/4 - 100001*alpha*gamma*zu/400000 + c*gamma**2*p**3 - 500003*c*gamma**2*p**2*za/150000 + 3*c*gamma**2*p**2/2 - 400003*c*gamma**2*p*za/150000 + 3*c*gamma**2*p/4 - 100001*c*gamma**2*za/200000 + c*gamma**2/8 - 1000090002700027*c*gamma*p/2700000000000000 - c*gamma/200000000000000 - gamma**2*p**3*za*zu/100 + gamma**2*p**2*u*za**2/100 - 3*gamma**2*p**2*za*zu/200 + gamma**2*p*u*za**2/100 - 3*gamma**2*p*za*zu/400 + gamma**2*u*za**2/400 - gamma**2*za*zu/800 + gamma*p**2*u/30 - 310002100009*gamma*p**2*zu/900000000000 + 70000600003*gamma*p*u*za/300000000000 + gamma*p*u/60 - 185001500009*gamma*p*zu/900000000000 + 10000100001*gamma*u*za/200000000000 - 10000100001*gamma*zu/400000000000"
+      ],
+      "observation_matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-10*alpha",
+          "0",
+          "0",
+          "5*gamma",
+          "0"
+        ],
+        [
+          "100*alpha**2 + gamma/40",
+          "gamma*u0/20",
+          "-gamma/40",
+          "-50*alpha*gamma - gamma/20000",
+          "-gamma*u0/20"
+        ],
+        [
+          "-1000*alpha**3 - alpha*gamma/2 - 100001*gamma/4000000",
+          "-alpha*gamma*u0/2 - 100001*gamma*u0/2000000",
+          "alpha*gamma/4 + 100001*gamma/4000000",
+          "500*alpha**2*gamma + alpha*gamma/2000 + gamma**2/8 + gamma/2000000000",
+          "alpha*gamma*u0/2 + 400003*gamma*u0/6000000"
+        ],
+        [
+          "10000*alpha**4 + 15*alpha**2*gamma/2 + 100001*alpha*gamma/200000 + gamma**2/1600 + 10000100001*gamma/400000000000",
+          "5*alpha**2*gamma*u0 + 100001*alpha*gamma*u0/200000 + gamma**2*u0/800 + 10000100001*gamma*u0/200000000000",
+          "-5*alpha**2*gamma/2 - 100001*alpha*gamma/400000 - gamma**2/1600 - 10000100001*gamma/400000000000",
+          "-5000*alpha**3*gamma - alpha**2*gamma/200 - 5*alpha*gamma**2/2 - alpha*gamma/200000000 - 50001*gamma**2/400000 - gamma/200000000000000",
+          "-5*alpha**2*gamma*u0 - 400003*alpha*gamma*u0/600000 - gamma**2*u0/800 - 130001200009*gamma*u0/1800000000000"
+        ]
+      ],
+      "determinant": "0"
+    }
+  },
+  "driven_matrix_matches_prior": true,
+  "lean_proofs_required": true
+}

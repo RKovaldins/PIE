@@ -1,0 +1,160 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:32:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:70:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:77:60: warning: This simp argument is unused:
+  Fintype.card_pi_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:100:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:133:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:239:47: error: Application type mismatch: The argument
+  (i, d)
+has type
+  Fin n × Bool
+of sort `Type` but is expected to have type
+  (fun z => step (↑x) z.1 z.2) ?m.210 = (fun z => step (↑x) z.1 z.2) ?m.211
+of sort `Prop` in the application
+  step_injective hL ↑x (i, d)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:249:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:13: error: don't know how to synthesize implicit argument `β`
+  @Nat.card_congr ({ x // x ∈ {x | parity x} } × Fin ?m.39 × Bool)
+    (↑{p | adjacent ?m.39 L p.1 p.2 ∧ p.1 ∈ {x | parity x} ∧ p.2 ∉ {x | parity x}})
+    (bipartiteCutEquiv hL {x | parity x} fun x hx i d hp => (step_parity hL hE x i d).mp hp hx)
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+⊢ Type
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:13: error: don't know how to synthesize implicit argument `α`
+  @Nat.card_congr ({ x // x ∈ {x | parity x} } × Fin ?m.39 × Bool)
+    (↑{p | adjacent ?m.39 L p.1 p.2 ∧ p.1 ∈ {x | parity x} ∧ p.2 ∉ {x | parity x}})
+    (bipartiteCutEquiv hL {x | parity x} fun x hx i d hp => (step_parity hL hE x i d).mp hp hx)
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+⊢ Type
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:29: error: don't know how to synthesize implicit argument `n`
+  @bipartiteCutEquiv ?m.39 L ⋯ ⋯ {x | parity x} ⋯
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+⊢ ℕ
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:25: error: don't know how to synthesize implicit argument `b`
+  @Iff.mp (parity (step x i d)) (¬parity x) (step_parity hL hE x i d) hp
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+x : Fin ?m.39 → ZMod L
+hx : x ∈ {x | parity x}
+i : Fin ?m.39
+d : Bool
+hp : step x i d ∈ {x | parity x}
+⊢ Prop
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:25: error: don't know how to synthesize implicit argument `a`
+  @Iff.mp (parity (step x i d)) (¬parity x) (step_parity hL hE x i d) hp
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+x : Fin ?m.39 → ZMod L
+hx : x ∈ {x | parity x}
+i : Fin ?m.39
+d : Bool
+hp : step x i d ∈ {x | parity x}
+⊢ Prop
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:26: error: don't know how to synthesize implicit argument `n`
+  @step_parity ?m.39 L this hL hE x i d
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+x : Fin ?m.39 → ZMod L
+hx : x ∈ {x | parity x}
+i : Fin ?m.39
+d : Bool
+hp : step x i d ∈ {x | parity x}
+⊢ ℕ
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:18: error(lean.inferBinderTypeFailed): Failed to infer type of binder `hp`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:14: error(lean.inferBinderTypeFailed): Failed to infer type of binder `i`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:11: error(lean.inferBinderTypeFailed): Failed to infer type of binder `hx`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:251:9: error(lean.inferBinderTypeFailed): Failed to infer type of binder `x`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:50: error: don't know how to synthesize implicit argument `α`
+  @Set.ofPred (Fin ?m.39 → ZMod L) fun x => parity x
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+⊢ Type
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:55: error: don't know how to synthesize implicit argument `n`
+  @parity ?m.39 L x
+context:
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+x : Fin ?m.39 → ZMod L
+⊢ ℕ
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:51: error(lean.inferBinderTypeFailed): Failed to infer type of binder `x`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:250:7: error: failed to infer `have` declaration type
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:248:40: error: unsolved goals
+n L : ℕ
+hn : 0 < n
+hL : 4 ≤ L
+hE : Even L
+this : NeZero L
+⊢ cut n L {x | parity x} = n * L ^ n

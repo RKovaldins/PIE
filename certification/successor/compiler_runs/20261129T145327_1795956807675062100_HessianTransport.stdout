@@ -1,0 +1,9 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\HessianTransport.lean:50:15: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CertificationSuccessor.nonlinear_hessian_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.nonlinear_hessian_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

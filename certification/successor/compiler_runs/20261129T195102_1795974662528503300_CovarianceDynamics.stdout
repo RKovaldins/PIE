@@ -1,0 +1,27 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CovarianceDynamics.lean:24:15: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CovarianceDynamics.lean:26:6: error: Type mismatch: After simplification, term
+  MemLp.add (MemLp.const_mul (hX j) (A i j)) ih
+ has type
+  @MemLp Ω ℝ inst✝¹ SeminormedAddGroup.toESeminormedAddMonoid.toENorm
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace ((fun x => A i j * X j x) + fun ω => ∑ j ∈ s, A i j * X j ω) 2 μ
+but is expected to have type
+  @MemLp Ω ℝ inst✝¹ SeminormedAddGroup.toESeminormedAddMonoid.toENorm
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (fun ω => A i j * X j ω + ∑ j ∈ s, A i j * X j ω) 2 μ
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CovarianceDynamics.lean:27:2: error: Type mismatch: After simplification, term
+  hsum Finset.univ
+ has type
+  @MemLp Ω ℝ inst✝¹ SeminormedAddGroup.toESeminormedAddMonoid.toENorm
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (fun ω => ∑ j, A i j * X j ω) 2 μ
+but is expected to have type
+  @MemLp Ω ℝ inst✝¹ SeminormedAddGroup.toESeminormedAddMonoid.toENorm
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace (randomLinear A X i) 2 μ
+'CertificationSuccessor.covariance_linear_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.stochastic_covariance_update' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

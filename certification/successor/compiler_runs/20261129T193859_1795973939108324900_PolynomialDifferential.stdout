@@ -1,0 +1,17 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:38:38: warning: This simp argument is unused:
+  MvPolynomial.pderiv_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polynomialGradient_apply, MvPolynomial.pderiv_X, Pi.single_apply, apply_ite, Finset.sum_add_distrib,
+    add_mul, mul_add, Finset.mul_sum, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\PolynomialDifferential.lean:39:69: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polynomialGradient_apply, MvPolynomial.pderiv_mul, MvPolynomial.pderiv_X, Pi.single_apply, apply_ite,
+    Finset.sum_add_distrib, add_mul, Finset.mul_sum, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CertificationSuccessor.polynomial_hasFDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]

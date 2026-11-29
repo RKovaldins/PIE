@@ -1,0 +1,205 @@
+{
+  "mode": "reconstructing",
+  "contract": {
+    "dimension": 6,
+    "actions": {
+      "a": [
+        [
+          "2/3",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "20/3",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "10",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "14"
+        ]
+      ],
+      "b": [
+        [
+          "1/2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2",
+          "1/2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "-1/2",
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2",
+          "1/2",
+          "-1/2",
+          "1/2",
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "-1/2",
+          "1/2",
+          "-1/2",
+          "1/2",
+          "0"
+        ],
+        [
+          "-1/2",
+          "1/2",
+          "-1/2",
+          "1/2",
+          "-1/2",
+          "1/2"
+        ]
+      ]
+    },
+    "queries": {
+      "task": [
+        "1/5",
+        "-2/5",
+        "3/5",
+        "-4/5",
+        "1",
+        "-6/5"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "row": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "2/7",
+      "origin": "independent exact source observation"
+    },
+    {
+      "row": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "0",
+      "origin": "independent exact source observation"
+    },
+    {
+      "row": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "0",
+      "origin": "independent exact source observation"
+    },
+    {
+      "row": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "value": "2/7",
+      "origin": "independent exact source observation"
+    },
+    {
+      "row": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "value": "6/7",
+      "origin": "independent exact source observation"
+    },
+    {
+      "row": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "value": "12/7",
+      "origin": "independent exact source observation"
+    }
+  ],
+  "operation": "execute",
+  "runtime_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\Fin",
+  "work": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_6",
+  "word": [
+    "a",
+    "b",
+    "a",
+    "a",
+    "b",
+    "a",
+    "b"
+  ],
+  "query": "task"
+}

@@ -1,0 +1,41 @@
+ContinuousLinearMap.mulLeftRight.{u_1, u_3} (𝕜 : Type u_1) [NontriviallyNormedField 𝕜] (R : Type u_3)
+  [NonUnitalSeminormedRing R] [NormedSpace 𝕜 R] [IsScalarTower 𝕜 R R] [SMulCommClass 𝕜 R R] : R →L[𝕜] R →L[𝕜] R →L[𝕜] R
+ContinuousLinearMap.map_tsum.{u_4, u_6, u_7, u_8, u_9} {ι : Type u_4} {R : Type u_6} {R₂ : Type u_7} {M : Type u_8}
+  {M₂ : Type u_9} [Semiring R] [Semiring R₂] [AddCommMonoid M] [Module R M] [AddCommMonoid M₂] [Module R₂ M₂]
+  [TopologicalSpace M] [TopologicalSpace M₂] {σ : R →+* R₂} {L : SummationFilter ι} [T2Space M₂] [L.NeBot] {f : ι → M}
+  (φ : M →SL[σ] M₂) (hf : Summable f L) : φ (∑'[L] (z : ι), f z) = ∑'[L] (z : ι), φ (f z)
+Summable.tsum_eq_zero_add.{u_2} {G : Type u_2} [AddCommGroup G] [TopologicalSpace G] [IsTopologicalAddGroup G]
+  [T2Space G] {f : ℕ → G} (hf : Summable f) : ∑' (b : ℕ), f b = f 0 + ∑' (b : ℕ), f (b + 1)
+HasSum.tendsto_sum_nat.{u_1} {M : Type u_1} [AddCommMonoid M] [TopologicalSpace M] {m : M} {f : ℕ → M}
+  (h : HasSum f m) : Tendsto (fun n => ∑ i ∈ Finset.range n, f i) atTop (𝓝 m)
+Summable.of_norm_bounded.{u_1, u_3} {ι : Type u_1} {E : Type u_3} [SeminormedAddCommGroup E] [CompleteSpace E]
+  {f : ι → E} {g : ι → ℝ} (hg : Summable g) (h : ∀ (i : ι), ‖f i‖ ≤ g i) : Summable f
+gelfandRadius_eq_of_norm_pow_eq.{u_2, u_3} {A : Type u_2} {B : Type u_3} [SeminormedRing A] [SeminormedRing B] {a : A}
+  {b : B} (h : ∀ (n : ℕ), ‖a ^ n‖ = ‖b ^ n‖) : gelfandRadius a = gelfandRadius b
+ENNReal.ofReal_lt_ofReal_iff {p q : ℝ} (h : 0 < q) : ENNReal.ofReal p < ENNReal.ofReal q ↔ p < q
+Complex.ofRealHom : ℝ →+* ℂ
+Matrix.map_pow.{u_2, u_11, u_12} {m : Type u_2} [Fintype m] [DecidableEq m] {α : Type u_11} {β : Type u_12} [Semiring α]
+  [Semiring β] (M : Matrix m m α) (f : α →+* β) (a : ℕ) : (M ^ a).map ⇑f = M.map ⇑f ^ a
+tendsto_pow_atTop_nhds_zero_of_lt_one.{u_4} {𝕜 : Type u_4} [Semifield 𝕜] [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜]
+  [ExistsAddOfLE 𝕜] [Archimedean 𝕜] [TopologicalSpace 𝕜] [OrderTopology 𝕜] {r : 𝕜} (h₁ : 0 ≤ r) (h₂ : r < 1) :
+  Tendsto (fun n => r ^ n) atTop (𝓝 0)
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\Lyapunov.lean:44:40: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?a * ?b) ^ ?n
+in the target expression
+  C * r ^ j * ‖N‖ * (C * r ^ j) = C ^ 2 * ‖N‖ * (r ^ 2) ^ j
+
+n : ℕ
+A N : Matrix (Fin n) (Fin n) ℝ
+hA : gelfandRadius A < 1
+r : ℝ
+hr : gelfandRadius A < r
+hr1 : r < 1
+hr0 : 0 < r
+C : ℝ
+hC : C > 0
+hbound : ∀ (n_1 : ℕ), ‖A ^ n_1‖ ≤ C * r ^ n_1
+hr2 : r ^ 2 < 1
+hs : Summable fun j => C ^ 2 * ‖N‖ * (r ^ 2) ^ j
+j : ℕ
+ht : ‖Aᵀ ^ j‖ = ‖A ^ j‖
+⊢ C * r ^ j * ‖N‖ * (C * r ^ j) = C ^ 2 * ‖N‖ * (r ^ 2) ^ j

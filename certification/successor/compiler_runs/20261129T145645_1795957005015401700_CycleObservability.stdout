@@ -1,0 +1,79 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:60:31: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cycleCoeff, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:68:55: error: unsolved goals
+q : Fin 5 → ℚ
+k : ℕ
+C : Matrix (Fin k) (Fin 3) ℚ := fun i j => cycleCoeff (↑i) j
+P : Matrix (Fin 3) (Fin 5) ℚ := fun i => q ᵥ* ![1, symmetricCycle, symSquare] i
+i : Fin k
+j : Fin 5
+⊢ q 0 * cycleCoeff (↑i) 0 * 1 0 j + q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 j +
+                              q 0 * cycleCoeff (↑i) 2 * symSquare 0 j +
+                            cycleCoeff (↑i) 0 * q 1 * 1 (Fin.succ 0) j +
+                          cycleCoeff (↑i) 0 * q 2 * 1 (Fin.succ 0).succ j +
+                        cycleCoeff (↑i) 0 * q 3 * 1 (Fin.succ 0).succ.succ j +
+                      cycleCoeff (↑i) 0 * q 4 * 1 (Fin.succ 0).succ.succ.succ j +
+                    q 1 * cycleCoeff (↑i) 1 * symmetricCycle 1 j +
+                  q 1 * cycleCoeff (↑i) 2 * symSquare 1 j +
+                q 2 * cycleCoeff (↑i) 1 * symmetricCycle 2 j +
+              q 2 * cycleCoeff (↑i) 2 * symSquare 2 j +
+            q 3 * cycleCoeff (↑i) 1 * symmetricCycle 3 j +
+          q 3 * cycleCoeff (↑i) 2 * symSquare 3 j +
+        q 4 * cycleCoeff (↑i) 1 * symmetricCycle 4 j +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 j =
+    q 0 * cycleCoeff (↑i) 0 * 1 0 j + q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 j +
+                              q 0 * cycleCoeff (↑i) 2 * symSquare 0 j +
+                            cycleCoeff (↑i) 0 * q 1 * 1 1 j +
+                          cycleCoeff (↑i) 0 * q 2 * 1 2 j +
+                        cycleCoeff (↑i) 0 * q 3 * 1 3 j +
+                      cycleCoeff (↑i) 0 * q 4 * 1 4 j +
+                    q 1 * cycleCoeff (↑i) 1 * symmetricCycle 1 j +
+                  q 1 * cycleCoeff (↑i) 2 * symSquare 1 j +
+                q 2 * cycleCoeff (↑i) 1 * symmetricCycle 2 j +
+              q 2 * cycleCoeff (↑i) 2 * symSquare 2 j +
+            q 3 * cycleCoeff (↑i) 1 * symmetricCycle 3 j +
+          q 3 * cycleCoeff (↑i) 2 * symSquare 3 j +
+        q 4 * cycleCoeff (↑i) 1 * symmetricCycle 4 j +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 j
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:74:53: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, P, Matrix.vecMul, dotProduct, Fin.sum_univ_succ, Finset.sum_add_distrib, Finset.sum_mul, add_mul,
+    mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:75:10: warning: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, P, Matrix.vecMul, dotProduct, Fin.sum_univ_succ, Finset.sum_add_distrib, Finset.mul_sum, add_mul,
+    mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:75:26: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, P, Matrix.vecMul, dotProduct, Fin.sum_univ_succ, Finset.sum_add_distrib, Finset.mul_sum,
+    Finset.sum_mul, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CertificationSuccessor.arbitrary_symmetric_orbit_rank' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.directed_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.derivative_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.two_channels_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]

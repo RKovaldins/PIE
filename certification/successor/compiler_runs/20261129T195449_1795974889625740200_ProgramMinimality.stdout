@@ -1,0 +1,15 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ProgramMinimality.lean:50:2: error: Tactic `apply` failed: could not unify the conclusion of `le_antisymm (rank_le_card_height R)`
+  R.rank = Fintype.card (Fin r)
+with the goal
+  R.rank = r
+
+Note: The full type of `le_antisymm (rank_le_card_height R)` is
+  Fintype.card (Fin r) ≤ R.rank → R.rank = Fintype.card (Fin r)
+
+n r : ℕ
+R : Matrix (Fin r) (Fin n) ℚ
+T : Matrix (Fin n) (Fin r) ℚ
+h : R * T = 1
+⊢ R.rank = r
+'CertificationSuccessor.word_readout_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.certified_frame_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]

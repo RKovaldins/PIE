@@ -1,0 +1,20 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\SuccessorComponents.lean:38:56: error: Application type mismatch: The argument
+  @informative_probe_exists
+has type
+  ∀ {X Z Q P : Type} (S : Set X) (q : X → Q) (read : P → X → Z),
+    ¬admittedQuery S q → (∀ x ∈ S, ∀ y ∈ S, q x ≠ q y → ∃ p, read p x ≠ read p y) → ∃ p, usefulProbe S q read p
+but is expected to have type
+  ∀ (X Q P Z : Type) (S : Set X) (q : X → Q) (read : P → X → Z),
+    ¬admittedQuery S q → (∀ x ∈ S, ∀ y ∈ S, q x ≠ q y → ∃ p, read p x ≠ read p y) → ∃ p, usefulProbe S q read p
+in the application
+  And.intro @informative_probe_exists
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\SuccessorComponents.lean:39:4: error: Application type mismatch: The argument
+  @useful_probe_refines
+has type
+  ∀ {X Z Q P : Type} (S : Set X) (q : X → Q) (read : P → X → Z) (p : P),
+    usefulProbe S q read p → ∃ x ∈ S, incorporate S (read p) (read p x) ⊂ S
+but is expected to have type
+  ∀ (X Q P Z : Type) (S : Set X) (q : X → Q) (read : P → X → Z) (p : P),
+    usefulProbe S q read p → ∃ x ∈ S, incorporate S (read p) (read p x) ⊂ S
+in the application
+  And.intro @useful_probe_refines

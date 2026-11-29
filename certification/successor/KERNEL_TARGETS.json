@@ -1,0 +1,194 @@
+{
+  "clauses": [
+    {
+      "source_id": "S03",
+      "statement": "S03_FibreCriterion",
+      "proof": "fibreCriterion",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S06",
+      "statement": "S06_NoncommutingLoop",
+      "proof": "noncommutingLoop",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S07a",
+      "statement": "S07_PresentationTransport",
+      "proof": "presentationTransport",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S07b",
+      "statement": "S07_PureCoordinateControl",
+      "proof": "pureCoordinateControl",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S08",
+      "statement": "S08_NecessaryTrace",
+      "proof": "necessaryTrace",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S09",
+      "statement": "S09_ConditionalFixedPoint",
+      "proof": "conditionalFixedPoint",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S11",
+      "statement": "S11_QuotientContinuation",
+      "proof": "quotientContinuation",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S12a",
+      "statement": "S12_LeastFrame",
+      "proof": "leastFrame",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S12b",
+      "statement": "S12_FiniteStabilization",
+      "proof": "finiteStabilization",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S12c",
+      "statement": "UniqueInducedMapsClaim",
+      "proof": "uniqueInducedMaps",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S12d",
+      "statement": "S12_OperativeKernel",
+      "proof": "operativeKernel",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S13",
+      "statement": "S13_HereditaryRealization",
+      "proof": "hereditaryRealization",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S14",
+      "statement": "S14_SoundDerivation",
+      "proof": "soundDerivation",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S15",
+      "statement": "S15_CompactProgressiveRecovery",
+      "proof": "compactProgressiveRecovery",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S16",
+      "statement": "S16_TorusInterfaces",
+      "proof": "unresolvedTorusProof",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "S17",
+      "statement": "S17_RankProgressions",
+      "proof": "rankProgressions",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "polynomial",
+      "statement": "PolynomialClaims",
+      "proof": "polynomialClaims",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "doors",
+      "statement": "DoorParityClaim",
+      "proof": "doorParity",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "galois",
+      "statement": "GaloisClaim",
+      "proof": "galoisClaim",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "blocks",
+      "statement": "ProjectorBlocksClaim",
+      "proof": "projectorBlocks",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "commutator",
+      "statement": "DoubleCommutatorClaim",
+      "proof": "doubleCommutator",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "downstream",
+      "statement": "NoDownstreamRecoveryClaim",
+      "proof": "noDownstreamRecovery",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "channel",
+      "statement": "ConditionalChannelClaim",
+      "proof": "conditionalChannel",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "rankfaces",
+      "statement": "RankFaceClaim",
+      "proof": "rankFaces",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "normalization",
+      "statement": "SharedFactorClaim",
+      "proof": "sharedFactor",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "shear",
+      "statement": "ShearClaim",
+      "proof": "shear",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "moving",
+      "statement": "MovingExtractionClaim",
+      "proof": "movingExtraction",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "history",
+      "statement": "LinearHistoryClaim",
+      "proof": "linearHistory",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "monotone",
+      "statement": "GaloisMonotonicityClaim",
+      "proof": "galoisMonotonicity",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "actionexpansion",
+      "statement": "ActionExpansionClaim",
+      "proof": "actionExpansion",
+      "status": "PROOF_TRANSLATED"
+    },
+    {
+      "source_id": "vacuity",
+      "statement": "ZeroQuotientInsufficiencyClaim",
+      "proof": "zeroQuotientInsufficiency",
+      "status": "PROOF_TRANSLATED"
+    }
+  ],
+  "positive_target": "FrozenManuscript.completedFormalFace",
+  "whole_named_mathematical_target": "FrozenManuscript.declaredMathematicalBody",
+  "scope": "All explicitly numbered mathematical results plus the listed unboxed algebraic results. The remainder of the manuscript remains in the whole-claim coverage ledger; this is not substituted for the entire manuscript.",
+  "untrusted_proof_holes_are_permitted": false
+}

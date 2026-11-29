@@ -1,0 +1,16 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CovarianceDynamics.lean:25:15: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CovarianceDynamics.lean:20:0: warning: automatically included section variable(s) unused in theorem `CertificationSuccessor.randomLinear_memLp`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CertificationSuccessor.covariance_linear_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.stochastic_covariance_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.stochastic_covariance_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.estimator_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]

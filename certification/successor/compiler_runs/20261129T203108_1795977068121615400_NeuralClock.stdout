@@ -1,0 +1,48 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralClock.lean:9:41: error: unsolved goals
+case e'_8
+t : ℝ
+⊢ (fun s => Real.cos (s * 2 + Real.pi * (1 / 2))) = fun x => Real.cos (Real.pi * (1 / 2) + id x * 2)
+
+case e'_9
+t : ℝ
+⊢ -(Real.sin (t * 2 + Real.pi * (1 / 2)) * 2) = -(Real.sin (Real.pi * (1 / 2) + id t * 2) * 2)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\NeuralClock.lean:14:40: error: unsolved goals
+case e'_8
+t : ℝ
+⊢ (fun s => Real.sin (s * 2 + Real.pi * (1 / 2))) = fun x => Real.sin (Real.pi * (1 / 2) + id x * 2)
+
+case e'_9
+t : ℝ
+⊢ Real.cos (t * 2 + Real.pi * (1 / 2)) * 2 = Real.cos (Real.pi * (1 / 2) + id t * 2) * 2
+'CertificationSuccessor.NeuralJets.cosine_clock_derivative' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.NeuralJets.sine_clock_derivative' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

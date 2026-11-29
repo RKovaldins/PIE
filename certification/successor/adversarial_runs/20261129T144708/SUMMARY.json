@@ -1,0 +1,8 @@
+{
+  "passed": 8,
+  "total": 8,
+  "failures": [],
+  "worker_calls": 38,
+  "original_trials_modified": false,
+  "scope": "separate finite rational-linear constructor trials; no universal certification"
+}

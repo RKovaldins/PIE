@@ -1,0 +1,16 @@
+uncaught exception: unknown module prefix 'ExpandedMain'
+
+No directory 'ExpandedMain' or file 'ExpandedMain.olean' in the search path entries:
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_frozen_certification_v0_1\formal
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\Cli\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\batteries\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\Qq\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\aesop\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\proofwidgets\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\importGraph\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\LeanSearchClient\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\packages\plausible\.lake\build\lib\lean
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\.formal\mathlib-v4.36.0\.lake\build\lib\lean
+c:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\cognition_claim_certification_v0_1\_tooling\lean-4.36.0-windows\lib\lean
+c:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\cognition_claim_certification_v0_1\_tooling\lean-4.36.0-windows\lib\lean

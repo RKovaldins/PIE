@@ -1,0 +1,4 @@
+'CertificationSuccessor.coarsening_equation_alone_insufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.contraction_can_target_wrong_source' depends on axioms: [propext, Classical.choice, Quot.sound]

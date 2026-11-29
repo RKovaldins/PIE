@@ -1,0 +1,33 @@
+Nat.card_congr.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α ≃ β) : Nat.card α = Nat.card β
+Nat.card_eq_fintype_card.{u_1} {α : Type u_1} [Fintype α] : Nat.card α = Fintype.card α
+Fintype.card_congr.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Fintype α] [Fintype β] (f : α ≃ β) :
+  Fintype.card α = Fintype.card β
+Fintype.card_subtype_compl.{u_1} {α : Type u_1} [Fintype α] (p : α → Prop) [Fintype { x // p x }]
+  [Fintype { x // ¬p x }] : Fintype.card { x // ¬p x } = Fintype.card α - Fintype.card { x // p x }
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:15:7: error(lean.unknownIdentifier): Unknown constant `Fintype.card_subtype_iff`
+Fintype.card_pi.{u_4, u_6} {ι : Type u_4} {α : ι → Type u_6} [DecidableEq ι] [Fintype ι] [(i : ι) → Fintype (α i)] :
+  Fintype.card ((i : ι) → α i) = ∏ i, Fintype.card (α i)
+Fintype.card_congr.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Fintype α] [Fintype β] (f : α ≃ β) :
+  Fintype.card α = Fintype.card β
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:18:7: error(lean.unknownIdentifier): Unknown constant `Equiv.piFinSucc`
+Equiv.piSplitAt.{u_9, u_10} {α : Type u_9} [DecidableEq α] (i : α) (β : α → Type u_10) :
+  ((j : α) → β j) ≃ β i × ((j : { j // j ≠ i }) → β ↑j)
+Equiv.piOptionEquivProd.{u_8, u_9} {α : Type u_9} {β : Option α → Type u_8} :
+  ((a : Option α) → β a) ≃ β none × ((a : α) → β (some a))
+ZMod.val_add {n : ℕ} [NeZero n] (a b : ZMod n) : (a + b).val = (a.val + b.val) % n
+ZMod.val_one (n : ℕ) [Fact (1 < n)] : ZMod.val 1 = 1
+ZMod.val_natCast (n a : ℕ) : (↑a).val = a % n
+ZMod.val_lt {n : ℕ} [NeZero n] (a : ZMod n) : a.val < n
+ZMod.natCast_zmod_val {n : ℕ} [NeZero n] (a : ZMod n) : ↑a.val = a
+ZMod.val_injective (n : ℕ) [NeZero n] : Function.Injective ZMod.val
+Fintype.card_congr.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Fintype α] [Fintype β] (f : α ≃ β) :
+  Fintype.card α = Fintype.card β
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\TorusProof.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Nat.card_subtype_iff`
+Finset.card_bij.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {t : Finset β} (i : (a : α) → a ∈ s → β)
+  (hi : ∀ (a : α) (ha : a ∈ s), i a ha ∈ t)
+  (i_inj : ∀ (a₁ : α) (ha₁ : a₁ ∈ s) (a₂ : α) (ha₂ : a₂ ∈ s), i a₁ ha₁ = i a₂ ha₂ → a₁ = a₂)
+  (i_surj : ∀ b ∈ t, ∃ a, ∃ (ha : a ∈ s), i a ha = b) : s.card = t.card
+Equiv.sumCompl.{u_9} {α : Type u_9} (p : α → Prop) [DecidablePred p] : { a // p a } ⊕ { a // ¬p a } ≃ α
+Nat.even_iff {n : ℕ} : Even n ↔ n % 2 = 0
+Nat.even_add {m n : ℕ} : Even (m + n) ↔ (Even m ↔ Even n)
+Nat.even_sub {m n : ℕ} (h : n ≤ m) : Even (m - n) ↔ (Even m ↔ Even n)

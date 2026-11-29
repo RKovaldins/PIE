@@ -1,0 +1,85 @@
+{
+  "mode": "reconstructing",
+  "contract": {
+    "dimension": 4,
+    "queries": {
+      "task": [
+        "1",
+        "2",
+        "0",
+        "0"
+      ]
+    },
+    "actions": {
+      "a": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "observations": [
+    {
+      "row": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "2/3"
+    },
+    {
+      "row": [
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "value": "4/3"
+    },
+    {
+      "row": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "value": "-5/7",
+      "origin": "independent exact source observation"
+    }
+  ],
+  "operation": "execute",
+  "runtime_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\Fin",
+  "work": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\proper_quotient_and_redundant_measurements",
+  "word": [
+    "a",
+    "a",
+    "a",
+    "a",
+    "a",
+    "a",
+    "a"
+  ],
+  "query": "task"
+}

@@ -1,0 +1,5 @@
+'CertificationSuccessor.certificate_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.supported_successor_for_every_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.observation_fibre_keeps_null_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,615 @@
+{
+  "cases": [
+    {
+      "id": "rational_noncommuting_1",
+      "contract": {
+        "dimension": 1,
+        "actions": {
+          "a": [
+            [
+              "2/3"
+            ]
+          ],
+          "b": [
+            [
+              "1/2"
+            ]
+          ]
+        },
+        "queries": {
+          "task": [
+            "1/5"
+          ]
+        }
+      },
+      "source": [
+        "2/7"
+      ],
+      "word": [
+        "a",
+        "b",
+        "a",
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "rational_noncommuting_2",
+      "contract": {
+        "dimension": 2,
+        "actions": {
+          "a": [
+            [
+              "2/3",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "b": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2"
+            ]
+          ]
+        },
+        "queries": {
+          "task": [
+            "1/5",
+            "-2/5"
+          ]
+        }
+      },
+      "source": [
+        "2/7",
+        "0"
+      ],
+      "word": [
+        "a",
+        "b",
+        "a",
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "rational_noncommuting_3",
+      "contract": {
+        "dimension": 3,
+        "actions": {
+          "a": [
+            [
+              "2/3",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "4"
+            ]
+          ],
+          "b": [
+            [
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2",
+              "1/2"
+            ]
+          ]
+        },
+        "queries": {
+          "task": [
+            "1/5",
+            "-2/5",
+            "3/5"
+          ]
+        }
+      },
+      "source": [
+        "2/7",
+        "0",
+        "0"
+      ],
+      "word": [
+        "a",
+        "b",
+        "a",
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "rational_noncommuting_4",
+      "contract": {
+        "dimension": 4,
+        "actions": {
+          "a": [
+            [
+              "2/3",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "4",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "20/3"
+            ]
+          ],
+          "b": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2"
+            ]
+          ]
+        },
+        "queries": {
+          "task": [
+            "1/5",
+            "-2/5",
+            "3/5",
+            "-4/5"
+          ]
+        }
+      },
+      "source": [
+        "2/7",
+        "0",
+        "0",
+        "2/7"
+      ],
+      "word": [
+        "a",
+        "b",
+        "a",
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "rational_noncommuting_5",
+      "contract": {
+        "dimension": 5,
+        "actions": {
+          "a": [
+            [
+              "2/3",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "4",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "20/3",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "10"
+            ]
+          ],
+          "b": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2"
+            ]
+          ]
+        },
+        "queries": {
+          "task": [
+            "1/5",
+            "-2/5",
+            "3/5",
+            "-4/5",
+            "1"
+          ]
+        }
+      },
+      "source": [
+        "2/7",
+        "0",
+        "0",
+        "2/7",
+        "6/7"
+      ],
+      "word": [
+        "a",
+        "b",
+        "a",
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "rational_noncommuting_6",
+      "contract": {
+        "dimension": 6,
+        "actions": {
+          "a": [
+            [
+              "2/3",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "4",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "20/3",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "10",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "14"
+            ]
+          ],
+          "b": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2",
+              "1/2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2",
+              "-1/2",
+              "1/2"
+            ]
+          ]
+        },
+        "queries": {
+          "task": [
+            "1/5",
+            "-2/5",
+            "3/5",
+            "-4/5",
+            "1",
+            "-6/5"
+          ]
+        }
+      },
+      "source": [
+        "2/7",
+        "0",
+        "0",
+        "2/7",
+        "6/7",
+        "12/7"
+      ],
+      "word": [
+        "a",
+        "b",
+        "a",
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "constant_task_zero_frame",
+      "contract": {
+        "dimension": 3,
+        "queries": {
+          "task": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "actions": {
+          "a": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "source": [
+        "2",
+        "3",
+        "7"
+      ],
+      "word": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "initial_observations": []
+    },
+    {
+      "id": "proper_quotient_and_redundant_measurements",
+      "contract": {
+        "dimension": 4,
+        "queries": {
+          "task": [
+            "1",
+            "2",
+            "0",
+            "0"
+          ]
+        },
+        "actions": {
+          "a": [
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              3
+            ]
+          ]
+        }
+      },
+      "source": [
+        "2/3",
+        "-5/7",
+        "99",
+        "-101"
+      ],
+      "word": [
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "initial_observations": [
+        {
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "2/3"
+        },
+        {
+          "row": [
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "4/3"
+        }
+      ]
+    }
+  ],
+  "runner": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_trials.py",
+    "sha256": "77385550906c4f2aadc626c4534dbb48887686f8e09253925578f445b79be87c"
+  },
+  "worker": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\piles\\cognition_claim_certification_v0_1\\colosseum\\candidate_worker.py",
+    "sha256": "c400e3466e23ca59b5d631c15f5333d21090247eb16a522536ce703f0725673d"
+  },
+  "laws": [
+    "each chosen probe raises exact observation rank",
+    "at most carrier dimension independent probes",
+    "actual emitted-program trace equals independent rational source trace"
+  ],
+  "original_trials_modified": false
+}

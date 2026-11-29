@@ -65,3 +65,7 @@ The experiment stopped without repairing the candidate or weakening its requirem
 Formal acceptance and consequential capability therefore have separately inspectable evidence. The philosophical argument concerns what follows when a scientific accomplishment is evaluated through those different questions. [§17](../../manuscript_source/dichotomy_of_a_multifaceted_holonomy.tex#L1435-L1531) develops that argument; the files above let the reader examine its experimental realization.
 
 [All routes](../README.md) · [Repository home](../../README.md)
+
+## Successor certification
+
+The [29 November successor](../../certification/successor/README.md) adds the completed mathematical target, actual-program minimality bindings and final native Verify return. Its [result](../../certification/successor/RESULT.json) separates the accepted formal target and passing scoped predicates from the remaining whole-manuscript bindings. The frozen experiment above remains available unchanged.

@@ -1,0 +1,11 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:60:31: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cycleCoeff, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CertificationSuccessor.arbitrary_symmetric_orbit_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.directed_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.derivative_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.two_channels_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]

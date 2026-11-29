@@ -1,0 +1,8 @@
+{
+  "status": "CERTIFICATION_RUN_COMPLETED",
+  "verdict": "NEEDS_BINDINGS",
+  "formal_target_accepted_all_three_kernels": true,
+  "whole_manuscript_certified": false,
+  "remaining_binding_count": 11,
+  "result": "RESULT.json"
+}

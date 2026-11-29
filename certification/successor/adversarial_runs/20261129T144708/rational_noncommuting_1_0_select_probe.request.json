@@ -1,0 +1,37 @@
+{
+  "mode": "reconstructing",
+  "contract": {
+    "dimension": 1,
+    "actions": {
+      "a": [
+        [
+          "2/3"
+        ]
+      ],
+      "b": [
+        [
+          "1/2"
+        ]
+      ]
+    },
+    "queries": {
+      "task": [
+        "1/5"
+      ]
+    }
+  },
+  "observations": [],
+  "operation": "select_probe",
+  "runtime_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\publication\\dichotomy_of_a_multifaceted_holonomy_v0_14\\source\\workspace\\PIE_v2.0\\Fin",
+  "work": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_1",
+  "word": [
+    "a",
+    "b",
+    "a",
+    "a",
+    "b",
+    "a",
+    "b"
+  ],
+  "query": "task"
+}

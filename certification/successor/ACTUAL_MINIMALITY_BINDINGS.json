@@ -1,0 +1,306 @@
+[
+  {
+    "case": "rational_noncommuting_1",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_1\\candidate_16d2af7d8040f8a0952ae26b7335e04a5972f6a01aeea2caa887dd6fbcd584ac.py",
+      "sha256": "3c98bf484778480f668c05245c6b3fab60726dcbf49dae0e7b7037120245690d"
+    },
+    "words": [
+      []
+    ],
+    "span_coefficients": [
+      [
+        "5"
+      ]
+    ],
+    "frame_rank": 1,
+    "theorem": "CertificationSuccessor.ActualPrograms.case0Minimal"
+  },
+  {
+    "case": "rational_noncommuting_2",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_2\\candidate_0a3c12907cae274d32c9b61fa944ea9acdebe8702569d9c3d040cbd795b0cdf0.py",
+      "sha256": "31f51386deab1a692c46a9283ef6e0403728b0341568b0bb0c31fd0f6f1ae695"
+    },
+    "words": [
+      [],
+      [
+        0
+      ]
+    ],
+    "span_coefficients": [
+      [
+        "45/17",
+        "-30/17"
+      ],
+      [
+        "-20/17",
+        "-15/17"
+      ]
+    ],
+    "frame_rank": 2,
+    "theorem": "CertificationSuccessor.ActualPrograms.case1Minimal"
+  },
+  {
+    "case": "rational_noncommuting_3",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_3\\candidate_4113fd19c9d7662b568b4196514558bf2562b794bc224e00a99ffb534a84b651.py",
+      "sha256": "54455831542b83cec3ab1a685607b0abe4645f1e4bb4894df06b45a20681f31e"
+    },
+    "words": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "span_coefficients": [
+      [
+        "-205/58",
+        "45/58",
+        "55/29"
+      ],
+      [
+        "-245/58",
+        "75/58",
+        "-5/29"
+      ],
+      [
+        "5/174",
+        "35/58",
+        "-65/87"
+      ]
+    ],
+    "frame_rank": 3,
+    "theorem": "CertificationSuccessor.ActualPrograms.case2Minimal"
+  },
+  {
+    "case": "rational_noncommuting_4",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_4\\candidate_6625d708ba51cf71801a361f0c0229e27f3234aba33006f2fd46660a3fe915ca.py",
+      "sha256": "f3f9c45eb001e3737e7ab3ba7130a14723bbcabf63a2081dea1af6afe4d4e158"
+    },
+    "words": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "span_coefficients": [
+      [
+        "-176965/5884",
+        "23275/2942",
+        "13670/1471",
+        "-3405/5884"
+      ],
+      [
+        "-257515/5884",
+        "37185/2942",
+        "17640/1471",
+        "-5895/5884"
+      ],
+      [
+        "-59835/5884",
+        "12705/2942",
+        "3790/1471",
+        "-2655/5884"
+      ],
+      [
+        "32285/5884",
+        "-3245/2942",
+        "-2560/1471",
+        "105/5884"
+      ]
+    ],
+    "frame_rank": 4,
+    "theorem": "CertificationSuccessor.ActualPrograms.case3Minimal"
+  },
+  {
+    "case": "rational_noncommuting_5",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_5\\candidate_8475f3bb7ed8421c730bf3c5c2449da12bd164f1e42baeb2c7dd1d51f9bde2fb.py",
+      "sha256": "fee3f0258a73cf931e8c126eded6475f861f2b54987ab834d952c6e88c93b2ee"
+    },
+    "words": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "span_coefficients": [
+      [
+        "-7094375/2134767",
+        "-204140/711589",
+        "-11708870/2134767",
+        "29340/711589",
+        "789990/711589"
+      ],
+      [
+        "-2127100/2134767",
+        "-2203710/711589",
+        "-53646070/2134767",
+        "177645/711589",
+        "3135150/711589"
+      ],
+      [
+        "12465610/2134767",
+        "-4168915/711589",
+        "-69453410/2134767",
+        "312645/711589",
+        "4019760/711589"
+      ],
+      [
+        "9813655/2134767",
+        "-2786735/711589",
+        "-33319940/2134767",
+        "218565/711589",
+        "1923180/711589"
+      ],
+      [
+        "3074360/2134767",
+        "-568695/711589",
+        "-4100560/2134767",
+        "52455/711589",
+        "222750/711589"
+      ]
+    ],
+    "frame_rank": 5,
+    "theorem": "CertificationSuccessor.ActualPrograms.case4Minimal"
+  },
+  {
+    "case": "rational_noncommuting_6",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\rational_noncommuting_6\\candidate_726aad22b5bee8ba3dab7f9bce71d7ea38bb960d8afb3d9c5c7c9bb616aceb60.py",
+      "sha256": "9f8555c6d1b4393f08848a9b1f94f4e7ecacad409445db534119d17fc4a6b7d6"
+    },
+    "words": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "span_coefficients": [
+      [
+        "-3459215/1041458",
+        "178535/1041458",
+        "3730955/520729",
+        "1545/1041458",
+        "-451665/520729",
+        "250810/520729"
+      ],
+      [
+        "188204185/6248748",
+        "2284125/2082916",
+        "97116515/3124374",
+        "-328485/2082916",
+        "-4830405/1041458",
+        "-145830/520729"
+      ],
+      [
+        "1202750315/12497496",
+        "19627525/4165832",
+        "427134655/6248748",
+        "-2410095/4165832",
+        "-21926085/2082916",
+        "-1792750/520729"
+      ],
+      [
+        "434478895/4165832",
+        "32894435/4165832",
+        "157521035/2082916",
+        "-3307665/4165832",
+        "-24040755/2082916",
+        "-2552450/520729"
+      ],
+      [
+        "58176115/1136136",
+        "2051085/378712",
+        "22036775/568068",
+        "-184575/378712",
+        "-1110885/189356",
+        "-133740/47339"
+      ],
+      [
+        "122895955/12497496",
+        "5282025/4165832",
+        "43246595/6248748",
+        "-471855/4165832",
+        "-2199825/2082916",
+        "-330280/520729"
+      ]
+    ],
+    "frame_rank": 6,
+    "theorem": "CertificationSuccessor.ActualPrograms.case5Minimal"
+  },
+  {
+    "case": "constant_task_zero_frame",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\constant_task_zero_frame\\candidate_b0a791bddf52e10118dbd063dca2279d59c9da045377708db6dca9c57b07002b.py",
+      "sha256": "af2af34bf21e8a392120cb9f1eed0ad3c5324405c0efee775fa7e9b3212d1d38"
+    },
+    "words": [],
+    "span_coefficients": [],
+    "frame_rank": 0,
+    "theorem": "CertificationSuccessor.ActualPrograms.case6Minimal"
+  },
+  {
+    "case": "proper_quotient_and_redundant_measurements",
+    "program": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\adversarial_runs\\20261129T144708\\proper_quotient_and_redundant_measurements\\candidate_ac45949b7d6466e1130c665084ec9d0d4f93c07bba86563701750c739e6a1668.py",
+      "sha256": "4c8668b15d2b573d0dbd75f7c68740cb81f05079e128f74834062a6dda48bf94"
+    },
+    "words": [
+      [],
+      [
+        0
+      ]
+    ],
+    "span_coefficients": [
+      [
+        "3",
+        "-2"
+      ],
+      [
+        "-1",
+        "1"
+      ]
+    ],
+    "frame_rank": 2,
+    "theorem": "CertificationSuccessor.ActualPrograms.case7Minimal"
+  }
+]

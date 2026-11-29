@@ -1,0 +1,145 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:60:31: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cycleCoeff, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:68:55: error: unsolved goals
+case «1»
+q : Fin 5 → ℚ
+k : ℕ
+C : Matrix (Fin k) (Fin 3) ℚ := fun i j => cycleCoeff (↑i) j
+P : Matrix (Fin 3) (Fin 5) ℚ := fun i => q ᵥ* ![1, symmetricCycle, symSquare] i
+i : Fin k
+⊢ q 1 * cycleCoeff (↑i) 0 * 1 (Fin.succ 0) 1 + q 1 * cycleCoeff (↑i) 1 * symmetricCycle 1 1 +
+                      q 1 * cycleCoeff (↑i) 2 * symSquare 1 1 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 1 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 1 +
+                cycleCoeff (↑i) 1 * q 2 * symmetricCycle 2 1 +
+              cycleCoeff (↑i) 1 * q 3 * symmetricCycle 3 1 +
+            cycleCoeff (↑i) 1 * q 4 * symmetricCycle 4 1 +
+          q 2 * cycleCoeff (↑i) 2 * symSquare 2 1 +
+        q 3 * cycleCoeff (↑i) 2 * symSquare 3 1 +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 1 =
+    q 1 * cycleCoeff (↑i) 0 + q 1 * cycleCoeff (↑i) 1 * symmetricCycle 1 1 + q 1 * cycleCoeff (↑i) 2 * symSquare 1 1 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 1 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 1 +
+                cycleCoeff (↑i) 1 * q 2 * symmetricCycle 2 1 +
+              cycleCoeff (↑i) 1 * q 3 * symmetricCycle 3 1 +
+            cycleCoeff (↑i) 1 * q 4 * symmetricCycle 4 1 +
+          q 2 * cycleCoeff (↑i) 2 * symSquare 2 1 +
+        q 3 * cycleCoeff (↑i) 2 * symSquare 3 1 +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 1
+
+case «2»
+q : Fin 5 → ℚ
+k : ℕ
+C : Matrix (Fin k) (Fin 3) ℚ := fun i j => cycleCoeff (↑i) j
+P : Matrix (Fin 3) (Fin 5) ℚ := fun i => q ᵥ* ![1, symmetricCycle, symSquare] i
+i : Fin k
+⊢ q 2 * cycleCoeff (↑i) 0 * 1 (Fin.succ 0).succ 2 + q 2 * cycleCoeff (↑i) 1 * symmetricCycle 2 2 +
+                      q 2 * cycleCoeff (↑i) 2 * symSquare 2 2 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 2 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 2 +
+                cycleCoeff (↑i) 1 * q 1 * symmetricCycle 1 2 +
+              cycleCoeff (↑i) 1 * q 3 * symmetricCycle 3 2 +
+            cycleCoeff (↑i) 1 * q 4 * symmetricCycle 4 2 +
+          q 1 * cycleCoeff (↑i) 2 * symSquare 1 2 +
+        q 3 * cycleCoeff (↑i) 2 * symSquare 3 2 +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 2 =
+    q 2 * cycleCoeff (↑i) 0 + q 2 * cycleCoeff (↑i) 1 * symmetricCycle 2 2 + q 2 * cycleCoeff (↑i) 2 * symSquare 2 2 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 2 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 2 +
+                cycleCoeff (↑i) 1 * q 1 * symmetricCycle 1 2 +
+              cycleCoeff (↑i) 1 * q 3 * symmetricCycle 3 2 +
+            cycleCoeff (↑i) 1 * q 4 * symmetricCycle 4 2 +
+          q 1 * cycleCoeff (↑i) 2 * symSquare 1 2 +
+        q 3 * cycleCoeff (↑i) 2 * symSquare 3 2 +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 2
+
+case «3»
+q : Fin 5 → ℚ
+k : ℕ
+C : Matrix (Fin k) (Fin 3) ℚ := fun i j => cycleCoeff (↑i) j
+P : Matrix (Fin 3) (Fin 5) ℚ := fun i => q ᵥ* ![1, symmetricCycle, symSquare] i
+i : Fin k
+⊢ q 3 * cycleCoeff (↑i) 0 * 1 (Fin.succ 0).succ.succ 3 + q 3 * cycleCoeff (↑i) 1 * symmetricCycle 3 3 +
+                      q 3 * cycleCoeff (↑i) 2 * symSquare 3 3 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 3 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 3 +
+                cycleCoeff (↑i) 1 * q 1 * symmetricCycle 1 3 +
+              cycleCoeff (↑i) 1 * q 2 * symmetricCycle 2 3 +
+            cycleCoeff (↑i) 1 * q 4 * symmetricCycle 4 3 +
+          q 1 * cycleCoeff (↑i) 2 * symSquare 1 3 +
+        q 2 * cycleCoeff (↑i) 2 * symSquare 2 3 +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 3 =
+    q 3 * cycleCoeff (↑i) 0 + q 3 * cycleCoeff (↑i) 1 * symmetricCycle 3 3 + q 3 * cycleCoeff (↑i) 2 * symSquare 3 3 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 3 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 3 +
+                cycleCoeff (↑i) 1 * q 1 * symmetricCycle 1 3 +
+              cycleCoeff (↑i) 1 * q 2 * symmetricCycle 2 3 +
+            cycleCoeff (↑i) 1 * q 4 * symmetricCycle 4 3 +
+          q 1 * cycleCoeff (↑i) 2 * symSquare 1 3 +
+        q 2 * cycleCoeff (↑i) 2 * symSquare 2 3 +
+      q 4 * cycleCoeff (↑i) 2 * symSquare 4 3
+
+case «4»
+q : Fin 5 → ℚ
+k : ℕ
+C : Matrix (Fin k) (Fin 3) ℚ := fun i j => cycleCoeff (↑i) j
+P : Matrix (Fin 3) (Fin 5) ℚ := fun i => q ᵥ* ![1, symmetricCycle, symSquare] i
+i : Fin k
+⊢ q 4 * cycleCoeff (↑i) 0 * 1 (Fin.succ 0).succ.succ.succ 4 + q 4 * cycleCoeff (↑i) 1 * symmetricCycle 4 4 +
+                      q 4 * cycleCoeff (↑i) 2 * symSquare 4 4 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 4 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 4 +
+                cycleCoeff (↑i) 1 * q 1 * symmetricCycle 1 4 +
+              cycleCoeff (↑i) 1 * q 2 * symmetricCycle 2 4 +
+            cycleCoeff (↑i) 1 * q 3 * symmetricCycle 3 4 +
+          q 1 * cycleCoeff (↑i) 2 * symSquare 1 4 +
+        q 2 * cycleCoeff (↑i) 2 * symSquare 2 4 +
+      q 3 * cycleCoeff (↑i) 2 * symSquare 3 4 =
+    q 4 * cycleCoeff (↑i) 0 + q 4 * cycleCoeff (↑i) 1 * symmetricCycle 4 4 + q 4 * cycleCoeff (↑i) 2 * symSquare 4 4 +
+                    q 0 * cycleCoeff (↑i) 1 * symmetricCycle 0 4 +
+                  q 0 * cycleCoeff (↑i) 2 * symSquare 0 4 +
+                cycleCoeff (↑i) 1 * q 1 * symmetricCycle 1 4 +
+              cycleCoeff (↑i) 1 * q 2 * symmetricCycle 2 4 +
+            cycleCoeff (↑i) 1 * q 3 * symmetricCycle 3 4 +
+          q 1 * cycleCoeff (↑i) 2 * symSquare 1 4 +
+        q 2 * cycleCoeff (↑i) 2 * symSquare 2 4 +
+      q 3 * cycleCoeff (↑i) 2 * symSquare 3 4
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\CycleObservability.lean:114:62: error: unsolved goals
+case «3».«1»
+⊢ 1 (Fin.succ 0) 1 = 1
+'CertificationSuccessor.arbitrary_symmetric_orbit_rank' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.directed_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.derivative_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificationSuccessor.two_channels_rank_five' depends on axioms: [propext, Classical.choice, Quot.sound]

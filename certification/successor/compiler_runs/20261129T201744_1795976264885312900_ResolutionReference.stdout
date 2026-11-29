@@ -1,0 +1,22 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ResolutionReference.lean:52:47: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ResolutionReference.lean:72:6: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\ResolutionReference.lean:72:6: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'CertificationSuccessor.ResolutionReference.reference_transport' does not depend on any axioms
+'CertificationSuccessor.ResolutionReference.null_fibre_inclusion' does not depend on any axioms
+'CertificationSuccessor.ResolutionReference.zero_transport_from_reference' does not depend on any axioms
+'CertificationSuccessor.ResolutionReference.centering_preserves_evidence' depends on axioms: [propext]
+'CertificationSuccessor.ResolutionReference.centered_coarsening_preserves_zero' depends on axioms: [propext]
+'CertificationSuccessor.ResolutionReference.centered_compatibility' depends on axioms: [propext]
+'CertificationSuccessor.ResolutionReference.centered_kernel_inclusion' depends on axioms: [propext]
+'CertificationSuccessor.ResolutionReference.threshold_null_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

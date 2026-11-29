@@ -1,0 +1,20 @@
+{
+  "schema": "successor-original-comparator-target-v0.1",
+  "target": "CertificationSuccessor.successorFormalFace",
+  "statement": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\whole_manuscript_certification_successor_v0_1\\formal\\SuccessorTarget.lean",
+    "sha256": "368f0a43896f67240fda12b73a6373e5d4bf2cf00f4748a59ea29a2fb32d706f"
+  },
+  "components": [
+    "Original unchanged 31-clause body",
+    "Previously checked expanded face",
+    "T3 stochastic covariance, Lyapunov law, modes and estimator",
+    "C25 actual field denotation, derivatives, timed/frozen ranks and clock",
+    "Conditional witness, recovery/compiler, lineage, universe-type and probe statements",
+    "Eight actual emitted program trace and minimality certificates",
+    "Theorem 12 common-reference transport and null-fibre inclusion"
+  ],
+  "source_coverage": "CLAIM_COVERAGE.json",
+  "implementation_boundary": "IMPLEMENTATION_BINDINGS.json",
+  "whole_manuscript_semantics_inferred_from_target": false
+}
