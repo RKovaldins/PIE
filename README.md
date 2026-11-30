@@ -41,6 +41,8 @@ The [successor certification](certification/successor/README.md) closes the orig
 
 The final PIE verification completes separation, normalization, exact-state construction, law trial and recoverability exit, with matched Hessians and bound certification dependencies. Its ten scoped executable predicates pass; the parent-comparison Hessian difference is zero. The whole-manuscript verdict remains **NEEDS_BINDINGS**: one [remaining obligation](certification/successor/final_bindings_v0_1/CONSTRUCTOR_REFINEMENT.json) is the universal correspondence between the actual Python/SymPy constructor and its formal model. The original frozen experiment and its verdict remain unchanged. [Replication commands](certification/successor/README.md#replication) use a fresh output directory.
 
+The [constructor proof-work checkpoint](certification/successor/constructor_refinement_v0_2/README.md) adds checked general elimination and affine-query lemmas with pinned source snapshots. The universal Python/SymPy source correspondence remains open as B03; this checkpoint leaves the existing certification verdict unchanged.
+
 ## Install PIE
 
 The [current plugin release and setup](plugin/README.md) include the runtime, tools, models, hooks and skills. Installation binds your own workspace and data paths. The publication's frozen certification sources remain available in their existing directories.

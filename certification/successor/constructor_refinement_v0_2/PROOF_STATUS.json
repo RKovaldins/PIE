@@ -1,0 +1,42 @@
+{
+  "schema": "constructor-refinement-progress-v0.2",
+  "date": "2026-11-30",
+  "status": "COMPONENT_THEOREMS_CHECKED_SOURCE_REFINEMENT_OPEN",
+  "universal_constructor_refinement_closed": false,
+  "verdict": "NEEDS_BINDINGS",
+  "binding_id": "B03",
+  "proofs": [
+    {
+      "module": "SymPyRowSemantics",
+      "source": "../formal/SymPyRowSemantics.lean",
+      "sha256": "d12257e013c0f99dc8176734d63474a8964d1ad3c1d83d0beffab0502dcf6a39",
+      "compiler_return": "compiler_returns/20261130T172459_1796052299638968200_SymPyRowSemantics.json",
+      "compiler_exit": 0,
+      "checker": "Lean 4.36.0 default kernel",
+      "printed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "SymPyAffineSemantics",
+      "source": "../formal/SymPyAffineSemantics.lean",
+      "sha256": "540c8852b92b76f393219623e3d9ec08be355c9fef8a8c9c253aa8e26a423b54",
+      "compiler_return": "compiler_returns/20261130T172522_1796052322071090300_SymPyAffineSemantics.json",
+      "compiler_exit": 0,
+      "checker": "Lean 4.36.0 default kernel",
+      "printed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "trusted_boundaries_changed": false,
+  "frozen_experiment_changed": false,
+  "constructor_implementation_changed": false,
+  "whole_constructor_certification_claimed": false,
+  "source_index": "SOURCE_INDEX.json",
+  "remaining": "Prove the native Python/SymPy control-flow, pivot bookkeeping and admission/emission paths satisfy the mathematical semantics for every admitted input."
+}

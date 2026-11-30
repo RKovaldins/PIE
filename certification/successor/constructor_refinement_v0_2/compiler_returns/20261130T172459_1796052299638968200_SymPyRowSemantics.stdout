@@ -1,0 +1,34 @@
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\SymPyRowSemantics.lean:14:0: warning: automatically included section variable(s) unused in theorem `CertificationSuccessor.SymPyRowSemantics.row_mem`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\SymPyRowSemantics.lean:69:0: warning: automatically included section variable(s) unused in theorem `CertificationSuccessor.SymPyRowSemantics.reindex_preserves_span`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\SymPyRowSemantics.lean:78:29: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\Administrator\Downloads\11D\FIIIIIIn\PIE_v1.0\PIE_v2.0\piles\whole_manuscript_certification_successor_v0_1\formal\SymPyRowSemantics.lean:121:0: warning: automatically included section variable(s) unused in theorem `CertificationSuccessor.SymPyRowSemantics.zero_reading_iff_span_le_ker`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CertificationSuccessor.SymPyRowSemantics.every_row_program_preserves_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.SymPyRowSemantics.fraction_free_normalized_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CertificationSuccessor.SymPyRowSemantics.every_row_program_preserves_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

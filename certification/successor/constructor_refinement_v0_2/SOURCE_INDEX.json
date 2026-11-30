@@ -1,0 +1,342 @@
+{
+  "schema": "constructor-foreign-source-index-v0.1",
+  "sympy_version": "1.13.1",
+  "status": "SOURCE_BOUND_PROOF_IN_PROGRESS",
+  "functions": [
+    {
+      "symbol": "sympy.matrices.reductions._rank",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\reductions.py",
+        "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+      },
+      "copy": "sources\\sympy\\matrices\\reductions.py",
+      "start_line": 178,
+      "function_ast_sha256": "b295cba85b7681a6f669de4285c916869a6a0855376ad4955e01af355b7fd5f4"
+    },
+    {
+      "symbol": "sympy.matrices.reductions._row_reduce",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\reductions.py",
+        "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+      },
+      "copy": "sources\\sympy\\matrices\\reductions.py",
+      "start_line": 124,
+      "function_ast_sha256": "6973a212f60198d9909dc6e3a4f4865ec21783e997808e19d90789d6c062f891"
+    },
+    {
+      "symbol": "sympy.matrices.reductions._row_reduce_list",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\reductions.py",
+        "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+      },
+      "copy": "sources\\sympy\\matrices\\reductions.py",
+      "start_line": 10,
+      "function_ast_sha256": "048cd2d33cbb26bcc9600e8eb20147d89d728ee77a72e0de65e6730e7782ec2f"
+    },
+    {
+      "symbol": "sympy.matrices.reductions._rref",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\reductions.py",
+        "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+      },
+      "copy": "sources\\sympy\\matrices\\reductions.py",
+      "start_line": 295,
+      "function_ast_sha256": "d2b45e29ff2b235482c329688eaeaf7d15f7f09b613f78a1c8c616f0a3cbdfa4"
+    },
+    {
+      "symbol": "sympy.matrices.reductions._to_DM_ZZ_QQ",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\reductions.py",
+        "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+      },
+      "copy": "sources\\sympy\\matrices\\reductions.py",
+      "start_line": 248,
+      "function_ast_sha256": "a176144e7d9f5250365fc8c795a3f0a5c90914c50ee27b6423ec91c90fc72316"
+    },
+    {
+      "symbol": "sympy.matrices.reductions._rref_dm",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\reductions.py",
+        "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+      },
+      "copy": "sources\\sympy\\matrices\\reductions.py",
+      "start_line": 278,
+      "function_ast_sha256": "11ab12191954e36083b034418f367878d28f845a4c56e404a1e38bf9490d2dc9"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 37,
+      "function_ast_sha256": "470c3960c1a9c4994497cd5394b5ee02d01e45b3686bfb573e4ed4a026ce6742"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_den",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 89,
+      "function_ast_sha256": "067b3a8910e665eb2942f5e78906939014db2c4d288129d1f5760a7cd8a7669c"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_choose_method",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 235,
+      "function_ast_sha256": "69fa5edbdac4091ebc1751b1d8a9d05e19427eb6305976c912631d3ad4693605"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_choose_method_ZZ",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 326,
+      "function_ast_sha256": "3862e8da1cc0b1f38d6f8c467d17d162d4f3a86134afa5ef7ee3d630c6e799fb"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_choose_method_QQ",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 281,
+      "function_ast_sha256": "50c346c94abc7e2f002a59f7b01590492422659959d512b66cda4f2854d3a680"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_GJ",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 184,
+      "function_ast_sha256": "c33a58ba43db4f463b3a770ef05f536146da2c1b686af39572a43be67db86609"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_GJ_sparse",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 200,
+      "function_ast_sha256": "d40a0efdfc717ecfd8e4df14a6f2078e9a694cffc8ca983dd2598a80baa7c8ee"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_den_FF",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 192,
+      "function_ast_sha256": "424cdb5ea4e4c04e594fd7a696f498e14befa4799d604e0bc966233077cd1524"
+    },
+    {
+      "symbol": "sympy.polys.matrices.rref._dm_rref_den_FF_sparse",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\rref.py",
+        "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\rref.py",
+      "start_line": 218,
+      "function_ast_sha256": "17a4992b5d95d44fa75783b9e32baf6d9731aad7729b07ecf89aad6905ec8059"
+    },
+    {
+      "symbol": "sympy.polys.matrices.sdm.sdm_irref",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\sdm.py",
+        "sha256": "72838c98ea7534b08c4ff02da8d603cca016de41ec6e0d845324cf26daeaed78"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\sdm.py",
+      "start_line": 1559,
+      "function_ast_sha256": "7b4dc348a6ce9add32af2e6bc9afafcbe5a2da398c85a95c49b95dc7064b9743"
+    },
+    {
+      "symbol": "sympy.polys.matrices.sdm.sdm_rref_den",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\sdm.py",
+        "sha256": "72838c98ea7534b08c4ff02da8d603cca016de41ec6e0d845324cf26daeaed78"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\sdm.py",
+      "start_line": 1751,
+      "function_ast_sha256": "afdd000f2a7a8c52aa99af58e9f4830331d6cd3afefe9563b814fca9a932c649"
+    },
+    {
+      "symbol": "sympy.polys.matrices.domainmatrix.DomainMatrix.inv_den",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\domainmatrix.py",
+        "sha256": "ad5384227eef87f446781ba53752714b780cc948195c6f1cd0e9e8ee2b447186"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\domainmatrix.py",
+      "start_line": 2685,
+      "function_ast_sha256": "73b7323a92207952c96463102c07d17532e49e5c07ec91a399483f6c6a7e9da3"
+    },
+    {
+      "symbol": "sympy.polys.matrices.domainmatrix.DomainMatrix.solve_den",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\domainmatrix.py",
+        "sha256": "ad5384227eef87f446781ba53752714b780cc948195c6f1cd0e9e8ee2b447186"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\domainmatrix.py",
+      "start_line": 2745,
+      "function_ast_sha256": "8063b1b6a4e2464b85c2ef0b8eb635e3d21d4a47f5c7de9b4dcb9c74e3667d74"
+    },
+    {
+      "symbol": "sympy.polys.matrices.domainmatrix.DomainMatrix.solve_den_rref",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\polys\\matrices\\domainmatrix.py",
+        "sha256": "ad5384227eef87f446781ba53752714b780cc948195c6f1cd0e9e8ee2b447186"
+      },
+      "copy": "sources\\sympy\\polys\\matrices\\domainmatrix.py",
+      "start_line": 2889,
+      "function_ast_sha256": "0ddaf43acdd5b84437e9a3809dbedb24c95e63055d9737199065ab8e6239820d"
+    },
+    {
+      "symbol": "sympy.matrices.inverse._inv_DM",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\inverse.py",
+        "sha256": "6958c39ff4a36547e2fa374cff5b89eaeea5548b6ebdb9dbdc2a696b21d0f86b"
+      },
+      "copy": "sources\\sympy\\matrices\\inverse.py",
+      "start_line": 299,
+      "function_ast_sha256": "086e9abb1ba91738c1125d0ce366cbd4538c58358b79c6982a4f61725b5397b3"
+    },
+    {
+      "symbol": "sympy.matrices.inverse._inv",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\inverse.py",
+        "sha256": "6958c39ff4a36547e2fa374cff5b89eaeea5548b6ebdb9dbdc2a696b21d0f86b"
+      },
+      "copy": "sources\\sympy\\matrices\\inverse.py",
+      "start_line": 383,
+      "function_ast_sha256": "0504dab73a108f1343fe2e82ca7a42d61b40f22e12e89f4e437b684e585b4400"
+    },
+    {
+      "symbol": "sympy.matrices.solvers._gauss_jordan_solve",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\solvers.py",
+        "sha256": "5f3e8e8f7e44f876c82db6a8d95d3e52064b034b3c6c2b3898c48d18c2b4c457"
+      },
+      "copy": "sources\\sympy\\matrices\\solvers.py",
+      "start_line": 437,
+      "function_ast_sha256": "5b912d316098e221ab57f93ec9243187941e69c39a79aadc300a6dfc36c3d3b5"
+    },
+    {
+      "symbol": "sympy.matrices.subspaces._nullspace",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\matrices\\subspaces.py",
+        "sha256": "b8ba38aa73f4c6f15c168e6185fea0ee91d21e245b710d404c32b0181c56ec21"
+      },
+      "copy": "sources\\sympy\\matrices\\subspaces.py",
+      "start_line": 38,
+      "function_ast_sha256": "701a7081d97aa365208def46b36d726e4d005a0cccc24f88a7af426592dbc885"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__add__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 198,
+      "function_ast_sha256": "9b61e62ad49b57dee3e17b96604b1cf7bf6ccf5317b41a699e35188bfd2cef91"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__sub__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 240,
+      "function_ast_sha256": "a5c3cee9e2fc73acb9eebe77de30f796819c1e83dcfdc5f8bda27f271a7e02e7"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__mul__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 271,
+      "function_ast_sha256": "4fb6ab01099254794afa10d2a0a440b9be809b671e9dbc656a05a184d90802e4"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__truediv__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 307,
+      "function_ast_sha256": "2905ad4f8e451931f131c7679cd524f20a78c8a0886a20c13268ed1229626084"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__pow__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 298,
+      "function_ast_sha256": "1fcf1e3595c8d0ebb2ec995dd02b6f3329027112f12b6134e62c2a79fec19f71"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__eq__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 126,
+      "function_ast_sha256": "2ad12d59eaed7a2d47e0dd674452e823a6ca3f2da328ae3b1bfe8d264de9fd2e"
+    },
+    {
+      "symbol": "sympy.external.pythonmpq.PythonMPQ.__bool__",
+      "source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sympy\\external\\pythonmpq.py",
+        "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+      },
+      "copy": "sources\\sympy\\external\\pythonmpq.py",
+      "start_line": 122,
+      "function_ast_sha256": "ae8cd5e4f331cb735879199b0b719d34d881de15274841d08ac4553721261109"
+    },
+    {
+      "symbol": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py",
+        "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+      },
+      "copy": "sources\\workspace\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\recovery_kernel.py"
+    },
+    {
+      "symbol": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py",
+        "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+      },
+      "copy": "sources\\workspace\\PIE_v2.0\\Fin\\pie_runtime\\thought_gremlin\\quotient_domain.py"
+    },
+    {
+      "symbol": "PIE_v2.0/piles/PIE_development_v0_1/builds/analytic_continuation_recovery_v0_1/affine_constraint_model.py",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py",
+        "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+      },
+      "copy": "sources\\workspace\\PIE_v2.0\\piles\\PIE_development_v0_1\\builds\\analytic_continuation_recovery_v0_1\\affine_constraint_model.py"
+    }
+  ],
+  "coverage_claim": "Listed actual rational dispatch and arithmetic paths; universal source refinement remains open."
+}

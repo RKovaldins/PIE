@@ -1,0 +1,98 @@
+{
+  "files": [
+    {
+      "path": "compiler_returns/20261130T172459_1796052299638968200_SymPyRowSemantics.json",
+      "sha256": "48dcb413c9efbdc48616660fccad7073bb18ba33eec57639fadae0a37fb909b0"
+    },
+    {
+      "path": "compiler_returns/20261130T172459_1796052299638968200_SymPyRowSemantics.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compiler_returns/20261130T172459_1796052299638968200_SymPyRowSemantics.stdout",
+      "sha256": "67b28051e074dcf0bdcd28b80eed99c9eb54db9659b100e4d03d65d9a4b00043"
+    },
+    {
+      "path": "compiler_returns/20261130T172522_1796052322071090300_SymPyAffineSemantics.json",
+      "sha256": "68d458666efb232268dc372ab0353eec0ca8f161ddd1719c39b5b8ee036f287c"
+    },
+    {
+      "path": "compiler_returns/20261130T172522_1796052322071090300_SymPyAffineSemantics.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compiler_returns/20261130T172522_1796052322071090300_SymPyAffineSemantics.stdout",
+      "sha256": "19058be059e8780bc3ffc98af052f5337cb21faac57e0f7a3f85764f36fd3776"
+    },
+    {
+      "path": "PROOF_STATUS.json",
+      "sha256": "35479a20c8c9037647c95acdb73c41190b90fb139fc7f80799dc28c823e79431"
+    },
+    {
+      "path": "README.md",
+      "sha256": "59cd8c72518122a9a777b33d9902c2290caaed47b10e38af562a6b6c136e4efc"
+    },
+    {
+      "path": "SOURCE_INDEX.json",
+      "sha256": "d00092eef7f0754c54903183a57bfd03027165fcfd32501ccb14959029cd67d6"
+    },
+    {
+      "path": "sources/sympy/external/pythonmpq.py",
+      "sha256": "58e313bc7c582d7369fef4351778c4fe169e4659c689c6d19424cea7864dba8f"
+    },
+    {
+      "path": "sources/sympy/LICENSE",
+      "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+    },
+    {
+      "path": "sources/sympy/matrices/inverse.py",
+      "sha256": "6958c39ff4a36547e2fa374cff5b89eaeea5548b6ebdb9dbdc2a696b21d0f86b"
+    },
+    {
+      "path": "sources/sympy/matrices/reductions.py",
+      "sha256": "319f0bb6bc9ac129b58d7b16cd13ec6019a2afcebb9515165f82c53465481f02"
+    },
+    {
+      "path": "sources/sympy/matrices/solvers.py",
+      "sha256": "5f3e8e8f7e44f876c82db6a8d95d3e52064b034b3c6c2b3898c48d18c2b4c457"
+    },
+    {
+      "path": "sources/sympy/matrices/subspaces.py",
+      "sha256": "b8ba38aa73f4c6f15c168e6185fea0ee91d21e245b710d404c32b0181c56ec21"
+    },
+    {
+      "path": "sources/sympy/polys/matrices/domainmatrix.py",
+      "sha256": "ad5384227eef87f446781ba53752714b780cc948195c6f1cd0e9e8ee2b447186"
+    },
+    {
+      "path": "sources/sympy/polys/matrices/rref.py",
+      "sha256": "e582bfa61077f362bd245548c9d947d88629ce28ab1035272b3ca5e417d2dbfa"
+    },
+    {
+      "path": "sources/sympy/polys/matrices/sdm.py",
+      "sha256": "72838c98ea7534b08c4ff02da8d603cca016de41ec6e0d845324cf26daeaed78"
+    },
+    {
+      "path": "sources/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
+      "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+    },
+    {
+      "path": "sources/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
+      "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+    },
+    {
+      "path": "sources/workspace/PIE_v2.0/piles/PIE_development_v0_1/builds/analytic_continuation_recovery_v0_1/affine_constraint_model.py",
+      "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+    },
+    {
+      "path": "../formal/SymPyRowSemantics.lean",
+      "sha256": "d12257e013c0f99dc8176734d63474a8964d1ad3c1d83d0beffab0502dcf6a39"
+    },
+    {
+      "path": "../formal/SymPyAffineSemantics.lean",
+      "sha256": "540c8852b92b76f393219623e3d9ec08be355c9fef8a8c9c253aa8e26a423b54"
+    }
+  ],
+  "base_publication_revision": "1feb74ed718a055c202f6ddc56cffb2217deb218",
+  "whole_constructor_proof": false
+}
