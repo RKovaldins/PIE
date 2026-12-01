@@ -1,0 +1,315 @@
+{
+  ".mcp.json": {
+    "mcpServers": {
+      "pie-host-runtime": {
+        "command": "<PYTHON>",
+        "args": [
+          "./mcp_proxy/pie_mcp_proxy_v0_1.py"
+        ],
+        "cwd": "./",
+        "env_vars": [
+          "PIE_ASSISTANT_HOST",
+          "PIE_ASSISTANT_PORT",
+          "PIE_HOST_XI_ROOT",
+          "PIE_RUNTIME_PYTHON",
+          "PLUGIN_ROOT",
+          "PLUGIN_DATA",
+          "PATH",
+          "SYSTEMROOT",
+          "SYSTEMDRIVE",
+          "APPDATA",
+          "LOCALAPPDATA",
+          "TEMP",
+          "TMP",
+          "PYTHONUTF8",
+          "PYTHONIOENCODING"
+        ],
+        "startup_timeout_sec": 120,
+        "tool_timeout_sec": 600,
+        "env": {
+          "PIE_ASSISTANT_HOST": "127.0.0.1",
+          "PIE_ASSISTANT_PORT": "63950",
+          "PLUGIN_ROOT": "<INSTALL>\\plugin",
+          "PLUGIN_DATA": "<WORK>\\Separate private data\\codex",
+          "PIE_RUNTIME_PYTHON": "<PYTHON>",
+          "PIE_REPOSITORY_ROOT": "<WORK>\\My unrelated research field",
+          "PIE_HOST_XI_ROOT": "<WORK>\\Separate private data\\codex\\backend\\plugin-host-runtime"
+        }
+      },
+      "pie-plugin-solver": {
+        "command": "<PYTHON>",
+        "args": [
+          "./mcp_proxy/pie_system_solver_v0_1.py"
+        ],
+        "cwd": "./",
+        "env_vars": [
+          "PIE_RUNTIME_PYTHON",
+          "PLUGIN_ROOT",
+          "PLUGIN_DATA",
+          "PATH",
+          "SYSTEMROOT",
+          "SYSTEMDRIVE",
+          "APPDATA",
+          "LOCALAPPDATA",
+          "TEMP",
+          "TMP",
+          "PYTHONUTF8",
+          "PYTHONIOENCODING"
+        ],
+        "startup_timeout_sec": 120,
+        "tool_timeout_sec": 600,
+        "env": {
+          "PIE_ASSISTANT_HOST": "127.0.0.1",
+          "PIE_ASSISTANT_PORT": "63950",
+          "PLUGIN_ROOT": "<INSTALL>\\plugin",
+          "PLUGIN_DATA": "<WORK>\\Separate private data\\codex",
+          "PIE_RUNTIME_PYTHON": "<PYTHON>",
+          "PIE_REPOSITORY_ROOT": "<WORK>\\My unrelated research field",
+          "PIE_HOST_XI_ROOT": "<WORK>\\Separate private data\\codex\\backend\\plugin-host-runtime"
+        }
+      },
+      "pie-solver": {
+        "command": "<PYTHON>",
+        "args": [
+          "./mcp_proxy/pie_domain_solver_v0_1.py"
+        ],
+        "cwd": "./",
+        "env_vars": [
+          "PIE_RUNTIME_PYTHON",
+          "PLUGIN_ROOT",
+          "PLUGIN_DATA",
+          "PATH",
+          "SYSTEMROOT",
+          "SYSTEMDRIVE",
+          "APPDATA",
+          "LOCALAPPDATA",
+          "TEMP",
+          "TMP",
+          "PYTHONUTF8",
+          "PYTHONIOENCODING"
+        ],
+        "startup_timeout_sec": 120,
+        "tool_timeout_sec": 600,
+        "env": {
+          "PIE_ASSISTANT_HOST": "127.0.0.1",
+          "PIE_ASSISTANT_PORT": "63950",
+          "PLUGIN_ROOT": "<INSTALL>\\plugin",
+          "PLUGIN_DATA": "<WORK>\\Separate private data\\codex",
+          "PIE_RUNTIME_PYTHON": "<PYTHON>",
+          "PIE_REPOSITORY_ROOT": "<WORK>\\My unrelated research field",
+          "PIE_HOST_XI_ROOT": "<WORK>\\Separate private data\\codex\\backend\\plugin-host-runtime"
+        }
+      },
+      "serena": {
+        "url": "http://127.0.0.1:63952/mcp",
+        "startup_timeout_sec": 180,
+        "tool_timeout_sec": 120
+      }
+    }
+  },
+  "runtime.local.json": {
+    "schema": "pie-local-dependency-binding-v0.1",
+    "python": "<PYTHON>",
+    "repository_root": "<WORK>\\My unrelated research field",
+    "data_root": "<WORK>\\Separate private data\\codex",
+    "serena_executable": "<SERENA>",
+    "serena_port": 63952,
+    "backend_port": 63950
+  },
+  "hooks/hooks.json": {
+    "hooks": {
+      "SessionStart": [
+        {
+          "hooks": [
+            {
+              "type": "command",
+              "command": "\"<PYTHON>\" \"${PLUGIN_ROOT}/tools/receiver_setup_v0_1.py\" session-start",
+              "statusMessage": "Connecting the receiver-owned PIE backend and shared HTTP Serena",
+              "timeout": 400
+            }
+          ]
+        }
+      ],
+      "PreToolUse": [
+        {
+          "matcher": "Bash",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "\"<PYTHON>\" \"${PLUGIN_ROOT}/hooks/pie_pre_tool_use_v0_1.py\"",
+              "statusMessage": "Checking the active PIE cell boundary"
+            }
+          ]
+        }
+      ],
+      "UserPromptSubmit": [
+        {
+          "hooks": [
+            {
+              "type": "mcp_tool",
+              "server": "pie-host-runtime",
+              "tool": "pie_hook_dispatch",
+              "input": {
+                "event": "UserPromptSubmit",
+                "session_id": "${session_id}",
+                "turn_id": "${turn_id}",
+                "prompt": "${prompt}"
+              },
+              "timeout": 30,
+              "statusMessage": "Opening the PIE intake thread"
+            }
+          ]
+        }
+      ],
+      "PostToolUse": [
+        {
+          "matcher": "^(Bash|apply_patch|mcp__pie_host_runtime__.*)$",
+          "hooks": [
+            {
+              "type": "mcp_tool",
+              "server": "pie-host-runtime",
+              "tool": "pie_hook_dispatch",
+              "input": {
+                "event": "PostToolUse",
+                "session_id": "${session_id}",
+                "turn_id": "${turn_id}",
+                "tool_name": "${tool_name}",
+                "tool_input": "${tool_input}",
+                "tool_response": "${tool_response}"
+              },
+              "timeout": 30,
+              "statusMessage": "Returning the tool consequence to PIE"
+            }
+          ]
+        }
+      ],
+      "PostCompact": [
+        {
+          "hooks": [
+            {
+              "type": "mcp_tool",
+              "server": "pie-host-runtime",
+              "tool": "pie_hook_dispatch",
+              "input": {
+                "event": "PostCompact",
+                "session_id": "${session_id}",
+                "turn_id": "${turn_id}",
+                "trigger": "${trigger}"
+              },
+              "timeout": 30,
+              "statusMessage": "Recovering the PIE thread after compaction"
+            }
+          ]
+        }
+      ],
+      "Stop": [
+        {
+          "hooks": [
+            {
+              "type": "mcp_tool",
+              "server": "pie-host-runtime",
+              "tool": "pie_hook_dispatch",
+              "input": {
+                "event": "Stop",
+                "session_id": "${session_id}",
+                "turn_id": "${turn_id}",
+                "stop_hook_active": "${stop_hook_active}",
+                "last_assistant_message": "${last_assistant_message}"
+              },
+              "timeout": 30,
+              "statusMessage": "Checking the PIE continuation gate"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  ".codex-plugin/plugin.json": {
+    "name": "pie-host-runtime",
+    "version": "0.1.0+release.20261128.2",
+    "description": "Discover installed modular research tools and complete contracts with pie_tools; compose through PIE, bind/dispatch existing OpenCode agents, author plans and carry witnessed ENGINE work. CalibrateReadout exposes source-bound calibration and premise recovery. ResearchDiscovery exposes owner recovery, inverse requirements and law-breaking with a packaged K_phys construction. ObserverMechanismExamples, ReadoutTransport and ResponseGeometry execute exact source-bound transport, recoverable kernels and producer-to-metric readouts. PrepareConstruction compiles filled native forms into source-bound templates for the resident ProposeConstruction path. ConstructResponseProducer and ConstructResponseGeometry build the archived response matrix from parameters and execute its readout; resident reference decisions use compact choices with explicit withholding and expansion provenance. ResponseSelectionExamples, RecoverResponseProducer and RecoverResponseGeometry recover source polynomial roots, discriminate actual producer responses and construct every surviving variant while preserving missing distinctions. Use pie-null to turn null/unreadable results into supported next research routes, with native erased-versus-retained carrier examples. ManuscriptExamples, PrepareManuscript and CompileManuscript realize source-bound research as an authored and locally compiled manuscript inside PIE; see pie-paper. RecoverableUnderstanding and NavigationRecover retain task-relative source distinctions and use the byte-pinned navigation parent; see pie-understanding and present-arms. SemanticPacketProposal uses the authorized resident Qwen worker and retains its actual receipt.",
+    "author": {
+      "name": "PIE / Lane B"
+    },
+    "license": "MIT",
+    "keywords": [
+      "pie",
+      "bounded-development",
+      "context-control",
+      "factorio",
+      "derivation-atlas"
+    ],
+    "skills": "./skills/",
+    "mcpServers": "./.mcp.json",
+    "interface": {
+      "displayName": "PIE Host Runtime",
+      "shortDescription": "Modular tools, agent coordination, source-derived planning and ENGINE",
+      "longDescription": "Use pie_tools to discover the installed source-bound tool registry and full input/port/interface contracts. Use pie-tools and pie-agents skills for actual construction pipelines and owned existing-chat dispatch. AuthorPlan creates source-derived planning drafts; ENGINE carries actual executor returns, not execution by stage name. The bundle includes tool source closure, agent protocol, exchange/seal helper and receiver workspace contracts. Codex and OpenCode keep separate runtime state and one shared guarded HTTP Serena. CalibrationExamples and CalibrateReadout provide source-bound finite/null calibration, common-chart transport, and explicit premise-dependence comparisons; see pie-calibrate. ResearchDiscoveryExamples and ResearchDiscovery provide source-bound abstraction, inverse sufficient requirements, declared law trials and a next-construction receipt. The bundled EM-gravity/K_phys producer is reexecuted; processed results are not scientific certification. ObserverMechanismExamples, ReadoutTransport and ResponseGeometry execute exact source-bound transport, recoverable kernels and producer-to-metric readouts. PrepareConstruction compiles filled native forms into source-bound templates for the resident ProposeConstruction path. ConstructResponseProducer and ConstructResponseGeometry build the archived response matrix from parameters and execute its readout; resident reference decisions use compact choices with explicit withholding and expansion provenance. ResponseSelectionExamples, RecoverResponseProducer and RecoverResponseGeometry recover source polynomial roots, discriminate actual producer responses and construct every surviving variant while preserving missing distinctions. Use pie-null to turn null/unreadable results into supported next research routes, with native erased-versus-retained carrier examples. ManuscriptExamples, PrepareManuscript and CompileManuscript realize source-bound research as an authored and locally compiled manuscript inside PIE; see pie-paper. RecoverableUnderstanding and NavigationRecover retain task-relative source distinctions and use the byte-pinned navigation parent; see pie-understanding and present-arms. SemanticPacketProposal uses the authorized resident Qwen worker and retains its actual receipt.",
+      "developerName": "PIE / Lane B",
+      "category": "Developer Tools",
+      "capabilities": [
+        "Interactive",
+        "Read",
+        "Write"
+      ],
+      "defaultPrompt": [
+        "Use pie-understanding to recover task-relative packet meaning, sources, receiver distinctions and remaining residue.",
+        "Use present-arms to recover the existing navigation handles for my current question.",
+        "Use pie-paper to prepare source-bound research inputs, author the manuscript inside PIE and return an actual compiled PDF with its evidence and build receipts.",
+        "Use pie-null and the installed null operator to recover a productive next research route when the current readout cannot distinguish the object.",
+        "Recover the response producer family from the archived source constraints and show the surviving alternatives and missing distinctions.",
+        "Construct and read the archived response producer from its parameter-only example using the native constructor and resident Qwen path.",
+        "Use PrepareConstruction and ProposeConstruction to prepare, generate and execute an installed composition.",
+        "Use ObserverMechanismExamples, ReadoutTransport and ResponseGeometry to execute a source-bound observer-map construction and recover what its readouts preserve or lose.",
+        "Use ResearchDiscoveryExamples and ResearchDiscovery to recover and discriminate construction requirements, then carry the result into the next construction.",
+        "Use CalibrationExamples and CalibrateReadout to understand a PIE readout or examine its dependence on a descriptive premise.",
+        "Show the installed PIE tool registry and recover an exact tool's complete contract with pie_tools.",
+        "Bind this existing OpenCode chat and dispatch a bounded assignment using pie_agent_bind and pie_agent_dispatch.",
+        "Use AuthorPlan to derive a planning draft from my demand and source artifacts.",
+        "Route this task through PIE before touching the repository.",
+        "Compile a conjugate plan from this request and its recovered lineage before starting ENGINE.",
+        "Start a staged PIE ENGINE update for this core, operator, plugin, solver, or continuity change.",
+        "Check whether the PIE backend is running."
+      ]
+    }
+  },
+  "OPENCODE_CONFIG_ADDITIONS.json": {
+    "plugins": [
+      "file:///<WORK>/arbitrary%20installation%20with%20spaces/PIE_plugin_20261128_02/hosts/opencode/index.ts"
+    ]
+  },
+  "hosts/opencode/opencode.binding.json": {
+    "schema": "pie-opencode-local-binding-v0.1",
+    "receiver_setup_required": false,
+    "bundle_root": "<INSTALL>\\plugin",
+    "python": "<PYTHON>",
+    "repository_root": "<WORK>\\My unrelated research field",
+    "data_root": "<WORK>\\Separate private data\\opencode",
+    "register_solvers": true,
+    "backend": {
+      "host": "127.0.0.1",
+      "port": 63951
+    }
+  },
+  "generated_workspace_roots": {
+    "schema": "pie-generated-workspace-v0.1",
+    "roles": {
+      "codex_orchestrators": 1,
+      "opencode_workers": 3
+    },
+    "roots": {
+      "field": ".",
+      "execution": {
+        "binding": "RELEASE",
+        "path": "plugin/runtime/PIE_v1.0"
+      },
+      "plans": "PIE_v2.0/plans",
+      "projects": "PIE_v2.0/projects",
+      "evidence": "PIE_v2.0/evidence",
+      "runs": "PIE_v2.0/runs",
+      "exchange": "PIE_v2.0/exchanges/pie_v2_research_v0_1",
+      "claims": "PIE_v2.0/coordination/claims",
+      "inbox": "PIE_v2.0/coordination/inbox"
+    }
+  }
+}

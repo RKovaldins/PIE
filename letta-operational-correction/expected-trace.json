@@ -1,0 +1,1106 @@
+{
+  "scope": "offline published PIE controller with synthetic subprocess executor",
+  "source_commit": "1feb74ed718a055c202f6ddc56cffb2217deb218",
+  "comparison_word": [
+    "expose",
+    "move"
+  ],
+  "worlds": {
+    "expanded": {
+      "original": {
+        "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1",
+        "frame_rank": 3,
+        "readouts": [
+          "3",
+          "4",
+          "18"
+        ],
+        "validation": {
+          "words_through_depth": 3,
+          "checks": 4
+        }
+      },
+      "original_events": [
+        {
+          "operation": "describe",
+          "admitted_actions": [
+            {
+              "kind": "describe"
+            }
+          ],
+          "selected_action": {
+            "kind": "describe"
+          },
+          "outcome": "actual_action_contract_frame_recovered",
+          "observation_rank": [
+            0,
+            0
+          ]
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            0,
+            1
+          ],
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            1,
+            2
+          ],
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            2,
+            3
+          ],
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        },
+        {
+          "operation": "write",
+          "admitted_actions": [
+            {
+              "kind": "write",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "write",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "actual_write_witness",
+          "observation_rank": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "read",
+          "admitted_actions": [
+            {
+              "kind": "read",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "read",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "actual_read_witness",
+          "observation_rank": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "compile",
+          "admitted_actions": [
+            {
+              "kind": "compile",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "compile",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "actual_compile_witness",
+          "observation_rank": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "validate",
+          "admitted_actions": [
+            {
+              "kind": "validate",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "validate",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "validated_action_closed_quotient_program",
+          "observation_rank": [
+            3,
+            3
+          ],
+          "scope": {
+            "words_through_depth": 3,
+            "checks": 4
+          }
+        }
+      ],
+      "successor": {
+        "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40",
+        "frame_rank": 4,
+        "readouts": [
+          "3",
+          "5",
+          "8"
+        ],
+        "validation": {
+          "words_through_depth": 3,
+          "checks": 15
+        }
+      },
+      "events": [
+        {
+          "operation": "describe",
+          "admitted_actions": [
+            {
+              "kind": "describe"
+            }
+          ],
+          "selected_action": {
+            "kind": "describe"
+          },
+          "outcome": "actual_action_contract_frame_recovered",
+          "observation_rank": [
+            0,
+            0
+          ]
+        },
+        {
+          "operation": "challenge_parent",
+          "admitted_actions": [
+            {
+              "kind": "challenge_parent"
+            }
+          ],
+          "selected_action": {
+            "kind": "challenge_parent"
+          },
+          "outcome": "retained_parent_refuted_new_constraint",
+          "observation_rank": [
+            0,
+            1
+          ],
+          "counterexample": {
+            "word": [
+              "expose"
+            ],
+            "query": "task",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "expected": "5",
+            "actual": null
+          }
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            1,
+            2
+          ],
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            2,
+            3
+          ],
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            3,
+            4
+          ],
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        },
+        {
+          "operation": "write",
+          "admitted_actions": [
+            {
+              "kind": "write",
+              "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+            }
+          ],
+          "selected_action": {
+            "kind": "write",
+            "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+          },
+          "outcome": "actual_write_witness",
+          "observation_rank": [
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "read",
+          "admitted_actions": [
+            {
+              "kind": "read",
+              "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+            }
+          ],
+          "selected_action": {
+            "kind": "read",
+            "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+          },
+          "outcome": "actual_read_witness",
+          "observation_rank": [
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "compile",
+          "admitted_actions": [
+            {
+              "kind": "compile",
+              "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+            }
+          ],
+          "selected_action": {
+            "kind": "compile",
+            "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+          },
+          "outcome": "actual_compile_witness",
+          "observation_rank": [
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "validate",
+          "admitted_actions": [
+            {
+              "kind": "validate",
+              "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+            }
+          ],
+          "selected_action": {
+            "kind": "validate",
+            "program_sha256": "ecf9d29913fb42e9e61616658d60c9292027b1eb98e7dccc243b65ed08e58f40"
+          },
+          "outcome": "validated_action_closed_quotient_program",
+          "observation_rank": [
+            4,
+            4
+          ],
+          "scope": {
+            "words_through_depth": 3,
+            "checks": 15
+          }
+        }
+      ],
+      "observations": [
+        {
+          "row": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "value": "5"
+        },
+        {
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        },
+        {
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        }
+      ]
+    },
+    "alternate": {
+      "original": {
+        "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1",
+        "frame_rank": 3,
+        "readouts": [
+          "3",
+          "4",
+          "18"
+        ],
+        "validation": {
+          "words_through_depth": 3,
+          "checks": 4
+        }
+      },
+      "original_events": [
+        {
+          "operation": "describe",
+          "admitted_actions": [
+            {
+              "kind": "describe"
+            }
+          ],
+          "selected_action": {
+            "kind": "describe"
+          },
+          "outcome": "actual_action_contract_frame_recovered",
+          "observation_rank": [
+            0,
+            0
+          ]
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            0,
+            1
+          ],
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            1,
+            2
+          ],
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            2,
+            3
+          ],
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        },
+        {
+          "operation": "write",
+          "admitted_actions": [
+            {
+              "kind": "write",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "write",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "actual_write_witness",
+          "observation_rank": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "read",
+          "admitted_actions": [
+            {
+              "kind": "read",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "read",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "actual_read_witness",
+          "observation_rank": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "compile",
+          "admitted_actions": [
+            {
+              "kind": "compile",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "compile",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "actual_compile_witness",
+          "observation_rank": [
+            3,
+            3
+          ]
+        },
+        {
+          "operation": "validate",
+          "admitted_actions": [
+            {
+              "kind": "validate",
+              "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+            }
+          ],
+          "selected_action": {
+            "kind": "validate",
+            "program_sha256": "3a84d4a796db042575e89cc70512a5ee8fa885d5da8da7e44be1c4d5629ad6c1"
+          },
+          "outcome": "validated_action_closed_quotient_program",
+          "observation_rank": [
+            3,
+            3
+          ],
+          "scope": {
+            "words_through_depth": 3,
+            "checks": 4
+          }
+        }
+      ],
+      "successor": {
+        "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814",
+        "frame_rank": 4,
+        "readouts": [
+          "3",
+          "8",
+          "14"
+        ],
+        "validation": {
+          "words_through_depth": 3,
+          "checks": 15
+        }
+      },
+      "events": [
+        {
+          "operation": "describe",
+          "admitted_actions": [
+            {
+              "kind": "describe"
+            }
+          ],
+          "selected_action": {
+            "kind": "describe"
+          },
+          "outcome": "actual_action_contract_frame_recovered",
+          "observation_rank": [
+            0,
+            0
+          ]
+        },
+        {
+          "operation": "challenge_parent",
+          "admitted_actions": [
+            {
+              "kind": "challenge_parent"
+            }
+          ],
+          "selected_action": {
+            "kind": "challenge_parent"
+          },
+          "outcome": "retained_parent_refuted_new_constraint",
+          "observation_rank": [
+            0,
+            1
+          ],
+          "counterexample": {
+            "word": [
+              "expose"
+            ],
+            "query": "task",
+            "row": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "expected": "8",
+            "actual": null
+          }
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            1,
+            2
+          ],
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            2,
+            3
+          ],
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "operation": "probe",
+          "admitted_actions": [
+            {
+              "kind": "probe",
+              "row": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "selected_action": {
+            "kind": "probe",
+            "row": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          },
+          "outcome": "actual_separating_observation",
+          "observation_rank": [
+            3,
+            4
+          ],
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        },
+        {
+          "operation": "write",
+          "admitted_actions": [
+            {
+              "kind": "write",
+              "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+            }
+          ],
+          "selected_action": {
+            "kind": "write",
+            "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+          },
+          "outcome": "actual_write_witness",
+          "observation_rank": [
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "read",
+          "admitted_actions": [
+            {
+              "kind": "read",
+              "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+            }
+          ],
+          "selected_action": {
+            "kind": "read",
+            "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+          },
+          "outcome": "actual_read_witness",
+          "observation_rank": [
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "compile",
+          "admitted_actions": [
+            {
+              "kind": "compile",
+              "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+            }
+          ],
+          "selected_action": {
+            "kind": "compile",
+            "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+          },
+          "outcome": "actual_compile_witness",
+          "observation_rank": [
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "validate",
+          "admitted_actions": [
+            {
+              "kind": "validate",
+              "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+            }
+          ],
+          "selected_action": {
+            "kind": "validate",
+            "program_sha256": "1ffe084f6bf8f0485795e3906da3ad8512b912fe4722f2bc933350b1e6e98814"
+          },
+          "outcome": "validated_action_closed_quotient_program",
+          "observation_rank": [
+            4,
+            4
+          ],
+          "scope": {
+            "words_through_depth": 3,
+            "checks": 15
+          }
+        }
+      ],
+      "observations": [
+        {
+          "row": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "value": "8"
+        },
+        {
+          "row": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "value": "3"
+        },
+        {
+          "row": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "value": "-2"
+        },
+        {
+          "row": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "value": "7"
+        }
+      ]
+    }
+  }
+}

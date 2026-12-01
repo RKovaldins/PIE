@@ -1,0 +1,912 @@
+{
+  "source_commit": "1feb74ed718a055c202f6ddc56cffb2217deb218",
+  "byte_identical": [
+    {
+      "installed": "plugin/mcp_proxy/pie_native_capabilities_v0_1.py",
+      "public_paths": [
+        "plugin/source/mcp_proxy/pie_native_capabilities_v0_1.py"
+      ],
+      "git_blob": "af912b9e723697aa74add40e8e5539b29f5cf55f"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/core/TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE.txt",
+      "public_paths": [
+        "source/workspace/core/TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE.txt"
+      ],
+      "git_blob": "d873d90af86e8e5ddcd8af1a3334c7a650dc7b91"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/core/TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt",
+      "public_paths": [
+        "source/workspace/core/TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt"
+      ],
+      "git_blob": "9ba9c9e56589ab0fa772eb56c2d826c58bf463e3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/operators/pie_main_operator_v1_13.py",
+      "public_paths": [
+        "source/workspace/operators/pie_main_operator_v1_13.py"
+      ],
+      "git_blob": "139e23d1601c123db4f686997e51216647e3baec"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/operators/pie_main_operator_v1_15.py",
+      "public_paths": [
+        "source/workspace/operators/pie_main_operator_v1_15.py"
+      ],
+      "git_blob": "4b21e23610c75a491e5f7c37581381bbfa092790"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/dichotomy_of_a_multifaceted_holonomy_v0_13_working_files/sources/models/M11_3.md",
+        "source/workspace/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/sources/grammar.md"
+      ],
+      "git_blob": "f6fd99e0ad63afcfab752b335d4d476a5485995c"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_native_capabilities_v0_1.py",
+      "public_paths": [
+        "plugin/source/mcp_proxy/pie_native_capabilities_v0_1.py"
+      ],
+      "git_blob": "af912b9e723697aa74add40e8e5539b29f5cf55f"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/skills/pie-build/SKILL.md",
+      "public_paths": [
+        "plugin/source/skills/pie-build/SKILL.md"
+      ],
+      "git_blob": "9c5f2eb7dc46775a2d9890cbb8a21b789fe77df7"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/skills/pie-certify/SKILL.md",
+      "public_paths": [
+        "plugin/source/skills/pie-certify/SKILL.md"
+      ],
+      "git_blob": "fa23a6c99c15baef806f47616493e32ac675aa92"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/skills/pie-plan/SKILL.md",
+      "public_paths": [
+        "plugin/source/skills/pie-plan/SKILL.md"
+      ],
+      "git_blob": "59f5e0bfa1928a1492fd6aa2b9ab39049f09064e"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/skills/pie-tools/SKILL.md",
+      "public_paths": [
+        "plugin/source/skills/pie-tools/SKILL.md"
+      ],
+      "git_blob": "34c5f855dc960166a99f21deae7b05c3a23a584e"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/skills/pie-verify/SKILL.md",
+      "public_paths": [
+        "plugin/source/skills/pie-verify/SKILL.md"
+      ],
+      "git_blob": "c0ff949b6af3930b81bb18b94c94c01a94bc6109"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/__init__.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/__init__.py"
+      ],
+      "git_blob": "899275406cefd61f00950f06213fb18ccc3a5724"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/causal.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/causal.py"
+      ],
+      "git_blob": "866256eafa21cf18ec54e56b5554f90907b9f766"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/construction_reference.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/construction_reference.py"
+      ],
+      "git_blob": "a5af2aa7384fcc46f26c79f953b12c3a06342689"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/curvature_energy.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/curvature_energy.py"
+      ],
+      "git_blob": "892048632dbecdb15c89633b152d343d31edbdf1"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/dual_qwen_lineage.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/dual_qwen_lineage.py"
+      ],
+      "git_blob": "a6d9ed72c7753c65112977006ddf15170ebf7853"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py"
+      ],
+      "git_blob": "7c3af94d0522db4b1f2346acc52025fb5893075b"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_field.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/factorio_field.py"
+      ],
+      "git_blob": "4dcd2e12b026f81682a38b71b4368d7f9ef03f21"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factory.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/factory.py"
+      ],
+      "git_blob": "316c6f33436d21e70040d938704df094ae68c3c9"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/growth.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/growth.py"
+      ],
+      "git_blob": "e708699cdf043d38fef6a8f0c61c880b0b9656a7"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/guard_array.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/guard_array.py"
+      ],
+      "git_blob": "d00d7ebffede0d02755de9d4f1aa064470fe28e9"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/guard_memory.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/guard_memory.py"
+      ],
+      "git_blob": "36d2e5f9a3127fedf5b2fcda10c7fe77d31a1219"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/qwen_guard.py"
+      ],
+      "git_blob": "81d9c18d2811db631068ec6ce68206b58f1ecbd1"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/reasoning.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/reasoning.py"
+      ],
+      "git_blob": "c7283b1eba9cc62da0860747edb7eb69de2e12ab"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recipe_flow.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/recipe_flow.py"
+      ],
+      "git_blob": "b03577cf59568ee3fe93dd0d363079b015d6cab3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py"
+      ],
+      "git_blob": "cf23932c063b99b97ab73455c0f463e36a771454"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recovery.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/recovery.py"
+      ],
+      "git_blob": "070c32b85e01f7f15c50a3fdac35ce7c8c18e41a"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/resident_array.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/resident_array.py"
+      ],
+      "git_blob": "851e8907ffb212cee0bf24de7e452b35ece569ab"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/run_factory.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/run_factory.py"
+      ],
+      "git_blob": "2623e80ffb818d9bf7b7e934693465aeea545c38"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/semantic_packet.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/semantic_packet.py"
+      ],
+      "git_blob": "8c2db2b06c1287fd4aa76a6ac24fb7f32252bf83"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/static_operator_algebra.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/static_operator_algebra.py"
+      ],
+      "git_blob": "da04695d32635672a458a2d4ac1f3814fe1cc13c"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/static_representation.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/static_representation.py"
+      ],
+      "git_blob": "54884362687bedf0641aa70fba1e51986fc656ba"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/train_factorio_cortex.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/train_factorio_cortex.py"
+      ],
+      "git_blob": "468c7ca86a2256c7a7826e1f49fb262ad5d7f548"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/train_recoverable_continuation.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/train_recoverable_continuation.py"
+      ],
+      "git_blob": "3c054f3b0c2192c0812425e43cb37719859ff725"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/world_model_output.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/factorio_factory/world_model_output.py"
+      ],
+      "git_blob": "f494e5f3788bec7f194c51b3a93e970b82d549ba"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/__init__.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/__init__.py"
+      ],
+      "git_blob": "05b5df63e4d8d9d268644d01dceccd330e3298d6"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/assisted_planning.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/assisted_planning.py"
+      ],
+      "git_blob": "834ca6f7a2fd7475318f5368cbe71aaa38476a87"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/calibration.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/calibration.py"
+      ],
+      "git_blob": "026dea72ec8b1bfc20ae7cc80ff932f016766d85"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/construction_preparation.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/construction_preparation.py"
+      ],
+      "git_blob": "d76aa82258f630a6ebd3764605887ff12e985785"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/derivation_atlas.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/derivation_atlas.py"
+      ],
+      "git_blob": "6b93734288c88a26e9c8c98738d13b8927ff2b48"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/forcing_map.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/forcing_map.py"
+      ],
+      "git_blob": "a11ee8f4715a473dc3c44f82717d1284e425b029"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/inquiry_context.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/inquiry_context.py"
+      ],
+      "git_blob": "ede09cd07d2147a68d33fd242e247e40493e256d"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/lemma_cache.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/lemma_cache.py"
+      ],
+      "git_blob": "0c8b65e9bb85097fb13c9c0c6b39f43ff6bdf973"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/manuscript.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/manuscript.py"
+      ],
+      "git_blob": "940f469a498e01ec8f7accf6e71a0c796467adb3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/modular_operations.py",
+      "public_paths": [
+        "plugin/source/pie_runtime/modular_operations.py"
+      ],
+      "git_blob": "a6cf4d2682410d5c0d30cc2dad51ad5a4341901e"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/obligation_intake.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/obligation_intake.py"
+      ],
+      "git_blob": "1754776c451b1e632afa229357719e06c2087b3a"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+      "public_paths": [
+        "plugin/source/pie_runtime/operation_adapters.py"
+      ],
+      "git_blob": "4d6bcacb0d8169bfad66a087bdcd054d303769aa"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/operation_catalogue.py",
+      "public_paths": [
+        "plugin/source/pie_runtime/operation_catalogue.py"
+      ],
+      "git_blob": "64fe9438daa66069e90c756f41ab6f9e4db883e3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/operation_worker.py",
+      "public_paths": [
+        "plugin/source/pie_runtime/operation_worker.py"
+      ],
+      "git_blob": "085eac3cb3af87a71e6b37d85785971a12bf0e2f"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py"
+      ],
+      "git_blob": "bb89cabda62ea2ca3601e4e22d0688c716a9dad5"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/README.md",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/README.md"
+      ],
+      "git_blob": "d8bfa259f941863361a00231cf159d2df81e6580"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/readout_transport.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/readout_transport.py"
+      ],
+      "git_blob": "3ffe502d8f2b1616e3d5afd4711137c93767ebbb"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py"
+      ],
+      "git_blob": "c5c68d9316e656067b95b429153acd8c9d600fc9"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/recovery_library.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/recovery_library.py"
+      ],
+      "git_blob": "371018043624504aaa258f758afbcf8c0abcbb1f"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/research_compositions.py",
+      "public_paths": [
+        "plugin/source/pie_runtime/research_compositions.py"
+      ],
+      "git_blob": "7363ea3b47f98c48b04c3bd822540bd3719d3827"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/research_discovery.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/research_discovery.py"
+      ],
+      "git_blob": "9e6a9107dde5b4bce2b158ea1c612f547c61b290"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/response_geometry.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/response_geometry.py"
+      ],
+      "git_blob": "e8be630bf5088b5613be6eacd28fe85f22d1a2ce"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/response_producer.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/response_producer.py"
+      ],
+      "git_blob": "063c4a0b47444f17a1a715f315551ee31ec00809"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/response_selection.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/response_selection.py"
+      ],
+      "git_blob": "fc06d48abc3665e94946d4563e0aaf5ad50487be"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/run_factorio_domain_cycle_v0_1.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/run_factorio_domain_cycle_v0_1.py"
+      ],
+      "git_blob": "4a584f67d19920ea9c8f6dc0411e98bf38e16e7f"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/runtime_contracts.py"
+      ],
+      "git_blob": "e01c0096490958a3cb541630ba9f3604f3430e4e"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/script_rebinding.py",
+      "public_paths": [
+        "plugin/source/pie_runtime/script_rebinding.py"
+      ],
+      "git_blob": "4eb3597623fa09c0b28c41e77f6eeeed859fd747"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py"
+      ],
+      "git_blob": "880636b63b3c8fb553aa168d8f73c9e58b2e31a3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/field.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/field.py"
+      ],
+      "git_blob": "5485a7d7d19c06c8452738b0018f1e9c6e6db805"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/packets.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/packets.py"
+      ],
+      "git_blob": "2323c0beb235122f440868b24245685c74d6ed55"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery.py"
+      ],
+      "git_blob": "0962a285a92965022bf28a4f7eb6f4cfe45cca09"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/verification_path.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/verification_path.py"
+      ],
+      "git_blob": "f6b108ba5b30f81ef8786c741e2ddc4eaa4cc1c3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/workflow_continuation.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/workflow_continuation.py"
+      ],
+      "git_blob": "8c0766bc9e7d91b729b78e7602a67fb3f43393a2"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/Fin/pie_runtime/workflow_runtime.py"
+      ],
+      "git_blob": "4f74523cff6400cf9ca266b7ffc7721cd29720e0"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/manuscript/ORX_PAPER.md",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/sources/orx.md"
+      ],
+      "git_blob": "79a00b7dd60ffabe48eed8e48372b5c88c8a08d6"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/manuscript/PROOF_CLOSURE_THEOREM.md",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/dichotomy_of_a_multifaceted_holonomy_v0_13/04_Theorem_and_law_construction/Lawful_construction_of_theorems_by_recoverable_proof_closure.md",
+        "source/workspace/PIE_v2.0/piles/research_process_discovery_update_v0_1/manuscripts/multifaceted_holonomy_v0_1/sources/proof.md"
+      ],
+      "git_blob": "fba99e0a963faaa08d9e84e39704149c0ad1fced"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tests/test_operation_catalogue_v0_1.py",
+      "public_paths": [
+        "plugin/source/tests/test_operation_catalogue_v0_1.py"
+      ],
+      "git_blob": "6d0fbdbdb06c6b4ff2930bf6db904167ae12760f"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tests/test_script_rebinding_v0_1.py",
+      "public_paths": [
+        "plugin/source/tests/test_script_rebinding_v0_1.py"
+      ],
+      "git_blob": "92ff15a9c7915e0fdaec55e8ecc539e1dc566e42"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/server.12971c83e3074f8eaf7a409c657381a5.stdout.log",
+      "public_paths": [
+        "certification/initial/colosseum/runs/run_001/frozen/call_000/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_001/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_002/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_003/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_004/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_005/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_006/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_007/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_008/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_009/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_020/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_021/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_022/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_023/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_024/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_025/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_026/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_027/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_028/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_029/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_010/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_011/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_012/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_013/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_014/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_015/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_016/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_017/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_018/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_019/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_000/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_001/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_002/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_003/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_004/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_005/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_006/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_007/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_008/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_009/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_020/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_021/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_022/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_023/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_024/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_025/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_026/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_027/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_028/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_029/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_010/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_011/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_012/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_013/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_014/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_015/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_016/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_017/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_018/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_019/stderr.txt",
+        "certification/initial/colosseum/vacuous_formal/export_challenge.stderr",
+        "certification/initial/colosseum/vacuous_formal/export_solution.stderr"
+      ],
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/server.3fe48a0abd8b4641bbc455c26857faeb.stdout.log",
+      "public_paths": [
+        "certification/initial/colosseum/runs/run_001/frozen/call_000/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_001/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_002/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_003/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_004/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_005/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_006/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_007/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_008/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_009/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_020/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_021/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_022/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_023/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_024/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_025/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_026/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_027/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_028/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_029/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_010/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_011/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_012/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_013/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_014/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_015/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_016/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_017/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_018/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_019/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_000/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_001/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_002/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_003/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_004/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_005/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_006/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_007/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_008/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_009/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_020/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_021/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_022/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_023/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_024/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_025/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_026/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_027/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_028/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_029/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_010/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_011/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_012/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_013/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_014/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_015/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_016/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_017/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_018/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_019/stderr.txt",
+        "certification/initial/colosseum/vacuous_formal/export_challenge.stderr",
+        "certification/initial/colosseum/vacuous_formal/export_solution.stderr"
+      ],
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/server.b2ec6d0943a74672bd84761eae76d2a4.stdout.log",
+      "public_paths": [
+        "certification/initial/colosseum/runs/run_001/frozen/call_000/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_001/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_002/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_003/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_004/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_005/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_006/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_007/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_008/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/frozen/call_009/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_020/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_021/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_022/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_023/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_024/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_025/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_026/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_027/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_028/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/reconstructing/call_029/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_010/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_011/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_012/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_013/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_014/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_015/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_016/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_017/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_018/stderr.txt",
+        "certification/initial/colosseum/runs/run_001/vacuous/call_019/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_000/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_001/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_002/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_003/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_004/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_005/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_006/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_007/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_008/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/frozen/call_009/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_020/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_021/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_022/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_023/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_024/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_025/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_026/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_027/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_028/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/reconstructing/call_029/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_010/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_011/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_012/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_013/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_014/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_015/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_016/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_017/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_018/stderr.txt",
+        "certification/initial/colosseum/runs/run_002/vacuous/call_019/stderr.txt",
+        "certification/initial/colosseum/vacuous_formal/export_challenge.stderr",
+        "certification/initial/colosseum/vacuous_formal/export_solution.stderr"
+      ],
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/LANGUAGE_INDEX_v0_1.json",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/LANGUAGE_INDEX_v0_1.json"
+      ],
+      "git_blob": "624229844c4f2165a92ec825c17e8f6d7512a821"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/NATURAL_LANGUAGE_SEED.json",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/NATURAL_LANGUAGE_SEED.json"
+      ],
+      "git_blob": "ef635ed22e6cf3d191b9aec80fe13c50ae7c28f6"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/failures.jsonl",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/failures.jsonl"
+      ],
+      "git_blob": "d24020e5dc15c7f5a69dce37e9ebc0e5c6d274d0"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/gists.jsonl",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/gists.jsonl"
+      ],
+      "git_blob": "3560a423d5255b8e28d8b3600b26ce50a63d62aa"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/mirrors.jsonl",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/mirrors.jsonl"
+      ],
+      "git_blob": "b3237ece561d465f7b747918ff13434228e692d7"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/operators.jsonl",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/language_sources/valodas_kaposti/operators.jsonl"
+      ],
+      "git_blob": "28bfd11afe517b7b241189c57928ab8b227611c1"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/piles/serena_nl_translation_v0_1/OPERATION_GLOSSARY_TYPED_v0_1.json",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/piles/serena_nl_translation_v0_1/OPERATION_GLOSSARY_TYPED_v0_1.json"
+      ],
+      "git_blob": "de553b896354e0757641d7927e52e252b8081288"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/pie_language_index_v0_1.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/tools/pie_language_index_v0_1.py"
+      ],
+      "git_blob": "1308d80c041fd72a87611a17290528c3a1ce0acb"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+      "public_paths": [
+        "source/workspace/PIE_v2.0/tools/run_pie_universal_translation_v0_1.py"
+      ],
+      "git_blob": "24e81a14d8be698adfced234188cec7008e134c3"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md"
+      ],
+      "git_blob": "46340108a6baf921425afe1964d9c09c516af4e7"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1 (apendix A).pdf"
+      ],
+      "git_blob": "df2c897eb2cba4e73ef98d2a0bd7c81f07deb598"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf"
+      ],
+      "git_blob": "e7147ef9a0ad65bc6770d5a747ccfa4c8766b918"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md"
+      ],
+      "git_blob": "0ced5c0c08af79da4e74c87061e0b7dff3c775b4"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md"
+      ],
+      "git_blob": "9c682bf08821a0a3fe7558885badc0ff1cb162b4"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md"
+      ],
+      "git_blob": "7c1f0575892e04b461e433916022b36c11c8cead"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md"
+      ],
+      "git_blob": "ad8ed7245849cde8769b737e2dd0d65a52d3dae1"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_4_MAIN_SEAT_NOTICE_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_4_MAIN_SEAT_NOTICE_v0_1.md"
+      ],
+      "git_blob": "0c49774cd1553d791494749093ec0df3053f2217"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md"
+      ],
+      "git_blob": "d947f009838d8343ee1565dcb6689e1ddb5cedd5"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md"
+      ],
+      "git_blob": "2e3bc26c77d2ccdf6dbdb310b931978923657fca"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_6_DESCENDANT_REALIZATION_v0_1.md"
+      ],
+      "git_blob": "d7b34acdce232ffc296d5592920c7422d370b8dc"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_7_HEREDITARY_RECOVERY_v0_1.md"
+      ],
+      "git_blob": "db6baffb12f72aa8498f93696e3ebdc0bc4e73c9"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md"
+      ],
+      "git_blob": "4929277addd09b353d8c7814c4f3f12e11e8a3f2"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/theorems/THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+      "public_paths": [
+        "source/workspace/theorems/THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md"
+      ],
+      "git_blob": "ae5900e356c7b6ac50fd308443acc9b1ad50c659"
+    },
+    {
+      "installed": "plugin/runtime/PIE_v1.0/tools/run_cross_lane_hessian_upgrade_v0_1.py",
+      "public_paths": [
+        "source/workspace/tools/run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "git_blob": "0f853d9d15e412a0263042947bbec73d163e7c03"
+    },
+    {
+      "installed": "verify_rebinding.py",
+      "public_paths": [
+        "plugin/verify_rebinding.py"
+      ],
+      "git_blob": "548a1ae04d9b0359a144cae634709dbcb6665856"
+    },
+    {
+      "installed": "verify_receiver.py",
+      "public_paths": [
+        "plugin/verify_receiver.py"
+      ],
+      "git_blob": "e9d06ae9d499e2abf63905e25a60b5b10abf30c2"
+    }
+  ],
+  "scope": "Git blobs under plugin/source, public witness scripts, source/workspace, and the original Colosseum directory. Unmapped files retain their installed hashes."
+}

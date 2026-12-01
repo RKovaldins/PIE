@@ -1,0 +1,29 @@
+{
+  "source_commit": "1feb74ed718a055c202f6ddc56cffb2217deb218",
+  "source_path": "certification/initial/colosseum/TRIAL_FIELD.json",
+  "source_cases": ["R01_continuation", "R06_consequence_changes_construction"],
+  "grant_policy": {
+    "domain": "quotient_transition_program_v0_2",
+    "max_operations": 24,
+    "timeout_ms": 30000
+  },
+  "contract": {
+    "dimension": 4,
+    "algebra": "rational_linear",
+    "coordinate_units": ["dimensionless", "dimensionless", "dimensionless", "dimensionless"],
+    "query_units": {"task": "dimensionless"},
+    "queries": {"task": ["1", "0", "0", "0"]},
+    "actions": {
+      "move": [[2, 1, 0, 0], [1, 0, 1, 0], [0, 0, 1, 0], [0, 0, 0, 2]],
+      "expose": [[0, 0, 0, 1], [0, 1, 0, 0], [0, 0, 1, 0], [1, 0, 0, 0]]
+    },
+    "test_depth": 3,
+    "source_bindings": []
+  },
+  "worlds": {
+    "original": ["3", "-2", "7", "5"],
+    "expanded": ["3", "-2", "7", "5"],
+    "alternate": ["3", "-2", "7", "8"]
+  },
+  "comparison_word": ["expose", "move"]
+}

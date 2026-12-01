@@ -1,0 +1,260 @@
+{
+  "packaged_witness": {
+    "schema": "pie-release-relocation-witness-v0.1",
+    "verdict": "PASS",
+    "archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54",
+    "release_version": "0.1.0+release.20261128.2",
+    "extraction_directory_changed": true,
+    "paths_with_spaces": true,
+    "separate_receiver_selected_workspace_and_data": true,
+    "backend_state": "READY",
+    "mcp": {
+      "state": "READY",
+      "calls": [
+        "pie_status",
+        "pie_tools describe SemanticPacketProposal"
+      ],
+      "explicit_request_warning_loaded": true
+    },
+    "rebinding": {
+      "schema": "pie-tool-rebinding-live-witness-v0.1",
+      "verdict": "PASS",
+      "backend_state": "READY",
+      "gateway": "INSTALLED_NATIVE_MCP",
+      "backend_bindings": null,
+      "rebinding_output": {
+        "fresh-sector": [
+          0
+        ]
+      },
+      "collision_steps": 4,
+      "collision_stages": [
+        "freeze",
+        "transport",
+        "comparator",
+        "hessian"
+      ],
+      "binding_mode": "SOURCE_BOUND_LANE_PAIR",
+      "hessian_verdict": "D_AB_ORDER2_FACE_BUILT",
+      "scope": "SOURCE_BOUND_FOUR_STAGE_COMPOSITION; DOMAIN_FRAME_APPLICABILITY_REMAINS_EXPLICIT",
+      "agent_or_model_worker_invoked": false
+    },
+    "post_start_bundle_hash_verification": {
+      "verdict": "PASS",
+      "checked": 1494,
+      "failures": []
+    },
+    "services_started": [
+      "isolated PIE backend"
+    ],
+    "serena_started": false,
+    "existing_services_changed": false,
+    "model_worker_invocations": 0,
+    "agent_dispatches": 0,
+    "scope": "WINDOWS_RELOCATION_AND_LIVE_MCP; dependencies reused, no clean-PC or full-workflow certification"
+  },
+  "live_status": {
+    "schema": "pie-host-status-v0.1",
+    "backend_url": "http://127.0.0.1:63950",
+    "state": "READY",
+    "installed_capability_discovery": {
+      "tool": "pie_tools",
+      "arguments": {
+        "action": "list"
+      }
+    },
+    "agent_coordination": [
+      "pie_agent_bind",
+      "pie_agent_dispatch",
+      "pie_agent_status"
+    ],
+    "project_coordination": [
+      "pie_project_create",
+      "pie_project_state",
+      "pie_project_claim",
+      "pie_project_products",
+      "pie_project_contribution"
+    ],
+    "workflow_entry_skills": [
+      "pie-tools",
+      "pie-agents",
+      "pie-plan",
+      "pie-paper"
+    ],
+    "paper_workflow": {
+      "tool": "pie_paper",
+      "arguments": {}
+    },
+    "pie_core": "TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING",
+    "qwen_generation": "dual_qwen_derivation_atlas_v0_5",
+    "pid": 9016,
+    "tool_policy": "one PIE-derived action class; only its seated route may execute",
+    "factorio_world_attached": false,
+    "lemma_cache": {
+      "schema": "pie-development-lemma-cache-v0.1",
+      "entries": 0,
+      "contract_entries": 0,
+      "stats": {
+        "hits": 0,
+        "misses": 0,
+        "writes": 0,
+        "invalid": 0
+      },
+      "index_path": "<WORK>\\Separate private data\\codex\\backend\\lemma-cache\\index.json",
+      "recovery_library": {
+        "family": "RECOVERY_DERIVATION_LIBRARY",
+        "scope": "RECOVERY_KNOWLEDGE_NOT_APPLICABILITY_EXECUTION_OR_CERTIFICATION",
+        "state": "READY",
+        "entries": 10,
+        "manifest": "<INSTALL>\\plugin\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\recovery_library_v0_1.json",
+        "residue": []
+      }
+    },
+    "derivation_atlas": {
+      "schema": "pie-derivation-atlas-v0.1",
+      "state": "UNINITIALIZED",
+      "artifact_count": 0,
+      "coordinate_count": null,
+      "coordinate_count_state": "LAZY_NOT_LOADED",
+      "pending_incremental_sort": 0,
+      "sort_receipt_sha256": null,
+      "index_path": "<WORK>\\Separate private data\\codex\\backend\\derivation-atlas\\atlas-index.json",
+      "sort_intake_path": "<WORK>\\Separate private data\\codex\\backend\\derivation-atlas\\sort-intake.jsonl",
+      "incremental_sort_path": "<WORK>\\Separate private data\\codex\\backend\\derivation-atlas\\incremental-sort-latest.json",
+      "last_delta": null,
+      "last_error": null
+    },
+    "derivation_atlas_monitor": {
+      "running": true,
+      "interval_seconds": 60.0,
+      "initial_delay_seconds": 60.0
+    }
+  },
+  "observed_python": "3.12.14",
+  "observed_dependencies": {
+    "mcp": "1.28.1",
+    "sympy": "1.13.1",
+    "z3-solver": "5.1.0.0",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.5.3",
+    "transformers": "5.16.1",
+    "serena-agent": "1.7.0"
+  },
+  "quotient_controller_present_in_release": false,
+  "declared_semantic_operation": {
+    "identity": "SemanticPacketProposal",
+    "intake": "THIS IS NOT THE DEFAULT TASK PATH. DO NOT EXECUTE WITHOUT EXPLICIT USER REQUEST. IF YOU ARE LOST READ SKILL - pie-tools. Use the existing loaded Qwen model and shared adapter lease to synthesize an unconstrained semantic understanding candidate from one source-bound packet. Preserve raw failures, withholding and token/checkpoint provenance. A separate present packet-bound generation grant is required; historical source text grants no authority. Processing is neither semantic verification nor action execution.",
+    "ancestry": [
+      {
+        "path": "PIE_v2.0/Fin/factorio_factory/semantic_packet.py",
+        "sha256": "51167cc56d5f0785a521d7a9496d66a2d1de3601cdbd658139169840091fdce8"
+      },
+      {
+        "path": "PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+        "sha256": "e6078e547e0404f92787ab24bbeb5b3eaaf9bd77e2c82d9cca483f25fb623909"
+      },
+      {
+        "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
+        "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+      },
+      {
+        "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
+        "sha256": "3cb8886caf946ae1296499b6936034d4757bfb5b131be7f14b5774e3515049e2"
+      },
+      {
+        "path": "PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py",
+        "sha256": "9e581b9db273db8e4f7a10fdf151d85ddbc7d26c2fde12d580ec94b6b3bcc224"
+      }
+    ],
+    "executed": false
+  },
+  "synthetic_installed_readout": {
+    "original": {
+      "rank": 3,
+      "pair": {
+        "left": "expanded",
+        "right": "alternate",
+        "source_equal": false,
+        "visible_equal": true,
+        "residue_equal": false,
+        "difference": [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "3"
+          ]
+        ],
+        "visible_difference": [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "residue_difference": [
+          [
+            "3"
+          ]
+        ],
+        "status": "LOCALLY_NULL_RECOVERABLE"
+      },
+      "execution_witness_sha256": "e0917d60581010fde251425608cef5426dabdac4c7b95c7da44395e6491347ee"
+    },
+    "expanded": {
+      "rank": 4,
+      "pair": {
+        "left": "expanded",
+        "right": "alternate",
+        "source_equal": false,
+        "visible_equal": false,
+        "residue_equal": true,
+        "difference": [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "3"
+          ]
+        ],
+        "visible_difference": [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "3"
+          ]
+        ],
+        "residue_difference": [
+          [
+            "0"
+          ]
+        ],
+        "status": "DISTINGUISHED"
+      },
+      "execution_witness_sha256": "e8eb41a0895bde6cf29f164dcb5c81cef82e5506bd488ed929ae653053d31bc3"
+    }
+  }
+}

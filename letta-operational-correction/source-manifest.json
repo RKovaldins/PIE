@@ -1,0 +1,46 @@
+{
+  "source_commit": "1feb74ed718a055c202f6ddc56cffb2217deb218",
+  "source_repository": "https://github.com/RKovaldins/PIE",
+  "files": {
+    "vendor/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py": {
+      "source_path": "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+      "git_blob": "5b8ee21258d0548343c46e81dc4fb029bf4e220f",
+      "sha256": "63c37e47d30924a5b6172c00be2c2acba54061ecdd107e6e04f1260da6ee57a5"
+    },
+    "vendor/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py": {
+      "source_path": "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py",
+      "git_blob": "9161aa2cf262a5108c35a7b4f80607a065df5323",
+      "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+    },
+    "vendor/PIE_v2.0/Fin/pie_runtime/thought_gremlin/opencode.py": {
+      "source_path": "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/opencode.py",
+      "git_blob": "2198512c52e8732dd8a8db7f303a2b8d02a44064",
+      "sha256": "dae79c5dca4c05ab63fb17cd47504dfcbf603e3da301f5b8fbc1d64b3a8fe81d"
+    },
+    "vendor/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py": {
+      "source_path": "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
+      "git_blob": "fd184e52515591f121931a5dd76f65503cd2fc68",
+      "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+    },
+    "vendor/PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py": {
+      "source_path": "source/workspace/PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
+      "git_blob": "f2aed18bfd0745c0b0ef32168f3b9184a8b00aff",
+      "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
+    },
+    "vendor/PIE_v2.0/piles/PIE_development_v0_1/builds/analytic_continuation_recovery_v0_1/affine_constraint_model.py": {
+      "source_path": "source/workspace/PIE_v2.0/piles/PIE_development_v0_1/builds/analytic_continuation_recovery_v0_1/affine_constraint_model.py",
+      "git_blob": "b3f2064394c8cf1a4b142f6777b21b0650c7d94e",
+      "sha256": "868238b109480a1a6802c620a1e35bc65e49d7c2db96b73bc443486d37a1fa6b"
+    },
+    "LICENSE": {
+      "source_path": "LICENSE",
+      "git_blob": "d961c5377d7b44944f791ff579dbc8994b0a1db0",
+      "sha256": "d357908002a90e4653ae67e3004ab26d48751ec155139b03343dd8dc50755626"
+    },
+    "release-witness/verify_receiver.py": {
+      "source_path": "plugin/verify_receiver.py",
+      "git_blob": "e9d06ae9d499e2abf63905e25a60b5b10abf30c2",
+      "sha256": "dd5d56c5326b8d2519749277df721c407ab117418b8eb9c4132e948d7dfeae88"
+    }
+  }
+}

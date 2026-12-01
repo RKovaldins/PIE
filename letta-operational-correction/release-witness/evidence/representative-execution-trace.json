@@ -1,0 +1,25 @@
+{
+  "actual_return_sha256": "12f2a9429bb616e7c43d3cd4b924582c3bb497f1f1f8526d0bbcf9a4505676fa",
+  "contract": "CrossLaneRecoverableHessian::e530ad556cde5be0f797",
+  "steps": [
+    {
+      "stage": "freeze",
+      "output_sha256": "c86666a5503347f13ac054884ce2762aa1f9b877ab6fa79a856fafdb58c8841b"
+    },
+    {
+      "stage": "transport",
+      "output_sha256": "e3c825fcb37cb963e752f1bf0be16d7ab3891ac41c51e03243bda4fb9cc0f719"
+    },
+    {
+      "stage": "comparator",
+      "output_sha256": "f19878e5fd0ee723848232f23a25f48225432e806f6c9d20084877ac3b088784"
+    },
+    {
+      "stage": "hessian",
+      "output_sha256": "a8f45b26c6c2a0e5e2a33d3235c4e9935e7e473c822084780a919b13e575ba5f"
+    }
+  ],
+  "binding_mode": "SOURCE_BOUND_LANE_PAIR",
+  "hessian_verdict": "D_AB_ORDER2_FACE_BUILT",
+  "scope": "SOURCE_BOUND_FOUR_STAGE_COMPOSITION; DOMAIN_FRAME_APPLICABILITY_REMAINS_EXPLICIT"
+}
