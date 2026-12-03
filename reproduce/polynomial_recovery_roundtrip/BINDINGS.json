@@ -1,0 +1,16 @@
+{
+  "repository": "RKovaldins/PIE",
+  "source_revision": "9e6cd748cc08bc7d2d5d13332f56c99478e5a3f6",
+  "repository_path": "manuscript_source/dichotomy_of_a_multifaceted_holonomy.tex",
+  "source_text_encoding": "canonical UTF-8 LF",
+  "source_text_sha256": "1a13196a66b902416985cecc2780eb391f35af95645551a6ea054e16ee8d5509",
+  "source_equation": "q(f):=r(2)=4c_0-3a_0-2b_0.",
+  "variable_bindings": {
+    "y0": "f(0)",
+    "d0": "f′(0)",
+    "y1": "f(1)"
+  },
+  "expression": "4*y1-3*y0-2*d0",
+  "arbitrary_prose_intent": "NEEDS_BINDINGS",
+  "formal_certification_requested": false
+}

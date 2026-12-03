@@ -1,0 +1,626 @@
+{
+  "schema": "PIE_math_code-score-v0.1",
+  "status": "ADMITTED",
+  "fidelity": {
+    "schema": "mechanism-assessment-v0.1",
+    "domain": "mathematical_translation",
+    "artifact_sha256": "74a63d5a936bd34d79f2b62cfd527a7595abe2f127bd3b8501ef825c7afbc6e9",
+    "authority_sha256": "a926727d43cf1eb4d94340cd008eb7b3eaf8dc399db759ed54d26e3aeeef12a6",
+    "status": "ADMITTED",
+    "mechanism_score": 100.0,
+    "score_kind": "DECLARED_ENGINEERING_RUBRIC",
+    "gates": [
+      {
+        "id": "admitted_python",
+        "status": "PASS",
+        "mandatory": true,
+        "detail": ""
+      },
+      {
+        "id": "semantic_identity",
+        "status": "PASS",
+        "mandatory": true,
+        "detail": ""
+      },
+      {
+        "id": "same_input_domain",
+        "status": "PASS",
+        "mandatory": true,
+        "detail": ""
+      },
+      {
+        "id": "arithmetic_defined",
+        "status": "PASS",
+        "mandatory": true,
+        "detail": ""
+      }
+    ],
+    "features": {
+      "semantic_fidelity": 1.0,
+      "domain_fidelity": 1.0,
+      "defined_execution": 1.0
+    },
+    "weights": {
+      "semantic_fidelity": 2,
+      "domain_fidelity": 2,
+      "defined_execution": 1
+    },
+    "score_equation": "100*sum(w_i*f_i)/sum(w_i), only after mandatory gates pass and weighted features are observed",
+    "failed_gates": [],
+    "missing_gates": [],
+    "missing_features": [],
+    "cost": {
+      "source_nodes": 11,
+      "python_ast_nodes": 125,
+      "code_characters": 521
+    },
+    "residue": [
+      "Source undertaking-to-formula adequacy remains an explicit authored specification binding.",
+      "Symbolic identity uses trusted SymPy normalization and this restricted AST semantics; it is not a Lean/kernel certificate.",
+      "Nonlinear stateful, stochastic, floating-point and unrestricted Python semantics are outside this backend."
+    ],
+    "implementation": {
+      "path": "{PIE_SOURCE_ROOT}\\PIE_v2.0\\piles\\sublime_mechanism_tools_v0_1\\contracts.py",
+      "sha256": "b53ab19a7f01999885993ec0fd34eb2d4e29a39e7ce435b1eeee072f76bc762e"
+    },
+    "fidelity_score": 100.0,
+    "evidence_scope": "SYMBOLIC_RATIONAL_IDENTITY_AND_DOMAIN_CHECK_ON_RESTRICTED_PYTHON_AST",
+    "details": {
+      "symbolic_difference": "0",
+      "expected_guards": [],
+      "actual_guards": [],
+      "arithmetic_poles": []
+    },
+    "scorer_source": {
+      "path": "{PIE_SOURCE_ROOT}\\PIE_v2.0\\piles\\sublime_mechanism_tools_v0_1\\math_codegen.py",
+      "sha256": "46e693f2d42145d96ca959a1b7db78560343f0c43e9480892735fc39857f8152"
+    },
+    "normalizer": "SymPy 1.13.1"
+  },
+  "diagnostics": [
+    {
+      "id": "actual_exact_execution",
+      "status": "PASS",
+      "observed": true,
+      "expected": true,
+      "scope": "EXECUTED_PREDICATE",
+      "evidence": [
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-2",
+            "y1": "-2"
+          },
+          "actual": "2",
+          "reference": "2",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-2",
+            "y1": "-1"
+          },
+          "actual": "6",
+          "reference": "6",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-2",
+            "y1": "0"
+          },
+          "actual": "10",
+          "reference": "10",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-2",
+            "y1": "1/3"
+          },
+          "actual": "34/3",
+          "reference": "34/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-2",
+            "y1": "1"
+          },
+          "actual": "14",
+          "reference": "14",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-2",
+            "y1": "2"
+          },
+          "actual": "18",
+          "reference": "18",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-1",
+            "y1": "-2"
+          },
+          "actual": "-1",
+          "reference": "-1",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-1",
+            "y1": "-1"
+          },
+          "actual": "3",
+          "reference": "3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-1",
+            "y1": "0"
+          },
+          "actual": "7",
+          "reference": "7",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-1",
+            "y1": "1/3"
+          },
+          "actual": "25/3",
+          "reference": "25/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-1",
+            "y1": "1"
+          },
+          "actual": "11",
+          "reference": "11",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "-1",
+            "y1": "2"
+          },
+          "actual": "15",
+          "reference": "15",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "0",
+            "y1": "-2"
+          },
+          "actual": "-4",
+          "reference": "-4",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "0",
+            "y1": "-1"
+          },
+          "actual": "0",
+          "reference": "0",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "0",
+            "y1": "0"
+          },
+          "actual": "4",
+          "reference": "4",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "0",
+            "y1": "1/3"
+          },
+          "actual": "16/3",
+          "reference": "16/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "0",
+            "y1": "1"
+          },
+          "actual": "8",
+          "reference": "8",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "0",
+            "y1": "2"
+          },
+          "actual": "12",
+          "reference": "12",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1/3",
+            "y1": "-2"
+          },
+          "actual": "-5",
+          "reference": "-5",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1/3",
+            "y1": "-1"
+          },
+          "actual": "-1",
+          "reference": "-1",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1/3",
+            "y1": "0"
+          },
+          "actual": "3",
+          "reference": "3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1/3",
+            "y1": "1/3"
+          },
+          "actual": "13/3",
+          "reference": "13/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1/3",
+            "y1": "1"
+          },
+          "actual": "7",
+          "reference": "7",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1/3",
+            "y1": "2"
+          },
+          "actual": "11",
+          "reference": "11",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1",
+            "y1": "-2"
+          },
+          "actual": "-7",
+          "reference": "-7",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1",
+            "y1": "-1"
+          },
+          "actual": "-3",
+          "reference": "-3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1",
+            "y1": "0"
+          },
+          "actual": "1",
+          "reference": "1",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1",
+            "y1": "1/3"
+          },
+          "actual": "7/3",
+          "reference": "7/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1",
+            "y1": "1"
+          },
+          "actual": "5",
+          "reference": "5",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "1",
+            "y1": "2"
+          },
+          "actual": "9",
+          "reference": "9",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "2",
+            "y1": "-2"
+          },
+          "actual": "-10",
+          "reference": "-10",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "2",
+            "y1": "-1"
+          },
+          "actual": "-6",
+          "reference": "-6",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "2",
+            "y1": "0"
+          },
+          "actual": "-2",
+          "reference": "-2",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "2",
+            "y1": "1/3"
+          },
+          "actual": "-2/3",
+          "reference": "-2/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "2",
+            "y1": "1"
+          },
+          "actual": "2",
+          "reference": "2",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-2",
+            "y0": "2",
+            "y1": "2"
+          },
+          "actual": "6",
+          "reference": "6",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-2",
+            "y1": "-2"
+          },
+          "actual": "0",
+          "reference": "0",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-2",
+            "y1": "-1"
+          },
+          "actual": "4",
+          "reference": "4",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-2",
+            "y1": "0"
+          },
+          "actual": "8",
+          "reference": "8",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-2",
+            "y1": "1/3"
+          },
+          "actual": "28/3",
+          "reference": "28/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-2",
+            "y1": "1"
+          },
+          "actual": "12",
+          "reference": "12",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-2",
+            "y1": "2"
+          },
+          "actual": "16",
+          "reference": "16",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-1",
+            "y1": "-2"
+          },
+          "actual": "-3",
+          "reference": "-3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-1",
+            "y1": "-1"
+          },
+          "actual": "1",
+          "reference": "1",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-1",
+            "y1": "0"
+          },
+          "actual": "5",
+          "reference": "5",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-1",
+            "y1": "1/3"
+          },
+          "actual": "19/3",
+          "reference": "19/3",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-1",
+            "y1": "1"
+          },
+          "actual": "9",
+          "reference": "9",
+          "equal": true
+        },
+        {
+          "inputs": {
+            "d0": "-1",
+            "y0": "-1",
+            "y1": "2"
+          },
+          "actual": "13",
+          "reference": "13",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "id": "unbound_effect_refusal",
+      "status": "PASS",
+      "observed": "REJECTED",
+      "expected": "REJECTED",
+      "scope": "EXECUTED_PREDICATE",
+      "evidence": null
+    },
+    {
+      "id": "changed_consequence_refusal",
+      "status": "PASS",
+      "observed": "REJECTED",
+      "expected": "REJECTED",
+      "scope": "EXECUTED_PREDICATE",
+      "evidence": null
+    },
+    {
+      "id": "symbolic_hessian_face",
+      "status": "PASS",
+      "observed": true,
+      "expected": true,
+      "scope": "EXECUTED_PREDICATE",
+      "evidence": {
+        "source": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+        "target": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+        "chart": [
+          "d0",
+          "y0",
+          "y1"
+        ],
+        "scope": "same exact rational coordinates; native matched-response stage is separate"
+      }
+    }
+  ],
+  "reverse_recovery": {
+    "expression": "-2*d0 - 3*y0 + 4*y1",
+    "domain_guards": [],
+    "source_expression": "-2*d0 - 3*y0 + 4*y1",
+    "scope": "operative rational-function class and domain, not source algorithm/history"
+  },
+  "source_binding": {
+    "path": "{PIE_SOURCE_ROOT}\\PIE_v2.0\\piles\\sublime_mechanism_tools_v0_1\\math_codegen.py",
+    "sha256": "46e693f2d42145d96ca959a1b7db78560343f0c43e9480892735fc39857f8152"
+  },
+  "cost": {
+    "code_bytes": 521,
+    "sample_count": 48
+  },
+  "missing_semantic_bindings": [
+    "Arbitrary human prose intent -> supplied mathematical expression remains outside the expression parser.",
+    "Universal Python/Fraction implementation refinement is separate from particular generated-expression certification."
+  ],
+  "projection": {
+    "original_receipt_sha256": "6579ef62e67538ef097b263a390f9ce5dac438fda86540cc5688968d1da832ba",
+    "rule": "Replace the local source-root path with its role variable; all mathematical diagnostics retained."
+  }
+}
