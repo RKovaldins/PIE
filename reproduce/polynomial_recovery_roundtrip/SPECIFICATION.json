@@ -1,0 +1,58 @@
+{
+  "schema": "math-mechanism-v0.1",
+  "name": "Ordinary mathematical input",
+  "undertaking": "Realize the published quotient readout from admitted jets; retain the distinction from unobserved raw evaluation.",
+  "domain": "Q",
+  "variables": [
+    "d0",
+    "y0",
+    "y1"
+  ],
+  "bound_symbols": [],
+  "expression": {
+    "op": "sub",
+    "left": {
+      "op": "sub",
+      "left": {
+        "op": "mul",
+        "args": [
+          {
+            "op": "const",
+            "value": 4
+          },
+          {
+            "op": "var",
+            "name": "y1"
+          }
+        ]
+      },
+      "right": {
+        "op": "mul",
+        "args": [
+          {
+            "op": "const",
+            "value": 3
+          },
+          {
+            "op": "var",
+            "name": "y0"
+          }
+        ]
+      }
+    },
+    "right": {
+      "op": "mul",
+      "args": [
+        {
+          "op": "const",
+          "value": 2
+        },
+        {
+          "op": "var",
+          "name": "d0"
+        }
+      ]
+    }
+  },
+  "assumptions": []
+}
